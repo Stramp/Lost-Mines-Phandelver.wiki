@@ -81,7 +81,7 @@ title: "Documentation"
 > **Documentos Disponíveis:**
 >
 
-> - [**Dashboard GDD**](01%20-%20GDD/dashboard-template.md) - Dashboard com visão geral e navegação completa do GDD
+> - [**Dashboard GDD**](01-GDD/dashboard-template.md) - Dashboard com visão geral e navegação completa do GDD
 >
 > - [**Regras D&D 5e**](03 - TDD/dnd-rules/) - Documentação algorítmica das regras
 >

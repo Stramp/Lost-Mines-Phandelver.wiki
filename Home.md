@@ -9,14 +9,14 @@ Este é um sistema de criação de fichas de personagem D&D 5e para Unreal Engin
 ## 🚀 Início Rápido
 
 ### Para Desenvolvedores
-1. **[Arquitetura Técnica](02%20-%20TDD/01-arquitetura/index)** - Entenda a estrutura do projeto
-2. **[Guia de Setup](02%20-%20TDD/05-guias/setup/index)** - Configure o ambiente de desenvolvimento
-3. **[API Reference](02%20-%20TDD/02-api/index)** - Referência completa de classes e funções
+1. **[Arquitetura Técnica](02-TDD/01-arquitetura/index)** - Entenda a estrutura do projeto
+2. **[Guia de Setup](02-TDD/05-guias/setup/index)** - Configure o ambiente de desenvolvimento
+3. **[API Reference](02-TDD/02-api/index)** - Referência completa de classes e funções
 
 ### Para Designers
-1. **[Game Design Document](01%20-%20GDD/01-visao-identidade/index)** - Visão completa do jogo
-2. **[Mecânicas](01%20-%20GDD/02-mecanicas/index)** - Sistemas de gameplay
-3. **[Narrativa](01%20-%20GDD/04-narrativa/index)** - História e mundo do jogo
+1. **[Game Design Document](01-GDD/01-visao-identidade/index)** - Visão completa do jogo
+2. **[Mecânicas](01-GDD/02-mecanicas/index)** - Sistemas de gameplay
+3. **[Narrativa](01-GDD/04-narrativa/index)** - História e mundo do jogo
 
 ---
 
@@ -57,19 +57,19 @@ Documentação técnica focada em **"como"** implementar:
 ## 🎯 Navegação Rápida
 
 ### Por Tarefa
-- **Quero começar do zero** → [Setup](02%20-%20TDD/05-guias/setup/index)
-- **Quero criar um personagem** → [Criação de Personagem](02%20-%20TDD/04-regras-dnd/criacao/index)
-- **Quero entender a arquitetura** → [Arquitetura](02%20-%20TDD/01-arquitetura/index)
-- **Quero implementar uma feature** → [Roadmap](04%20-%20Planning/roadmap/Roadmap)
-- **Tenho um problema** → [Troubleshooting](02%20-%20TDD/05-guias/data-tables/troubleshooting)
-- **Quero escrever testes** → [Guia de Testes](02%20-%20TDD/05-guias/testes/index)
+- **Quero começar do zero** → [Setup](02-TDD/05-guias/setup/index)
+- **Quero criar um personagem** → [Criação de Personagem](02-TDD/04-regras-dnd/criacao/index)
+- **Quero entender a arquitetura** → [Arquitetura](02-TDD/01-arquitetura/index)
+- **Quero implementar uma feature** → [Roadmap](04-Planning/roadmap/Roadmap)
+- **Tenho um problema** → [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
+- **Quero escrever testes** → [Guia de Testes](02-TDD/05-guias/testes/index)
 
 ### Por Conceito
-- **Data-Driven Design** → [Arquitetura](02%20-%20TDD/01-arquitetura/principios/data-driven)
-- **Component-Based Architecture** → [Arquitetura](02%20-%20TDD/01-arquitetura/principios/separation-of-concerns)
-- **Point Buy System** → [Regras D&D](02%20-%20TDD/04-regras-dnd/criacao/point-buy)
-- **Multiclassing** → [Regras D&D](02%20-%20TDD/04-regras-dnd/criacao/multiclassing)
-- **Gameplay Ability System (GAS)** → [Preparação GAS](02%20-%20TDD/01-arquitetura/gas-preparation)
+- **Data-Driven Design** → [Arquitetura](02-TDD/01-arquitetura/principios/data-driven)
+- **Component-Based Architecture** → [Arquitetura](02-TDD/01-arquitetura/principios/separation-of-concerns)
+- **Point Buy System** → [Regras D&D](02-TDD/04-regras-dnd/criacao/point-buy)
+- **Multiclassing** → [Regras D&D](02-TDD/04-regras-dnd/criacao/multiclassing)
+- **Gameplay Ability System (GAS)** → [Preparação GAS](02-TDD/01-arquitetura/gas-preparation)
 
 ---
 
@@ -77,8 +77,8 @@ Documentação técnica focada em **"como"** implementar:
 
 - **[Navegação Completa](NAVIGATION)** - Mapa detalhado de toda documentação
 - **[Glossário](GLOSSARY)** - Termos e conceitos explicados
-- **[Roadmap](04%20-%20Planning/roadmap/Roadmap)** - Planejamento de desenvolvimento
-- **[Metodologia](04%20-%20Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
+- **[Roadmap](04-Planning/roadmap/Roadmap)** - Planejamento de desenvolvimento
+- **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
 
 ---
 

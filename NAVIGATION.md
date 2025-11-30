@@ -39,7 +39,7 @@ last_updated: 2024-12-27
 >
 > **Documentos Principais:**
 >
-> - [Dashboard GDD](01%20-%20GDD/dashboard-template.md) - Dashboard com visão geral e navegação completa do GDD
+> - [Dashboard GDD](01-GDD/dashboard-template.md) - Dashboard com visão geral e navegação completa do GDD
 > - [Adaptação D&D 5e + GAS](design/gas-dnd-adaptation.md) - Como adaptar D&D 5e para Unreal Engine 5
 > - [Regras D&D 5e](03 - TDD/dnd-rules/) - Documentação algorítmica das regras
 >
