@@ -1,0 +1,53 @@
+# Ciclo 17.5: Diálogos Completos
+
+**Fase:** 3 - Fim  
+**Categoria:** 17. Conteúdo da Campanha - Capítulo 3  
+**Status:** ⏳ Pendente  
+**Prioridade:** 🟡 Média
+
+---
+
+<details open>
+<summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📊 Visão Geral</b></summary>
+
+> **Objetivo:** Implementar diálogos completos de todos os NPCs do Capítulo 3 com revelações.
+>
+> **Critério de Sucesso:** Todos os diálogos do Capítulo 3 implementados com revelações funcionando.
+>
+> **Tempo Estimado:** 10-14 horas
+>
+> **Dependências:** 
+> - Ciclo 17.3 (Todos os NPCs do Capítulo 3)
+> - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
+
+</details>
+
+---
+
+## 🎯 MVP: Diálogos Completos Funcionais
+
+### Micro-Tarefas
+
+- [ ] **17.5.1** Implementar diálogos (6h)
+- [ ] **17.5.2** Implementar revelações (4h)
+- [ ] **17.5.3** Testar diálogos (2h)
+
+---
+
+## ✅ Critério de Sucesso
+
+- [ ] Diálogos implementados
+- [ ] Revelações implementadas
+- [ ] Diálogos testados
+
+---
+
+## 🔄 Próximos Ciclos
+
+- **Ciclo 17.6:** Teste Completo do Capítulo 3
+- **Ciclo 18.1:** Mapa Completo da Wave Echo Cave
+
+---
+
+**Última atualização:** 2024-12-27
+
