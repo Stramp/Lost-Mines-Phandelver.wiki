@@ -7,7 +7,7 @@
 ## 📚 Seções Principais
 
 ### Roadmap
-- [Roadmap Completo](04-Planning/roadmap/Roadmap)
+- [Roadmap Completo](04-Planning-roadmap-Roadmap)
 
 ### Fase 1: Começo
 - [Fundação Técnica](04-Planning/roadmap/fase-1-comeco/01-fundacao-tecnica-infraestrutura)
