@@ -24,7 +24,7 @@
 >
 > **📊 Relatórios:**
 >
-> - [Relatório de Análise: Estrutura de Ciclos de Execução](04-Planning/00%20-%20Executando/relatorio-analise-ciclos) - Análise completa da estrutura e qualidade dos ciclos
+> - [Relatório de Análise: Estrutura de Ciclos de Execução](00%20-%20Executando/relatorio-analise-ciclos) - Análise completa da estrutura e qualidade dos ciclos
 >
 >___
 </details>
