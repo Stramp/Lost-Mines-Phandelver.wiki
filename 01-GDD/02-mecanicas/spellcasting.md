@@ -529,7 +529,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
 > - [← Anterior: Física e Interação](01-GDD/02-mecanicas/01-GDD/02-mecanicas/fisica-interacao)
 > - [→ Próxima: Sistema de Rest](01-GDD/02-mecanicas/01-GDD/02-mecanicas/rest)
 > **🔗 Implementação Técnica (TDD):**
@@ -538,7 +538,7 @@
 >
 > - **[TDD: Algoritmo de Spellcasting](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)** - Algoritmo técnico completo
 > - **[TDD: Data Tables - Spells](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable
-> - **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de spellcasting
+> - **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes)** - Componentes de spellcasting
 >
 
 >___

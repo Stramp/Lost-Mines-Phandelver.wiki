@@ -181,8 +181,8 @@ Esta função segue os princípios de Clean Code:
 
 Esta função helper implementa as seguintes regras de design:
 
-- **[TDD: Arquitetura - Component-Based](02-TDD/02-api/helpers/01-arquitetura/camadas/index)** - Arquitetura baseada em componentes
-- **[TDD: CharacterDataComponent](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-data-component/index)** - Componente que esta função busca
+- **[TDD: Arquitetura - Component-Based](02-TDD/02-api/helpers/01-arquitetura/camadas)** - Arquitetura baseada em componentes
+- **[TDD: CharacterDataComponent](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-data-component)** - Componente que esta função busca
 
 **Separação de Responsabilidades:**
 
@@ -196,14 +196,14 @@ Esta função helper implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterDataComponent](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-data-component/index)** - Componente que esta função busca
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
+> - **[CharacterDataComponent](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-data-component)** - Componente que esta função busca
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index) | [→ CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers)
+**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api) | [→ CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers)
 
 **Última atualização:** 2024-12-27

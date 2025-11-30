@@ -373,4 +373,4 @@ Para detalhes de implementação técnica, consulte:
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagramas FSM completos com gatilhos de transição |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento/index) | [→ Próxima Seção: Narrativa](01-GDD/03-ia-comportamento/01-GDD/04-narrativa/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento) | [→ Próxima Seção: Narrativa](01-GDD/03-ia-comportamento/01-GDD/04-narrativa)

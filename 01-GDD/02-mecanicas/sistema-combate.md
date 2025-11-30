@@ -1052,7 +1052,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
 > - [← Anterior: Sistemas de Personagem](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistemas-personagem)
 > - [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
 > - [📖 Sistema de Inventário](01-GDD/02-mecanicas/01-GDD/02-mecanicas/inventario)
@@ -1063,9 +1063,9 @@
 Para implementação técnica, consulte:
 
 - **[TDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema completo de combate
-- **[TDD: Algoritmos de Combate](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate/index)** - Algoritmos técnicos (AC, Dano, Ataque)
+- **[TDD: Algoritmos de Combate](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate)** - Algoritmos técnicos (AC, Dano, Ataque)
 - **[TDD: Data Tables - Combate](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable, DamageTypeDataTable, ConditionDataTable
-- **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de combate
+- **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes)** - Componentes de combate
 
 </details>
 

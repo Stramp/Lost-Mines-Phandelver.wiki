@@ -46,7 +46,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables)
 > - [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Traits raciais
 > - [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/spell-datatable) - Referências a magias
 

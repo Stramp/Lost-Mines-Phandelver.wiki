@@ -359,14 +359,14 @@ RecalculateDerivedStats(CharacterData);
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Character Creation Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo completo
-> - [API - MulticlassMotor](02-TDD/04-regras-dnd/criacao/02-api/motores/index) - Motor de Multiclassing
-> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers/index) - Helpers de validação
+> - [API - MulticlassMotor](02-TDD/04-regras-dnd/criacao/02-api/motores) - Motor de Multiclassing
+> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers) - Helpers de validação
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm) | [→ Combate Algorithms](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/combate/index)
+**Navegação:** [← Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm) | [→ Combate Algorithms](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/combate)
 
 **Última atualização:** 2024-12-27

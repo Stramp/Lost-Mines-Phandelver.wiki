@@ -302,13 +302,13 @@ Estas funções helper implementam as seguintes regras de design:
 
 > - **[Motores - PointBuyMotor](02-TDD/02-api/helpers/02-TDD/02-api/motores/point-buy-motor)** - Motor que usa estas funções
 > - **[Helpers - CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers)** - Cálculos relacionados
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers) | [→ DataTableHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/data-table-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
+**Navegação:** [← CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers) | [→ DataTableHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/data-table-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api)
 
 **Última atualização:** 2024-12-27

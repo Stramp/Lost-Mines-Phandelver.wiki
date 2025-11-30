@@ -24,7 +24,7 @@
 
 ## 📚 Documentação Relacionada
 
-- [UI/UX](01-GDD/07-ui-ux/index)
+- [UI/UX](01-GDD/07-ui-ux)
 - [Wireframes](01-GDD/07-ui-ux/wireframes)
 - [Fluxo de Navegação](01-GDD/07-ui-ux/fluxo-navegacao)
 

@@ -8,7 +8,7 @@ difficulty: advanced
 related: [ideal-data-structure-report.md, database-architecture.md]
 ---
 
-**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas/index) > [Técnico](Referencias-Tecnicas/technical/index) > [Relatórios e Estudos de Referência](Referencias-Tecnicas/Referencias-Tecnicas/RelatoriosEstudosReferencia/) > High Performance Architectures
+**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas) > [Técnico](Referencias-Tecnicas/technical) > [Relatórios e Estudos de Referência](Referencias-Tecnicas/Referencias-Tecnicas/RelatoriosEstudosReferencia/) > High Performance Architectures
 
 # Relatório de Pesquisa: Arquiteturas de Alta Performance para Dados Complexos e Multicamadas
 

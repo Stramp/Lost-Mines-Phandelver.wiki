@@ -92,7 +92,7 @@
     1. **[ideal-data-structure-report.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/ideal-data-structure-report)**
     - Exemplo de MulticlassRequirements corrigido
 
-    2. **[index.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/index)**
+    2. **[index.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes)**
     - Links para novos documentos
     - Status atualizado
 

@@ -163,7 +163,7 @@ TMap<FName, int32> FRollStrategy::AllocateAbilityScores()
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Point Buy Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/point-buy-algorithm) - Algoritmo técnico
-> - [Point Buy Motor](02-TDD/05-guias/algoritmicos/character-creation/02-api/motores/index) - Motor de Point Buy
+> - [Point Buy Motor](02-TDD/05-guias/algoritmicos/character-creation/02-api/motores) - Motor de Point Buy
 > - [Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns) - Padrões utilizados
 
 >___

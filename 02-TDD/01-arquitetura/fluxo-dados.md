@@ -95,6 +95,6 @@
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/02-TDD/01-arquitetura/index) | [→ CreateSheet](02-TDD/01-arquitetura/02-TDD/01-arquitetura/createsheet)
+**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/02-TDD/01-arquitetura) | [→ CreateSheet](02-TDD/01-arquitetura/02-TDD/01-arquitetura/createsheet)
 
 **Última atualização:** 2024-12-27

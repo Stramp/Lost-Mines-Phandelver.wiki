@@ -183,7 +183,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados/index)
+> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados)
 > - [Dashboard GDD](01-GDD/banco-dados/01-GDD/dashboard-template)
 > - [Banco de Assets](01-GDD/banco-dados/01-GDD/banco-dados/banco-assets)
 > - [Banco de Lore & Mundo](01-GDD/banco-dados/01-GDD/banco-dados/banco-lore-mundo)
@@ -225,7 +225,7 @@
 >
 > **📖 Documentação Técnica:**
 >
-> - [Algoritmos D&D 5e (TDD)](01-GDD/banco-dados/02-TDD/04-regras-dnd/index) - Documentação algorítmica
+> - [Algoritmos D&D 5e (TDD)](01-GDD/banco-dados/02-TDD/04-regras-dnd) - Documentação algorítmica
 > - [Arquitetura Técnica](01-GDD/banco-dados/02-TDD/01-arquitetura/principios/architecture) - Como os Data Tables são usados
 
 >___

@@ -211,6 +211,6 @@ public:
 
 ---
 
-**Navegação:** [← Passo 5: Equipment](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-5-equipment) | [→ Voltar para Index](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/index)
+**Navegação:** [← Passo 5: Equipment](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-5-equipment) | [→ Voltar para Index](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation)
 
 **Última atualização:** 2024-12-27

@@ -29,7 +29,7 @@ title: "Documentation"
 > | **D&D 5e Rules** | Regras algorítmicas do D&D 5ª edição |
 > | **GAS Adaptation** | Como adaptar D&D 5e para Unreal Engine 5 com GAS |
 >
-> → [Ver documentação de design](design/index)
+> → [Ver documentação de design](design)
 
 >___
 </details>
@@ -50,7 +50,7 @@ title: "Documentation"
 > | **Data Architecture** | Organização de dados, DOD, ECS |
 > | **Guides** | Setup, workflows, testes, troubleshooting |
 >
-> → [Ver documentação técnica](technical/index)
+> → [Ver documentação técnica](technical)
 
 >___
 </details>
@@ -70,7 +70,7 @@ title: "Documentation"
 > | **Revisão Estrutural** | Análise e melhorias identificadas |
 > | **Planos Técnicos** | Implementação detalhada de features |
 >
-> → [Ver planejamento](planning/index)
+> → [Ver planejamento](planning)
 
 >___
 </details>
@@ -101,7 +101,7 @@ title: "Documentation"
 > | Multiclassing | ✅ | [multiclassing.md](03 - TDD/dnd-rules/multiclassing) |
 > | Spellcasting | 🔮 | [spellcasting.md](03 - TDD/dnd-rules/spellcasting) |
 >
-> → [Ver documentação de design](design/index)
+> → [Ver documentação de design](design)
 >
 >___</details>
 ---
@@ -129,7 +129,7 @@ title: "Documentation"
 >
 > - [Testes](technical/guides/testing/testing) - Testes automatizados
 >
-> → [Ver documentação técnica](technical/index)
+> → [Ver documentação técnica](technical)
 >
 >___</details>
 ---
@@ -157,7 +157,7 @@ title: "Documentation"
 > | **Fase 4** | 🔮 | Sistema de Magias |
 > | **Fase 5** | 🔮 | Migração para GAS |
 >
-> → [Ver planejamento completo](planning/index)
+> → [Ver planejamento completo](planning)
 >
 >___</details>
 ---

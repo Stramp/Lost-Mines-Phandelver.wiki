@@ -22,7 +22,7 @@ Este documento fornece uma **visão geral** da arquitetura técnica do projeto, 
 
 ## 📋 Navegação da Documentação de Arquitetura
 
-### 1. [Princípios de Design](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/index)
+### 1. [Princípios de Design](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios)
 
 Os 5 princípios fundamentais que guiam a arquitetura:
 
@@ -32,7 +32,7 @@ Os 5 princípios fundamentais que guiam a arquitetura:
 - **[Multiplayer-Ready](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/multiplayer-ready)** - Implementação técnica de Multiplayer
 - **[Separation of Concerns](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/separation-of-concerns)** - Implementação técnica de Separação de Responsabilidades
 
-### 2. [Arquitetura em Camadas](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/index)
+### 2. [Arquitetura em Camadas](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas)
 
 Arquitetura em 4 camadas distintas:
 
@@ -87,11 +87,11 @@ Motores desacoplados para criação de personagem:
 >___
 </details>
 
-### 6. [Preparação para GAS](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)
+### 6. [Preparação para GAS](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
 
 Arquitetura GAS - Preparação e Padrões:
 
-- **[Visão Geral](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)** - Overview da preparação
+- **[Visão Geral](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Overview da preparação
 - **[Localização do ASC](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/asc-location)** - Onde criar o ASC
 - **[AttributeSet](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/attribute-set)** - Atributos em C++
 - **[Gameplay Abilities](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/gameplay-abilities)** - Habilidades em Blueprint
@@ -136,6 +136,6 @@ Para entender **O QUÊ** e **PORQUÊ** (design), consulte:
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/index)
+**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura)
 
 **Última atualização:** 2024-12-27

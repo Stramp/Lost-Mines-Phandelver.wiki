@@ -292,4 +292,4 @@ graph TB
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Esboços 2D top-down de todas as áreas da campanha |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design/index) | [→ Próxima: Ritmo e Fluxo](01-GDD/06-level-design/01-GDD/06-level-design/ritmo-pacing)
+**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design) | [→ Próxima: Ritmo e Fluxo](01-GDD/06-level-design/01-GDD/06-level-design/ritmo-pacing)

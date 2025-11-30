@@ -99,7 +99,7 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação</b></summary>
 
 > - [D&D 5e Player's Handbook](https://www.dndbeyond.com/sources/phb)
-> - [Algoritmos D&D](02-TDD/05-guias/referencia-rapida/02-TDD/04-regras-dnd/index) - Algoritmos técnicos
+> - [Algoritmos D&D](02-TDD/05-guias/referencia-rapida/02-TDD/04-regras-dnd) - Algoritmos técnicos
 
 >___
 </details>

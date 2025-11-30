@@ -188,4 +188,4 @@ Para detalhes de implementação técnica, consulte:
 | v1.0 | 2024-12-27 | Versão inicial - Tabelas de loot baseadas em D&D 5e |
 | v1.1 | 2024-12-27 | Adicionadas referências para documentação técnica (TDD) |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia/index) | [→ Próxima: Monetização](01-GDD/05-economia/01-GDD/05-economia/monetizacao)
+**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia) | [→ Próxima: Monetização](01-GDD/05-economia/01-GDD/05-economia/monetizacao)

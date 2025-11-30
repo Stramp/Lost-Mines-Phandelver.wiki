@@ -8,7 +8,7 @@ difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
 
-**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas/Referencias-Tecnicas/index) > [Técnico](Referencias-Tecnicas/technical/index) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides/index) > TDD Complete Guide
+**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas/Referencias-Tecnicas/Referencias-Tecnicas) > [Técnico](Referencias-Tecnicas/technical) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides) > TDD Complete Guide
 
 # 📚 TDD - Conhecimento Completo Consolidado
 

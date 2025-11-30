@@ -91,6 +91,6 @@ bool bHasKey = Attributes.Contains(TEXT("Strength"));
 
 ---
 
-**Navegação:** [← Index](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/index) | [→ Unreal Engine Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-unreal)
+**Navegação:** [← Index](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida) | [→ Unreal Engine Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-unreal)
 
 **Última atualização:** 2024-12-27

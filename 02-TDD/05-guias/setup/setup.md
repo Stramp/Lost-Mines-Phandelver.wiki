@@ -329,6 +329,6 @@
 > 3. **Explore a Arquitetura** - [ARCHITECTURE.md](02-TDD/05-guias/setup/ARCHITECTURE)
 > 4. **Execute Testes** - [Guia de Testes](02-TDD/05-guias/setup/02-TDD/05-guias/testing/testing)
 >
-> **📖 Para documentação completa, veja [docs/index.md](02-TDD/05-guias/setup/02-TDD/index)**
+> **📖 Para documentação completa, veja [docs/index.md](02-TDD/05-guias/setup/02-TDD/02-TDD)**
 >
 >___</details>

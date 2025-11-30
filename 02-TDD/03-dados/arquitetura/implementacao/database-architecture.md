@@ -17,7 +17,7 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
+> - **[Regras D&D 5e](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/03 - TDD/dnd-rules)** - Regras implementadas no sistema
 > - **[GAS + D&D Adaptation](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
 > - **[Ideal Data Structure Report](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)** - Análise completa e recomendações
 >

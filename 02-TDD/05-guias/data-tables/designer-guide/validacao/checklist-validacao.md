@@ -25,7 +25,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide)
 - [🐛 Problemas Comuns](02-TDD/05-guias/data-tables/designer-guide/validacao/problemas-comuns)
 
 ---

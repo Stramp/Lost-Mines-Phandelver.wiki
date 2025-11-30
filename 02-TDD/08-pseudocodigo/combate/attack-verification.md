@@ -190,7 +190,7 @@ Este documento implementa as seguintes regras de design:
 
 ---
 
-**Navegação:** [← Damage Calculation](02-TDD/08-pseudocodigo/combate/damage-calculation) | [→ Voltar para Index](02-TDD/08-pseudocodigo/combate/index)
+**Navegação:** [← Damage Calculation](02-TDD/08-pseudocodigo/combate/damage-calculation) | [→ Voltar para Index](02-TDD/08-pseudocodigo/combate)
 
 ---
 

@@ -42,6 +42,6 @@ CharacterSheetDataAsset }o--|| FeatDataTable : uses
 
 ---
 
-**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/index) | [→ Estrutura Comum](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/estrutura-comum)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables) | [→ Estrutura Comum](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/estrutura-comum)
 
 **Última atualização:** 2024-12-27

@@ -297,13 +297,13 @@ FRestResult ApplyLongRest(FCharacterData& CharacterData)
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Conditions Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/conditions-algorithm) - Algoritmo de condições
-> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes/index) - Componentes de personagem
+> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes) - Componentes de personagem
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/index) | [→ Conditions Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/conditions-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas) | [→ Conditions Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/conditions-algorithm)
 
 **Última atualização:** 2024-12-27

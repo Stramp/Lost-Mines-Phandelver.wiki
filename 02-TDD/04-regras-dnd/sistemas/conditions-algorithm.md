@@ -211,14 +211,14 @@ Este documento implementa as seguintes regras de design:
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) - Algoritmo de descanso
-> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes/index) - Componentes de combate
+> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes) - Componentes de combate
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) | [→ Voltar para Index](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/index)
+**Navegação:** [← Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) | [→ Voltar para Index](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd)
 
 ---
 

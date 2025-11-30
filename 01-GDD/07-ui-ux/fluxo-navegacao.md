@@ -224,4 +224,4 @@ graph TB
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagrama completo de navegação entre telas |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux/index) | [→ Próxima: Feedback Visual](01-GDD/07-ui-ux/01-GDD/07-ui-ux/feedback-visual)
+**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux) | [→ Próxima: Feedback Visual](01-GDD/07-ui-ux/01-GDD/07-ui-ux/feedback-visual)

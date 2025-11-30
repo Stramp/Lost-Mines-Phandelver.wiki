@@ -22,7 +22,7 @@
 ## 📚 Documentação Relacionada
 
 - [Capítulos e Encontros](01-GDD/04-narrativa/capitulos-encontros)
-- [Narrativa](01-GDD/04-narrativa/index)
+- [Narrativa](01-GDD/04-narrativa)
 
 ---
 

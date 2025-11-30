@@ -385,4 +385,4 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Modelagem matemática de fontes e drenos baseada em D&D 5e |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia/index) | [→ Próxima: Tabelas de Loot](01-GDD/05-economia/01-GDD/05-economia/tabelas-loot)
+**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia) | [→ Próxima: Tabelas de Loot](01-GDD/05-economia/01-GDD/05-economia/tabelas-loot)

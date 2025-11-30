@@ -306,13 +306,13 @@ Este motor implementa as seguintes regras de design:
 
 > - **[Helpers - ValidationHelpers](02-TDD/02-api/motores/02-TDD/helpers/validation-helpers)** - Validação de multiclasse
 > - **[Helpers - DataTableHelpers](02-TDD/02-api/motores/02-TDD/helpers/data-table-helpers)** - Busca de rows em Data Tables
-> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api/index)** - Lista de todos os motores
+> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api)** - Lista de todos os motores
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← PointBuyMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/point-buy-motor) | [→ RaceBonusMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/race-bonus-motor) | [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api/index)
+**Navegação:** [← PointBuyMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/point-buy-motor) | [→ RaceBonusMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/race-bonus-motor) | [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api)
 
 **Última atualização:** 2024-12-27

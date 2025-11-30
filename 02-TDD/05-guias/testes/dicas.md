@@ -51,7 +51,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
 - [🎯 Regras de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/regras-teste)
 - [🧪 Testes de Integração](02-TDD/05-guias/testes/02-TDD/05-guias/testes/integracao/testes-integracao)
 

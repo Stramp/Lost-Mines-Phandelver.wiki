@@ -215,4 +215,4 @@ flowchart TD
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Core Loop baseado em D&D 5e (Exploração, Combate, Interação Social) |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [→ Próxima: Sistemas de Personagem](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistemas-personagem)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas) | [→ Próxima: Sistemas de Personagem](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistemas-personagem)

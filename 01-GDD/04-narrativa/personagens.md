@@ -246,7 +246,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa)
 > - [→ Próxima: Ambientação](01-GDD/04-narrativa/01-GDD/04-narrativa/ambientacao)
 > - [👹 Bestiário Completo](01-GDD/04-narrativa/03-ia-comportamento/bestiario) - Estatísticas e comportamentos de todos os NPCs
 > - [📖 Sinopse e Plot](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot) - Contexto narrativo dos personagens

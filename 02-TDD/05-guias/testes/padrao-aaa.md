@@ -34,7 +34,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
 - [💻 Padrões de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/fundamentos/padroes-teste)
 - [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
 

@@ -248,13 +248,13 @@ Este motor implementa as seguintes regras de design:
 
 > - **[Helpers - RaceBonusHelpers](02-TDD/02-api/motores/02-TDD/helpers/index.md#racebonushelpers)** - Cálculo de bônus raciais
 > - **[Helpers - DataTableHelpers](02-TDD/02-api/motores/02-TDD/helpers/data-table-helpers)** - Busca de rows de raças
-> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api/index)** - Lista de todos os motores
+> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api)** - Lista de todos os motores
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor) | [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api/index)
+**Navegação:** [← MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor) | [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api)
 
 **Última atualização:** 2024-12-27

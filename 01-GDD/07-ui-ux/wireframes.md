@@ -401,7 +401,7 @@ graph TB
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: UI Components](01-GDD/07-ui-ux/02-TDD/02-api/componentes/ui/index)** - Widgets e componentes de UI
+- **[TDD: UI Components](01-GDD/07-ui-ux/02-TDD/02-api/componentes/ui)** - Widgets e componentes de UI
 - **[TDD: Inventory Widget](01-GDD/07-ui-ux/02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
 - **[TDD: HUD Widget](01-GDD/07-ui-ux/02-TDD/02-api/componentes/ui/hud-widget)** - Widget de HUD
 - **[TDD: Menu Widget](01-GDD/07-ui-ux/02-TDD/02-api/componentes/ui/menu-widget)** - Widgets de menu
@@ -409,4 +409,4 @@ Para detalhes de implementação técnica, consulte:
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux/index) | [→ Próxima: Fluxo de Navegação](01-GDD/07-ui-ux/01-GDD/07-ui-ux/fluxo-navegacao)
+**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux) | [→ Próxima: Fluxo de Navegação](01-GDD/07-ui-ux/01-GDD/07-ui-ux/fluxo-navegacao)

@@ -93,7 +93,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/index)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide)
 - [🛠️ Ferramentas Recomendadas](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/ferramentas)
 - [📖 Guia Rápido por Data Table](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
 

@@ -364,7 +364,7 @@ Estas funções são usadas pelos motores:
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Data Tables](02-TDD/02-api/helpers/05-guias/data-tables/index)** - Guia completo de Data Tables
+- **[TDD: Data Tables](02-TDD/02-api/helpers/05-guias/data-tables)** - Guia completo de Data Tables
 - **[TDD: Arquitetura - Data-Driven](02-TDD/02-api/helpers/01-arquitetura/principios/data-driven)** - Princípio Data-Driven
 
 **Separação de Responsabilidades:**
@@ -381,14 +381,14 @@ Estas funções helper implementam as seguintes regras de design:
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
 > - **[Motores - RaceBonusMotor](02-TDD/02-api/helpers/02-TDD/02-api/motores/race-bonus-motor)** - Motor que usa estas funções
-> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables/index)** - Guia completo de Data Tables
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
+> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables)** - Guia completo de Data Tables
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← ValidationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/validation-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
+**Navegação:** [← ValidationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/validation-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api)
 
 **Última atualização:** 2024-12-27

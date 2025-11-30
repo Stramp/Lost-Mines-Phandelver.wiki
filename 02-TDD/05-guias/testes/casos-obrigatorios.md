@@ -52,7 +52,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
 - [🎯 Padrão AAA](02-TDD/05-guias/testes/02-TDD/05-guias/testes/padrao-aaa)
 - [🎯 Regras de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/regras-teste)
 

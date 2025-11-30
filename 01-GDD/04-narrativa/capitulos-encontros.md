@@ -429,8 +429,8 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
-> - [→ Voltar à Narrativa](01-GDD/04-narrativa/01-GDD/index)
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa)
+> - [→ Voltar à Narrativa](01-GDD/04-narrativa/01-GDD/01-GDD)
 > - [📖 Sinopse e Plot](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot) - Contexto dos capítulos
 > - [🌳 Ramificações e Decisões](01-GDD/04-narrativa/01-GDD/04-narrativa/ramificacoes-decisoes) - Decisões em cada encontro
 > - [👹 Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario) - Inimigos de cada encontro

@@ -49,7 +49,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/index)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes)
 - [💡 Dicas](02-TDD/05-guias/testes/dicas)
 - [📖 Benefícios](02-TDD/05-guias/testes/beneficios)
 

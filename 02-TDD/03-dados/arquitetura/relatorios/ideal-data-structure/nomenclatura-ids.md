@@ -29,7 +29,7 @@ ITM_<Category>_<Name> → ITM_ARM_ChainMail
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure)
 - [✅ Checklist de Migração](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/checklist-migracao)
 
 ---

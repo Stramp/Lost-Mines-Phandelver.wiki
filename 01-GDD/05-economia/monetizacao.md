@@ -24,4 +24,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia/index) | [→ Próxima Seção: Level Design](01-GDD/05-economia/01-GDD/06-level-design/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia) | [→ Próxima Seção: Level Design](01-GDD/05-economia/01-GDD/06-level-design)

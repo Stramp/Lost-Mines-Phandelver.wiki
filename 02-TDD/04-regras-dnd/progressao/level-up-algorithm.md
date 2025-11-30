@@ -336,13 +336,13 @@ FLevelUpResult Result = PerformLevelUp(
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm) - Algoritmo de spellcasting
-> - [API - Componentes](02-TDD/04-regras-dnd/progressao/02-api/componentes/index) - Componentes de personagem
+> - [API - Componentes](02-TDD/04-regras-dnd/progressao/02-api/componentes) - Componentes de personagem
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/index) | [→ Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao) | [→ Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)
 
 **Última atualização:** 2024-12-27

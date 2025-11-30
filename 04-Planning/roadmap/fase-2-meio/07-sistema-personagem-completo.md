@@ -25,7 +25,7 @@
 ## 📚 Documentação Relacionada
 
 - [Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem)
-- [Progressão](02-TDD/04-regras-dnd/progressao/index)
+- [Progressão](02-TDD/04-regras-dnd/progressao)
 - [Multiclassing](02-TDD/04-regras-dnd/criacao/multiclass-algorithm)
 
 ---

@@ -245,4 +245,4 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Catálogo completo de inimigos da campanha Minas de Phandelver |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento/index) | [→ Próxima: FSM](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento/fsm)
+**Navegação:** [← Voltar ao Índice](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento) | [→ Próxima: FSM](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento/fsm)

@@ -79,6 +79,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](02-TDD/05-guias/data-tables/index) | [→ FeatureDataTable](02-TDD/05-guias/data-tables/suporte/feature-datatable)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables) | [→ FeatureDataTable](02-TDD/05-guias/data-tables/suporte/feature-datatable)
 
 **Última atualização:** 2024-12-27

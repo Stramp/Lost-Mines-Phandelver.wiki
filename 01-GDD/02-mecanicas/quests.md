@@ -158,7 +158,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
 > - [← Anterior: Sistema de Diálogos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/dialogos)
 > - [→ Próxima: Sistema de Save/Load](01-GDD/02-mecanicas/01-GDD/02-mecanicas/save-load) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
 > - [📖 Narrativa - Quests](01-GDD/02-mecanicas/01-GDD/04-narrativa/capitulos-encontros)

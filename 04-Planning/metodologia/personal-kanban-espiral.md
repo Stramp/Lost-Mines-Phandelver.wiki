@@ -306,7 +306,7 @@
 
 > - [Roadmap do Projeto](04-Planning/roadmap/Roadmap) - 211 itens em 3 fases
 > - [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil) - Personal Kanban e Desenvolvimento em Espiral
-> - [Arquitetura do Projeto](02-TDD/01-arquitetura/index) - Estrutura técnica
+> - [Arquitetura do Projeto](02-TDD/01-arquitetura) - Estrutura técnica
 
 >___
 </details>

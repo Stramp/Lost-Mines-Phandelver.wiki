@@ -259,8 +259,8 @@ int32 FinalConstitution = DnDConstants::BASE_ABILITY_SCORE + 2 + 0; // 10
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
 > - [Character Creation Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo completo
-> - [API - PointBuyMotor](02-TDD/04-regras-dnd/criacao/02-api/motores/index) - Motor de Point Buy
-> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers/index) - Helpers de validação
+> - [API - PointBuyMotor](02-TDD/04-regras-dnd/criacao/02-api/motores) - Motor de Point Buy
+> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers) - Helpers de validação
 
 >___
 </details>

@@ -300,4 +300,4 @@ graph LR
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Gráficos de tensão vs. tempo para campanha completa |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design/index) | [→ Próxima Seção: UI/UX](01-GDD/06-level-design/01-GDD/07-ui-ux/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design) | [→ Próxima Seção: UI/UX](01-GDD/06-level-design/01-GDD/07-ui-ux)

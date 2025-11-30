@@ -36,7 +36,7 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎨 Design</b></summary>
 
-> **Índice:** [design/index.md](design/index)
+> **Índice:** [design/index.md](design)
 >
 > **Documentos Principais:**
 >
@@ -46,7 +46,7 @@ last_updated: 2024-12-27
 >
 > **Subcategorias - Regras D&D 5e** (`03 - TDD/dnd-rules/`):
 >
-> - [Índice](03 - TDD/dnd-rules/index)
+> - [Índice](03 - TDD/dnd-rules)
 > - [Ability Scores](03 - TDD/dnd-rules/ability-scores)
 > - [Point Buy System](03 - TDD/dnd-rules/point-buy)
 > - [Raças](03 - TDD/dnd-rules/races)
@@ -62,7 +62,7 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 Técnico</b></summary>
 
-> **Índice:** [technical/index.md](technical/index)
+> **Índice:** [technical/index.md](technical)
 >
 > **Documentos Principais:**
 >
@@ -74,7 +74,7 @@ last_updated: 2024-12-27
 >
 > **Arquitetura de Dados** (`technical/data-architecture/`):
 >
-> - [Índice](technical/data-architecture/index)
+> - [Índice](technical/data-architecture)
 > - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
 > - [Estrutura de Dados Ideal](technical/data-architecture/ideal-data-structure-report)
 > - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report)
@@ -82,7 +82,7 @@ last_updated: 2024-12-27
 >
 > **Guias Práticos** (`technical/guides/`):
 >
-> - [Índice](technical/guides/index)
+> - [Índice](technical/guides)
 > - [Getting Started](technical/guides/getting-started)
 > - [Setup Completo](technical/guides/setup)
 > - [Data Tables Setup](technical/guides/data-tables-setup)
@@ -100,7 +100,7 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Planejamento</b></summary>
 
-> **Índice:** [planning/index.md](planning/index)
+> **Índice:** [planning/index.md](planning)
 >
 > **Documentos Principais:**
 >
@@ -146,7 +146,7 @@ last_updated: 2024-12-27
 
 >     1. [ARCHITECTURE.md](ARCHITECTURE) - Resumo executivo
 >     2. [docs/technical/architecture.md](technical/architecture) - Arquitetura completa
->     3. [docs/technical/data-architecture/index.md](technical/data-architecture/index) - Arquitetura de dados
+>     3. [docs/technical/data-architecture/index.md](technical/data-architecture) - Arquitetura de dados
 >     4. [docs/technical/api.md](technical/api) - Referência de API
 >
 

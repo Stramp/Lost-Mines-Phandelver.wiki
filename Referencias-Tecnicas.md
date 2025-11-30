@@ -19,9 +19,9 @@
 ## 🔗 Navegação
 
 - [Home](Home) - Página inicial
-- [GDD](01-GDD/index) - Game Design Document
-- [TDD](02-TDD/index) - Technical Design Document
-- [Planning](04-Planning/index) - Planejamento
+- [GDD](01-GDD) - Game Design Document
+- [TDD](02-TDD) - Technical Design Document
+- [Planning](04-Planning) - Planejamento
 
 ---
 

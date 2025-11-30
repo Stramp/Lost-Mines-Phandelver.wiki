@@ -59,4 +59,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/index) | [→ Próxima: Plataforma e Escopo](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/plataforma-escopo)
+**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade) | [→ Próxima: Plataforma e Escopo](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/plataforma-escopo)

@@ -21,12 +21,12 @@
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Seções Principais</b></summary>
 
-> - **[1. Arquitetura](02-TDD/02-TDD/01-arquitetura/index)** - Princípios, sistemas e camadas
-> - **[2. API](02-TDD/02-TDD/02-api/index)** - Referência completa de componentes, motores e helpers
-> - **[3. Dados](02-TDD/02-TDD/03-dados/index)** - Arquitetura de dados e Data Tables
-> - **[4. Regras D&D Algorítmicas](02-TDD/02-TDD/04-regras-dnd/index)** - Algoritmos técnicos D&D 5e
-> - **[5. Guias](02-TDD/02-TDD/05-guias/index)** - Guias práticos de setup, uso e testes
-> - **[8. Pseudocódigo Técnico](02-TDD/02-TDD/08-pseudocodigo/index)** - Implementações técnicas
+> - **[1. Arquitetura](02-TDD/02-TDD/01-arquitetura)** - Princípios, sistemas e camadas
+> - **[2. API](02-TDD/02-TDD/02-api)** - Referência completa de componentes, motores e helpers
+> - **[3. Dados](02-TDD/02-TDD/03-dados)** - Arquitetura de dados e Data Tables
+> - **[4. Regras D&D Algorítmicas](02-TDD/02-TDD/04-regras-dnd)** - Algoritmos técnicos D&D 5e
+> - **[5. Guias](02-TDD/02-TDD/05-guias)** - Guias práticos de setup, uso e testes
+> - **[8. Pseudocódigo Técnico](02-TDD/02-TDD/08-pseudocodigo)** - Implementações técnicas
 
 >___
 </details>
@@ -76,7 +76,7 @@
 >     style FC3 fill:#c8e6c9
 > ```
 >
-> **📖 [Ver documentação completa das camadas](02-TDD/02-TDD/01-arquitetura/camadas/index)**
+> **📖 [Ver documentação completa das camadas](02-TDD/02-TDD/01-arquitetura/camadas)**
 
 >___
 </details>

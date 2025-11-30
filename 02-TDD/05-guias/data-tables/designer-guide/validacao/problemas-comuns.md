@@ -37,7 +37,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide)
 - [✅ Checklist de Validação](02-TDD/05-guias/data-tables/designer-guide/validacao/checklist-validacao)
 
 ---

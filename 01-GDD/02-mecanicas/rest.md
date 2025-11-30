@@ -187,7 +187,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
 > - [← Anterior: Sistema de Spellcasting](01-GDD/02-mecanicas/01-GDD/02-mecanicas/spellcasting)
 > - [→ Próxima: Sistema de Diálogos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/dialogos) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
 > **🔗 Implementação Técnica (TDD):**

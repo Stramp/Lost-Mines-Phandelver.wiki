@@ -32,7 +32,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide)
 - [📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
 - [📊 Documentação Técnica Completa](02-TDD/05-guias/data-tables/suporte/trait-datatable)
 

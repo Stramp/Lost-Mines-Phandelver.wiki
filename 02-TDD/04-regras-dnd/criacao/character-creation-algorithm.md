@@ -238,14 +238,14 @@ Este documento implementa as seguintes regras de design:
 
 > - [Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm) - Algoritmo de Point Buy
 > - [Multiclass Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/multiclass-algorithm) - Algoritmo de Multiclassing
-> - [API - Motores](02-TDD/04-regras-dnd/criacao/02-api/motores/index) - Motores de criação
-> - [API - Componentes](02-TDD/04-regras-dnd/criacao/02-api/componentes/index) - Componentes de personagem
+> - [API - Motores](02-TDD/04-regras-dnd/criacao/02-api/motores) - Motores de criação
+> - [API - Componentes](02-TDD/04-regras-dnd/criacao/02-api/componentes) - Componentes de personagem
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/index) | [→ Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao) | [→ Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
 
 **Última atualização:** 2024-12-27

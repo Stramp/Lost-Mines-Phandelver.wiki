@@ -362,14 +362,14 @@ Estas funções helper implementam as seguintes regras de design:
 
 > - **[Helpers - DataTableHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/data-table-helpers)** - Busca de rows em Data Tables
 > - **[Motores - PointBuyMotor](02-TDD/02-api/helpers/02-TDD/02-api/motores/point-buy-motor)** - Motor que usa estas funções
-> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables/index)** - Guia completo de Data Tables
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
+> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables)** - Guia completo de Data Tables
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
+**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api)
 
 **Última atualização:** 2024-12-27

@@ -136,7 +136,7 @@ void UHUDWidget::OnTakeDamage(int32 Damage, FVector HitLocation, bool bIsCritica
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: UI/UX](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/index)** - Design de interface
+> - **[GDD: UI/UX](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux)** - Design de interface
 > - **[GDD: Feedback Visual](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/feedback-visual)** - Feedback de ações
 > - **[GDD: Sistema de Combate](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/02-mecanicas/sistema-combate)** - Sistema de combate
 >
@@ -151,7 +151,7 @@ void UHUDWidget::OnTakeDamage(int32 Damage, FVector HitLocation, bool bIsCritica
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Componentes Relacionados</b></summary>
 
-> - **[CharacterDataComponent](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/character-data-component/index)** - Componente que armazena dados de HP/Mana
+> - **[CharacterDataComponent](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/character-data-component)** - Componente que armazena dados de HP/Mana
 > - **[CombatComponent](02-TDD/02-api/componentes/ui/02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema de combate
 
 >___

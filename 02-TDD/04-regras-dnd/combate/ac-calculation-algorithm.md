@@ -249,6 +249,6 @@ int32 AC = CalculateAC(CharacterData);
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/index) | [→ Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate) | [→ Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
 
 **Última atualização:** 2024-12-27

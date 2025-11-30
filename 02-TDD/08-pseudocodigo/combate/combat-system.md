@@ -259,7 +259,7 @@ FCombatResult UCombatComponent::PerformCombatAction(
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/08-pseudocodigo/combate/index) | [→ AC Calculation](02-TDD/08-pseudocodigo/combate/ac-calculation)
+**Navegação:** [← Voltar](02-TDD/08-pseudocodigo/combate) | [→ AC Calculation](02-TDD/08-pseudocodigo/combate/ac-calculation)
 
 ---
 

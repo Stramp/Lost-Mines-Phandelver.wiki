@@ -42,7 +42,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables)
 - [💪 AbilityScoreDataTable](02-TDD/05-guias/data-tables/suporte/ability-score-datatable) - Ability Scores associados
 - [📋 ProficiencyDataTable](02-TDD/05-guias/data-tables/suporte/proficiency-datatable) - Proficiências de skills
 

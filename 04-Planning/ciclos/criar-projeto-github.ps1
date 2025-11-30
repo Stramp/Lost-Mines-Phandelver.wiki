@@ -26,9 +26,11 @@ $projectUrl = gh project create --title $nomeProjeto --owner "@me" --format json
 
 
 
-# 2. Varre todas as subpastas e arquivos .md
+# 2. Varre todas as subpastas e arquivos .md (exceto arquivos de documentação)
 
-Get-ChildItem -Path $pastaRaiz -Filter *.md -Recurse | ForEach-Object {
+Get-ChildItem -Path $pastaRaiz -Filter *.md -Recurse | Where-Object { 
+    $_.Name -notmatch "^(00-indice|README|ESTRUTURA)" 
+} | ForEach-Object {
 
     Write-Host "Processando: $($_.BaseName)"
 
@@ -36,13 +38,14 @@ Get-ChildItem -Path $pastaRaiz -Filter *.md -Recurse | ForEach-Object {
 
     # Cria a Issue usando o conteúdo do arquivo como descrição
 
-    $issueUrl = gh issue create --repo $meuRepo --title "$($_.BaseName)" --body-file "$($_.FullName)"
+    $issueOutput = & $ghPath issue create --repo $meuRepo --title "$($_.BaseName)" --body-file "$($_.FullName)" --format json
+    $issueUrl = $issueOutput | ConvertFrom-Json | Select-Object -ExpandProperty url
 
     
 
     # Adiciona a Issue ao Projeto recém-criado
 
-    gh project item-add --url $issueUrl --project-url $projectUrl --owner "@me"
+    & $ghPath project item-add $projectNumber --url $issueUrl --owner "@me"
 
 }
 

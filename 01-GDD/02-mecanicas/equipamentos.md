@@ -232,15 +232,15 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
 > - [← Anterior: Sistema de Combate](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate)
 > - [→ Próxima: Sistema de Inventário](01-GDD/02-mecanicas/01-GDD/02-mecanicas/inventario) | [→ Próxima: Controles e Inputs](01-GDD/02-mecanicas/01-GDD/02-mecanicas/controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Data Tables - Equipment](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/index)** - EquipmentDataTable
-> - **[TDD: API - Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de equipamento
+> - **[TDD: Data Tables - Equipment](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables)** - EquipmentDataTable
+> - **[TDD: API - Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes)** - Componentes de equipamento
 >
 
 >___

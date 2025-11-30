@@ -185,7 +185,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Ideias Futuras](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/ideias-futuras/index)
+> - [← Voltar ao Índice de Ideias Futuras](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/ideias-futuras)
 > - [Sistema de Combate](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/sistema-combate)
 > - [Dashboard GDD](01-GDD/02-mecanicas/ideias-futuras/01-GDD/dashboard-template)
 

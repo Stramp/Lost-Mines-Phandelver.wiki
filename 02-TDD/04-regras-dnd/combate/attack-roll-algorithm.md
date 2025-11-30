@@ -315,6 +315,6 @@ FAttackResult Result = VerifyAttack(Attacker, Target, TEXT("Longsword"), true);
 
 ---
 
-**Navegação:** [← Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) | [→ Progressão Algorithms](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/progressao/index)
+**Navegação:** [← Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) | [→ Progressão Algorithms](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/progressao)
 
 **Última atualização:** 2024-12-27

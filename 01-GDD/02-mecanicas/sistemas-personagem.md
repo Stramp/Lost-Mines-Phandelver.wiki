@@ -24,7 +24,7 @@
 > - ✅ Skills e Proficiencies (estrutura pronta)
 > - ✅ Spellcasting (detalhado - ver [Sistema de Spellcasting](01-GDD/02-mecanicas/01-GDD/02-mecanicas/spellcasting))
 >
-> **📖 Documentação Técnica:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/index)
+> **📖 Documentação Técnica:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd)
 
 >___
 </details>
@@ -111,7 +111,7 @@
 > - STR 15 → Modifier = +2
 > - STR 18 → Modifier = +4
 >
-> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/index)
+> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd)
 
 >___
 </details>
@@ -152,7 +152,7 @@
 >
 > **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Criação de Personagem](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/criacao/character-creation-algorithm)
 >
-> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/index) | [Point Buy Algorithm (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
+> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd) | [Point Buy Algorithm (TDD)](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
 
 >___
 </details>
@@ -728,11 +728,11 @@
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/character-sheet-component/index)** - CharacterSheetComponent e CharacterDataComponent
-> - **[TDD: Algoritmos de Criação](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/criacao/index)** - Algoritmos técnicos (Character Creation, Point Buy, Multiclass)
+> - **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/character-sheet-component)** - CharacterSheetComponent e CharacterDataComponent
+> - **[TDD: Algoritmos de Criação](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/criacao)** - Algoritmos técnicos (Character Creation, Point Buy, Multiclass)
 > - **[TDD: Data Tables - Personagem](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/personagem/race-datatable)** - RaceDataTable e ClassDataTable
-> - **[TDD: Motores](01-GDD/02-mecanicas/02-TDD/02-api/motores/index)** - PointBuyMotor, RaceBonusMotor, MulticlassMotor
-> - **[TDD: Arquitetura em Camadas](01-GDD/02-mecanicas/02-TDD/01-arquitetura/camadas/index)** - Estrutura de componentes
+> - **[TDD: Motores](01-GDD/02-mecanicas/02-TDD/02-api/motores)** - PointBuyMotor, RaceBonusMotor, MulticlassMotor
+> - **[TDD: Arquitetura em Camadas](01-GDD/02-mecanicas/02-TDD/01-arquitetura/camadas)** - Estrutura de componentes
 >
 >
 > **Data Tables:**
@@ -763,4 +763,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Sistemas de personagem baseados em D&D 5e |
 | v1.1 | 2024-12-27 | Adicionadas referências para documentação técnica (TDD) |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [→ Próxima: Sistema de Combate](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas) | [→ Próxima: Sistema de Combate](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate)

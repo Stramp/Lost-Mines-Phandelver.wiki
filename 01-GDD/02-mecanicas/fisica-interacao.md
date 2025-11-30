@@ -579,4 +579,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Regras físicas e interações baseadas em D&D 5e e Unreal Engine |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [→ Próxima Seção: IA e Comportamento](01-GDD/02-mecanicas/01-GDD/03-ia-comportamento/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas) | [→ Próxima Seção: IA e Comportamento](01-GDD/02-mecanicas/01-GDD/03-ia-comportamento)

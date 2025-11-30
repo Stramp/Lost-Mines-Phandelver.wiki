@@ -139,6 +139,6 @@
 
 ---
 
-**Navegação:** [← Magias e Habilidades](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/magias-habilidades) | [→ Voltar para Índice](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)
+**Navegação:** [← Magias e Habilidades](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/magias-habilidades) | [→ Voltar para Índice](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
 
 **Última atualização:** 2024-12-27

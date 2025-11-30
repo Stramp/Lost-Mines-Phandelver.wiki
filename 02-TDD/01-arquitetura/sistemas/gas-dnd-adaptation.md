@@ -23,7 +23,7 @@
 
 Este documento foi dividido em seções menores para melhor navegação. Consulte a documentação completa em:
 
-**[📁 gas-dnd-adaptation/](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)** - Documentação completa dividida em seções:
+**[📁 gas-dnd-adaptation/](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Documentação completa dividida em seções:
 
 1. **[Visão Geral](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/visao-geral)** - RPG de Mesa vs Jogo Digital
 2. **[Conceitos Fundamentais](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/conceitos-fundamentais)** - Os 3 Pilares do GAS
@@ -79,6 +79,6 @@ Este documento foi dividido em seções menores para melhor navegação. Consult
 
 ---
 
-**Navegação:** [← Voltar para Sistemas](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/index) | [→ Documentação Completa](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)
+**Navegação:** [← Voltar para Sistemas](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas) | [→ Documentação Completa](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
 
 **Última atualização:** 2024-12-27
