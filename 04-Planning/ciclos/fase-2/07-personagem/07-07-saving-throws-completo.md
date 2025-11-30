@@ -4,6 +4,8 @@
 **Categoria:** 7. Sistema de Personagem Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** personagem, sistemas, prioridade-media
 
 ---
 
@@ -31,31 +33,23 @@
 ### Micro-Tarefas
 
 - [ ] **7.7.1** Implementar 6 saving throws (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Criar estrutura para 6 saves
   - Mapear saves para abilities
   - Verificar mapeamento
 
 - [ ] **7.7.2** Implementar proficiência por classe (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Carregar proficiências de saving throws da Data Table
   - Aplicar proficiência por classe
   - Testar proficiência
   - Verificar proficiência
 
 - [ ] **7.7.3** Implementar cálculo de modificadores (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Calcular modificador base (ability modifier)
   - Adicionar proficiência se aplicável
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **7.7.4** Testar saving throws (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Testar todos os 6 saves
   - Testar proficiência por classe
   - Testar cálculo de modificadores

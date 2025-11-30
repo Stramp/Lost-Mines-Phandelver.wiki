@@ -4,6 +4,8 @@
 **Categoria:** 6. Sistema de Combate Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** combate, gameplay, prioridade-media
 
 ---
 
@@ -28,39 +30,29 @@
 ### Micro-Tarefas
 
 - [ ] **6.3.1** Criar estrutura de condições (enum/struct) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Criar enum de condições D&D 5e
   - Criar struct de condição (tipo, duração, etc.)
   - Verificar estrutura
 
 - [ ] **6.3.2** Implementar aplicação de condições (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar função ApplyCondition()
   - Implementar stack de condições
   - Testar aplicação
   - Verificar aplicação
 
 - [ ] **6.3.3** Implementar duração e remoção (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar contador de duração
   - Implementar remoção automática
   - Implementar remoção manual
   - Testar duração
 
 - [ ] **6.3.4** Implementar efeitos por condição (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar efeitos de cada condição
   - Implementar modificadores
   - Testar efeitos
   - Verificar efeitos
 
 - [ ] **6.3.5** Testar condições (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Testar aplicação
   - Testar duração
   - Testar efeitos

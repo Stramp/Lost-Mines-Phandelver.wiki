@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **11.4.1** Criar Widget de quests (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar Widget Blueprint
   - Criar layout básico
   - Verificar Widget
 
 - [ ] **11.4.2** Implementar lista de quests (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Exibir quests ativas
   - Organizar por tipo (main, secondary)
   - Atualizar dinamicamente
   - Verificar lista
 
 - [ ] **11.4.3** Implementar progresso visual (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Exibir progresso de objetivos
   - Mostrar porcentagem de conclusão
   - Atualizar dinamicamente
   - Verificar progresso
 
 - [ ] **11.4.4** Testar rastreamento (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar lista
   - Testar progresso
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 4. Vertical Slice - Cragmaw Hideout  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** vertical-slice, gameplay, prioridade-alta
 
 ---
 
@@ -33,40 +35,30 @@
 ### Micro-Tarefas
 
 - [ ] **4.2.1** Criar Character Blueprint base (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Character Blueprint
   - Configurar mesh básico
   - Adicionar componentes necessários
   - Verificar Blueprint
 
 - [ ] **4.2.2** Configurar movimento WASD (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Integrar com Input System
   - Configurar CharacterMovementComponent
   - Testar movimento
   - Verificar movimento
 
 - [ ] **4.2.3** Implementar rotação (Mouse) (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Integrar rotação com mouse
   - Configurar sensibilidade
   - Testar rotação
   - Verificar rotação
 
 - [ ] **4.2.4** Adicionar animação básica (idle, walk) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar animações básicas
   - Configurar Animation Blueprint
   - Integrar animações
   - Testar animações
 
 - [ ] **4.2.5** Testar controle (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar movimento completo
   - Testar rotação
   - Testar animações

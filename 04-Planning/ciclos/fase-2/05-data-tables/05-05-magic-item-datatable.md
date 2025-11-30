@@ -4,6 +4,8 @@
 **Categoria:** 5. Data Tables Completas (Expansão)  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** data-tables, expansao, prioridade-media
 
 ---
 
@@ -28,36 +30,26 @@
 ### Micro-Tarefas
 
 - [ ] **5.5.1** Criar MagicItemDataTable.h (estrutura) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (Rarity, Properties, Lore, etc.)
   - Verificar estrutura
 
 - [ ] **5.5.2** Definir campos (Rarity, Properties, Lore, etc.) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.5.3** Criar Data Table asset (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.5.4** Preencher itens especiais da campanha (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Preencher itens únicos
   - Preencher itens raros
   - Verificar dados
 
 - [ ] **5.5.5** Validar dados (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

@@ -4,6 +4,8 @@
 **Categoria:** 7. Sistema de Personagem Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** personagem, sistemas, prioridade-media
 
 ---
 
@@ -30,37 +32,27 @@
 ### Micro-Tarefas
 
 - [ ] **7.5.1** Criar FeatDataTable.h (estrutura) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos necessários
   - Verificar estrutura
 
 - [ ] **7.5.2** Preencher feats básicos (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Preencher feats principais D&D 5e
   - Verificar dados
 
 - [ ] **7.5.3** Implementar aplicação de feats (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Implementar função ApplyFeat()
   - Aplicar efeitos do feat
   - Testar aplicação
   - Verificar aplicação
 
 - [ ] **7.5.4** Implementar Variant Human (feat nível 1) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Detectar Variant Human
   - Permitir escolha de feat nível 1
   - Aplicar feat
   - Testar Variant Human
 
 - [ ] **7.5.5** Testar feats (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Testar aplicação
   - Testar Variant Human
   - Verificar que tudo funciona

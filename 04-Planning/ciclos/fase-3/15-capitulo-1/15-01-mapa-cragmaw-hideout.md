@@ -4,6 +4,8 @@
 **Categoria:** 15. Conteúdo da Campanha - Capítulo 1  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-1, prioridade-baixa
 
 ---
 
@@ -30,47 +32,35 @@
 ### Micro-Tarefas
 
 - [ ] **15.1.1** Criar todas as salas (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar geometria de todas as salas
   - Configurar salas
   - Testar salas
   - Verificar salas
 
 - [ ] **15.1.2** Criar corredores (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar corredores conectando salas
   - Configurar corredores
   - Testar corredores
   - Verificar corredores
 
 - [ ] **15.1.3** Adicionar áreas especiais (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Adicionar áreas especiais (área do Klarg, etc.)
   - Configurar áreas
   - Testar áreas
   - Verificar áreas
 
 - [ ] **15.1.4** Configurar colisões (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Configurar colisões em todas as áreas
   - Testar colisões
   - Verificar colisões
 
 - [ ] **15.1.5** Adicionar iluminação (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Adicionar iluminação adequada
   - Configurar iluminação por área
   - Testar iluminação
   - Verificar iluminação
 
 - [ ] **15.1.6** Testar navegação completa (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Testar navegação em todas as áreas
   - Verificar que tudo funciona
 

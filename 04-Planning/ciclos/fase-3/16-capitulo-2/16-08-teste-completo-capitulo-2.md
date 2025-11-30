@@ -4,6 +4,8 @@
 **Categoria:** 16. Conteúdo da Campanha - Capítulo 2  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 
@@ -29,14 +31,8 @@
 ### Micro-Tarefas
 
 - [ ] **16.8.1** Playthrough completo (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.8.2** Validar todos os sistemas (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.8.3** Corrigir bugs (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

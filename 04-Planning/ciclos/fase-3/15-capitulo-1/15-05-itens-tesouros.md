@@ -4,6 +4,8 @@
 **Categoria:** 15. Conteúdo da Campanha - Capítulo 1  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-1, prioridade-baixa
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **15.5.1** Posicionar loot fixo (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Posicionar todos os itens fixos
   - Configurar baús com loot fixo
   - Testar loot fixo
   - Verificar loot fixo
 
 - [ ] **15.5.2** Configurar loot aleatório (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Configurar loot tables aleatórias
   - Aplicar em baús
   - Testar loot aleatório
   - Verificar loot aleatório
 
 - [ ] **15.5.3** Testar loot (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Testar loot fixo
   - Testar loot aleatório
   - Verificar que tudo funciona

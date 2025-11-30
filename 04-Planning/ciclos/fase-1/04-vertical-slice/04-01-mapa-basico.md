@@ -4,6 +4,8 @@
 **Categoria:** 4. Vertical Slice - Cragmaw Hideout  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** vertical-slice, gameplay, prioridade-alta
 
 ---
 
@@ -32,40 +34,30 @@
 ### Micro-Tarefas
 
 - [ ] **4.1.1** Criar nível básico (1 sala) (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar novo nível no editor
   - Criar sala básica (Box Brush)
   - Configurar tamanho da sala
   - Verificar nível criado
 
 - [ ] **4.1.2** Adicionar geometria básica (paredes, chão) (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Adicionar chão (Floor)
   - Adicionar paredes (Walls)
   - Adicionar teto (opcional)
   - Verificar geometria
 
 - [ ] **4.1.3** Configurar colisões (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Configurar BlockAll para geometria
   - Testar colisões
   - Verificar que personagem não atravessa
   - Ajustar se necessário
 
 - [ ] **4.1.4** Adicionar iluminação básica (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Adicionar DirectionalLight
   - Configurar iluminação ambiente
   - Ajustar intensidade
   - Verificar iluminação
 
 - [ ] **4.1.5** Testar navegação (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Colocar personagem no nível
   - Testar movimento
   - Testar colisões

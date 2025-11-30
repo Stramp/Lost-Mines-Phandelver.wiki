@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -30,39 +32,29 @@
 ### Micro-Tarefas
 
 - [ ] **3.7.1** Criar Widget de seleção de raça (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar Widget Blueprint
   - Criar layout básico
   - Adicionar botões de seleção
   - Verificar Widget
 
 - [ ] **3.7.2** Carregar raças da Data Table (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar carregamento
   - Popular lista de raças
   - Verificar carregamento
 
 - [ ] **3.7.3** Exibir bônus raciais (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar UI para exibir bônus
   - Mostrar Ability Bonuses
   - Mostrar Traits
   - Verificar exibição
 
 - [ ] **3.7.4** Implementar seleção (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar callback de seleção
   - Armazenar raça selecionada
   - Atualizar UI
   - Verificar seleção
 
 - [ ] **3.7.5** Testar UI (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar carregamento
   - Testar seleção
   - Testar exibição de bônus

@@ -4,6 +4,8 @@
 **Categoria:** 13. Sistema de Economia e Loot  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** economia, loot, prioridade-media
 
 ---
 
@@ -30,22 +32,16 @@
 ### Micro-Tarefas
 
 - [ ] **13.3.1** Implementar enum de raridades (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Criar enum com todas as raridades D&D 5e
   - Verificar enum
 
 - [ ] **13.3.2** Implementar cores por raridade (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Definir cores para cada raridade
   - Aplicar cores em UI
   - Testar cores
   - Verificar cores
 
 - [ ] **13.3.3** Testar raridades (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Testar enum
   - Testar cores
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 17. Conteúdo da Campanha - Capítulo 3  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 
@@ -30,14 +32,8 @@
 ### Micro-Tarefas
 
 - [ ] **17.5.1** Implementar diálogos (6h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.5.2** Implementar revelações (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.5.3** Testar diálogos (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 

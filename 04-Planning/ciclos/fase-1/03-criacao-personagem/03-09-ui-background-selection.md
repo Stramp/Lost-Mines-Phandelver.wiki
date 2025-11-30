@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -30,39 +32,29 @@
 ### Micro-Tarefas
 
 - [ ] **3.9.1** Criar Widget de seleção de background (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar Widget Blueprint
   - Criar layout básico
   - Adicionar botões de seleção
   - Verificar Widget
 
 - [ ] **3.9.2** Carregar backgrounds da Data Table (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar carregamento
   - Popular lista de backgrounds
   - Verificar carregamento
 
 - [ ] **3.9.3** Exibir skills (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar UI para exibir skills
   - Mostrar skills do background
   - Mostrar equipment do background
   - Verificar exibição
 
 - [ ] **3.9.4** Implementar seleção (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar callback de seleção
   - Armazenar background selecionado
   - Atualizar UI
   - Verificar seleção
 
 - [ ] **3.9.5** Testar UI (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar carregamento
   - Testar seleção
   - Testar exibição de skills

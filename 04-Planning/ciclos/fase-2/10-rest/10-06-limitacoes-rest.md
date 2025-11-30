@@ -4,6 +4,8 @@
 **Categoria:** 10. Sistema de Rest e Recuperação  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
+**Milestone:** Fase 2: Meio
+**Label:** rest, recuperacao, prioridade-media
 
 ---
 
@@ -31,31 +33,23 @@
 ### Micro-Tarefas
 
 - [ ] **10.6.1** Implementar verificação de combate recente (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Verificar se houve combate recente
   - Bloquear rest se combate recente
   - Testar verificação
   - Verificar verificação
 
 - [ ] **10.6.2** Implementar verificação de área segura (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Verificar se está em área segura
   - Bloquear rest se não estiver seguro
   - Testar verificação
   - Verificar verificação
 
 - [ ] **10.6.3** Implementar outras limitações (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Implementar outras limitações D&D 5e
   - Testar limitações
   - Verificar limitações
 
 - [ ] **10.6.4** Testar limitações (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Testar todas as limitações
   - Verificar que tudo funciona
 

@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **11.7.1** Implementar estados (ativa, completa, falhada) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Gerenciar estados de quest
   - Implementar transições
   - Testar estados
   - Verificar estados
 
 - [ ] **11.7.2** Implementar transições de estado (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Transição ativa → completa
   - Transição ativa → falhada
   - Validar transições
   - Testar transições
 
 - [ ] **11.7.3** Testar progressão (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar estados
   - Testar transições
   - Verificar que tudo funciona

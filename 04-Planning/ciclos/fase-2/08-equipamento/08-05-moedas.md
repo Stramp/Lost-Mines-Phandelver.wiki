@@ -4,6 +4,8 @@
 **Categoria:** 8. Sistema de Equipamentos e Inventário  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** equipamento, inventario, prioridade-media
 
 ---
 
@@ -28,31 +30,23 @@
 ### Micro-Tarefas
 
 - [ ] **8.5.1** Criar estrutura de moedas (CP, SP, GP) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Criar estrutura de dados
   - Definir tipos de moedas
   - Verificar estrutura
 
 - [ ] **8.5.2** Implementar conversão automática (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar conversão CP → SP → GP
   - Converter automaticamente quando necessário
   - Testar conversão
   - Verificar conversão
 
 - [ ] **8.5.3** Implementar adicionar/remover moedas (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar AddCoins()
   - Implementar RemoveCoins()
   - Testar funções
   - Verificar funções
 
 - [ ] **8.5.4** Testar sistema de moedas (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Testar conversão
   - Testar adicionar/remover
   - Verificar que tudo funciona

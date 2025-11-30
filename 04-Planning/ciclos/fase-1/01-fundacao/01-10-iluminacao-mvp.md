@@ -4,6 +4,8 @@
 **Categoria:** 1. Fundação Técnica e Infraestrutura  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 1: Começo
+**Label:** infraestrutura, fundacao, prioridade-alta
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **1.10.1** Adicionar DirectionalLight ao nível (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Adicionar DirectionalLight
   - Configurar direção
   - Ajustar intensidade
   - Verificar iluminação
 
 - [ ] **1.10.2** Configurar iluminação ambiente (30min)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Configurar Sky Light
   - Ajustar intensidade ambiente
   - Verificar iluminação ambiente
 
 - [ ] **1.10.3** Ajustar intensidade e cor (30min)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Ajustar intensidade da luz direcional
   - Ajustar cor se necessário
   - Testar visual
   - Ajustar valores
 
 - [ ] **1.10.4** Testar iluminação no editor (30min)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Testar iluminação geral
   - Verificar sombras
   - Verificar que tudo está visível

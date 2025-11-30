@@ -4,6 +4,8 @@
 **Categoria:** 2. Data Tables Essenciais (Data-Driven First)  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** data-tables, data-driven, prioridade-alta
 
 ---
 
@@ -28,29 +30,21 @@
 ### Micro-Tarefas
 
 - [x] **2.5.1** Criar ProficiencyDataTable.h (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir tipos (Armas, Armaduras, Ferramentas)
   - Verificar estrutura
 
 - [x] **2.5.2** Definir tipos (Armas, Armaduras, Ferramentas) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Definir enum de tipos
   - Configurar estrutura
   - Verificar tipos
 
 - [x] **2.5.3** Criar Data Table asset (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.5.4** Preencher proficiências (2h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher proficiências de armas
   - Preencher proficiências de armaduras
   - Preencher proficiências de ferramentas

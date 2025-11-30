@@ -4,6 +4,8 @@
 **Categoria:** 4. Vertical Slice - Cragmaw Hideout  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** vertical-slice, gameplay, prioridade-alta
 
 ---
 
@@ -33,24 +35,18 @@
 ### Micro-Tarefas
 
 - [ ] **4.3.1** Criar função de ataque melee (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar função AttackMelee()
   - Implementar detecção de alvo
   - Implementar range de ataque
   - Verificar função
 
 - [ ] **4.3.2** Implementar cálculo de dano básico (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar cálculo de dano (1dX + modificador)
   - Implementar rolagem de dados
   - Integrar com Ability Modifiers
   - Testar cálculo
 
 - [ ] **4.3.3** Implementar sistema de HP (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Adicionar HP ao Character
   - Adicionar MaxHP
   - Implementar TakeDamage()
@@ -58,16 +54,12 @@
   - Testar HP
 
 - [ ] **4.3.4** Adicionar feedback visual básico (HP bar) (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Widget de HP bar
   - Implementar visualização de HP
   - Atualizar HP bar quando HP muda
   - Testar HP bar
 
 - [ ] **4.3.5** Testar combate básico (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar ataque melee
   - Testar cálculo de dano
   - Testar sistema de HP

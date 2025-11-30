@@ -4,6 +4,8 @@
 **Categoria:** 14. Sistema de Progressão e XP  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
+**Milestone:** Fase 2: Meio
+**Label:** progressao, xp, prioridade-media
 
 ---
 
@@ -31,24 +33,18 @@
 ### Micro-Tarefas
 
 - [ ] **14.10.1** Criar testes de progressão (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Criar testes automatizados
   - Testar progressão por nível
   - Testar XP por encontro
   - Verificar testes
 
 - [ ] **14.10.2** Validar balanceamento (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Analisar curva de progressão
   - Verificar balanceamento
   - Ajustar se necessário
   - Testar balanceamento
 
 - [ ] **14.10.3** Ajustar se necessário (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Ajustar valores se necessário
   - Testar ajustes
   - Verificar ajustes

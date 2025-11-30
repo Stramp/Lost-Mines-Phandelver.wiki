@@ -4,6 +4,8 @@
 **Categoria:** 1. Fundação Técnica e Infraestrutura  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 1: Começo
+**Label:** infraestrutura, fundacao, prioridade-alta
 
 ---
 
@@ -28,44 +30,32 @@
 ### Micro-Tarefas
 
 - [ ] **1.6.1** Criar SaveGame class base (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar `MyProject2SaveGame.h`
   - Herdar de `USaveGame`
   - Definir estrutura básica
 
 - [ ] **1.6.2** Definir estrutura de dados a salvar (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Definir propriedades básicas (UPROPERTY)
   - Definir dados do personagem
   - Definir dados do jogo
   - Documentar estrutura
 
 - [ ] **1.6.3** Implementar serialização básica (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar serialização de dados
   - Verificar que dados são serializados corretamente
   - Testar serialização
 
 - [ ] **1.6.4** Implementar SaveGameToSlot() (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar função de salvar
   - Implementar salvamento em slot
   - Verificar que arquivo é criado
 
 - [ ] **1.6.5** Implementar LoadGameFromSlot() (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar função de carregar
   - Implementar carregamento de slot
   - Verificar que dados são carregados
 
 - [ ] **1.6.6** Testar save/load básico (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Testar salvar dados simples
   - Testar carregar dados salvos
   - Verificar integridade dos dados

@@ -4,6 +4,8 @@
 **Categoria:** 16. Conteúdo da Campanha - Capítulo 2  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 
@@ -30,17 +32,9 @@
 ### Micro-Tarefas
 
 - [ ] **16.5.1** Criar mapa completo (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.5.2** Posicionar encontros (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.5.3** Criar boss Iarno (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.5.4** Testar hideout (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

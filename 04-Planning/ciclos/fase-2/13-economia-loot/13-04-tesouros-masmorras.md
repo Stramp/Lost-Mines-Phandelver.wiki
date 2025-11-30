@@ -4,6 +4,8 @@
 **Categoria:** 13. Sistema de Economia e Loot  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** economia, loot, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **13.4.1** Implementar baús com loot fixo (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Criar sistema de baús com loot fixo
   - Definir loot fixo no editor
   - Testar loot fixo
   - Verificar loot fixo
 
 - [ ] **13.4.2** Implementar baús com loot aleatório (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Criar sistema de baús com loot aleatório
   - Integrar com loot tables
   - Testar loot aleatório
   - Verificar loot aleatório
 
 - [ ] **13.4.3** Testar tesouros (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Testar loot fixo
   - Testar loot aleatório
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 9. Sistema de Spellcasting Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** spellcasting, magias, prioridade-media
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **9.5.1** Implementar 1 magia ativa por vez (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Detectar magias de concentração
   - Permitir apenas 1 ativa
   - Quebrar anterior ao castar nova
   - Testar limite
 
 - [ ] **9.5.2** Implementar quebra por dano (CON save) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Detectar dano recebido
   - Fazer CON saving throw (DC 10 ou metade do dano)
   - Quebrar concentração se falhar
   - Testar quebra por dano
 
 - [ ] **9.5.3** Implementar quebra por nova concentração (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Quebrar concentração anterior ao castar nova
   - Testar quebra
   - Verificar quebra
 
 - [ ] **9.5.4** Testar concentração (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Testar limite de 1 magia
   - Testar quebra por dano
   - Testar quebra por nova concentração

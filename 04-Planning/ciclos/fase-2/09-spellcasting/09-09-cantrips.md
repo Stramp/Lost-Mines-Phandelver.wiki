@@ -4,6 +4,8 @@
 **Categoria:** 9. Sistema de Spellcasting Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** spellcasting, magias, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **9.9.1** Implementar cantrips (sem limite de uso) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Detectar cantrips (nível 0)
   - Permitir uso sem limite
   - Testar cantrips
   - Verificar cantrips
 
 - [ ] **9.9.2** Implementar sem spell slots (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Não consumir spell slots ao usar cantrip
   - Validar que slots não são usados
   - Testar slots
   - Verificar slots
 
 - [ ] **9.9.3** Testar cantrips (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Testar uso sem limite
   - Testar que não consome slots
   - Verificar que tudo funciona

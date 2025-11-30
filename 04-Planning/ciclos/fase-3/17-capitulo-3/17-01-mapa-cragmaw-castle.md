@@ -4,6 +4,8 @@
 **Categoria:** 17. Conteúdo da Campanha - Capítulo 3  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 
@@ -30,17 +32,9 @@
 ### Micro-Tarefas
 
 - [ ] **17.1.1** Criar todas as salas (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.1.2** Criar áreas secretas (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.1.3** Configurar colisões (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.1.4** Testar navegação (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 

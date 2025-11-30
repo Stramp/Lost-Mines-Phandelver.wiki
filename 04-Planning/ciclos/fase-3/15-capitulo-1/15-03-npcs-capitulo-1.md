@@ -4,6 +4,8 @@
 **Categoria:** 15. Conteúdo da Campanha - Capítulo 1  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-1, prioridade-baixa
 
 ---
 
@@ -31,39 +33,29 @@
 ### Micro-Tarefas
 
 - [ ] **15.3.1** Criar Sildar (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar NPC Sildar
   - Configurar diálogos
   - Posicionar no mapa
   - Testar Sildar
 
 - [ ] **15.3.2** Criar Goblins (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar NPCs Goblins
   - Configurar diálogos básicos
   - Posicionar no mapa
   - Testar Goblins
 
 - [ ] **15.3.3** Criar Klarg (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar NPC Klarg (boss)
   - Configurar diálogos
   - Posicionar no mapa
   - Testar Klarg
 
 - [ ] **15.3.4** Configurar diálogos (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Configurar diálogos de todos os NPCs
   - Testar diálogos
   - Verificar diálogos
 
 - [ ] **15.3.5** Testar NPCs (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Testar todos os NPCs
   - Verificar que tudo funciona
 

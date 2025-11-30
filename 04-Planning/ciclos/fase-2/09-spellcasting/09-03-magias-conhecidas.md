@@ -4,6 +4,8 @@
 **Categoria:** 9. Sistema de Spellcasting Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** spellcasting, magias, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **9.3.1** Implementar classes espontâneas (Sorcerer, Warlock) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Detectar classes espontâneas
   - Aplicar sistema de magias conhecidas
   - Testar detecção
   - Verificar detecção
 
 - [ ] **9.3.2** Implementar magias conhecidas por nível (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Carregar tabela de magias conhecidas
   - Aplicar por nível
   - Testar magias conhecidas
   - Verificar magias conhecidas
 
 - [ ] **9.3.3** Implementar troca de magias conhecidas (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Permitir trocar 1 magia por nível
   - Validar troca
   - Testar troca
   - Verificar troca
 
 - [ ] **9.3.4** Testar magias conhecidas (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Testar por nível
   - Testar troca
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 5. Data Tables Completas (Expansão)  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** data-tables, expansao, prioridade-media
 
 ---
 
@@ -28,29 +30,21 @@
 ### Micro-Tarefas
 
 - [ ] **5.1.1** Criar SpellDataTable.h (estrutura completa) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (Level, Components, CastingTime, Range, etc.)
   - Verificar estrutura
 
 - [ ] **5.1.2** Definir campos (Level, Components, CastingTime, Range, etc.) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.1.3** Criar Data Table asset (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.1.4** Preencher todas as magias necessárias da campanha (4h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Preencher cantrips
   - Preencher magias nível 1
   - Preencher magias nível 2
@@ -58,8 +52,6 @@
   - Verificar dados
 
 - [ ] **5.1.5** Validar dados (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

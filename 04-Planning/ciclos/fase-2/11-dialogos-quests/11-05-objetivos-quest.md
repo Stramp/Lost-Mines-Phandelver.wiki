@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -31,32 +33,24 @@
 ### Micro-Tarefas
 
 - [ ] **11.5.1** Implementar múltiplos objetivos (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar estrutura de objetivos
   - Permitir múltiplos objetivos por quest
   - Testar objetivos
   - Verificar objetivos
 
 - [ ] **11.5.2** Implementar atualização automática (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Atualizar objetivos baseado em eventos
   - Integrar com sistemas (combate, interação, etc.)
   - Testar atualização
   - Verificar atualização
 
 - [ ] **11.5.3** Implementar validação de objetivos (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Validar quando objetivo completo
   - Validar quando todos objetivos completos
   - Marcar quest como completa
   - Testar validação
 
 - [ ] **11.5.4** Testar objetivos (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar múltiplos objetivos
   - Testar atualização automática
   - Testar validação

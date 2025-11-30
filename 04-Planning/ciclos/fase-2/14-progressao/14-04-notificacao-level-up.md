@@ -4,6 +4,8 @@
 **Categoria:** 14. Sistema de Progressão e XP  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** progressao, xp, prioridade-media
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **14.4.1** Criar Widget de notificação (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Criar Widget Blueprint
   - Criar layout básico
   - Verificar Widget
 
 - [ ] **14.4.2** Implementar animação (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Criar animação de notificação
   - Integrar animação
   - Testar animação
   - Verificar animação
 
 - [ ] **14.4.3** Implementar som (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Adicionar SFX de level up
   - Integrar som
   - Testar som
   - Verificar som
 
 - [ ] **14.4.4** Testar notificação (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Testar animação
   - Testar som
   - Verificar que tudo funciona

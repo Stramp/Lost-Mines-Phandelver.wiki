@@ -4,6 +4,8 @@
 **Categoria:** 2. Data Tables Essenciais (Data-Driven First)  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** data-tables, data-driven, prioridade-alta
 
 ---
 
@@ -28,35 +30,25 @@
 ### Micro-Tarefas
 
 - [x] **2.3.1** Criar BackgroundDataTable.h (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir campos (Skills, Equipment, etc.)
   - Verificar estrutura
 
 - [x] **2.3.2** Definir campos (Skills, Equipment, etc.) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [x] **2.3.3** Criar Data Table asset (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.3.4** Preencher todos os backgrounds (2h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher backgrounds básicos
   - Verificar dados
 
 - [x] **2.3.5** Validar dados (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Testar validação
   - Corrigir erros
   - Verificar integridade

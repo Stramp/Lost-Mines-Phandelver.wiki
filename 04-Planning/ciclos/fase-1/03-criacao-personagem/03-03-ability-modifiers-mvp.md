@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -30,8 +32,6 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [x] **3.3.1** Escrever testes de Ability Modifiers (Red) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpersTests.cpp
   - Escrever teste para score 10 (modificador 0)
   - Escrever teste para score 15 (modificador +2)
@@ -41,8 +41,6 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [x] **3.3.2** Implementar CalculationHelpers::CalculateAbilityModifier (Green) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpers.h/cpp
   - Implementar função mínima
   - Fazer testes passarem
@@ -51,8 +49,6 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [x] **3.3.3** Refatorar com testes garantindo (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Implementar fórmula D&D 5e: (Score - 10) / 2
   - Verificar que testes ainda passam
@@ -61,8 +57,6 @@
 ### Fase 4: Expansão (Edge Cases)
 
 - [x] **3.3.4** Testar edge cases (1-30) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Escrever testes para scores extremos
   - Testar scores 1-30
   - Verificar que todos passam

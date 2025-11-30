@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -32,8 +34,6 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [ ] **3.2.1** Escrever testes de Race Bonus (Red) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar RaceBonusMotorTests.cpp
   - Escrever teste para aplicar bônus de Human (+1 em todas)
   - Escrever teste para aplicar bônus de Elf (+2 DEX, +1 INT)
@@ -42,8 +42,6 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [ ] **3.2.2** Implementar RaceBonusMotor mínimo (Green) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar RaceBonusMotor.h/cpp
   - Implementar ApplyRaceBonuses() mínimo
   - Fazer testes passarem
@@ -52,8 +50,6 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [ ] **3.2.3** Refatorar com testes garantindo (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Carregar dados da Data Table
   - Verificar que testes ainda passam
@@ -62,8 +58,6 @@
 ### Fase 4: Expansão (Todas as Raças)
 
 - [ ] **3.2.4** Testar todas as raças (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Escrever testes para todas as raças
   - Verificar que todas passam
   - Corrigir problemas encontrados

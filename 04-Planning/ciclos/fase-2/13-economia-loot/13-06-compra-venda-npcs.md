@@ -4,6 +4,8 @@
 **Categoria:** 13. Sistema de Economia e Loot  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** economia, loot, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **13.6.1** Implementar comerciantes (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Integrar com sistema de NPCs
   - Marcar NPCs como comerciantes
   - Testar comerciantes
   - Verificar comerciantes
 
 - [ ] **13.6.2** Implementar preços base D&D 5e (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Carregar preços da Data Table
   - Aplicar preços
   - Testar preços
   - Verificar preços
 
 - [ ] **13.6.3** Testar comércio (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Testar compra
   - Testar venda
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 14. Sistema de Progressão e XP  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** progressao, xp, prioridade-media
 
 ---
 
@@ -30,16 +32,12 @@
 ### Micro-Tarefas
 
 - [ ] **14.7.1** Implementar tabela por classe e nível (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Carregar tabela de spell slots
   - Aplicar por classe e nível
   - Testar tabela
   - Verificar tabela
 
 - [ ] **14.7.2** Testar progressão (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Testar em todos os níveis
   - Testar para todas as classes
   - Verificar que tudo funciona

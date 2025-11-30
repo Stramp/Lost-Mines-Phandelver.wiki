@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -30,22 +32,16 @@
 ### Micro-Tarefas
 
 - [ ] **11.8.1** Preencher Data Table com diálogos (4h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Preencher diálogos de NPCs principais
   - Implementar ramificações
   - Verificar dados
 
 - [ ] **11.8.2** Implementar diálogos principais (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Integrar diálogos com NPCs
   - Testar diálogos
   - Verificar diálogos
 
 - [ ] **11.8.3** Testar diálogos (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar todos os diálogos
   - Verificar que tudo funciona
 

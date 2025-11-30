@@ -4,6 +4,8 @@
 **Categoria:** 15. Conteúdo da Campanha - Capítulo 1  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-1, prioridade-baixa
 
 ---
 
@@ -31,23 +33,17 @@
 ### Micro-Tarefas
 
 - [ ] **15.2.1** Posicionar todos os combates (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Posicionar encontros no mapa
   - Configurar inimigos
   - Testar posicionamento
   - Verificar posicionamento
 
 - [ ] **15.2.2** Configurar triggers (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Configurar triggers de encontro
   - Testar triggers
   - Verificar triggers
 
 - [ ] **15.2.3** Testar encontros (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Testar cada encontro
   - Verificar que tudo funciona
 

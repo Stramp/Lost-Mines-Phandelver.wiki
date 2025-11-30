@@ -4,6 +4,8 @@
 **Categoria:** 5. Data Tables Completas (Expansão)  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** data-tables, expansao, prioridade-media
 
 ---
 
@@ -28,36 +30,26 @@
 ### Micro-Tarefas
 
 - [ ] **5.3.1** Criar QuestDataTable.h (estrutura) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (Type, Objectives, Rewards, Prerequisites, etc.)
   - Verificar estrutura
 
 - [ ] **5.3.2** Definir campos (Type, Objectives, Rewards, Prerequisites, etc.) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.3.3** Criar Data Table asset (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.3.4** Preencher todas as quests da campanha (5h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Preencher quests principais
   - Preencher quests secundárias
   - Verificar dados
 
 - [ ] **5.3.5** Validar dados (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

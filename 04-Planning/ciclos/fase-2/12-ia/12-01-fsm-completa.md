@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,56 +32,42 @@
 ### Micro-Tarefas
 
 - [ ] **12.1.1** Implementar estado Ocioso (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar estado Ocioso
   - Implementar comportamento básico
   - Testar estado
   - Verificar estado
 
 - [ ] **12.1.2** Implementar estado Alerta (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar estado Alerta
   - Implementar comportamento de alerta
   - Testar estado
   - Verificar estado
 
 - [ ] **12.1.3** Implementar estado Investigação (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar estado Investigação
   - Implementar comportamento de investigação
   - Testar estado
   - Verificar estado
 
 - [ ] **12.1.4** Implementar estado Combate (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar estado Combate
   - Implementar comportamento de combate
   - Testar estado
   - Verificar estado
 
 - [ ] **12.1.5** Implementar estado Fuga (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar estado Fuga
   - Implementar comportamento de fuga
   - Testar estado
   - Verificar estado
 
 - [ ] **12.1.6** Implementar transições entre estados (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Implementar todas as transições
   - Validar transições
   - Testar transições
   - Verificar transições
 
 - [ ] **12.1.7** Testar FSM (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar todos os estados
   - Testar todas as transições
   - Verificar que tudo funciona

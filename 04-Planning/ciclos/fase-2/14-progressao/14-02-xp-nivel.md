@@ -4,6 +4,8 @@
 **Categoria:** 14. Sistema de Progressão e XP  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** progressao, xp, prioridade-media
 
 ---
 
@@ -28,22 +30,16 @@
 ### Micro-Tarefas
 
 - [ ] **14.2.1** Implementar tabela D&D 5e completa (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Criar tabela de XP por nível
   - Implementar níveis 1-5
   - Verificar tabela
 
 - [ ] **14.2.2** Implementar níveis 1-5 (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Configurar XP necessário para cada nível
   - Testar níveis
   - Verificar níveis
 
 - [ ] **14.2.3** Testar XP por nível (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Testar tabela
   - Verificar que tudo funciona
 

@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **11.1.1** Criar estrutura de árvore de decisões (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar estrutura de nós de diálogo
   - Implementar ramificações
   - Implementar navegação
   - Verificar estrutura
 
 - [ ] **11.1.2** Implementar nós de diálogo (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar nós com texto e escolhas
   - Implementar conexões entre nós
   - Testar nós
   - Verificar nós
 
 - [ ] **11.1.3** Implementar ramificações (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Implementar múltiplas escolhas
   - Implementar navegação entre nós
   - Testar ramificações
   - Verificar ramificações
 
 - [ ] **11.1.4** Testar diálogos ramificados (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar estrutura
   - Testar ramificações
   - Verificar que tudo funciona

@@ -4,6 +4,8 @@
 **Categoria:** 13. Sistema de Economia e Loot  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** economia, loot, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **13.2.1** Implementar cálculo por raridade (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Calcular probabilidades por raridade
   - Aplicar em seleção de loot
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **13.2.2** Implementar ajuste por nível do inimigo (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Ajustar probabilidades baseado em CR/nível
   - Aplicar ajuste
   - Testar ajuste
   - Verificar ajuste
 
 - [ ] **13.2.3** Testar probabilidades (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** economia, loot, prioridade-media
   - Testar por raridade
   - Testar por nível
   - Verificar que tudo funciona

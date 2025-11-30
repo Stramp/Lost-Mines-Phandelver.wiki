@@ -4,6 +4,8 @@
 **Categoria:** 6. Sistema de Combate Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** combate, gameplay, prioridade-media
 
 ---
 
@@ -28,40 +30,30 @@
 ### Micro-Tarefas
 
 - [ ] **6.9.1** Implementar dano flutuante (números) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Criar Widget de dano flutuante
   - Implementar animação de números
   - Integrar com sistema de dano
   - Testar dano flutuante
 
 - [ ] **6.9.2** Implementar partículas por tipo de dano (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Criar partículas para cada tipo
   - Integrar com sistema de dano
   - Testar partículas
   - Verificar partículas
 
 - [ ] **6.9.3** Implementar cores por tipo (fogo=vermelho, etc.) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Definir cores por tipo
   - Aplicar cores em dano flutuante
   - Aplicar cores em partículas
   - Verificar cores
 
 - [ ] **6.9.4** Implementar animações de impacto (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Criar animações básicas
   - Integrar com hits
   - Testar animações
   - Verificar animações
 
 - [ ] **6.9.5** Testar feedback visual (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Testar dano flutuante
   - Testar partículas
   - Testar cores

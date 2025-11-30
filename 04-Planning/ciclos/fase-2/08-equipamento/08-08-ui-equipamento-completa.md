@@ -4,6 +4,8 @@
 **Categoria:** 8. Sistema de Equipamentos e Inventário  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** equipamento, inventario, prioridade-media
 
 ---
 
@@ -30,39 +32,29 @@
 ### Micro-Tarefas
 
 - [ ] **8.8.1** Criar Widget de equipamento (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Criar Widget Blueprint
   - Criar layout com slots visuais
   - Verificar Widget
 
 - [ ] **8.8.2** Implementar slots visuais (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Criar slots para cada tipo (Head, Body, Weapon, etc.)
   - Exibir itens equipados
   - Atualizar dinamicamente
   - Verificar slots
 
 - [ ] **8.8.3** Implementar drag & drop (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar drag de inventário
   - Implementar drop em slots
   - Validar tipo de item
   - Testar drag & drop
 
 - [ ] **8.8.4** Implementar preview de stats (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Mostrar stats antes de equipar
   - Mostrar diferença de stats
   - Testar preview
   - Verificar preview
 
 - [ ] **8.8.5** Testar UI (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Testar slots visuais
   - Testar drag & drop
   - Testar preview de stats

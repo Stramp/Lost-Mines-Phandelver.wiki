@@ -4,6 +4,8 @@
 **Categoria:** 4. Vertical Slice - Cragmaw Hideout  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** vertical-slice, gameplay, prioridade-alta
 
 ---
 
@@ -33,47 +35,35 @@
 ### Micro-Tarefas
 
 - [ ] **4.8.1** Estender SaveGame com dados do jogo (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Adicionar propriedades ao SaveGame
   - Definir estrutura de dados
   - Verificar estrutura
 
 - [ ] **4.8.2** Implementar salvar posição do personagem (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Salvar localização (X, Y, Z)
   - Salvar rotação
   - Testar salvamento
   - Verificar salvamento
 
 - [ ] **4.8.3** Implementar salvar inventário (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Serializar inventário
   - Salvar itens e quantidades
   - Testar salvamento
   - Verificar salvamento
 
 - [ ] **4.8.4** Implementar salvar progresso de quests (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Serializar quests ativas
   - Salvar progresso de objetivos
   - Testar salvamento
   - Verificar salvamento
 
 - [ ] **4.8.5** Implementar carregar todos os dados (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Carregar posição
   - Carregar inventário
   - Carregar quests
   - Testar carregamento
 
 - [ ] **4.8.6** Testar save/load completo (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar salvar completo
   - Testar carregar completo
   - Verificar integridade dos dados

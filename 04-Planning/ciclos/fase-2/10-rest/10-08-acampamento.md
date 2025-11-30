@@ -4,6 +4,8 @@
 **Categoria:** 10. Sistema de Rest e Recuperação  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
+**Milestone:** Fase 2: Meio
+**Label:** rest, recuperacao, prioridade-media
 
 ---
 
@@ -30,23 +32,17 @@
 ### Micro-Tarefas
 
 - [ ] **10.8.1** Criar visual básico de acampamento (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Criar área visual de acampamento
   - Adicionar elementos básicos (fogueira, etc.)
   - Verificar visual
 
 - [ ] **10.8.2** Implementar área segura (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Marcar área como segura
   - Permitir rest na área
   - Testar área segura
   - Verificar área segura
 
 - [ ] **10.8.3** Testar acampamento (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Testar visual
   - Testar área segura
   - Verificar que tudo funciona

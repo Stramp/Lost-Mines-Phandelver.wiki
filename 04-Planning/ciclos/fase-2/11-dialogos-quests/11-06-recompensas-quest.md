@@ -4,6 +4,8 @@
 **Categoria:** 11. Sistema de Diálogos e Quests  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** dialogos, quests, narrativa, prioridade-media
 
 ---
 
@@ -32,40 +34,30 @@
 ### Micro-Tarefas
 
 - [ ] **11.6.1** Implementar XP como recompensa (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Aplicar XP ao completar quest
   - Integrar com sistema de XP
   - Testar XP
   - Verificar XP
 
 - [ ] **11.6.2** Implementar ouro como recompensa (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Aplicar ouro ao completar quest
   - Integrar com sistema de moedas
   - Testar ouro
   - Verificar ouro
 
 - [ ] **11.6.3** Implementar itens como recompensa (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Aplicar itens ao completar quest
   - Adicionar ao inventário
   - Testar itens
   - Verificar itens
 
 - [ ] **11.6.4** Implementar desbloqueios (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Implementar desbloqueios (novas áreas, quests, etc.)
   - Aplicar desbloqueios
   - Testar desbloqueios
   - Verificar desbloqueios
 
 - [ ] **11.6.5** Testar recompensas (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar todas as recompensas
   - Verificar que tudo funciona
 

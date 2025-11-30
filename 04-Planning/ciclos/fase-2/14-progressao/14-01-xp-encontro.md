@@ -4,6 +4,8 @@
 **Categoria:** 14. Sistema de Progressão e XP  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** progressao, xp, prioridade-media
 
 ---
 
@@ -30,23 +32,17 @@
 ### Micro-Tarefas
 
 - [ ] **14.1.1** Implementar cálculo baseado em CR (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Calcular XP baseado em CR do inimigo
   - Aplicar multiplicadores por número de inimigos
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **14.1.2** Implementar XP por quests fixas (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Aplicar XP fixa de quests
   - Testar XP de quests
   - Verificar XP de quests
 
 - [ ] **14.1.3** Testar XP por encontro (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** progressao, xp, prioridade-media
   - Testar cálculo por CR
   - Testar XP de quests
   - Verificar que tudo funciona

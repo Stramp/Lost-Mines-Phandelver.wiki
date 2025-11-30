@@ -4,6 +4,8 @@
 **Categoria:** 7. Sistema de Personagem Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** personagem, sistemas, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **7.3.1** Implementar carregamento de features da Data Table (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Carregar features por classe
   - Carregar features por nível
   - Testar carregamento
   - Verificar carregamento
 
 - [ ] **7.3.2** Implementar aplicação de features por nível (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar features no level up
   - Verificar nível necessário
   - Testar aplicação
   - Verificar aplicação
 
 - [ ] **7.3.3** Implementar features específicas (Second Wind, Action Surge, etc.) (4h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Implementar Second Wind (Fighter)
   - Implementar Action Surge (Fighter)
   - Implementar outras features básicas
   - Testar features
 
 - [ ] **7.3.4** Testar features (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Testar carregamento
   - Testar aplicação
   - Testar features específicas

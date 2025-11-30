@@ -4,6 +4,8 @@
 **Categoria:** 4. Vertical Slice - Cragmaw Hideout  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 1: Começo
+**Label:** vertical-slice, gameplay, prioridade-alta
 
 ---
 
@@ -32,39 +34,29 @@
 ### Micro-Tarefas
 
 - [ ] **4.5.1** Criar interface IInteractable (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar interface IInteractable
   - Definir função Interact()
   - Verificar interface
 
 - [ ] **4.5.2** Implementar interação com porta (abre/fecha) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar classe Porta implementando IInteractable
   - Implementar lógica de abrir/fechar
   - Adicionar animação básica
   - Testar interação
 
 - [ ] **4.5.3** Implementar interação com baú (abre/coleta item) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar classe Baú implementando IInteractable
   - Implementar lógica de abrir
   - Implementar coleta de item
   - Testar interação
 
 - [ ] **4.5.4** Adicionar feedback visual (highlight) (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar highlight quando próximo
   - Adicionar indicador visual
   - Testar feedback
   - Verificar visual
 
 - [ ] **4.5.5** Testar interações (1h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar interação com porta
   - Testar interação com baú
   - Testar feedback visual

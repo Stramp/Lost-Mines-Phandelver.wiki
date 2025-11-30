@@ -4,6 +4,8 @@
 **Categoria:** 9. Sistema de Spellcasting Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** spellcasting, magias, prioridade-media
 
 ---
 
@@ -30,40 +32,30 @@
 ### Micro-Tarefas
 
 - [ ] **9.4.1** Implementar componentes verbais (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Verificar componente verbal necessário
   - Validar se pode falar
   - Testar verbais
   - Verificar verbais
 
 - [ ] **9.4.2** Implementar componentes somáticos (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Verificar componente somático necessário
   - Validar se pode gesticular
   - Testar somáticos
   - Verificar somáticos
 
 - [ ] **9.4.3** Implementar componentes materiais (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Verificar componente material necessário
   - Verificar se possui no inventário
   - Testar materiais
   - Verificar materiais
 
 - [ ] **9.4.4** Implementar custos de material (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Verificar custo de material
   - Validar se possui moedas/itens suficientes
   - Consumir material se necessário
   - Testar custos
 
 - [ ] **9.4.5** Testar componentes (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Testar verbais
   - Testar somáticos
   - Testar materiais

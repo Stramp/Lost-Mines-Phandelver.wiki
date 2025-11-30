@@ -4,6 +4,8 @@
 **Categoria:** 6. Sistema de Combate Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
+**Milestone:** Fase 2: Meio
+**Label:** combate, gameplay, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **6.8.1** Implementar Revivify (nível 3) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar magia Revivify
   - Implementar limitação de tempo (1 minuto)
   - Testar Revivify
   - Verificar Revivify
 
 - [ ] **6.8.2** Implementar Raise Dead (nível 5) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar magia Raise Dead
   - Implementar limitação de tempo (10 dias)
   - Testar Raise Dead
   - Verificar Raise Dead
 
 - [ ] **6.8.3** Implementar limitações (tempo, corpo) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Verificar tempo desde morte
   - Verificar presença do corpo
   - Testar limitações
   - Verificar limitações
 
 - [ ] **6.8.4** Testar ressurreição (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Testar Revivify
   - Testar Raise Dead
   - Testar limitações

@@ -4,6 +4,8 @@
 **Categoria:** 6. Sistema de Combate Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** combate, gameplay, prioridade-media
 
 ---
 
@@ -28,40 +30,30 @@
 ### Micro-Tarefas
 
 - [ ] **6.6.1** Implementar rolagem 2d20 (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Implementar função de rolagem dupla
   - Retornar ambos os resultados
   - Testar rolagem
   - Verificar rolagem
 
 - [ ] **6.6.2** Implementar escolha do melhor (vantagem) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Escolher maior valor dos 2d20
   - Aplicar em rolagem de ataque
   - Testar vantagem
   - Verificar vantagem
 
 - [ ] **6.6.3** Implementar escolha do pior (desvantagem) (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Escolher menor valor dos 2d20
   - Aplicar em rolagem de ataque
   - Testar desvantagem
   - Verificar desvantagem
 
 - [ ] **6.6.4** Implementar cancelamento (vantagem + desvantagem) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Detectar quando ambos presentes
   - Cancelar ambos (rolagem normal 1d20)
   - Testar cancelamento
   - Verificar cancelamento
 
 - [ ] **6.6.5** Testar vantagem/desvantagem (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** combate, gameplay, prioridade-media
   - Testar vantagem
   - Testar desvantagem
   - Testar cancelamento

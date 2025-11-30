@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **12.10.1** Implementar triggers de spawn (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar sistema de triggers
   - Implementar triggers básicos
   - Testar triggers
   - Verificar triggers
 
 - [ ] **12.10.2** Implementar áreas de spawn (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar áreas de spawn
   - Definir áreas no editor
   - Testar áreas
   - Verificar áreas
 
 - [ ] **12.10.3** Implementar respawn (se aplicável) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Implementar sistema de respawn
   - Configurar condições de respawn
   - Testar respawn
   - Verificar respawn
 
 - [ ] **12.10.4** Testar spawn (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar triggers
   - Testar áreas
   - Testar respawn

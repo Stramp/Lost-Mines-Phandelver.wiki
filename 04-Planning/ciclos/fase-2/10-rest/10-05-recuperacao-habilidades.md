@@ -4,6 +4,8 @@
 **Categoria:** 10. Sistema de Rest e Recuperação  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** rest, recuperacao, prioridade-media
 
 ---
 
@@ -31,32 +33,24 @@
 ### Micro-Tarefas
 
 - [ ] **10.5.1** Implementar Second Wind (Fighter) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar em Short Rest
   - Aplicar recuperação
   - Testar Second Wind
   - Verificar Second Wind
 
 - [ ] **10.5.2** Implementar Action Surge (Fighter) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar em Short Rest
   - Aplicar recuperação
   - Testar Action Surge
   - Verificar Action Surge
 
 - [ ] **10.5.3** Implementar outras habilidades (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Implementar recuperação de outras habilidades
   - Aplicar regras D&D 5e
   - Testar habilidades
   - Verificar habilidades
 
 - [ ] **10.5.4** Testar recuperação (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Testar todas as habilidades
   - Verificar que tudo funciona
 

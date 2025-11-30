@@ -4,6 +4,8 @@
 **Categoria:** 9. Sistema de Spellcasting Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** spellcasting, magias, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **9.2.1** Implementar classes preparadoras (Clérigo, Druida) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Detectar classes preparadoras
   - Aplicar sistema de preparação
   - Testar detecção
   - Verificar detecção
 
 - [ ] **9.2.2** Implementar preparação diária (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Permitir preparar magias a cada Long Rest
   - Implementar interface de preparação
   - Testar preparação
   - Verificar preparação
 
 - [ ] **9.2.3** Implementar limite de preparação (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Calcular limite (nível de classe + modificador)
   - Validar limite
   - Testar limite
   - Verificar limite
 
 - [ ] **9.2.4** Testar preparação (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** spellcasting, magias, prioridade-media
   - Testar preparação diária
   - Testar limite
   - Verificar que tudo funciona

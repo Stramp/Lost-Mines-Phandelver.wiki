@@ -4,6 +4,8 @@
 **Categoria:** 15. Conteúdo da Campanha - Capítulo 1  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-1, prioridade-baixa
 
 ---
 
@@ -29,16 +31,12 @@
 ### Micro-Tarefas
 
 - [ ] **15.7.1** Playthrough completo (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Fazer playthrough do início ao fim
   - Testar todos os sistemas
   - Documentar problemas
   - Verificar playthrough
 
 - [ ] **15.7.2** Validar todos os sistemas (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Validar combate
   - Validar diálogos
   - Validar quests
@@ -46,8 +44,6 @@
   - Verificar validação
 
 - [ ] **15.7.3** Corrigir bugs encontrados (4h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Corrigir bugs críticos
   - Corrigir bugs menores
   - Testar correções

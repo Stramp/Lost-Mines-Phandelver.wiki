@@ -4,6 +4,8 @@
 **Categoria:** 2. Data Tables Essenciais (Data-Driven First)  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** data-tables, data-driven, prioridade-alta
 
 ---
 
@@ -28,29 +30,21 @@
 ### Micro-Tarefas
 
 - [x] **2.6.1** Criar ItemDataTable.h (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir campos (Name, Type, Cost, Weight, etc.)
   - Verificar estrutura
 
 - [x] **2.6.2** Definir campos (Name, Type, Cost, Weight, etc.) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [x] **2.6.3** Criar Data Table asset (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.6.4** Preencher itens básicos (armas, armaduras, consumíveis) (4h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher armas básicas
   - Preencher armaduras básicas
   - Preencher consumíveis básicos

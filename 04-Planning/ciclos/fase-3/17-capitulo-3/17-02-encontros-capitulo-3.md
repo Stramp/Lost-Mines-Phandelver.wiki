@@ -4,6 +4,8 @@
 **Categoria:** 17. Conteúdo da Campanha - Capítulo 3  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 
@@ -30,20 +32,10 @@
 ### Micro-Tarefas
 
 - [ ] **17.2.1** Posicionar Goblins (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.2.2** Posicionar Hobgoblin (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.2.3** Posicionar King Grol (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.2.4** Configurar triggers (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.2.5** Testar encontros (1h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 

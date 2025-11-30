@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,23 +32,17 @@
 ### Micro-Tarefas
 
 - [ ] **12.7.1** Implementar verificação de HP baixo (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Verificar se HP está abaixo de threshold
   - Testar verificação
   - Verificar verificação
 
 - [ ] **12.7.2** Implementar condições de fuga (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Verificar condições de fuga
   - Aplicar comportamento de fuga
   - Testar condições
   - Verificar condições
 
 - [ ] **12.7.3** Testar fuga (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar verificação de HP
   - Testar condições de fuga
   - Verificar que tudo funciona

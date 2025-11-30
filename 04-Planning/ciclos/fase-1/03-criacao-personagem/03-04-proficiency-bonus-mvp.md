@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -30,8 +32,6 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [x] **3.4.1** Escrever testes de Proficiency Bonus (Red) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpersTests.cpp
   - Escrever teste para nível 1 (bônus +2)
   - Escrever teste para nível 5 (bônus +3)
@@ -41,8 +41,6 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [x] **3.4.2** Implementar CalculationHelpers::CalculateProficiencyBonus (Green) (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar função mínima
   - Fazer testes passarem
   - Verificar que testes passam
@@ -50,8 +48,6 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [x] **3.4.3** Refatorar com testes garantindo (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Implementar fórmula D&D 5e: 2 + ((Level - 1) / 4)
   - Verificar que testes ainda passam
@@ -60,8 +56,6 @@
 ### Fase 4: Expansão (Progressão)
 
 - [x] **3.4.4** Testar progressão por nível (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Escrever testes para níveis 1-20
   - Verificar progressão correta
   - Validar implementação

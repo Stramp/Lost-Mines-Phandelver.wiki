@@ -4,6 +4,8 @@
 **Categoria:** 7. Sistema de Personagem Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** personagem, sistemas, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **7.2.1** Implementar ASI nível 4 (+2 em 1 ability ou +1 em 2) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Implementar lógica de ASI
   - Validar escolhas
   - Aplicar melhorias
   - Testar ASI
 
 - [ ] **7.2.2** Criar UI de escolha de ASI (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Criar Widget de escolha
   - Implementar opções (+2 em 1 ou +1 em 2)
   - Implementar seleção
   - Verificar UI
 
 - [ ] **7.2.3** Implementar validação de escolha (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Validar que escolha é válida
   - Validar limites (máximo 20)
   - Testar validação
   - Verificar validação
 
 - [ ] **7.2.4** Testar ASI (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Testar escolha +2 em 1
   - Testar escolha +1 em 2
   - Testar validação

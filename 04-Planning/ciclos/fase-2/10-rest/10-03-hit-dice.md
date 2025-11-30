@@ -4,6 +4,8 @@
 **Categoria:** 10. Sistema de Rest e Recuperação  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** rest, recuperacao, prioridade-media
 
 ---
 
@@ -30,32 +32,24 @@
 ### Micro-Tarefas
 
 - [ ] **10.3.1** Implementar quantidade por nível (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Calcular Hit Dice por nível
   - Carregar HitDie da Data Table
   - Gerenciar quantidade
   - Testar quantidade
 
 - [ ] **10.3.2** Implementar uso em Short Rest (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Permitir usar Hit Dice para recuperar HP
   - Validar Hit Dice disponíveis
   - Aplicar recuperação
   - Testar uso
 
 - [ ] **10.3.3** Implementar recuperação de Hit Dice (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar metade dos Hit Dice em Long Rest
   - Aplicar recuperação
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.3.4** Testar Hit Dice (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** rest, recuperacao, prioridade-media
   - Testar quantidade por nível
   - Testar uso em Short Rest
   - Testar recuperação

@@ -4,6 +4,8 @@
 **Categoria:** 16. Conteúdo da Campanha - Capítulo 2  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 3: Fim
+**Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 
@@ -30,17 +32,9 @@
 ### Micro-Tarefas
 
 - [ ] **16.6.1** Implementar Agatha (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.6.2** Implementar Orc Trouble (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.6.3** Implementar outras quests (3h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.6.4** Testar quests (2h)
-  - **Milestone:** Fase 3: Fim
-  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,29 +32,21 @@
 ### Micro-Tarefas
 
 - [ ] **12.9.1** Implementar Goblin emboscada (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Implementar comportamento de emboscada
   - Testar emboscada
   - Verificar emboscada
 
 - [ ] **12.9.2** Implementar Bugbear líder (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Implementar comportamento de líder
   - Testar líder
   - Verificar líder
 
 - [ ] **12.9.3** Implementar outros comportamentos (4h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Implementar outros comportamentos específicos
   - Testar comportamentos
   - Verificar comportamentos
 
 - [ ] **12.9.4** Testar comportamentos (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar todos os comportamentos
   - Verificar que tudo funciona
 

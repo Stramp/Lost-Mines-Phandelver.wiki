@@ -4,6 +4,8 @@
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** criacao-personagem, personagem, prioridade-alta
 
 ---
 
@@ -32,8 +34,6 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [ ] **3.5.1** Escrever testes de AC base (Red) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpersTests.cpp
   - Escrever teste para AC base (10 + DEX modifier)
   - Escrever teste para AC com armadura leve
@@ -43,8 +43,6 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [ ] **3.5.2** Implementar cálculo de AC (Green) (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpers::CalculateAC()
   - Implementar AC base (10 + DEX)
   - Fazer testes passarem
@@ -53,8 +51,6 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [ ] **3.5.3** Refatorar com testes garantindo (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Adicionar suporte para armaduras
   - Adicionar suporte para escudo
@@ -63,8 +59,6 @@
 ### Fase 4: Expansão (Diferentes Armaduras)
 
 - [ ] **3.5.4** Testar com diferentes armaduras (2h)
-  - **Milestone:** Fase 1: Começo
-  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar armaduras leves
   - Testar armaduras médias
   - Testar armaduras pesadas

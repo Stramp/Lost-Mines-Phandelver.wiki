@@ -4,6 +4,8 @@
 **Categoria:** 7. Sistema de Personagem Completo  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** personagem, sistemas, prioridade-media
 
 ---
 
@@ -31,32 +33,24 @@
 ### Micro-Tarefas
 
 - [ ] **7.4.1** Implementar validação de requisitos (13+ em abilities) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Validar requisitos de multiclassing
   - Verificar abilities necessárias
   - Testar validação
   - Verificar validação
 
 - [ ] **7.4.2** Implementar aplicação de proficiências parciais (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiências de armaduras leves
   - Aplicar proficiências de armas simples
   - Aplicar outras proficiências parciais
   - Testar proficiências
 
 - [ ] **7.4.3** Implementar cálculo de spell slots multiclass (4h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Implementar tabela de spell slots multiclass
   - Calcular slots por combinação de classes
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **7.4.4** Testar multiclassing (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** personagem, sistemas, prioridade-media
   - Testar validação
   - Testar proficiências
   - Testar spell slots

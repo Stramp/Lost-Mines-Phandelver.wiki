@@ -4,6 +4,8 @@
 **Categoria:** 1. Fundação Técnica e Infraestrutura  
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 1: Começo
+**Label:** infraestrutura, fundacao, prioridade-alta
 
 ---
 
@@ -28,29 +30,21 @@
 ### Micro-Tarefas
 
 - [x] **1.2.1** Criar LoggingSystem.h com categorias (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar arquivo `LoggingSystem.h`
   - Definir categorias de log por módulo
   - Verificar sintaxe
 
 - [x] **1.2.2** Implementar LoggingSystem.cpp (2h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar funções de log básicas
   - Implementar macros de conveniência
   - Verificar compilação
 
 - [x] **1.2.3** Definir categorias de log por módulo (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Definir categorias principais
   - Documentar uso de cada categoria
   - Verificar organização
 
 - [x] **1.2.4** Testar logs no editor e runtime (1h) ✅
-  - **Milestone:** Fase 1: Começo
-  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Testar logs no editor
   - Testar logs em runtime
   - Verificar que aparecem corretamente

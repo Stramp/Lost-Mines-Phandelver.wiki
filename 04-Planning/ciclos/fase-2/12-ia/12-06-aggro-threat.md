@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,24 +32,18 @@
 ### Micro-Tarefas
 
 - [ ] **12.6.1** Implementar priorização de alvos (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar sistema de priorização
   - Calcular prioridade baseada em threat
   - Testar priorização
   - Verificar priorização
 
 - [ ] **12.6.2** Implementar cálculo de threat (3h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Calcular threat baseado em dano causado
   - Calcular threat baseado em proximidade
   - Calcular threat baseado em outras ações
   - Testar cálculo
 
 - [ ] **12.6.3** Testar aggro (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar priorização
   - Testar cálculo de threat
   - Verificar que tudo funciona

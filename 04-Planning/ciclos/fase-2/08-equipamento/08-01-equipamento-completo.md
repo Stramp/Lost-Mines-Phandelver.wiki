@@ -4,6 +4,8 @@
 **Categoria:** 8. Sistema de Equipamentos e Inventário  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
+**Milestone:** Fase 2: Meio
+**Label:** equipamento, inventario, prioridade-media
 
 ---
 
@@ -30,39 +32,29 @@
 ### Micro-Tarefas
 
 - [ ] **8.1.1** Criar estrutura de slots (Head, Body, Weapon, Shield, etc.) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Criar enum de slots
   - Criar estrutura de dados
   - Verificar estrutura
 
 - [ ] **8.1.2** Implementar equipar item (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função EquipItem()
   - Validar slot
   - Aplicar item
   - Testar equipamento
 
 - [ ] **8.1.3** Implementar desequipar item (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função UnequipItem()
   - Remover item do slot
   - Retornar ao inventário
   - Testar desequipamento
 
 - [ ] **8.1.4** Implementar validação de slots (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Validar tipo de item vs slot
   - Validar requisitos
   - Testar validação
   - Verificar validação
 
 - [ ] **8.1.5** Testar equipamento (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Testar equipar
   - Testar desequipar
   - Testar validação

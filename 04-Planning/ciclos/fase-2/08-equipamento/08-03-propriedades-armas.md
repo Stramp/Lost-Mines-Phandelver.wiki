@@ -4,6 +4,8 @@
 **Categoria:** 8. Sistema de Equipamentos e Inventário  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** equipamento, inventario, prioridade-media
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **8.3.1** Implementar propriedades (versátil, leve, pesada, etc.) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Criar enum de propriedades
   - Aplicar propriedades nas armas
   - Verificar propriedades
 
 - [ ] **8.3.2** Implementar dano versátil (1d8/1d10) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar escolha de dano
   - Aplicar dano correto
   - Testar versátil
   - Verificar versátil
 
 - [ ] **8.3.3** Implementar duas armas (leve) (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Implementar ataque com mão secundária
   - Validar propriedade leve
   - Aplicar modificadores corretos
   - Testar duas armas
 
 - [ ] **8.3.4** Testar propriedades (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** equipamento, inventario, prioridade-media
   - Testar versátil
   - Testar duas armas
   - Testar outras propriedades

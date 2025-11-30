@@ -4,6 +4,8 @@
 **Categoria:** 12. Sistema de IA e Comportamento  
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
+**Milestone:** Fase 2: Meio
+**Label:** ia, comportamento, prioridade-media
 
 ---
 
@@ -30,31 +32,23 @@
 ### Micro-Tarefas
 
 - [ ] **12.3.1** Implementar waypoints (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar sistema de waypoints
   - Definir waypoints no editor
   - Testar waypoints
   - Verificar waypoints
 
 - [ ] **12.3.2** Implementar rotas (2h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Criar sistema de rotas
   - Conectar waypoints em rotas
   - Testar rotas
   - Verificar rotas
 
 - [ ] **12.3.3** Implementar tempo de espera (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Adicionar tempo de espera em waypoints
   - Testar tempo de espera
   - Verificar tempo de espera
 
 - [ ] **12.3.4** Testar patrulha (1h)
-  - **Milestone:** Fase 2: Meio
-  - **Label:** ia, comportamento, prioridade-media
   - Testar waypoints
   - Testar rotas
   - Testar tempo de espera
