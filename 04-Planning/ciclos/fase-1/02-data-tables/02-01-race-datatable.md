@@ -28,26 +28,36 @@
 ### Micro-Tarefas
 
 - [x] **2.1.1** Criar RaceDataTable.h (estrutura FTableRowBase) (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir campos (Name, AbilityBonuses, Traits, etc.)
   - Verificar estrutura
 
 - [x] **2.1.2** Definir campos (Name, AbilityBonuses, Traits, etc.) (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [x] **2.1.3** Criar Data Table asset no editor (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.1.4** Preencher todas as raças D&D 5e (3h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher raças básicas
   - Preencher sub-raças
   - Verificar dados
 
 - [x] **2.1.5** Validar dados no editor (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Testar validação
   - Corrigir erros
   - Verificar integridade

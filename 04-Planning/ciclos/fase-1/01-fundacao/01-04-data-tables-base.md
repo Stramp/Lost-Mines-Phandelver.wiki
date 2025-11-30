@@ -28,21 +28,29 @@
 ### Micro-Tarefas
 
 - [x] **1.4.1** Criar DataTableCache.h/cpp (2h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar estrutura de cache
   - Implementar cache básico
   - Verificar compilação
 
 - [x] **1.4.2** Implementar carregamento e cache (2h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar carregamento de Data Tables
   - Implementar cache por tipo
   - Testar carregamento
 
 - [x] **1.4.3** Criar DataTableHelpers.h/cpp (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar funções helper básicas
   - Implementar helpers de busca
   - Verificar helpers
 
 - [x] **1.4.4** Implementar validação básica (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar validação de estrutura
   - Testar validação
   - Verificar validação

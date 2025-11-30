@@ -29,24 +29,32 @@
 ### Micro-Tarefas
 
 - [ ] **5.8.1** Criar helper para gerar itens base (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar função de geração
   - Implementar templates básicos
   - Testar geração
   - Verificar helper
 
 - [ ] **5.8.2** Criar helper para validar referências (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar função de validação
   - Implementar verificação de referências
   - Testar validação
   - Verificar helper
 
 - [ ] **5.8.3** Criar helper para exportar/importar dados (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar função de exportação
   - Criar função de importação
   - Testar exportação/importação
   - Verificar helpers
 
 - [ ] **5.8.4** Documentar ferramentas (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Documentar uso de cada ferramenta
   - Criar exemplos
   - Verificar documentação

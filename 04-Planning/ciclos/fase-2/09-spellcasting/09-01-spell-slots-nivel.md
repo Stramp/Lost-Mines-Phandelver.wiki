@@ -30,23 +30,31 @@
 ### Micro-Tarefas
 
 - [ ] **9.1.1** Implementar tabela D&D 5e por classe (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Criar tabela de spell slots por classe e nível
   - Implementar níveis 1-5
   - Verificar tabela
 
 - [ ] **9.1.2** Implementar spell slots por nível de classe (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Carregar spell slots da tabela
   - Aplicar por nível
   - Testar spell slots
   - Verificar spell slots
 
 - [ ] **9.1.3** Implementar recuperação de slots (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Implementar recuperação em Long Rest
   - Implementar recuperação especial (Warlock em Short Rest)
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **9.1.4** Testar spell slots (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar por nível
   - Testar recuperação
   - Verificar que tudo funciona

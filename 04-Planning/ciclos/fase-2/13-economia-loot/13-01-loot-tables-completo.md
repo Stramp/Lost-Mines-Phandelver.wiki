@@ -30,23 +30,31 @@
 ### Micro-Tarefas
 
 - [ ] **13.1.1** Criar estrutura de loot table (Data Table) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Criar estrutura de dados
   - Integrar com Data Table
   - Verificar estrutura
 
 - [ ] **13.1.2** Implementar probabilidades (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Implementar cálculo de probabilidades
   - Aplicar probabilidades na seleção
   - Testar probabilidades
   - Verificar probabilidades
 
 - [ ] **13.1.3** Implementar seleção de loot (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Selecionar loot baseado em probabilidades
   - Aplicar seleção
   - Testar seleção
   - Verificar seleção
 
 - [ ] **13.1.4** Testar loot tables (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar probabilidades
   - Testar seleção
   - Verificar que tudo funciona

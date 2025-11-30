@@ -31,24 +31,32 @@
 ### Micro-Tarefas
 
 - [ ] **7.10.1** Implementar escolha de feat (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Detectar Variant Human
   - Permitir escolha de feat nível 1
   - Aplicar feat
   - Testar escolha
 
 - [ ] **7.10.2** Implementar escolha de skill (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Permitir escolha de 1 skill adicional
   - Aplicar proficiência
   - Testar escolha
   - Verificar escolha
 
 - [ ] **7.10.3** Implementar escolha de ability (+1 em 2) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Permitir escolher 2 abilities para +1
   - Aplicar bônus
   - Validar escolha
   - Testar escolha
 
 - [ ] **7.10.4** Testar Variant Human (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Testar escolha de feat
   - Testar escolha de skill
   - Testar escolha de abilities

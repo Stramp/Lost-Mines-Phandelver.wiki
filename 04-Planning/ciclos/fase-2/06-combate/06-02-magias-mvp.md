@@ -30,30 +30,40 @@
 ### Micro-Tarefas
 
 - [ ] **6.2.1** Implementar spell slots por nível (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Carregar spell slots da Data Table
   - Implementar gerenciamento de slots
   - Testar spell slots
   - Verificar spell slots
 
 - [ ] **6.2.2** Implementar cantrips (sem limite) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar sistema de cantrips
   - Implementar sem limite de uso
   - Testar cantrips
   - Verificar cantrips
 
 - [ ] **6.2.3** Implementar cooldowns de magias (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar cooldowns por magia
   - Implementar cooldowns baseados em casting time
   - Testar cooldowns
   - Verificar cooldowns
 
 - [ ] **6.2.4** Implementar verificação de spell slots (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Verificar slots disponíveis antes de castar
   - Consumir slots ao castar
   - Testar verificação
   - Verificar verificação
 
 - [ ] **6.2.5** Testar sistema de magias (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Testar spell slots
   - Testar cantrips
   - Testar cooldowns

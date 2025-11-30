@@ -31,27 +31,37 @@
 ### Micro-Tarefas
 
 - [ ] **12.5.1** Implementar rotinas de NPCs (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Criar sistema de rotinas
   - Implementar rotinas básicas
   - Testar rotinas
   - Verificar rotinas
 
 - [ ] **12.5.2** Implementar diálogo automático (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Iniciar diálogo quando jogador próximo
   - Testar diálogo automático
   - Verificar diálogo automático
 
 - [ ] **12.5.3** Implementar comércio (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Integrar com sistema de comércio
   - Testar comércio
   - Verificar comércio
 
 - [ ] **12.5.4** Implementar quest giver (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Dar quests quando apropriado
   - Testar quest giver
   - Verificar quest giver
 
 - [ ] **12.5.5** Testar IA de NPCs (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Testar rotinas
   - Testar diálogo automático
   - Testar comércio

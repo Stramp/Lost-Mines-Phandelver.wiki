@@ -28,16 +28,22 @@
 ### Micro-Tarefas
 
 - [x] **1.3.1** Definir 4 camadas (Data Asset, Bridge, Runtime, Features) (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Documentar responsabilidades de cada camada
   - Definir fluxo de dados
   - Verificar definição
 
 - [x] **1.3.2** Criar estrutura de pastas por camada (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar pastas para cada camada
   - Organizar estrutura
   - Verificar estrutura
 
 - [x] **1.3.3** Documentar responsabilidades de cada camada (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Documentar Data Asset layer
   - Documentar Bridge layer
   - Documentar Runtime layer

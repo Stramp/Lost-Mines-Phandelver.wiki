@@ -32,29 +32,39 @@
 ### Micro-Tarefas
 
 - [ ] **4.6.1** Criar estrutura de diálogo (árvore simples) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar estrutura de nós de diálogo
   - Implementar árvore básica
   - Verificar estrutura
 
 - [ ] **4.6.2** Criar Widget de diálogo básico (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Widget Blueprint
   - Adicionar texto do diálogo
   - Adicionar botões de escolha
   - Verificar Widget
 
 - [ ] **4.6.3** Implementar 1 NPC com 1 diálogo (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar NPC básico
   - Criar diálogo simples
   - Integrar com NPC
   - Verificar integração
 
 - [ ] **4.6.4** Adicionar botões de escolha (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar botões dinâmicos
   - Implementar callbacks
   - Testar escolhas
   - Verificar escolhas
 
 - [ ] **4.6.5** Testar diálogo (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar interação com NPC
   - Testar exibição de diálogo
   - Testar escolhas

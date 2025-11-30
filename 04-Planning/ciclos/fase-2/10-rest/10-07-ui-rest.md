@@ -30,17 +30,23 @@
 ### Micro-Tarefas
 
 - [ ] **10.7.1** Criar Widget de rest (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Criar Widget Blueprint
   - Criar layout básico
   - Verificar Widget
 
 - [ ] **10.7.2** Implementar escolha Short/Long (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Adicionar botões de escolha
   - Implementar callbacks
   - Testar escolha
   - Verificar escolha
 
 - [ ] **10.7.3** Implementar visualização de recursos (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Exibir HP atual/máximo
   - Exibir Hit Dice disponíveis
   - Exibir spell slots disponíveis
@@ -48,6 +54,8 @@
   - Verificar visualização
 
 - [ ] **10.7.4** Testar UI (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Testar escolha
   - Testar visualização
   - Verificar que tudo funciona

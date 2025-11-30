@@ -32,35 +32,47 @@
 ### Micro-Tarefas
 
 - [ ] **4.7.1** Criar estrutura de inventário (TArray de itens) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar estrutura de dados
   - Implementar TArray de itens
   - Verificar estrutura
 
 - [ ] **4.7.2** Implementar coletar item (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar função CollectItem()
   - Adicionar item ao inventário
   - Testar coleta
   - Verificar coleta
 
 - [ ] **4.7.3** Criar Widget de inventário básico (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Widget Blueprint
   - Adicionar lista de itens
   - Adicionar visualização básica
   - Verificar Widget
 
 - [ ] **4.7.4** Implementar visualizar itens (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar exibição de itens
   - Mostrar nome e quantidade
   - Testar visualização
   - Verificar visualização
 
 - [ ] **4.7.5** Implementar equipar básico (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Implementar função EquipItem()
   - Validar slot
   - Testar equipamento
   - Verificar equipamento
 
 - [ ] **4.7.6** Testar inventário (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar coleta
   - Testar visualização
   - Testar equipamento

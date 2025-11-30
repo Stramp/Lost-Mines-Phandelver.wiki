@@ -31,18 +31,24 @@
 ### Micro-Tarefas
 
 - [ ] **15.4.1** Implementar Ataque Goblin (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar quest Ataque Goblin
   - Configurar objetivos
   - Configurar recompensas
   - Testar quest
 
 - [ ] **15.4.2** Implementar Resgate Sildar (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Criar quest Resgate Sildar
   - Configurar objetivos
   - Configurar recompensas
   - Testar quest
 
 - [ ] **15.4.3** Testar quests (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-1, prioridade-baixa
   - Testar todas as quests
   - Verificar que tudo funciona
 

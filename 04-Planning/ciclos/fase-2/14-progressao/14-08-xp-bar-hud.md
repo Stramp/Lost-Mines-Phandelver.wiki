@@ -31,29 +31,39 @@
 ### Micro-Tarefas
 
 - [ ] **14.8.1** Criar Widget de XP bar (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Criar Widget Blueprint
   - Criar layout básico
   - Verificar Widget
 
 - [ ] **14.8.2** Implementar visual (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Criar barra de progresso
   - Atualizar visual dinamicamente
   - Testar visual
   - Verificar visual
 
 - [ ] **14.8.3** Implementar porcentagem (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Calcular porcentagem de XP
   - Exibir porcentagem
   - Testar porcentagem
   - Verificar porcentagem
 
 - [ ] **14.8.4** Implementar próximo nível (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Exibir XP necessário para próximo nível
   - Atualizar dinamicamente
   - Testar próximo nível
   - Verificar próximo nível
 
 - [ ] **14.8.5** Testar XP bar (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Testar visual
   - Testar porcentagem
   - Testar próximo nível

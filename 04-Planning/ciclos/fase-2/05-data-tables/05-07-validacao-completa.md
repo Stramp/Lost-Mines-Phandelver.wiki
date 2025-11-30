@@ -29,6 +29,8 @@
 ### Micro-Tarefas
 
 - [ ] **5.7.1** Criar validações específicas por Data Table (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar validações para SpellDataTable
   - Criar validações para EnemyDataTable
   - Criar validações para QuestDataTable
@@ -36,12 +38,16 @@
   - Testar validações
 
 - [ ] **5.7.2** Implementar validações cruzadas (referências) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Validar referências entre Data Tables
   - Validar que itens referenciados existem
   - Validar que NPCs referenciados existem
   - Testar validações cruzadas
 
 - [ ] **5.7.3** Testar todas as validações (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Testar validações específicas
   - Testar validações cruzadas
   - Verificar que todas funcionam

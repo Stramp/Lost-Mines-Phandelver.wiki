@@ -28,29 +28,39 @@
 ### Micro-Tarefas
 
 - [ ] **6.5.1** Implementar detecção de d20 natural 20 (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Detectar rolagem natural 20
   - Marcar como crítico
   - Testar detecção
   - Verificar detecção
 
 - [ ] **6.5.2** Implementar detecção de d20 natural 1 (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Detectar rolagem natural 1
   - Marcar como falha crítica
   - Testar detecção
   - Verificar detecção
 
 - [ ] **6.5.3** Implementar cálculo de dano crítico (dobro de dados) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar dobro de dados de dano
   - Aplicar modificadores normalmente
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **6.5.4** Implementar falha crítica (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar efeitos de falha crítica
   - Testar falha
   - Verificar falha
 
 - [ ] **6.5.5** Testar críticos (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Testar críticos (natural 20)
   - Testar falhas (natural 1)
   - Testar cálculo de dano

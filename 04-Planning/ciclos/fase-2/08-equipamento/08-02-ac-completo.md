@@ -30,28 +30,38 @@
 ### Micro-Tarefas
 
 - [ ] **8.2.1** Implementar AC base (10 + DEX) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar cálculo base
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **8.2.2** Implementar AC com armadura (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar armaduras leves (DEX modifier)
   - Implementar armaduras médias (DEX modifier limitado)
   - Implementar armaduras pesadas (sem DEX modifier)
   - Testar armaduras
 
 - [ ] **8.2.3** Implementar AC com escudo (+2) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Adicionar +2 quando escudo equipado
   - Testar escudo
   - Verificar escudo
 
 - [ ] **8.2.4** Implementar todas as regras D&D 5e (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar regras especiais
   - Implementar edge cases
   - Testar todas as regras
   - Verificar regras
 
 - [ ] **8.2.5** Testar cálculo de AC (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar todas as combinações
   - Verificar que tudo funciona
 

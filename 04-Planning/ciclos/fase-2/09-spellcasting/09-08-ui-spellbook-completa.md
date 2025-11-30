@@ -31,35 +31,47 @@
 ### Micro-Tarefas
 
 - [ ] **9.8.1** Criar Widget de spellbook (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Criar Widget Blueprint
   - Criar layout completo
   - Verificar Widget
 
 - [ ] **9.8.2** Implementar visualização de magias (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Exibir magias conhecidas/preparadas
   - Organizar por nível
   - Mostrar informações básicas
   - Verificar visualização
 
 - [ ] **9.8.3** Implementar preparação (classes preparadoras) (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Permitir preparar magias
   - Validar limite de preparação
   - Atualizar visualização
   - Testar preparação
 
 - [ ] **9.8.4** Implementar seleção para casting (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Permitir selecionar magia para castar
   - Validar spell slots disponíveis
   - Testar seleção
   - Verificar seleção
 
 - [ ] **9.8.5** Implementar visualização de slots (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Exibir spell slots disponíveis
   - Exibir spell slots usados
   - Atualizar dinamicamente
   - Verificar visualização
 
 - [ ] **9.8.6** Testar UI (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar visualização
   - Testar preparação
   - Testar seleção

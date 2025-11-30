@@ -30,29 +30,39 @@
 ### Micro-Tarefas
 
 - [ ] **10.2.1** Implementar duração (8 horas) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Implementar timer de 8 horas
   - Validar área segura
   - Testar duração
   - Verificar duração
 
 - [ ] **10.2.2** Implementar recuperação completa de HP (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar HP ao máximo
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.2.3** Implementar recuperação de spell slots (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar todos os spell slots
   - Aplicar recuperação
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.2.4** Implementar recuperação de habilidades (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar todas as habilidades
   - Aplicar recuperação
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.2.5** Testar Long Rest (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Testar duração
   - Testar recuperação de HP
   - Testar recuperação de spell slots

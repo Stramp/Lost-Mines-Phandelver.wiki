@@ -30,8 +30,14 @@
 ### Micro-Tarefas
 
 - [ ] **16.4.1** Implementar Redbrands (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.4.2** Implementar quests secundárias (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.4.3** Testar quests (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

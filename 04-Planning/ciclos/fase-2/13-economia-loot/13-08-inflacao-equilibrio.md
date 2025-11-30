@@ -30,23 +30,31 @@
 ### Micro-Tarefas
 
 - [ ] **13.8.1** Analisar fontes de ouro (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Identificar todas as fontes
   - Calcular ouro por sessão
   - Documentar fontes
   - Verificar análise
 
 - [ ] **13.8.2** Analisar drenos de ouro (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Identificar todos os drenos
   - Calcular gastos por sessão
   - Documentar drenos
   - Verificar análise
 
 - [ ] **13.8.3** Balancear economia (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Ajustar fontes e drenos
   - Testar balanceamento
   - Verificar balanceamento
 
 - [ ] **13.8.4** Testar equilíbrio (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar economia balanceada
   - Verificar que tudo funciona
 

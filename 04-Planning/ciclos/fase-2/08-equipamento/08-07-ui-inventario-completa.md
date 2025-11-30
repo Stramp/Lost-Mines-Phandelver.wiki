@@ -28,29 +28,39 @@
 ### Micro-Tarefas
 
 - [ ] **8.7.1** Criar Widget de inventário (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Criar Widget Blueprint
   - Criar layout completo
   - Verificar Widget
 
 - [ ] **8.7.2** Implementar organização por categorias (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Organizar por tipo (armas, armaduras, consumíveis, etc.)
   - Implementar visualização por categoria
   - Testar organização
   - Verificar organização
 
 - [ ] **8.7.3** Implementar busca/filtro (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar busca por nome
   - Implementar filtros por tipo
   - Testar busca/filtro
   - Verificar busca/filtro
 
 - [ ] **8.7.4** Implementar drag & drop (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar drag de itens
   - Implementar drop em slots
   - Validar drop
   - Testar drag & drop
 
 - [ ] **8.7.5** Testar UI (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar organização
   - Testar busca/filtro
   - Testar drag & drop

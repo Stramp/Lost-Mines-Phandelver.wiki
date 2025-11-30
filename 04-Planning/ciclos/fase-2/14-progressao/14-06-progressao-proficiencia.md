@@ -30,12 +30,16 @@
 ### Micro-Tarefas
 
 - [ ] **14.6.1** Implementar +2 a cada 4 níveis (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Atualizar Proficiency Bonus no level up
   - Aplicar progressão correta
   - Testar progressão
   - Verificar progressão
 
 - [ ] **14.6.2** Testar progressão (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Testar em todos os níveis
   - Verificar que tudo funciona
 

@@ -30,29 +30,39 @@
 ### Micro-Tarefas
 
 - [ ] **16.1.1** Criar vila completa (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Criar geometria da vila
   - Configurar vila
   - Testar vila
   - Verificar vila
 
 - [ ] **16.1.2** Criar edifícios (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Criar todos os edifícios principais
   - Configurar edifícios
   - Testar edifícios
   - Verificar edifícios
 
 - [ ] **16.1.3** Criar áreas exploráveis (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Criar áreas exploráveis
   - Configurar áreas
   - Testar áreas
   - Verificar áreas
 
 - [ ] **16.1.4** Configurar colisões (1h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Configurar colisões
   - Testar colisões
   - Verificar colisões
 
 - [ ] **16.1.5** Testar navegação (1h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Testar navegação completa
   - Verificar que tudo funciona
 

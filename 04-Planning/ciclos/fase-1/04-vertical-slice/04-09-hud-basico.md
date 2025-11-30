@@ -32,28 +32,38 @@
 ### Micro-Tarefas
 
 - [ ] **4.9.1** Criar Widget de HUD (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Widget Blueprint
   - Criar layout básico
   - Verificar Widget
 
 - [ ] **4.9.2** Implementar HP bar (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar barra de HP
   - Conectar com sistema de HP
   - Atualizar dinamicamente
   - Testar HP bar
 
 - [ ] **4.9.3** Implementar minimapa básico (placeholder) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar placeholder de minimapa
   - Adicionar ao HUD
   - Verificar visual
 
 - [ ] **4.9.4** Implementar hotbar básica (slots 1-0) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar slots de hotbar
   - Implementar atalhos de teclado (1-0)
   - Implementar visualização de itens
   - Testar hotbar
 
 - [ ] **4.9.5** Testar HUD (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar HP bar
   - Testar minimapa
   - Testar hotbar

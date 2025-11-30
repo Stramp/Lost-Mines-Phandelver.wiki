@@ -30,15 +30,21 @@
 ### Micro-Tarefas
 
 - [ ] **13.9.1** Preencher Data Table completa (6h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Preencher todos os itens da campanha
   - Verificar dados
 
 - [ ] **13.9.2** Validar itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade
 
 - [ ] **13.9.3** Testar itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar cada item
   - Verificar propriedades
   - Corrigir problemas encontrados

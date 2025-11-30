@@ -32,6 +32,8 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [x] **3.1.1** Escrever testes de Point Buy (Red) (2h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar `PointBuyMotorTests.cpp`
   - Escrever teste para CalculatePointBuyCost(15) = 9
   - Escrever teste para validação de 27 pontos
@@ -40,6 +42,8 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [x] **3.1.2** Implementar PointBuyMotor mínimo (Green) (2h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar `PointBuyMotor.h/cpp`
   - Implementar CalculatePointBuyCost() mínimo
   - Fazer testes passarem
@@ -48,6 +52,8 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [ ] **3.1.3** Refatorar PointBuyMotor (Refactor) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Adicionar tabela completa de custos D&D 5e
   - Verificar que testes ainda passam
@@ -56,12 +62,16 @@
 ### Fase 4: Expansão (Validação)
 
 - [ ] **3.1.4** Escrever testes de validação (27 pontos) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Escrever teste para validação de total
   - Escrever teste para alocação válida
   - Escrever teste para alocação inválida
   - Verificar que testes falham
 
 - [ ] **3.1.5** Implementar validação (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar ValidateAllocation()
   - Fazer testes passarem
   - Verificar validação
@@ -69,10 +79,14 @@
 ### Fase 5: Expansão (Tabela Completa)
 
 - [ ] **3.1.6** Escrever testes de custos por score (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Escrever testes para todos os scores (8-15)
   - Verificar que testes falham (se necessário)
 
 - [ ] **3.1.7** Implementar tabela de custos D&D 5e (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar tabela completa
   - Verificar que todos os testes passam
   - Documentar tabela

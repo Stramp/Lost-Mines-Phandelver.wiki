@@ -28,27 +28,37 @@
 ### Micro-Tarefas
 
 - [ ] **5.2.1** Criar EnemyDataTable.h (estrutura) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (CR, HP, AC, Attacks, Abilities, etc.)
   - Verificar estrutura
 
 - [ ] **5.2.2** Definir campos (CR, HP, AC, Attacks, Abilities, etc.) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.2.3** Criar Data Table asset (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.2.4** Preencher todas as criaturas da campanha (5h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Preencher Goblins
   - Preencher Bugbears
   - Preencher outras criaturas
   - Verificar dados
 
 - [ ] **5.2.5** Validar dados (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

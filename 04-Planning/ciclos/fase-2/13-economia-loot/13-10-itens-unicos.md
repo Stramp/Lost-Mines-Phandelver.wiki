@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **13.10.1** Implementar propriedades especiais (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Criar sistema de propriedades especiais
   - Aplicar propriedades
   - Testar propriedades
   - Verificar propriedades
 
 - [ ] **13.10.2** Implementar lore de itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Adicionar lore aos itens únicos
   - Exibir lore na UI
   - Testar lore
   - Verificar lore
 
 - [ ] **13.10.3** Testar itens únicos (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar propriedades
   - Testar lore
   - Verificar que tudo funciona

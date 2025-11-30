@@ -30,16 +30,22 @@
 ### Micro-Tarefas
 
 - [ ] **9.10.1** Preencher Data Table com todas as magias necessárias (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Preencher cantrips necessários
   - Preencher magias nível 1-3 necessárias
   - Verificar dados
 
 - [ ] **9.10.2** Validar magias (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade
 
 - [ ] **9.10.3** Testar magias em jogo (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar cada magia
   - Verificar efeitos
   - Corrigir problemas encontrados

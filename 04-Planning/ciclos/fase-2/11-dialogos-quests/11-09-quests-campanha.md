@@ -30,16 +30,22 @@
 ### Micro-Tarefas
 
 - [ ] **11.9.1** Preencher Data Table com todas as quests (6h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Preencher quests principais
   - Preencher quests secundárias
   - Verificar dados
 
 - [ ] **11.9.2** Validar quests (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade
 
 - [ ] **11.9.3** Testar quests em jogo (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar cada quest
   - Verificar objetivos
   - Verificar recompensas

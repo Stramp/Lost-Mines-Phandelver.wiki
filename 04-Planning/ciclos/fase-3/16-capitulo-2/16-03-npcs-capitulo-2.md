@@ -30,11 +30,23 @@
 ### Micro-Tarefas
 
 - [ ] **16.3.1** Criar Harbin (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.3.2** Criar Sildar (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.3.3** Criar Sister Garaele (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.3.4** Criar outros NPCs (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.3.5** Configurar diálogos (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.3.6** Testar NPCs (1h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

@@ -31,23 +31,31 @@
 ### Micro-Tarefas
 
 - [ ] **16.2.1** Posicionar Redbrands (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Posicionar encontros com Redbrands
   - Configurar inimigos
   - Testar posicionamento
   - Verificar posicionamento
 
 - [ ] **16.2.2** Posicionar encontros opcionais (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Posicionar encontros opcionais
   - Configurar inimigos
   - Testar posicionamento
   - Verificar posicionamento
 
 - [ ] **16.2.3** Configurar triggers (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Configurar triggers de encontro
   - Testar triggers
   - Verificar triggers
 
 - [ ] **16.2.4** Testar encontros (1h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
   - Testar cada encontro
   - Verificar que tudo funciona
 

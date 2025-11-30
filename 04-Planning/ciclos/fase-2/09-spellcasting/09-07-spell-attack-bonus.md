@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **9.7.1** Implementar cálculo (proficiência + modificador) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Calcular Spell Attack Bonus
   - Usar modificador apropriado (WIS para Clérigo, INT para Wizard, etc.)
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **9.7.2** Implementar aplicação em magias de ataque (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Aplicar Spell Attack Bonus em magias de ataque
   - Usar bonus em rolagem de ataque
   - Testar aplicação
   - Verificar aplicação
 
 - [ ] **9.7.3** Testar spell attack bonus (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar cálculo
   - Testar aplicação
   - Verificar que tudo funciona

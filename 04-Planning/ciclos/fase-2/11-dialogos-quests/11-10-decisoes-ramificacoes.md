@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **11.10.1** Implementar consequências de decisões (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar sistema de consequências
   - Aplicar consequências baseadas em decisões
   - Testar consequências
   - Verificar consequências
 
 - [ ] **11.10.2** Implementar ramificações narrativas (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar sistema de ramificações
   - Aplicar ramificações baseadas em decisões
   - Testar ramificações
   - Verificar ramificações
 
 - [ ] **11.10.3** Testar decisões (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar consequências
   - Testar ramificações
   - Verificar que tudo funciona

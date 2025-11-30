@@ -28,26 +28,36 @@
 ### Micro-Tarefas
 
 - [x] **2.2.1** Criar ClassDataTable.h (estrutura) (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir campos (HitDie, Proficiencies, Features, etc.)
   - Verificar estrutura
 
 - [x] **2.2.2** Definir campos (HitDie, Proficiencies, Features, etc.) (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [x] **2.2.3** Criar Data Table asset (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.2.4** Preencher todas as classes D&D 5e (3h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher classes básicas
   - Preencher sub-classes
   - Verificar dados
 
 - [x] **2.2.5** Validar dados (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Testar validação
   - Corrigir erros
   - Verificar integridade

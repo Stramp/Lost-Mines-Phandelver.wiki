@@ -30,24 +30,32 @@
 ### Micro-Tarefas
 
 - [ ] **10.1.1** Implementar duração (1 hora) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Implementar timer de 1 hora
   - Validar área segura
   - Testar duração
   - Verificar duração
 
 - [ ] **10.1.2** Implementar uso de Hit Dice (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Permitir usar Hit Dice para recuperar HP
   - Validar Hit Dice disponíveis
   - Aplicar recuperação
   - Testar Hit Dice
 
 - [ ] **10.1.3** Implementar recuperação de algumas habilidades (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar habilidades de Short Rest (Action Surge, Second Wind, etc.)
   - Aplicar recuperação
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.1.4** Testar Short Rest (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Testar duração
   - Testar Hit Dice
   - Testar recuperação de habilidades

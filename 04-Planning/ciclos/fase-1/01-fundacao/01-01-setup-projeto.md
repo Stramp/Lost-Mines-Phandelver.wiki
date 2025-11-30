@@ -30,27 +30,37 @@
 ### Micro-Tarefas
 
 - [ ] **1.1.1** Criar estrutura de pastas base (Source/, Content/, Config/) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar pasta `Source/MyProject2/`
   - Criar pasta `Content/`
   - Criar pasta `Config/`
   - Verificar estrutura criada
 
 - [ ] **1.1.2** Configurar .uproject e módulos (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar arquivo `.uproject`
   - Configurar módulo principal
   - Verificar configuração
 
 - [ ] **1.1.3** Configurar .Build.cs com dependências mínimas (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar `MyProject2.Build.cs`
   - Adicionar dependências básicas (Core, CoreUObject, Engine)
   - Verificar sintaxe
 
 - [ ] **1.1.4** Gerar arquivos de projeto (RunUBT) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Executar `RunUBT.bat -projectfiles`
   - Verificar arquivos gerados
   - Verificar se compila
 
 - [ ] **1.1.5** Verificar compilação inicial (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Compilar projeto
   - Verificar que compila sem erros
   - Verificar que abre no editor

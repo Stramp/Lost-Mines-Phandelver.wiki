@@ -30,16 +30,22 @@
 ### Micro-Tarefas
 
 - [ ] **13.5.1** Integrar recompensas com sistema de quests (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Integrar com sistema de quests
   - Testar integração
   - Verificar integração
 
 - [ ] **13.5.2** Implementar XP, ouro, itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Aplicar recompensas ao completar quest
   - Testar recompensas
   - Verificar recompensas
 
 - [ ] **13.5.3** Testar recompensas (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar todas as recompensas
   - Verificar que tudo funciona
 

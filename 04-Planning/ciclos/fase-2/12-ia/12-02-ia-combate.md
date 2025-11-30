@@ -30,30 +30,40 @@
 ### Micro-Tarefas
 
 - [ ] **12.2.1** Implementar lógica de ataque (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Decidir quando atacar
   - Escolher alvo
   - Escolher tipo de ataque
   - Testar lógica
 
 - [ ] **12.2.2** Implementar lógica de defesa (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Decidir quando defender
   - Escolher tipo de defesa
   - Testar lógica
   - Verificar lógica
 
 - [ ] **12.2.3** Implementar uso de habilidades (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Decidir quando usar habilidades
   - Escolher habilidade apropriada
   - Testar habilidades
   - Verificar habilidades
 
 - [ ] **12.2.4** Implementar posicionamento tático (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Decidir posição ideal
   - Mover para posição
   - Testar posicionamento
   - Verificar posicionamento
 
 - [ ] **12.2.5** Testar IA de combate (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Testar todas as lógicas
   - Verificar que tudo funciona
 

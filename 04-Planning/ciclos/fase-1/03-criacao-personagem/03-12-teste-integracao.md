@@ -30,12 +30,16 @@
 ### Micro-Tarefas
 
 - [ ] **3.12.1** Criar teste E2E de criação completa (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar teste automatizado
   - Definir cenário de teste
   - Implementar teste completo
   - Verificar teste
 
 - [ ] **3.12.2** Testar todos os passos integrados (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar passo 1: Ability Scores
   - Testar passo 2: Raça
   - Testar passo 3: Classe
@@ -45,6 +49,8 @@
   - Verificar integração
 
 - [ ] **3.12.3** Validar dados finais (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Validar Ability Scores finais
   - Validar bônus raciais aplicados
   - Validar proficiências

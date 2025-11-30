@@ -30,29 +30,39 @@
 ### Micro-Tarefas
 
 - [ ] **7.1.1** Implementar tabela XP D&D 5e (níveis 1-5) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Criar tabela de XP
   - Implementar níveis 1-5
   - Verificar tabela
 
 - [ ] **7.1.2** Implementar verificação de XP (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Verificar XP atual vs necessário
   - Detectar quando XP suficiente
   - Testar verificação
   - Verificar verificação
 
 - [ ] **7.1.3** Implementar trigger de level up (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Criar evento de level up
   - Notificar sistemas
   - Testar trigger
   - Verificar trigger
 
 - [ ] **7.1.4** Implementar aumento de HP por nível (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Calcular novo HP
   - Aplicar aumento
   - Testar aumento
   - Verificar aumento
 
 - [ ] **7.1.5** Testar level up (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Testar verificação de XP
   - Testar trigger
   - Testar aumento de HP

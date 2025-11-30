@@ -30,23 +30,31 @@
 ### Micro-Tarefas
 
 - [ ] **8.4.1** Implementar cálculo (STR × 15 lbs) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Calcular capacidade base
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **8.4.2** Implementar peso de itens (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Carregar peso da Data Table
   - Calcular peso total do inventário
   - Testar peso
   - Verificar peso
 
 - [ ] **8.4.3** Implementar verificação de sobrecarga (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Verificar se peso > capacidade
   - Aplicar penalidades se sobrecarregado
   - Testar verificação
   - Verificar verificação
 
 - [ ] **8.4.4** Testar capacidade de carga (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar cálculo
   - Testar peso
   - Testar sobrecarga

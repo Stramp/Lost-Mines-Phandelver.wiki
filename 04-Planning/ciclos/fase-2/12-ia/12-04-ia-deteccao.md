@@ -30,24 +30,32 @@
 ### Micro-Tarefas
 
 - [ ] **12.4.1** Implementar percepção passiva (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Calcular percepção passiva
   - Usar em detecção
   - Testar percepção
   - Verificar percepção
 
 - [ ] **12.4.2** Implementar stealth (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Implementar sistema de stealth
   - Calcular dificuldade de detecção
   - Testar stealth
   - Verificar stealth
 
 - [ ] **12.4.3** Implementar campo de visão (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Criar campo de visão
   - Verificar se jogador está no campo
   - Testar campo de visão
   - Verificar campo de visão
 
 - [ ] **12.4.4** Testar detecção (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Testar percepção passiva
   - Testar stealth
   - Testar campo de visão

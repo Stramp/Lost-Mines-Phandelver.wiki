@@ -34,6 +34,8 @@
 ### Micro-Tarefas
 
 - [ ] **4.10.1** Criar cena completa (mapa + personagem + inimigo + NPC) (3h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Integrar todos os elementos em uma cena
   - Posicionar personagem
   - Posicionar inimigo (Goblin)
@@ -42,6 +44,8 @@
   - Verificar que tudo está na cena
 
 - [ ] **4.10.2** Testar fluxo completo: entrar → combate → diálogo → item → save (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar entrada na área
   - Testar combate com Goblin
   - Testar diálogo com NPC
@@ -50,6 +54,8 @@
   - Verificar que fluxo funciona
 
 - [ ] **4.10.3** Validar todos os sistemas integrados (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Validar sistema de combate
   - Validar sistema de diálogo
   - Validar sistema de inventário
@@ -59,12 +65,16 @@
   - Verificar integração
 
 - [ ] **4.10.4** Documentar problemas encontrados (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Listar bugs encontrados
   - Listar problemas de integração
   - Priorizar problemas (crítico, médio, baixo)
   - Documentar em arquivo
 
 - [ ] **4.10.5** Corrigir bugs críticos (2-4h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Corrigir bugs game-breaking
   - Corrigir crashes
   - Corrigir problemas de integração críticos

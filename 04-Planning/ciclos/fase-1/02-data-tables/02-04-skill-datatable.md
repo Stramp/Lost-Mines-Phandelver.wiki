@@ -28,21 +28,29 @@
 ### Micro-Tarefas
 
 - [x] **2.4.1** Criar SkillDataTable.h (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar estrutura FTableRowBase
   - Definir campos (Name, Ability, etc.)
   - Verificar estrutura
 
 - [x] **2.4.2** Definir todas as 18 skills D&D 5e (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Listar todas as skills
   - Definir estrutura
   - Verificar skills
 
 - [x] **2.4.3** Criar Data Table asset (30min) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [x] **2.4.4** Preencher skills (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** data-tables, data-driven, prioridade-alta
   - Preencher todas as 18 skills
   - Verificar dados
 

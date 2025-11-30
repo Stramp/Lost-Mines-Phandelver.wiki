@@ -28,27 +28,37 @@
 ### Micro-Tarefas
 
 - [ ] **5.4.1** Criar NPCDataTable.h (estrutura) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (Name, DialogueTree, Role, etc.)
   - Verificar estrutura
 
 - [ ] **5.4.2** Definir campos (Name, DialogueTree, Role, etc.) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.4.3** Criar Data Table asset (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.4.4** Preencher todos os NPCs principais (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Preencher NPCs do Capítulo 1
   - Preencher NPCs do Capítulo 2
   - Preencher outros NPCs principais
   - Verificar dados
 
 - [ ] **5.4.5** Validar dados (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

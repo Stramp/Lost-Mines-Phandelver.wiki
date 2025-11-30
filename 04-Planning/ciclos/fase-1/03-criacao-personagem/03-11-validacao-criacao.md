@@ -30,24 +30,32 @@
 ### Micro-Tarefas
 
 - [ ] **3.11.1** Implementar validação de requisitos (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Validar requisitos de multiclassing (se aplicável)
   - Validar requisitos de feats (se aplicável)
   - Validar outras regras D&D 5e
   - Testar validações
 
 - [ ] **3.11.2** Validar Point Buy (27 pontos) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar validação de total
   - Validar que soma = 27 pontos
   - Exibir mensagem de erro se inválido
   - Testar validação
 
 - [ ] **3.11.3** Validar proficiências (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Validar proficiências de classe
   - Validar proficiências de background
   - Validar proficiências de raça
   - Testar validações
 
 - [ ] **3.11.4** Testar validações (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar casos válidos
   - Testar casos inválidos
   - Verificar mensagens de erro

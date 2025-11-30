@@ -30,10 +30,20 @@
 ### Micro-Tarefas
 
 - [ ] **17.3.1** Criar Gundren (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.3.2** Criar King Grol (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.3.3** Criar Doppelganger (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.3.4** Configurar diálogos (3h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.3.5** Testar NPCs (1h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 

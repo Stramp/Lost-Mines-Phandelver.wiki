@@ -33,18 +33,24 @@
 ### Micro-Tarefas
 
 - [ ] **4.4.1** Criar Goblin Blueprint (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar Character Blueprint para Goblin
   - Configurar mesh básico
   - Adicionar componentes
   - Verificar Blueprint
 
 - [ ] **4.4.2** Configurar stats D&D (HP, AC, Attack) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Configurar HP (7)
   - Configurar AC (15)
   - Configurar Attack (+4 to hit, 1d6+2 dano)
   - Verificar stats
 
 - [ ] **4.4.3** Implementar IA básica FSM (Ocioso → Alerta → Combate) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Criar FSM básica
   - Implementar estado Ocioso
   - Implementar estado Alerta
@@ -53,12 +59,16 @@
   - Testar FSM
 
 - [ ] **4.4.4** Implementar pathfinding básico (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Configurar NavMesh
   - Implementar movimento para alvo
   - Testar pathfinding
   - Verificar pathfinding
 
 - [ ] **4.4.5** Testar comportamento (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** vertical-slice, gameplay, prioridade-alta
   - Testar estados da FSM
   - Testar pathfinding
   - Testar combate

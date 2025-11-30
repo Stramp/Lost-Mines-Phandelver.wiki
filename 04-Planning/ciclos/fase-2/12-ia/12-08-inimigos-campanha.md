@@ -30,15 +30,21 @@
 ### Micro-Tarefas
 
 - [ ] **12.8.1** Preencher Data Table com todos os inimigos (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Preencher todos os inimigos da campanha
   - Verificar dados
 
 - [ ] **12.8.2** Implementar comportamentos específicos (4h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Implementar comportamentos únicos
   - Testar comportamentos
   - Verificar comportamentos
 
 - [ ] **12.8.3** Testar inimigos (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** ia, comportamento, prioridade-media
   - Testar cada inimigo
   - Verificar comportamentos
   - Corrigir problemas encontrados

@@ -32,6 +32,8 @@
 ### Fase 1: Red (Teste que Falha)
 
 - [ ] **3.6.1** Escrever testes de HP/MaxHP (Red) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpersTests.cpp
   - Escrever teste para HP nível 1 (HitDie + CON modifier)
   - Escrever teste para HP nível 2+ (HitDie/2 + 1 + CON modifier)
@@ -41,6 +43,8 @@
 ### Fase 2: Green (Implementação Mínima)
 
 - [ ] **3.6.2** Implementar cálculo de HP (Green) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar CalculationHelpers::CalculateHP()
   - Implementar HP nível 1
   - Implementar HP níveis 2+
@@ -49,6 +53,8 @@
 ### Fase 3: Refactor (Melhorar com Segurança)
 
 - [ ] **3.6.3** Refatorar com testes garantindo (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Melhorar implementação
   - Carregar HitDie da Data Table
   - Verificar que testes ainda passam
@@ -57,6 +63,8 @@
 ### Fase 4: Expansão (Diferentes Classes e Níveis)
 
 - [ ] **3.6.4** Testar com diferentes classes e níveis (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar todas as classes
   - Testar níveis 1-5
   - Validar implementação

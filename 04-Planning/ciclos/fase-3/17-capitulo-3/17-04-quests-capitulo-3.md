@@ -30,8 +30,14 @@
 ### Micro-Tarefas
 
 - [ ] **17.4.1** Implementar Resgate Gundren (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.4.2** Implementar descoberta do plano (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 - [ ] **17.4.3** Testar quests (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-3, prioridade-baixa
 
 ---
 

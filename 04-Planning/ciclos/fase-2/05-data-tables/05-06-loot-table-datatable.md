@@ -30,26 +30,36 @@
 ### Micro-Tarefas
 
 - [ ] **5.6.1** Criar LootTableDataTable.h (estrutura) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar estrutura FTableRowBase
   - Definir campos (Probabilities, Rarities, ItemLists, etc.)
   - Verificar estrutura
 
 - [ ] **5.6.2** Definir campos (Probabilities, Rarities, ItemLists, etc.) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Definir todos os campos necessários
   - Configurar UPROPERTY
   - Verificar campos
 
 - [ ] **5.6.3** Criar Data Table asset (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Criar asset no editor
   - Configurar estrutura
   - Verificar asset
 
 - [ ] **5.6.4** Preencher loot tables da campanha (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Preencher loot tables por área
   - Preencher loot tables por inimigo
   - Verificar dados
 
 - [ ] **5.6.5** Validar dados (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** data-tables, expansao, prioridade-media
   - Testar validação
   - Corrigir erros
   - Verificar integridade

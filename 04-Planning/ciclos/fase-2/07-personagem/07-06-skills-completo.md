@@ -31,23 +31,31 @@
 ### Micro-Tarefas
 
 - [ ] **7.6.1** Implementar todas as 18 skills (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Criar estrutura para todas as skills
   - Mapear skills para abilities
   - Verificar mapeamento
 
 - [ ] **7.6.2** Implementar cálculo de modificadores (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Calcular modificador base (ability modifier)
   - Adicionar proficiência se aplicável
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **7.6.3** Implementar proficiência em skills (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiência de classe
   - Aplicar proficiência de background
   - Aplicar proficiência de raça (se aplicável)
   - Testar proficiência
 
 - [ ] **7.6.4** Testar skills (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Testar todas as 18 skills
   - Testar cálculo de modificadores
   - Testar proficiência

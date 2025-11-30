@@ -30,16 +30,22 @@
 ### Micro-Tarefas
 
 - [ ] **8.10.1** Criar sistema de comerciantes (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Criar estrutura de comerciante
   - Definir inventário de comerciante
   - Verificar estrutura
 
 - [ ] **8.10.2** Implementar preços base D&D 5e (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Carregar preços da Data Table
   - Aplicar preços base
   - Verificar preços
 
 - [ ] **8.10.3** Implementar compra de itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função BuyItem()
   - Validar moedas suficientes
   - Adicionar ao inventário
@@ -47,6 +53,8 @@
   - Testar compra
 
 - [ ] **8.10.4** Implementar venda de itens (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função SellItem()
   - Validar item no inventário
   - Remover do inventário
@@ -54,6 +62,8 @@
   - Testar venda
 
 - [ ] **8.10.5** Testar comércio (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar compra
   - Testar venda
   - Verificar que tudo funciona

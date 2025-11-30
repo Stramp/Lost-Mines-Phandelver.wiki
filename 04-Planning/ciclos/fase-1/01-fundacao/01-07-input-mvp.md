@@ -30,6 +30,8 @@
 ### Micro-Tarefas
 
 - [ ] **1.7.1** Criar InputAction mappings (WASD, Mouse) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar Input Actions no editor
   - Configurar MoveForward (W/S)
   - Configurar MoveRight (A/D)
@@ -37,24 +39,32 @@
   - Verificar configuração
 
 - [ ] **1.7.2** Configurar InputComponent no Character (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar Character Blueprint base
   - Adicionar InputComponent
   - Bind Input Actions
   - Verificar bindings
 
 - [ ] **1.7.3** Implementar movimento básico (WASD) (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar função MoveForward()
   - Implementar função MoveRight()
   - Integrar com CharacterMovementComponent
   - Testar movimento
 
 - [ ] **1.7.4** Implementar rotação (Mouse) (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar função Look()
   - Integrar com CameraComponent
   - Testar rotação
   - Ajustar sensibilidade
 
 - [ ] **1.7.5** Testar input no editor (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Testar movimento WASD
   - Testar rotação com mouse
   - Verificar que funciona corretamente

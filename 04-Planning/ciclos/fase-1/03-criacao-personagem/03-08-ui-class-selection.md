@@ -30,17 +30,23 @@
 ### Micro-Tarefas
 
 - [ ] **3.8.1** Criar Widget de seleção de classe (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar Widget Blueprint
   - Criar layout básico
   - Adicionar botões de seleção
   - Verificar Widget
 
 - [ ] **3.8.2** Carregar classes da Data Table (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar carregamento
   - Popular lista de classes
   - Verificar carregamento
 
 - [ ] **3.8.3** Exibir proficiências (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar UI para exibir proficiências
   - Mostrar proficiências de armas
   - Mostrar proficiências de armaduras
@@ -48,12 +54,16 @@
   - Verificar exibição
 
 - [ ] **3.8.4** Implementar seleção (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar callback de seleção
   - Armazenar classe selecionada
   - Atualizar UI
   - Verificar seleção
 
 - [ ] **3.8.5** Testar UI (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar carregamento
   - Testar seleção
   - Testar exibição de proficiências

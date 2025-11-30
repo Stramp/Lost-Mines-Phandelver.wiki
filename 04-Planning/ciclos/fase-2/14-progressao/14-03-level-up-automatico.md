@@ -31,17 +31,23 @@
 ### Micro-Tarefas
 
 - [ ] **14.3.1** Implementar verificação de XP (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Verificar se XP atual >= XP necessário
   - Testar verificação
   - Verificar verificação
 
 - [ ] **14.3.2** Implementar trigger de level up (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Triggerar level up quando XP suficiente
   - Integrar com sistema de level up
   - Testar trigger
   - Verificar trigger
 
 - [ ] **14.3.3** Testar level up automático (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Testar verificação
   - Testar trigger
   - Verificar que tudo funciona

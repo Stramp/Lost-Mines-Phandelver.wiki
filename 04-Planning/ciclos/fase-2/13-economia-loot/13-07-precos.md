@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **13.7.1** Implementar preços base (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Carregar preços da Data Table
   - Aplicar preços base
   - Testar preços
   - Verificar preços
 
 - [ ] **13.7.2** Implementar ajustes por raridade (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Calcular ajustes por raridade
   - Aplicar ajustes
   - Testar ajustes
   - Verificar ajustes
 
 - [ ] **13.7.3** Testar preços (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** economia, loot, prioridade-media
   - Testar preços base
   - Testar ajustes
   - Verificar que tudo funciona

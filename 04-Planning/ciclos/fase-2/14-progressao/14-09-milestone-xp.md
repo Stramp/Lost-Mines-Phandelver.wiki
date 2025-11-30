@@ -30,12 +30,16 @@
 ### Micro-Tarefas
 
 - [ ] **14.9.1** Implementar desbloqueio por quests principais (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Detectar conclusão de quest principal
   - Desbloquear level up
   - Testar desbloqueio
   - Verificar desbloqueio
 
 - [ ] **14.9.2** Testar milestone XP (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Testar desbloqueio
   - Verificar que tudo funciona
 

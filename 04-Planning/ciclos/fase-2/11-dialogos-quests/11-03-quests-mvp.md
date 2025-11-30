@@ -30,23 +30,31 @@
 ### Micro-Tarefas
 
 - [ ] **11.3.1** Criar estrutura de quest (main, secondary, faction) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Criar enum de tipos de quest
   - Criar estrutura de dados
   - Verificar estrutura
 
 - [ ] **11.3.2** Implementar carregamento da Data Table (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Carregar quests da Data Table
   - Popular sistema de quests
   - Testar carregamento
   - Verificar carregamento
 
 - [ ] **11.3.3** Implementar estados (ativa, completa, falhada) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Implementar gerenciamento de estados
   - Implementar transições de estado
   - Testar estados
   - Verificar estados
 
 - [ ] **11.3.4** Testar sistema de quests (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** dialogos, quests, narrativa, prioridade-media
   - Testar carregamento
   - Testar estados
   - Verificar que tudo funciona

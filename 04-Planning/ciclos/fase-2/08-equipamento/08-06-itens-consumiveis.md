@@ -30,24 +30,32 @@
 ### Micro-Tarefas
 
 - [ ] **8.6.1** Implementar uso de poções (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função UsePotion()
   - Aplicar efeitos (HP, condições, etc.)
   - Remover do inventário
   - Testar poções
 
 - [ ] **8.6.2** Implementar uso de scrolls (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função UseScroll()
   - Aplicar efeitos de magia
   - Remover do inventário
   - Testar scrolls
 
 - [ ] **8.6.3** Implementar efeitos temporários (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar sistema de efeitos temporários
   - Aplicar duração
   - Remover após duração
   - Testar efeitos
 
 - [ ] **8.6.4** Testar consumíveis (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar poções
   - Testar scrolls
   - Testar efeitos temporários

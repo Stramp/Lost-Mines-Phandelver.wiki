@@ -30,12 +30,16 @@
 ### Micro-Tarefas
 
 - [ ] **7.8.1** Criar Widget de ficha completa (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Criar Widget Blueprint
   - Criar layout completo
   - Organizar seções
   - Verificar Widget
 
 - [ ] **7.8.2** Exibir todos os atributos (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Exibir Ability Scores
   - Exibir Ability Modifiers
   - Exibir AC, HP, MaxHP
@@ -43,6 +47,8 @@
   - Verificar exibição
 
 - [ ] **7.8.3** Exibir skills e saves (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Exibir todas as 18 skills
   - Exibir todos os 6 saving throws
   - Mostrar proficiências
@@ -50,12 +56,16 @@
   - Verificar exibição
 
 - [ ] **7.8.4** Exibir proficiências (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Exibir proficiências de armas
   - Exibir proficiências de armaduras
   - Exibir proficiências de ferramentas
   - Verificar exibição
 
 - [ ] **7.8.5** Testar UI (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Testar exibição de todos os dados
   - Testar atualização dinâmica
   - Verificar que tudo funciona

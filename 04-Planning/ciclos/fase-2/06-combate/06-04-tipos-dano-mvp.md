@@ -28,28 +28,38 @@
 ### Micro-Tarefas
 
 - [ ] **6.4.1** Criar enum de tipos de dano (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar enum com todos os tipos D&D 5e
   - Verificar enum
 
 - [ ] **6.4.2** Implementar resistências (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar cálculo de dano com resistência (metade)
   - Implementar aplicação de resistências
   - Testar resistências
   - Verificar resistências
 
 - [ ] **6.4.3** Implementar vulnerabilidades (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar cálculo de dano com vulnerabilidade (dobro)
   - Implementar aplicação de vulnerabilidades
   - Testar vulnerabilidades
   - Verificar vulnerabilidades
 
 - [ ] **6.4.4** Implementar imunidades (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar cálculo de dano com imunidade (zero)
   - Implementar aplicação de imunidades
   - Testar imunidades
   - Verificar imunidades
 
 - [ ] **6.4.5** Testar tipos de dano (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Testar resistências
   - Testar vulnerabilidades
   - Testar imunidades

@@ -28,17 +28,23 @@
 ### Micro-Tarefas
 
 - [x] **1.5.1** Criar CharacterSheetDataAsset.h/cpp (2h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Criar classe base
   - Herdar de UDataAsset
   - Definir estrutura básica
   - Verificar compilação
 
 - [x] **1.5.2** Implementar estrutura base (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Adicionar propriedades básicas
   - Configurar UPROPERTY
   - Verificar estrutura
 
 - [x] **1.5.3** Implementar validação no editor (1h) ✅
+  - **Milestone:** Fase 1: Começo
+  - **Label:** infraestrutura, fundacao, prioridade-alta
   - Implementar PostEditChangeProperty
   - Criar validações básicas
   - Testar validação no editor

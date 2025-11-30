@@ -18,13 +18,14 @@ if (-not (Test-Path $ghPath)) {
 # Adiciona ao PATH temporariamente
 $env:Path += ";C:\Program Files\GitHub CLI"
 
-# 1. Cria o Projeto e pega a URL
+# 1. Cria o Projeto e pega o número
 
 Write-Host "Criando Projeto: $nomeProjeto..."
 
-$projectUrl = gh project create --title $nomeProjeto --owner "@me" --format json --jq .url
-
-
+$projectJson = & $ghPath project create --title $nomeProjeto --owner "@me" --format json
+$projectObj = $projectJson | ConvertFrom-Json
+$projectNumber = $projectObj.number
+Write-Host "Projeto criado com número: $projectNumber"
 
 # 2. Varre todas as subpastas e arquivos .md (exceto arquivos de documentação)
 
@@ -34,22 +35,18 @@ Get-ChildItem -Path $pastaRaiz -Filter *.md -Recurse | Where-Object {
 
     Write-Host "Processando: $($_.BaseName)"
 
-    
-
     # Cria a Issue usando o conteúdo do arquivo como descrição
 
-    $issueOutput = & $ghPath issue create --repo $meuRepo --title "$($_.BaseName)" --body-file "$($_.FullName)" --format json
-    $issueUrl = $issueOutput | ConvertFrom-Json | Select-Object -ExpandProperty url
-
-    
+    $issueJson = & $ghPath issue create --repo $meuRepo --title "$($_.BaseName)" --body-file "$($_.FullName)" --format json
+    $issueObj = $issueJson | ConvertFrom-Json
+    $issueUrl = $issueObj.url
+    Write-Host "  Issue criada: $issueUrl"
 
     # Adiciona a Issue ao Projeto recém-criado
 
     & $ghPath project item-add $projectNumber --url $issueUrl --owner "@me"
+    Write-Host "  Issue adicionada ao projeto"
 
 }
 
-
-
 Write-Host "Concluído!"
-

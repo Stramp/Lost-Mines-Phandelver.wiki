@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **9.6.1** Implementar cálculo (8 + proficiência + modificador) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Calcular Spell Save DC
   - Usar modificador apropriado (WIS para Clérigo, INT para Wizard, etc.)
   - Testar cálculo
   - Verificar cálculo
 
 - [ ] **9.6.2** Implementar aplicação em magias (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Aplicar Spell Save DC em magias
   - Usar DC em saving throws de alvos
   - Testar aplicação
   - Verificar aplicação
 
 - [ ] **9.6.3** Testar spell save DC (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** spellcasting, magias, prioridade-media
   - Testar cálculo
   - Testar aplicação
   - Verificar que tudo funciona

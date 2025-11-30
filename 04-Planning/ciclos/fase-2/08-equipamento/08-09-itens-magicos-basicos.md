@@ -30,18 +30,24 @@
 ### Micro-Tarefas
 
 - [ ] **8.9.1** Implementar propriedades especiais (3h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Carregar propriedades da Data Table
   - Aplicar propriedades ao equipar
   - Testar propriedades
   - Verificar propriedades
 
 - [ ] **8.9.2** Implementar ativação de itens mágicos (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Implementar função ActivateMagicItem()
   - Aplicar efeitos
   - Gerenciar cooldowns/limitações
   - Testar ativação
 
 - [ ] **8.9.3** Testar itens mágicos (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** equipamento, inventario, prioridade-media
   - Testar propriedades
   - Testar ativação
   - Verificar que tudo funciona

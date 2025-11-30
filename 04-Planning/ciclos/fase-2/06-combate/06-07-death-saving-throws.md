@@ -28,30 +28,40 @@
 ### Micro-Tarefas
 
 - [ ] **6.7.1** Implementar contador de sucessos/falhas (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar contador de sucessos
   - Criar contador de falhas
   - Gerenciar contadores
   - Testar contadores
 
 - [ ] **6.7.2** Implementar rolagem d20 (10+ = sucesso) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Implementar rolagem automática
   - Verificar se 10+ (sucesso) ou <10 (falha)
   - Atualizar contadores
   - Testar rolagem
 
 - [ ] **6.7.3** Implementar 3 sucessos = estável (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Detectar 3 sucessos
   - Aplicar estado estável
   - Testar estabilização
   - Verificar estabilização
 
 - [ ] **6.7.4** Implementar 3 falhas = morte (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Detectar 3 falhas
   - Aplicar estado morto
   - Testar morte
   - Verificar morte
 
 - [ ] **6.7.5** Testar death saving throws (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Testar rolagem
   - Testar contadores
   - Testar estabilização

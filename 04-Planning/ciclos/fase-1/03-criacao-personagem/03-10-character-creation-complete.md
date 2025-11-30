@@ -32,12 +32,16 @@
 ### Micro-Tarefas
 
 - [ ] **3.10.1** Criar Widget principal de criação (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Criar Widget Blueprint principal
   - Criar layout de passos
   - Adicionar navegação básica
   - Verificar Widget
 
 - [ ] **3.10.2** Integrar todos os passos (1-6 D&D 5e) (3h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Integrar passo 1: Ability Scores (Point Buy)
   - Integrar passo 2: Raça
   - Integrar passo 3: Classe
@@ -47,18 +51,24 @@
   - Verificar integração
 
 - [ ] **3.10.3** Implementar navegação entre passos (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Implementar botões Anterior/Próximo
   - Implementar validação antes de avançar
   - Implementar indicadores de progresso
   - Verificar navegação
 
 - [ ] **3.10.4** Implementar validação final (1h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Validar todos os passos completos
   - Validar Point Buy (27 pontos)
   - Validar seleções obrigatórias
   - Verificar validação
 
 - [ ] **3.10.5** Testar fluxo completo (2h)
+  - **Milestone:** Fase 1: Começo
+  - **Label:** criacao-personagem, personagem, prioridade-alta
   - Testar criação completa de personagem
   - Testar todos os passos
   - Testar validações

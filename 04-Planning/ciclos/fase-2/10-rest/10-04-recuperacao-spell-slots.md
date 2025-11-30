@@ -31,18 +31,24 @@
 ### Micro-Tarefas
 
 - [ ] **10.4.1** Implementar Warlock (Short Rest) (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Detectar classe Warlock
   - Recuperar spell slots em Short Rest
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.4.2** Implementar outras classes (Long Rest) (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Recuperar spell slots em Long Rest
   - Aplicar para todas as classes (exceto Warlock)
   - Testar recuperação
   - Verificar recuperação
 
 - [ ] **10.4.3** Testar recuperação (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** rest, recuperacao, prioridade-media
   - Testar Warlock (Short Rest)
   - Testar outras classes (Long Rest)
   - Verificar que tudo funciona

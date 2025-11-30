@@ -30,30 +30,40 @@
 ### Micro-Tarefas
 
 - [ ] **7.9.1** Implementar proficiências de armas (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiência em cálculos de ataque
   - Verificar proficiências de classe
   - Testar proficiências
   - Verificar proficiências
 
 - [ ] **7.9.2** Implementar proficiências de armaduras (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiência em uso de armaduras
   - Verificar proficiências de classe
   - Testar proficiências
   - Verificar proficiências
 
 - [ ] **7.9.3** Implementar proficiências de ferramentas (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiência em uso de ferramentas
   - Verificar proficiências de classe/background
   - Testar proficiências
   - Verificar proficiências
 
 - [ ] **7.9.4** Implementar proficiências de salvamentos (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Aplicar proficiência em saving throws
   - Verificar proficiências de classe
   - Testar proficiências
   - Verificar proficiências
 
 - [ ] **7.9.5** Testar proficiências (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** personagem, sistemas, prioridade-media
   - Testar todas as proficiências
   - Verificar aplicação nos cálculos
   - Verificar que tudo funciona

@@ -31,24 +31,32 @@
 ### Micro-Tarefas
 
 - [ ] **14.5.1** Implementar escolha de ASI nível 4 (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Integrar com sistema de ASI
   - Permitir escolha no level up
   - Testar escolha
   - Verificar escolha
 
 - [ ] **14.5.2** Implementar escolha de feats (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Integrar com sistema de feats
   - Permitir escolha no level up
   - Testar escolha
   - Verificar escolha
 
 - [ ] **14.5.3** Implementar escolha de features (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Integrar com sistema de features
   - Permitir escolha no level up
   - Testar escolha
   - Verificar escolha
 
 - [ ] **14.5.4** Testar escolhas (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** progressao, xp, prioridade-media
   - Testar todas as escolhas
   - Verificar que tudo funciona
 

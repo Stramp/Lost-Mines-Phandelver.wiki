@@ -30,8 +30,14 @@
 ### Micro-Tarefas
 
 - [ ] **16.7.1** Implementar diálogos de todos os NPCs (6h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.7.2** Implementar ramificações (4h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 - [ ] **16.7.3** Testar diálogos (2h)
+  - **Milestone:** Fase 3: Fim
+  - **Label:** conteudo, capitulo-2, prioridade-baixa
 
 ---
 

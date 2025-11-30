@@ -28,36 +28,48 @@
 ### Micro-Tarefas
 
 - [ ] **6.10.1** Criar SFX de ataques melee (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar/obter SFX básicos
   - Integrar com ataques melee
   - Testar SFX
   - Verificar SFX
 
 - [ ] **6.10.2** Criar SFX de ataques ranged (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar/obter SFX básicos
   - Integrar com ataques ranged
   - Testar SFX
   - Verificar SFX
 
 - [ ] **6.10.3** Criar SFX de hits (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar/obter SFX de impacto
   - Integrar com sistema de dano
   - Testar SFX
   - Verificar SFX
 
 - [ ] **6.10.4** Criar SFX de críticos (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar/obter SFX especial
   - Integrar com críticos
   - Testar SFX
   - Verificar SFX
 
 - [ ] **6.10.5** Criar SFX por tipo de dano (2h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Criar SFX para cada tipo
   - Integrar com sistema de dano
   - Testar SFX
   - Verificar SFX
 
 - [ ] **6.10.6** Testar feedback sonoro (1h)
+  - **Milestone:** Fase 2: Meio
+  - **Label:** combate, gameplay, prioridade-media
   - Testar todos os SFX
   - Verificar volume e timing
   - Verificar que tudo funciona
