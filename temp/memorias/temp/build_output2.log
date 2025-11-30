@@ -1,0 +1,21 @@
+Log file: C:\Users\Stramp\AppData\Local\UnrealBuildTool\Log.txt
+Using 'git status' to determine working set for adaptive non-unity build (F:\UNREAL GAME\MyProject2).
+Building MyProject2Editor...
+Using Visual Studio 2026 14.44.35219 toolchain (C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from MyProject2 unity file: CharacterSheetDataAsset.cpp, CharacterSheetDataAssetGetOptions.cpp, CharacterSheetDataAssetHandlers.cpp, CharacterSheetDataAssetHelpers.cpp, CharacterSheetDataAssetInitializers.cpp, CharacterSheetDataAssetLoaders.cpp, CharacterSheetDataAssetHelpersTests.cpp, CharacterSheetDataAssetUpdaters.cpp, CharacterSheetDataAssetCorrectionApplier.cpp, CharacterSheetDataAssetValidators.cpp, MulticlassHelpers.cpp, MulticlassMotor.cpp, MulticlassHelpersTests.cpp, CharacterCreationE2ETests.cpp, DataTableHelpers.cpp, FeatureChoiceHelpers.cpp, DataTableHelpersTests.cpp
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  Storage capacity 40Gb
+---- Starting trace: 251127_141846 ----
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+[1/4] Compile [x64] CharacterSheetDataAssetHandlers.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Data\Handlers\CharacterSheetDataAssetHandlers.cpp(625,21): error C3493: 'Asset' n∆o pode ser capturado implicitamente porque nenhum modo de captura padr∆o foi especificado
+                    Asset->ClassFeaturesDataTable, Feature.FC_ID, Feature.AvailableChoiceToAdd);
+                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Data\Handlers\CharacterSheetDataAssetHandlers.cpp(625,21): error C2326: 'void FCharacterSheetDataAssetHandlers::HandleAvailableChoiceToAddChange::<lambda_1>::operator ()(FMulticlassClassFeature &,const TArray<FName,FDefaultAllocator> &) const': funá∆o n∆o pode acessar 'Asset'
+Trace written to file C:/Users/Stramp/AppData/Local/UnrealBuildTool/Log.uba with size 3.0kb
+Total time in Unreal Build Accelerator local executor: 1.13 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 3.29 seconds

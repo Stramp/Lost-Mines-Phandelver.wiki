@@ -1,0 +1,40 @@
+Log file: C:\Users\Stramp\AppData\Local\UnrealBuildTool\Log.txt
+Using 'git status' to determine working set for adaptive non-unity build (F:\UNREAL GAME\MyProject2).
+Invalidating makefile for MyProject2Editor (working set of source files changed)
+UHT compiled-in object format Default
+Building MyProject2Editor...
+Using Visual Studio 2026 14.44.35219 toolchain (C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from MyProject2 unity file: CharacterSheetDataAsset.cpp, CharacterSheetDataAssetGetOptions.cpp, CharacterSheetDataAssetHandlers.cpp, CharacterSheetDataAssetHelpers.cpp, CharacterSheetDataAssetInitializers.cpp, CharacterSheetDataAssetLoaders.cpp, CharacterSheetDataAssetHelpersTests.cpp, CharacterSheetDataAssetUpdaters.cpp, CharacterSheetDataAssetCorrectionApplier.cpp, CharacterSheetDataAssetValidators.cpp, MulticlassHelpers.cpp, MulticlassMotor.cpp, MulticlassHelpersTests.cpp, CharacterCreationE2ETests.cpp, DataTableHelpers.cpp, FeatureChoiceHelpers.cpp, DataTableHelpersTests.cpp
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 21 action(s)
+  Storage capacity 40Gb
+---- Starting trace: 251127_141810 ----
+UbaServer - Listening on 0.0.0.0:1345
+[1/21] Compile [x64] CharacterSheetDataAssetGetOptions.cpp
+[2/21] Compile [x64] CharacterSheetDataAssetHandlers.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Data\Handlers\CharacterSheetDataAssetHandlers.cpp(625,21): error C3493: 'Asset' n∆o pode ser capturado implicitamente porque nenhum modo de captura padr∆o foi especificado
+                    Asset->ClassFeaturesDataTable, Feature.FC_ID, Feature.AvailableChoiceToAdd);
+                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Data\Handlers\CharacterSheetDataAssetHandlers.cpp(625,21): error C2326: 'void FCharacterSheetDataAssetHandlers::HandleAvailableChoiceToAddChange::<lambda_1>::operator ()(FMulticlassClassFeature &,const TArray<FName,FDefaultAllocator> &) const': funá∆o n∆o pode acessar 'Asset'
+[3/21] Compile [x64] CharacterSheetDataAsset.cpp
+[4/21] Compile [x64] CharacterSheetDataAssetCorrectionApplier.cpp
+[5/21] Compile [x64] CharacterCreationE2ETests.cpp
+[6/21] Compile [x64] CharacterSheetDataAssetHelpers.cpp
+[7/21] Compile [x64] CharacterSheetDataAssetInitializers.cpp
+[8/21] Compile [x64] CharacterSheetDataAssetLoaders.cpp
+[9/21] Compile [x64] FeatureChoiceHelpers.cpp
+[10/21] Compile [x64] CharacterSheetDataAssetUpdaters.cpp
+[11/21] Compile [x64] CharacterSheetDataAssetValidators.cpp
+[12/21] Compile [x64] CharacterSheetDataAssetHelpersTests.cpp
+[13/21] Compile [x64] MulticlassHelpers.cpp
+[14/21] Compile [x64] MulticlassHelpersTests.cpp
+[15/21] Compile [x64] MulticlassMotor.cpp
+[16/21] Compile [x64] Module.MyProject2.1.cpp
+[17/21] Compile [x64] Module.MyProject2.3.cpp
+[18/21] Compile [x64] Module.MyProject2.2.cpp
+Trace written to file C:/Users/Stramp/AppData/Local/UnrealBuildTool/Log.uba with size 7.7kb
+Total time in Unreal Build Accelerator local executor: 8.03 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 13.73 seconds

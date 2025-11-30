@@ -1,0 +1,33 @@
+
+
+
+
+
+
+FMultClass: FClass[]
+
+FClass: {
+  "ClassName": string (readOnly),
+  "LevelInClass":int - (clamp 1-20),
+  "Proficiencies": FProficiencies[],
+  "Progress": FProgress[]
+}
+
+
+FProficiencies: {
+  "armas": string[],
+  "armaduras": string[],
+  "savingThrows": string[],
+  "skills": FSkills
+  }
+}
+
+FSkills: {
+  "available": string[],
+  "qtdAvailable": int
+}
+
+FProgress: {
+  "Level": int,
+  "Features": string[]
+}

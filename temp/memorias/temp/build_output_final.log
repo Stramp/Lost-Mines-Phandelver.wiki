@@ -1,0 +1,1635 @@
+Log file: C:\Users\Stramp\AppData\Local\UnrealBuildTool\Log.txt
+Using 'git status' to determine working set for adaptive non-unity build (F:\UNREAL GAME\MyProject2).
+Invalidating makefile for MyProject2Editor (working set of source files changed)
+UHT compiled-in object format Default
+Parsing headers for MyProject2Editor
+  Running Internal UnrealHeaderTool "F:\UNREAL GAME\MyProject2\MyProject2.uproject" "F:\UNREAL GAME\MyProject2\Intermediate\Build\Win64\MyProject2Editor\Development\MyProject2Editor.uhtmanifest" -WarningsAsErrors -installed
+UHT processed MyProject2Editor in 1.7561744 seconds (2 files written)
+Building MyProject2Editor...
+Using Visual Studio 2026 14.44.35219 toolchain (C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from MyProject2 unity file: CharacterDataComponent.cpp, CharacterSheetComponent.cpp, CharacterSheetDataAsset.cpp, CharacterSheetDataAssetGetOptions.cpp, CharacterSheetDataAssetHandlers.cpp, CharacterSheetDataAssetHelpers.cpp, CharacterSheetDataAssetLoadersTests.cpp, CharacterSheetDataAssetValidators.cpp, CharacterSheetCore.cpp, MulticlassHelpers.cpp, MulticlassHelpersTests.cpp, MulticlassMotorTests.cpp, PointBuyMotor.cpp, RaceBonusMotor.cpp, LoggingSystem.cpp, CharacterSheetHelpers.cpp, DataTableHelpers.cpp, DataTableHelpersTests.cpp
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 23 action(s)
+  Storage capacity 40Gb
+---- Starting trace: 251127_114004 ----
+UbaServer - Listening on 0.0.0.0:1345
+[1/23] Compile [x64] CharacterSheetCore.cpp
+[2/23] Compile [x64] CharacterSheetDataAssetGetOptions.cpp
+[3/23] Compile [x64] CharacterDataComponent.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,41): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,59): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,37): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,55): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,23): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogBasicInfo(const FLogContext &Context) const;
+                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,41): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogBasicInfo(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,27): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAbilityScores(const FLogContext &Context) const;
+                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,45): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAbilityScores(const FLogContext &Context) const;
+                                            ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,39): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,57): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,31): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,49): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(45,32): error C2664: 'bool UCharacterDataComponent::ValidateAbilityScoresIntegrity(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    bool bAbilityScoresValid = ValidateAbilityScoresIntegrity(Context);
+                               ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(45,63): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    bool bAbilityScoresValid = ValidateAbilityScoresIntegrity(Context);
+                                                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::ValidateAbilityScoresIntegrity'
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(45,32): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    bool bAbilityScoresValid = ValidateAbilityScoresIntegrity(Context);
+                               ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(46,28): error C2664: 'bool UCharacterDataComponent::ValidateBasicDataIntegrity(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    bool bBasicDataValid = ValidateBasicDataIntegrity(Context);
+                           ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(46,55): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    bool bBasicDataValid = ValidateBasicDataIntegrity(Context);
+                                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::ValidateBasicDataIntegrity'
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(46,28): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    bool bBasicDataValid = ValidateBasicDataIntegrity(Context);
+                           ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(47,24): error C2664: 'bool UCharacterDataComponent::ValidateLevelIntegrity(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    bool bLevelValid = ValidateLevelIntegrity(Context);
+                       ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(47,47): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    bool bLevelValid = ValidateLevelIntegrity(Context);
+                                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::ValidateLevelIntegrity'
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(47,24): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    bool bLevelValid = ValidateLevelIntegrity(Context);
+                       ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(52,31): error C2511: 'bool UCharacterDataComponent::ValidateAbilityScoresIntegrity(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+bool UCharacterDataComponent::ValidateAbilityScoresIntegrity(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(68,52): error C2677: '[' bin†rio : nenhum operador global encontrado que receba o tipo 'const FName' (ou n∆o h† convers∆o aceit†vel)
+            int32 Score = AbilityScores[AbilityName];
+                                                   ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(87,31): error C2511: 'bool UCharacterDataComponent::ValidateBasicDataIntegrity(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+bool UCharacterDataComponent::ValidateBasicDataIntegrity(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,22): error C2677: '==' bin†rio : nenhum operador global encontrado que receba o tipo 'const EName' (ou n∆o h† convers∆o aceit†vel)
+    if (SelectedRace == NAME_None)
+                     ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: poderia ser 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou       'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou       'bool operator ==(const U *,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou       'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou       'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)'
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou       'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou       'bool operator ==(const LhsType &,const RhsType &)'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const RhsType &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'inicializando': n∆o Ç poss°vel converter de 'unknown' para 'int UE::Core::Private::FIncomplete::* '
+    if (SelectedRace == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: Contexto n∆o permite para desambiguidade de funá∆o sobrecarregada
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedRace == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(92,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedRace == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,28): error C2677: '==' bin†rio : nenhum operador global encontrado que receba o tipo 'const EName' (ou n∆o h† convers∆o aceit†vel)
+    if (SelectedBackground == NAME_None)
+                           ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: poderia ser 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou       'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou       'bool operator ==(const U *,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou       'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou       'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)'
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou       'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou       'bool operator ==(const LhsType &,const RhsType &)'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const RhsType &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'inicializando': n∆o Ç poss°vel converter de 'unknown' para 'int UE::Core::Private::FIncomplete::* '
+    if (SelectedBackground == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: Contexto n∆o permite para desambiguidade de funá∆o sobrecarregada
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedBackground == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(99,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedBackground == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,23): error C2677: '==' bin†rio : nenhum operador global encontrado que receba o tipo 'const EName' (ou n∆o h† convers∆o aceit†vel)
+    if (CharacterName == NAME_None)
+                      ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: poderia ser 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou       'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou       'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)'
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou       'bool operator ==(const U *,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou       'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou       'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)'
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou       'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)'
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou       'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)'
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou       'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou       'bool operator ==(const LhsType &,const RhsType &)'
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const RhsType &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o sintetizada 'y == x']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'inicializando': n∆o Ç poss°vel converter de 'unknown' para 'int UE::Core::Private::FIncomplete::* '
+    if (CharacterName == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: Contexto n∆o permite para desambiguidade de funá∆o sobrecarregada
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o sintetizada 'y == x']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada 'y == x']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (CharacterName == NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o sintetizada 'y == x']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(106,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (CharacterName == NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(114,31): error C2511: 'bool UCharacterDataComponent::ValidateLevelIntegrity(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+bool UCharacterDataComponent::ValidateLevelIntegrity(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(116,53): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::CharacterTotalLvl'
+    if (!ValidationHelpers::ValidateTotalLevelRange(CharacterTotalLvl, DnDConstants::MAX_LEVEL))
+                                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(47,11): note: consulte a declaraá∆o de 'UCharacterDataComponent::CharacterTotalLvl'
+    int32 CharacterTotalLvl = 0;
+          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(119,103): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::CharacterTotalLvl'
+                                 FString::Printf(TEXT("N°vel total inv†lido: %d (deve ser %d-%d)"), CharacterTotalLvl,
+                                                                                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(47,11): note: consulte a declaraá∆o de 'UCharacterDataComponent::CharacterTotalLvl'
+    int32 CharacterTotalLvl = 0;
+          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(118,25): error C2664: 'void FLoggingSystem::LogError(const FLogContext &,const FString &,bool)': n∆o Ç poss°vel converter um argumento 2 de 'bool' em 'const FString &'
+        FLoggingSystem::LogError(Context,
+                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Raz∆o: n∆o Ç poss°vel converter de 'bool' para 'const FString'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString': nenhuma funá∆o sobrecarregada pode converter todos os tipos de argumento
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(77,16): note: poderia ser 'FString::FString(FString &&)'
+	[[nodiscard]] UE_STRING_CLASS(UE_STRING_CLASS&&) = default;
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(FString &&)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'FString &&'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Raz∆o: n∆o Ç poss°vel converter de 'bool' para 'FString'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o requer um segundo operador de convers∆o definida pelo usu†rio ou construtor
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(78,16): note: ou       'FString::FString(const FString &)'
+	[[nodiscard]] UE_STRING_CLASS(const UE_STRING_CLASS&) = default;
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const FString &)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const FString &'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Raz∆o: n∆o Ç poss°vel converter de 'bool' para 'const FString'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o requer um segundo operador de convers∆o definida pelo usu†rio ou construtor
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(109,16): note: ou       'FString::FString(const UTF32CHAR *)'
+	[[nodiscard]] CORE_API UE_STRING_CLASS(const UTF32CHAR* Str);
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const UTF32CHAR *)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const UTF32CHAR *'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o de tipo integral para tipo de ponteiro requer reinterpret_cast, convers∆o C-style ou convers∆o function-style entre parànteses
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(108,16): note: ou       'FString::FString(const UCS2CHAR *)'
+	[[nodiscard]] CORE_API UE_STRING_CLASS(const UCS2CHAR* Str);
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const UCS2CHAR *)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const UCS2CHAR *'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o de tipo integral para tipo de ponteiro requer reinterpret_cast, convers∆o C-style ou convers∆o function-style entre parànteses
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(107,16): note: ou       'FString::FString(const UTF8CHAR *)'
+	[[nodiscard]] CORE_API UE_STRING_CLASS(const UTF8CHAR* Str);
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const UTF8CHAR *)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const UTF8CHAR *'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o de tipo integral para tipo de ponteiro requer reinterpret_cast, convers∆o C-style ou convers∆o function-style entre parànteses
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(106,16): note: ou       'FString::FString(const WIDECHAR *)'
+	[[nodiscard]] CORE_API UE_STRING_CLASS(const WIDECHAR* Str);
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const WIDECHAR *)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const WIDECHAR *'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o de tipo integral para tipo de ponteiro requer reinterpret_cast, convers∆o C-style ou convers∆o function-style entre parànteses
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Containers\UnrealString.h.inl(105,16): note: ou       'FString::FString(const ANSICHAR *)'
+	[[nodiscard]] CORE_API UE_STRING_CLASS(const ANSICHAR* Str);
+	              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: 'FString::FString(const ANSICHAR *)': n∆o Ç poss°vel converter um argumento 1 de 'bool' em 'const ANSICHAR *'
+                                 true);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: Convers∆o de tipo integral para tipo de ponteiro requer reinterpret_cast, convers∆o C-style ou convers∆o function-style entre parànteses
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(121,34): note: ao tentar corresponder a lista de argumentos '(bool)'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Logging\LoggingSystem.h(161,17): note: consulte a declaraá∆o de 'FLoggingSystem::LogError'
+    static void LogError(const FLogContext &Context, const FString &Message, bool bShowInEditor = true);
+                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(118,25): note: ao tentar corresponder a lista de argumentos '(const FLogContext, bool)'
+        FLoggingSystem::LogError(Context,
+                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(134,5): error C2664: 'void UCharacterDataComponent::LogBasicInfo(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogBasicInfo(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(134,18): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogBasicInfo(Context);
+                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogBasicInfo'
+    void LogBasicInfo(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(134,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogBasicInfo(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(135,5): error C2664: 'void UCharacterDataComponent::LogVariantHumanChoices(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogVariantHumanChoices(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(135,28): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogVariantHumanChoices(Context);
+                           ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogVariantHumanChoices'
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(135,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogVariantHumanChoices(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(136,5): error C2664: 'void UCharacterDataComponent::LogAbilityScores(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogAbilityScores(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(136,22): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogAbilityScores(Context);
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogAbilityScores'
+    void LogAbilityScores(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(136,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogAbilityScores(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(137,5): error C2664: 'void UCharacterDataComponent::LogProficienciesAndLanguages(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogProficienciesAndLanguages(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(137,34): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogProficienciesAndLanguages(Context);
+                                 ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogProficienciesAndLanguages'
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(137,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogProficienciesAndLanguages(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(138,5): error C2664: 'void UCharacterDataComponent::LogAvailableFeatures(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogAvailableFeatures(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(138,26): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogAvailableFeatures(Context);
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogAvailableFeatures'
+    void LogAvailableFeatures(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(138,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogAvailableFeatures(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(139,5): error C2664: 'void UCharacterDataComponent::LogDataIntegrityResult(const int) const': n∆o Ç poss°vel converter um argumento 1 de 'FLogContext' em 'const int'
+    LogDataIntegrityResult(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(139,28): note: Nenhum operador de convers∆o definida pelo usu†rio dispon°vel que possa realizar esta convers∆o, ou o operador n∆o pode ser chamado
+    LogDataIntegrityResult(Context);
+                           ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,10): note: consulte a declaraá∆o de 'UCharacterDataComponent::LogDataIntegrityResult'
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(139,5): note: ao tentar corresponder a lista de argumentos '(FLogContext)'
+    LogDataIntegrityResult(Context);
+    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(144,31): error C2511: 'void UCharacterDataComponent::LogBasicInfo(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogBasicInfo(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(146,54): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Name: %s"), *CharacterName.ToString()));
+                                                     ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(146,54): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Name: %s"), *CharacterName.ToString()));
+                                                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(146,54): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<9>(const CharType (&)[9])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(147,54): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Description: %s"), *CharacterDescription.ToString()));
+                                                     ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(147,54): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Description: %s"), *CharacterDescription.ToString()));
+                                                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(147,54): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<16>(const CharType (&)[16])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(148,79): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::CharacterTotalLvl'
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Level Total: %d"), CharacterTotalLvl));
+                                                                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(47,11): note: consulte a declaraá∆o de 'UCharacterDataComponent::CharacterTotalLvl'
+    int32 CharacterTotalLvl = 0;
+          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(148,21): error C2660: 'FLoggingSystem::LogInfo': funá∆o n∆o recebe 1 argumentos
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Level Total: %d"), CharacterTotalLvl));
+                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Logging\LoggingSystem.h(141,17): note: consulte a declaraá∆o de 'FLoggingSystem::LogInfo'
+    static void LogInfo(const FLogContext &Context, const FString &Message);
+                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(148,21): note: ao tentar corresponder a lista de argumentos '(const FLogContext)'
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Level Total: %d"), CharacterTotalLvl));
+                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(151,64): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::SelectedRace'
+    FString RaceDisplay = FormattingHelpers::FormatRaceDisplay(SelectedRace, SelectedSubrace);
+                                                               ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(51,11): note: consulte a declaraá∆o de 'UCharacterDataComponent::SelectedRace'
+    FName SelectedRace = NAME_None;
+          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(151,78): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::SelectedSubrace'
+    FString RaceDisplay = FormattingHelpers::FormatRaceDisplay(SelectedRace, SelectedSubrace);
+                                                                             ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(55,11): note: consulte a declaraá∆o de 'UCharacterDataComponent::SelectedSubrace'
+    FName SelectedSubrace = NAME_None;
+          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(153,54): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Background: %s"), *SelectedBackground.ToString()));
+                                                     ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(153,54): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+    FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("Background: %s"), *SelectedBackground.ToString()));
+                                                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(153,54): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<15>(const CharType (&)[15])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(158,58): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Race Traits (%d) ---"), RaceTraits.Num()));
+                                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(158,58): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Race Traits (%d) ---"), RaceTraits.Num()));
+                                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(158,58): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<25>(const CharType (&)[25])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(159,73): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::RaceTraits'
+        FString TraitsList = FormattingHelpers::FormatProficienciesList(RaceTraits);
+                                                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(83,19): note: consulte a declaraá∆o de 'UCharacterDataComponent::RaceTraits'
+    TArray<FName> RaceTraits;
+                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(164,31): error C2511: 'void UCharacterDataComponent::LogVariantHumanChoices(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogVariantHumanChoices(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(166,9): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::SelectedSubrace'
+    if (SelectedSubrace != TEXT("Variant Human"))
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(166,9): note: consulte a declaraá∆o de 'UCharacterDataComponent::SelectedSubrace'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(166,9): error C3867: 'UCharacterDataComponent::SelectedSubrace': sintaxe n∆o padr∆o. Use "&" para criar um ponteiro para membro
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(166,9): error C2568: '!=': n∆o Ç poss°vel resolver sobrecarga de funá∆o
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(179,27): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::CustomAbilityScoreChoices'
+            ChoicesStr += CustomAbilityScoreChoices[i].ToString();
+                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(179,27): note: consulte a declaraá∆o de 'UCharacterDataComponent::CustomAbilityScoreChoices'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(179,27): error C3867: 'UCharacterDataComponent::CustomAbilityScoreChoices': sintaxe n∆o padr∆o. Use "&" para criar um ponteiro para membro
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(179,27): error C2568: '[': n∆o Ç poss°vel resolver sobrecarga de funá∆o
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,22): error C2677: '!=' bin†rio : nenhum operador global encontrado que receba o tipo 'const EName' (ou n∆o h† convers∆o aceit†vel)
+    if (SelectedFeat != NAME_None)
+                     ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(455,26): note: poderia ser 'bool operator !=(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator!=(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator !=(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(448,26): note: ou       'bool operator !=(const U *,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator!=(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator !=(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o reescrita '!(x == y)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o reescrita '!(x == y)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o reescrita '!(x == y)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o reescrita '!(x == y)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o reescrita '!(x == y)']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o sintetizada '!(y == x)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const RhsType &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o sintetizada '!(y == x)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'inicializando': n∆o Ç poss°vel converter de 'unknown' para 'int UE::Core::Private::FIncomplete::* '
+    if (SelectedFeat != NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: Contexto n∆o permite para desambiguidade de funá∆o sobrecarregada
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada '!(y == x)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o sintetizada '!(y == x)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada '!(y == x)']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedFeat != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(189,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedFeat != NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(191,58): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("  Selected Feat: %s"), *SelectedFeat.ToString()));
+                                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(191,58): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("  Selected Feat: %s"), *SelectedFeat.ToString()));
+                                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(191,58): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<20>(const CharType (&)[20])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,23): error C2677: '!=' bin†rio : nenhum operador global encontrado que receba o tipo 'const EName' (ou n∆o h† convers∆o aceit†vel)
+    if (SelectedSkill != NAME_None)
+                      ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(455,26): note: poderia ser 'bool operator !=(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator!=(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator !=(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(448,26): note: ou       'bool operator !=(const U *,const TLazyObjectPtr<T> &)'
+UE_FORCEINLINE_HINT bool operator!=(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator !=(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o reescrita '!(x == y)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o reescrita '!(x == y)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o reescrita '!(x == y)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o reescrita '!(x == y)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o reescrita '!(x == y)']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o reescrita '!(x == y)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(54,41): note: ou 'bool operator ==(const LhsType &,const RhsType &)' [express∆o sintetizada '!(y == x)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, const RhsType& Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const LhsType &,const RhsType &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const RhsType &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\Misc\UEOps.h(69,41): note: ou 'bool operator ==(const LhsType &,int UE::Core::Private::FIncomplete::* )' [express∆o sintetizada '!(y == x)']
+[[nodiscard]] UE_REWRITE constexpr bool operator==(const LhsType& Lhs, int UE::Core::Private::FIncomplete::* Rhs)
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'inicializando': n∆o Ç poss°vel converter de 'unknown' para 'int UE::Core::Private::FIncomplete::* '
+    if (SelectedSkill != NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: Contexto n∆o permite para desambiguidade de funá∆o sobrecarregada
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(440,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const TFieldPath<LhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(452,26): note: ou 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const TFieldPath<LhsType>& Lhs, const RhsType* Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const TFieldPath<PropertyType> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(464,26): note: ou 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT auto operator==(const LhsType* Lhs, const TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'unknown-type operator ==(const LhsType *,const TFieldPath<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(475,26): note: ou 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TFieldPath<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TFieldPath<PropertyType> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\FieldPath.h(485,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, TFieldPath<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,TFieldPath<PropertyType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'TFieldPath<PropertyType> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(434,26): note: ou 'bool operator ==(const U *,const TLazyObjectPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(const U* Lhs, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const U *,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const U *' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\LazyObjectPtr.h(441,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TLazyObjectPtr<T>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TLazyObjectPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TLazyObjectPtr<T> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(24,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada '!(y == x)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(31,6): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)' [express∆o sintetizada '!(y == x)']
+bool operator==(const TWeakFieldPtr<LhsType>& Lhs, const RhsType* Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,const RhsType *)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(38,6): note: ou 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)' [express∆o sintetizada '!(y == x)']
+bool operator==(const LhsType* Lhs, const TWeakFieldPtr<RhsType>& Rhs);
+     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const LhsType *,const TWeakFieldPtr<RhsType> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const LhsType *' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(376,26): note: ou 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(const TWeakFieldPtr<LhsType>& Lhs, TYPE_OF_NULLPTR)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(const TWeakFieldPtr<T> &,TYPE_OF_NULLPTR)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'const EName'
+    if (SelectedSkill != NAME_None)
+        ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\CoreUObject\Public\UObject\WeakFieldPtr.h(386,26): note: ou 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)' [express∆o sintetizada '!(y == x)']
+UE_FORCEINLINE_HINT bool operator==(TYPE_OF_NULLPTR, const TWeakFieldPtr<RhsType>& Rhs)
+                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(195,9): note: 'bool operator ==(TYPE_OF_NULLPTR,const TWeakFieldPtr<T> &)': n∆o foi poss°vel deduzir o argumento de modelo para 'const TWeakFieldPtr<T> &' de 'unknown'
+    if (SelectedSkill != NAME_None)
+        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(197,58): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("  Selected Skill: %s"), *SelectedSkill.ToString()));
+                                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(197,58): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("  Selected Skill: %s"), *SelectedSkill.ToString()));
+                                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(197,58): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<21>(const CharType (&)[21])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(201,31): error C2511: 'void UCharacterDataComponent::LogAbilityScores(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogAbilityScores(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(210,110): error C2677: '[' bin†rio : nenhum operador global encontrado que receba o tipo 'const FName' (ou n∆o h† convers∆o aceit†vel)
+                Context, FString::Printf(TEXT("  %s: %d"), *AbilityName.ToString(), AbilityScores[AbilityName]));
+                                                                                                             ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(210,42): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,const FString::ElementType *>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+                Context, FString::Printf(TEXT("  %s: %d"), *AbilityName.ToString(), AbilityScores[AbilityName]));
+                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,const FString::ElementType *>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(210,42): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+                Context, FString::Printf(TEXT("  %s: %d"), *AbilityName.ToString(), AbilityScores[AbilityName]));
+                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(210,42): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,const FString::ElementType *>::TCheckedFormatStringPrivate<9>(const CharType (&)[9])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,const FString::ElementType *>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(222,31): error C2511: 'void UCharacterDataComponent::LogProficienciesAndLanguages(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogProficienciesAndLanguages(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(227,58): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Proficiencies (%d) ---"), Proficiencies.Num()));
+                                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(227,58): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Proficiencies (%d) ---"), Proficiencies.Num()));
+                                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(227,58): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<27>(const CharType (&)[27])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(228,80): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::Proficiencies'
+        FString ProficienciesList = FormattingHelpers::FormatProficienciesList(Proficiencies);
+                                                                               ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(63,19): note: consulte a declaraá∆o de 'UCharacterDataComponent::Proficiencies'
+    TArray<FName> Proficiencies;
+                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(239,58): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Languages (%d) ---"), Languages.Num()));
+                                                         ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(239,58): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+        FLoggingSystem::LogInfo(Context, FString::Printf(TEXT("--- Languages (%d) ---"), Languages.Num()));
+                                                         ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(239,58): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<23>(const CharType (&)[23])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(240,76): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::Languages'
+        FString LanguagesList = FormattingHelpers::FormatProficienciesList(Languages);
+                                                                           ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(87,19): note: consulte a declaraá∆o de 'UCharacterDataComponent::Languages'
+    TArray<FName> Languages;
+                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(249,31): error C2511: 'void UCharacterDataComponent::LogAvailableFeatures(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogAvailableFeatures(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(254,49): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate': a chamada para a funá∆o imediata n∆o Ç uma express∆o constante
+                                FString::Printf(TEXT("--- Available Features (%d) ---"), AvailableFeatures.Num()));
+                                                ^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: a falha foi causada pela chamada de uma funá∆o indefinida ou n∆o declarada 'constexpr'
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: consulte uso de 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR'
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(254,49): note: a pilha de chamadas da avaliaá∆o (a chamada mais antiga primeiro) Ç
+                                FString::Printf(TEXT("--- Available Features (%d) ---"), AvailableFeatures.Num()));
+                                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(254,49): note: ao avaliar a funá∆o "UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::TCheckedFormatStringPrivate<32>(const CharType (&)[32])"
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.7\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(39,1): note: ao avaliar a funá∆o "void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType>::PRINTF_FORMAT_STRING_ERROR(const char *)"
+X(NotEnoughArguments, "not enough arguments provided to format string.")
+^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(255,75): error C2597: referància inv†lida para membro n∆o static 'UCharacterDataComponent::AvailableFeatures'
+        FString FeaturesList = FormattingHelpers::FormatProficienciesList(AvailableFeatures);
+                                                                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(67,19): note: consulte a declaraá∆o de 'UCharacterDataComponent::AvailableFeatures'
+    TArray<FName> AvailableFeatures;
+                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(260,31): error C2511: 'void UCharacterDataComponent::LogDataIntegrityResult(const FLogContext &) const': funá∆o membro sobrecarregada n∆o encontrada em 'UCharacterDataComponent'
+void UCharacterDataComponent::LogDataIntegrityResult(const FLogContext &Context) const
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(25,22): note: consulte a declaraá∆o de 'UCharacterDataComponent'
+class MYPROJECT2_API UCharacterDataComponent : public UActorComponent
+                     ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(263,21): error C2352: 'UCharacterDataComponent::ValidateDataIntegrity': uma chamada de uma funá∆o membro n∆o est†tica requer um objeto
+    bool bIsValid = ValidateDataIntegrity();
+                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.cpp(41,31): note: consulte a declaraá∆o de 'UCharacterDataComponent::ValidateDataIntegrity'
+bool UCharacterDataComponent::ValidateDataIntegrity() const
+                              ^
+[4/23] Compile [x64] CharacterSheetComponent.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,41): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,59): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,37): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,55): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,23): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogBasicInfo(const FLogContext &Context) const;
+                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,41): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogBasicInfo(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,27): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAbilityScores(const FLogContext &Context) const;
+                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,45): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAbilityScores(const FLogContext &Context) const;
+                                            ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,39): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,57): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,31): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,49): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                                  ^
+[5/23] Compile [x64] CharacterSheetDataAsset.cpp
+[6/23] Compile [x64] CharacterSheetDataAssetHandlers.cpp
+[7/23] Compile [x64] CharacterSheetDataAssetLoadersTests.cpp
+[8/23] Compile [x64] CharacterSheetDataAssetHelpers.cpp
+[9/23] Compile [x64] CharacterSheetDataAssetValidators.cpp
+[10/23] Compile [x64] DataTableHelpers.cpp
+[11/23] Compile [x64] CharacterSheetHelpers.cpp
+[12/23] Compile [x64] Module.MyProject2.3.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,41): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,59): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,37): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,55): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,23): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogBasicInfo(const FLogContext &Context) const;
+                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,41): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogBasicInfo(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,27): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAbilityScores(const FLogContext &Context) const;
+                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,45): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAbilityScores(const FLogContext &Context) const;
+                                            ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,39): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,57): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,31): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,49): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                                  ^
+[13/23] Compile [x64] Module.MyProject2.1.cpp
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,41): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(126,59): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateAbilityScoresIntegrity(const FLogContext &Context) const;
+                                                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,37): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                    ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(134,55): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateBasicDataIntegrity(const FLogContext &Context) const;
+                                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(142,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    bool ValidateLevelIntegrity(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,23): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogBasicInfo(const FLogContext &Context) const;
+                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(153,41): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogBasicInfo(const FLogContext &Context) const;
+                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(160,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogVariantHumanChoices(const FLogContext &Context) const;
+                                                  ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,27): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAbilityScores(const FLogContext &Context) const;
+                          ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(167,45): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAbilityScores(const FLogContext &Context) const;
+                                            ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,39): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                      ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(174,57): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogProficienciesAndLanguages(const FLogContext &Context) const;
+                                                        ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,31): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                              ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(181,49): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogAvailableFeatures(const FLogContext &Context) const;
+                                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,33): error C4430: faltando especificador de tipo - int assumido. Observaá∆o: C++ n∆o suporta default-int
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                ^
+F:\UNREAL GAME\MyProject2\Source\MyProject2\Characters\Components\CharacterDataComponent.h(188,51): error C2143: erro de sintaxe: ',' ausente antes de '&'
+    void LogDataIntegrityResult(const FLogContext &Context) const;
+                                                  ^
+[14/23] Compile [x64] LoggingSystem.cpp
+[15/23] Compile [x64] DataTableHelpersTests.cpp
+[16/23] Compile [x64] MulticlassHelpers.cpp
+[17/23] Compile [x64] PointBuyMotor.cpp
+[18/23] Compile [x64] RaceBonusMotor.cpp
+[19/23] Compile [x64] MulticlassHelpersTests.cpp
+[20/23] Compile [x64] Module.MyProject2.2.cpp
+Trace written to file C:/Users/Stramp/AppData/Local/UnrealBuildTool/Log.uba with size 33.3kb
+Total time in Unreal Build Accelerator local executor: 7.11 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 13.93 seconds

@@ -1,0 +1,41 @@
+Log file: C:\Users\Stramp\AppData\Local\UnrealBuildTool\Log.txt
+Using 'git status' to determine working set for adaptive non-unity build (F:\UNREAL GAME\MyProject2).
+Invalidating makefile for MyProject2Editor (working set of source files changed)
+UHT compiled-in object format Default
+Parsing headers for MyProject2Editor
+  Running Internal UnrealHeaderTool "F:\UNREAL GAME\MyProject2\MyProject2.uproject" "F:\UNREAL GAME\MyProject2\Intermediate\Build\Win64\MyProject2Editor\Development\MyProject2Editor.uhtmanifest" -WarningsAsErrors -installed
+UHT processed MyProject2Editor in 1.6437993 seconds (3 files written)
+Building MyProject2Editor...
+Using Visual Studio 2026 14.44.35219 toolchain (C:\Program Files\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from MyProject2 unity file: CharacterDataComponent.cpp, CharacterSheetComponent.cpp, CharacterSheetDataAsset.cpp, CharacterSheetDataAssetGetOptions.cpp, CharacterSheetDataAssetHandlers.cpp, CharacterSheetDataAssetHelpers.cpp, CharacterSheetDataAssetLoadersTests.cpp, CharacterSheetDataAssetValidators.cpp, CharacterSheetCore.cpp, MulticlassHelpers.cpp, MulticlassHelpersTests.cpp, MulticlassMotorTests.cpp, PointBuyMotor.cpp, RaceBonusMotor.cpp, LoggingSystem.cpp, CharacterSheetHelpers.cpp, DataTableHelpers.cpp, ValidationHelpers.cpp, DataTableHelpersTests.cpp
+Determining max actions to execute in parallel (6 physical cores, 12 logical cores)
+  Executing up to 6 processes, one per physical core
+Using Unreal Build Accelerator local executor to run 18 action(s)
+  Storage capacity 40Gb
+---- Starting trace: 251127_114139 ----
+UbaServer - Listening on 0.0.0.0:1345
+[1/18] Compile [x64] CharacterSheetCore.cpp
+[2/18] Compile [x64] CharacterSheetDataAssetGetOptions.cpp
+[3/18] Compile [x64] CharacterDataComponent.cpp
+[4/18] Compile [x64] CharacterSheetDataAsset.cpp
+[5/18] Compile [x64] CharacterSheetDataAssetHandlers.cpp
+[6/18] Compile [x64] CharacterSheetComponent.cpp
+[7/18] Compile [x64] CharacterSheetDataAssetLoadersTests.cpp
+[8/18] Compile [x64] CharacterSheetDataAssetHelpers.cpp
+[9/18] Compile [x64] CharacterSheetDataAssetValidators.cpp
+[10/18] Compile [x64] PointBuyMotor.cpp
+[11/18] Compile [x64] CharacterSheetHelpers.cpp
+[12/18] Compile [x64] ValidationHelpers.cpp
+[13/18] Compile [x64] Module.MyProject2.3.cpp
+[14/18] Compile [x64] Module.MyProject2.1.cpp
+[15/18] Compile [x64] Module.MyProject2.2.cpp
+[16/18] Link [x64] UnrealEditor-MyProject2.lib
+   Criando biblioteca F:/UNREAL GAME/MyProject2/Intermediate/Build/Win64/x64/UnrealEditor/Development/MyProject2/UnrealEditor-MyProject2.lib e objeto F:/UNREAL GAME/MyProject2/Intermediate/Build/Win64/x64/UnrealEditor/Development/MyProject2/UnrealEditor-MyProject2.exp
+[17/18] Link [x64] UnrealEditor-MyProject2.dll
+[18/18] WriteMetadata MyProject2Editor.target [NoUba]
+
+Trace written to file C:/Users/Stramp/AppData/Local/UnrealBuildTool/Log.uba with size 7.0kb
+Total time in Unreal Build Accelerator local executor: 7.36 seconds
+
+Result: Succeeded
+Total execution time: 14.20 seconds
