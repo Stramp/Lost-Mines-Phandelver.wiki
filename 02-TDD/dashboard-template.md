@@ -133,7 +133,7 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Documentação Relacionada</b></summary>
 
 > - **[GDD Dashboard](../01-GDD/dashboard-template.md)** - Game Design Document
-> - **[Planning](../02%20-%20Planning/index.md)** - Planejamento e roadmaps
+> - **[Planning](../04-Planning.md)** - Planejamento e roadmaps
 > - **[Home](../../README.md)** - Visão geral do projeto
 
 </details>

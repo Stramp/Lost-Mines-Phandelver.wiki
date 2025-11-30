@@ -538,7 +538,7 @@
 >
 > - [📖 Arquitetura Técnica](../../02-TDD/01-arquitetura/principios/architecture.md) - Detalhes técnicos de implementação
 > - [⚔️ Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index.md) - Documentação algorítmica das regras
-> - [📅 Roadmap](../../02%20-%20Planning/roadmaps/roadmap.md) - Fases de desenvolvimento
+> - [📅 Roadmap](../../04-Planning/roadmap/Roadmap.md) - Fases de desenvolvimento
 > - [📖 Compêndio de Arquitetura](../../Estudos/compendio-arquitetura-design-jogos.md)
 
 </details>

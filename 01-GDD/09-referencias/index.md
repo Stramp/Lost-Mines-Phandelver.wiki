@@ -16,7 +16,7 @@
 - **[Visão do Projeto](../parte1-visao-projeto.md)** - High Concept e visão de alto nível
 - **[Dashboard GDD](../dashboard-template.md)** - Visão geral e status do GDD
 - **[Arquitetura Técnica](../../../02-TDD/01-arquitetura/principios/architecture.md)** - Detalhes técnicos de implementação
-- **[Roadmap](../../../02%20-%20Planning/roadmaps/roadmap.md)** - Fases de desenvolvimento
+- **[Roadmap](../../../04-Planning/roadmap/Roadmap.md)** - Fases de desenvolvimento
 
 ## Documentação Externa
 
