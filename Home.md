@@ -65,7 +65,7 @@ Documentação técnica focada em **"como"** implementar:
 - **Quero começar do zero** → [Setup](02-TDD/05-guias/setup/index)
 - **Quero criar um personagem** → [Criação de Personagem](02-TDD/04-regras-dnd/criacao/index)
 - **Quero entender a arquitetura** → [Arquitetura](02-TDD/01-arquitetura/index)
-- **Quero implementar uma feature** → [Planning](04-Planning) → [Roadmap](04-Planning-roadmap-Roadmap)
+- **Quero implementar uma feature** → [Planning](04-Planning) → [Roadmap](04-Planning/roadmap/Roadmap)
 - **Tenho um problema** → [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
 - **Quero escrever testes** → [Guia de Testes](02-TDD/05-guias/testes/index)
 
@@ -83,7 +83,7 @@ Documentação técnica focada em **"como"** implementar:
 - **[Navegação Completa](NAVIGATION)** - Mapa detalhado de toda documentação
 - **[Glossário](GLOSSARY)** - Termos e conceitos explicados
 - **[Planning](04-Planning)** - Planejamento completo
-- **[Roadmap](04-Planning-roadmap-Roadmap)** - Planejamento de desenvolvimento
+- **[Roadmap](04-Planning/roadmap/Roadmap)** - Planejamento de desenvolvimento
 - **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
 
 ---
