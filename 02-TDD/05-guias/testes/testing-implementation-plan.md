@@ -51,7 +51,7 @@
 > - ✅ Cobertura completa de casos críticos
 > - ✅ Testes para FormattingHelpers e ChoiceHelpers adicionados
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 Testes Prioritários para Implementar
@@ -79,7 +79,7 @@
 >
 > **Status:** ✅ Implementado e funcionando (28 testes)
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>✅ ValidationHelpers (Implementado)</b></summary>
 
@@ -109,7 +109,7 @@
 >
 > **Status:** ✅ Implementado e funcionando (35 testes)
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>✅ CharacterSheetHelpers (Implementado)</b></summary>
 
@@ -136,7 +136,7 @@
 >
 > **Status:** ✅ Implementado e funcionando (36 testes)
 >
-</details>
+>___</details>
 ---
 
 ## 🚀 Como Executar Testes
@@ -168,7 +168,7 @@
 > - Window → Developer Tools → Automation Tool
 > - Selecione testes e clique em Start Tests
 >
-</details>
+>___</details>
 ---
 
 ## 🔒 Rotina de Segurança
@@ -188,7 +188,7 @@
 > - Valida formatação automaticamente
 > - Testes podem ser habilitados (comentado por padrão - pode ser lento)
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔄 Integração com CI/CD</b></summary>
 
@@ -203,7 +203,7 @@
 > -game -test="MyProject2" -unattended -nopause -nullrhi
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 📈 Próximos Passos
@@ -226,7 +226,7 @@
 > - [ ] Testes de validação end-to-end
 > - [ ] Testes de performance
 >
-</details>
+>___</details>
 ---
 
 ## 📚 Referências
@@ -234,9 +234,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Links Úteis</b></summary>
 
-> - **[Guia de Testes](testing)** - Guia completo de testes
-> - **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Regras do projeto
+> - **[Guia de Testes](02-TDD/05-guias/testes/02-TDD/05-guias/testes/testing)** - Guia completo de testes
+> - **[Regras de Teste](02-TDD/05-guias/testes/.cursor/rules/testing.mdc)** - Regras do projeto
 > - **[Documentação Epic Games](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)** - Framework oficial
 >
 
+>___
 </details>

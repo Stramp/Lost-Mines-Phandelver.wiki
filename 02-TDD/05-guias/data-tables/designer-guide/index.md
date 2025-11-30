@@ -7,6 +7,7 @@
 >
 > **Objetivo:** Permitir que designers modifiquem regras, adicionem novas raças, classes, itens, etc. sem precisar alterar código C++.
 
+>___
 </details>
 
 ---
@@ -15,52 +16,52 @@
 
 ### Introdução
 
-- **[📋 Introdução](introducao)** - Visão geral, o que são Data Tables, formato JSON básico
-- **[🛠️ Ferramentas Recomendadas](ferramentas)** - Editores e validadores JSON
-- **[📖 Guia Rápido](guia-rapido)** - Referência rápida por Data Table
+- **[📋 Introdução](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/introducao)** - Visão geral, o que são Data Tables, formato JSON básico
+- **[🛠️ Ferramentas Recomendadas](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/ferramentas)** - Editores e validadores JSON
+- **[📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/guia-rapido)** - Referência rápida por Data Table
 
 ### 👤 Personagem
 
-- **[👥 RaceDataTable](personagem/race-datatable-guide)** - Criar/editar raças
-- **[⚔️ ClassDataTable](personagem/class-datatable-guide)** - Criar/editar classes
-- **[📚 BackgroundDataTable](personagem/background-datatable-guide)** - Criar/editar backgrounds
+- **[👥 RaceDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/personagem/race-datatable-guide)** - Criar/editar raças
+- **[⚔️ ClassDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/personagem/class-datatable-guide)** - Criar/editar classes
+- **[📚 BackgroundDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/personagem/background-datatable-guide)** - Criar/editar backgrounds
 
 ### 🛠️ Suporte
 
-- **[⭐ FeatDataTable](suporte/feat-datatable-guide)** - Criar/editar feats
-- **[💪 AbilityScoreDataTable](suporte/ability-score-datatable-guide)** - Criar/editar atributos
-- **[🏋️ SkillDataTable](suporte/skill-datatable-guide)** - Criar/editar skills
-- **[🗣️ LanguageDataTable](suporte/language-datatable-guide)** - Criar/editar idiomas
-- **[🎯 ProficiencyDataTable](suporte/proficiency-datatable-guide)** - Criar/editar proficiências
-- **[🏷️ TraitDataTable](suporte/trait-datatable-guide)** - Criar/editar traits
-- **[⚙️ FeatureDataTable](suporte/feature-datatable-guide)** - Criar/editar features
+- **[⭐ FeatDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/feat-datatable-guide)** - Criar/editar feats
+- **[💪 AbilityScoreDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/ability-score-datatable-guide)** - Criar/editar atributos
+- **[🏋️ SkillDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/skill-datatable-guide)** - Criar/editar skills
+- **[🗣️ LanguageDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/language-datatable-guide)** - Criar/editar idiomas
+- **[🎯 ProficiencyDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/proficiency-datatable-guide)** - Criar/editar proficiências
+- **[🏷️ TraitDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/trait-datatable-guide)** - Criar/editar traits
+- **[⚙️ FeatureDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/suporte/feature-datatable-guide)** - Criar/editar features
 
 ### ⚔️ Combate
 
-- **[🔮 SpellDataTable](combate/spell-datatable-guide)** - Criar/editar magias
-- **[🎓 SpellSchoolDataTable](combate/spell-school-datatable-guide)** - Criar/editar escolas de magia
-- **[🔥 DamageTypeDataTable](combate/damage-type-datatable-guide)** - Criar/editar tipos de dano
-- **[⚠️ ConditionDataTable](combate/condition-datatable-guide)** - Criar/editar condições
+- **[🔮 SpellDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/combate/spell-datatable-guide)** - Criar/editar magias
+- **[🎓 SpellSchoolDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/combate/spell-school-datatable-guide)** - Criar/editar escolas de magia
+- **[🔥 DamageTypeDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/combate/damage-type-datatable-guide)** - Criar/editar tipos de dano
+- **[⚠️ ConditionDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/combate/condition-datatable-guide)** - Criar/editar condições
 
 ### 🎒 Itens
 
-- **[🎒 ItemDataTable](itens/item-datatable-guide)** - Criar/editar itens
+- **[🎒 ItemDataTable](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/itens/item-datatable-guide)** - Criar/editar itens
 
 ### ✅ Validação
 
-- **[✅ Checklist de Validação](validacao/checklist-validacao)** - Verificações antes de importar
-- **[🐛 Problemas Comuns](validacao/problemas-comuns)** - Troubleshooting
+- **[✅ Checklist de Validação](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/validacao/checklist-validacao)** - Verificações antes de importar
+- **[🐛 Problemas Comuns](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/validacao/problemas-comuns)** - Troubleshooting
 
 ### 📚 Referências
 
-- **[📚 Referências](referencias)** - Documentação relacionada
+- **[📚 Referências](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/referencias)** - Documentação relacionada
 
 ---
 
 ## 🔗 Navegação
 
-- [📊 Data Tables - Documentação Técnica Completa](../index)
-- [📋 Introdução](introducao)
+- [📊 Data Tables - Documentação Técnica Completa](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/index)
+- [📋 Introdução](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/introducao)
 
 ---
 

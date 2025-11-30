@@ -7,6 +7,7 @@
 
 > Diagrama mostrando como o jogador transita entre telas.
 
+>___
 </details>
 
 ---
@@ -99,6 +100,7 @@ graph TB
 > 3. **Continuar** → **Seleção de Save** (Lista de saves disponíveis)
 > 4. Após criação/carregamento → **Jogo (HUD)** inicia
 
+>___
 </details>
 
 <details>
@@ -114,6 +116,7 @@ graph TB
 >
 > **Nota:** Inventário, Ficha e Mapa podem ser acessados também pelo Menu de Pausa.
 
+>___
 </details>
 
 <details>
@@ -128,6 +131,7 @@ graph TB
 > - **Voltar** → Retorna ao jogo
 > - **Sair para Menu** → Volta ao Menu Principal (com confirmação)
 
+>___
 </details>
 
 <details>
@@ -144,6 +148,7 @@ graph TB
 > - **Gráficos:** Resolução, qualidade, fullscreen
 > - **Controles:** Mapeamento de teclas, sensibilidade
 
+>___
 </details>
 
 ---
@@ -174,6 +179,7 @@ graph TB
 > | **Setas** | Navegar | Move entre opções |
 > | **Tab** | Próximo Campo | Próximo campo de formulário |
 
+>___
 </details>
 
 ---
@@ -207,6 +213,7 @@ graph TB
 > - Carregamento rápido entre telas
 > - Animações leves e responsivas
 
+>___
 </details>
 
 ---
@@ -217,4 +224,4 @@ graph TB
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagrama completo de navegação entre telas |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Feedback Visual](feedback-visual)
+**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux/index) | [→ Próxima: Feedback Visual](01-GDD/07-ui-ux/01-GDD/07-ui-ux/feedback-visual)

@@ -7,6 +7,7 @@
 
 > Probabilidades de drop baseadas na raridade e nível do inimigo.
 
+>___
 </details>
 
 ---
@@ -28,8 +29,9 @@
 >
 > **Nota:** Probabilidades baseadas em D&D 5e Dungeon Master's Guide (Tabela de Tesouro).
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](../../02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
 
+>___
 </details>
 
 ## Probabilidades por Nível do Inimigo
@@ -54,6 +56,7 @@
 > - **Nezznar (CR 2):** 80% comum, 15% incomum, 4% raro
 > - **Green Dragon (CR 8):** 40% comum, 22.5% incomum, 8% raro
 
+>___
 </details>
 
 ## Tabela de Loot por Tipo de Inimigo
@@ -90,6 +93,7 @@
 > | Item Mágico Raro | Raro | 20% | 5000 GP |
 > | Artefato | Muito Raro | 5% | 50000 GP |
 
+>___
 </details>
 
 ## Tabela de Loot por Masmorra
@@ -115,6 +119,7 @@
 > - **Baús:** 5-8 baús com 50-200 GP cada
 > - **Total médio:** ~1200 GP
 
+>___
 </details>
 
 ## Probabilidades de Drop de Moedas
@@ -148,6 +153,7 @@
 > - Encontro difícil (1 bugbear + 4 goblins): 1 × 0.55 × 0.8 + 4 × 0.035 × 0.6 = **0.644 GP**
 > - Boss: **7-27.5 GP**
 
+>___
 </details>
 
 ## Implementação Técnica
@@ -159,8 +165,9 @@
 >
 > O sistema utiliza tabelas de dados para configurar probabilidades de loot, valores de itens e tesouros de masmorras. Valores devem ser configuráveis para facilitar balanceamento.
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](../../02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
 
+>___
 </details>
 
 ---
@@ -169,7 +176,7 @@
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: Loot Tables Implementation](../../02-TDD/08-pseudocodigo/economia/loot-tables)** - Data Tables e sistema técnico
+- **[TDD: Loot Tables Implementation](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)** - Data Tables e sistema técnico
 
 
 ---
@@ -181,4 +188,4 @@ Para detalhes de implementação técnica, consulte:
 | v1.0 | 2024-12-27 | Versão inicial - Tabelas de loot baseadas em D&D 5e |
 | v1.1 | 2024-12-27 | Adicionadas referências para documentação técnica (TDD) |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Monetização](monetizacao)
+**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia/index) | [→ Próxima: Monetização](01-GDD/05-economia/01-GDD/05-economia/monetizacao)

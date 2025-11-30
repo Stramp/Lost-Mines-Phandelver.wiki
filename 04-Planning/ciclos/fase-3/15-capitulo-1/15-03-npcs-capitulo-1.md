@@ -21,6 +21,7 @@
 > - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
 > - Ciclo 12.5 (IA de NPCs)
 
+>___
 </details>
 
 ---

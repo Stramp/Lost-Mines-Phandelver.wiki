@@ -22,6 +22,7 @@
 > - Ciclo 2.6 (Data Table de Itens Básicos) ✅
 > - Ciclo 4.5 (Sistema de Interação Básico MVP)
 
+>___
 </details>
 
 ---

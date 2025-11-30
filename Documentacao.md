@@ -11,6 +11,7 @@ title: "Documentation"
 >
 > Explore as seções abaixo para entender a arquitetura, regras, guias práticos e planejamento do projeto.
 
+>___
 </details>
 
 ## Navegação Principal
@@ -30,6 +31,7 @@ title: "Documentation"
 >
 > → [Ver documentação de design](design/index)
 
+>___
 </details>
 
 ---
@@ -50,6 +52,7 @@ title: "Documentation"
 >
 > → [Ver documentação técnica](technical/index)
 
+>___
 </details>
 
 ---
@@ -69,6 +72,7 @@ title: "Documentation"
 >
 > → [Ver planejamento](planning/index)
 
+>___
 </details>
 
 ---
@@ -99,7 +103,7 @@ title: "Documentation"
 >
 > → [Ver documentação de design](design/index)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -127,7 +131,7 @@ title: "Documentation"
 >
 > → [Ver documentação técnica](technical/index)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -155,7 +159,7 @@ title: "Documentation"
 >
 > → [Ver planejamento completo](planning/index)
 >
-</details>
+>___</details>
 ---
 
 ## Recursos Úteis
@@ -178,6 +182,7 @@ title: "Documentation"
 > - **Técnico:** Arquitetura, API, implementação, guias de desenvolvimento
 > - **Planejamento:** Roadmap completo, fases de desenvolvimento, decisões arquiteturais
 
+>___
 </details>
 
 <details>
@@ -187,9 +192,10 @@ title: "Documentation"
 > |---------|-----------|
 > | [Mapa de Navegação](NAVIGATION) | Mapa completo de toda a documentação |
 > | [Glossário](GLOSSARY) | Conceitos e termos técnicos |
-> | [README](../../README) | Visão geral do projeto |
-> | [ARCHITECTURE.md](../../ARCHITECTURE) | Resumo da arquitetura |
+> | [README](README) | Visão geral do projeto |
+> | [ARCHITECTURE.md](ARCHITECTURE) | Resumo da arquitetura |
 
+>___
 </details>
 
 <details>
@@ -204,6 +210,7 @@ title: "Documentation"
 > | **Testes** | 🔄 Em Progresso | 60% |
 > | **Documentação** | ✅ Completo | 100% |
 
+>___
 </details>
 
 ## Começando
@@ -214,7 +221,7 @@ title: "Documentation"
 > **Novo no projeto?** Siga estes passos:
 >
 
-> 1. [Leia o README](../../README) - Entenda o projeto
+> 1. [Leia o README](README) - Entenda o projeto
 >
 > 2. [Configure o ambiente](technical/guides/setup/setup) - Instale e configure
 >
@@ -224,13 +231,13 @@ title: "Documentation"
 >
 > **Quer entender a arquitetura?**
 >
-> 1. [Veja o resumo](../../ARCHITECTURE) - Visão geral
+> 1. [Veja o resumo](ARCHITECTURE) - Visão geral
 >
 > 2. [Leia a arquitetura completa](technical/architecture) - Detalhes
 >
 > 3. [Consulte a API](technical/api) - Classes e funções
 >
-</details>
+>___</details>
 ---
 
 **Última atualização:** 2024-12-27

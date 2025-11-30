@@ -20,16 +20,17 @@
 > 3. **Camada 3: Runtime Data Components** (Dados Replicáveis) - Armazena dados em runtime
 > 4. **Camada 4: Feature Components** (Lógica Específica) - Gerencia features específicas
 
+>___
 </details>
 
 ---
 
 ## 📖 Camadas
 
-- **[Camada 1: Data Assets](layer-1-data-assets)** - Editor/Configuração
-- **[Camada 2: Bridge Components](layer-2-bridge-components)** - Aplicação de Regras
-- **[Camada 3: Runtime Data Components](layer-3-runtime-data)** - Dados Replicáveis
-- **[Camada 4: Feature Components](layer-4-feature-components)** - Lógica Específica
+- **[Camada 1: Data Assets](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-1-data-assets)** - Editor/Configuração
+- **[Camada 2: Bridge Components](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-2-bridge-components)** - Aplicação de Regras
+- **[Camada 3: Runtime Data Components](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-3-runtime-data)** - Dados Replicáveis
+- **[Camada 4: Feature Components](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-4-feature-components)** - Lógica Específica
 
 ---
 
@@ -69,6 +70,6 @@ style Layer4 fill:#e8f5e9
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](../index) | [→ Princípios](../principios/index)
+**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/index) | [→ Princípios](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/principios/index)
 
 **Última atualização:** 2024-12-27

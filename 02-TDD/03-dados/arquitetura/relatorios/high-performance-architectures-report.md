@@ -242,4 +242,4 @@ Este relatório consolida o estado da arte em engenharia de dados para sistemas 
 > - [Best Approach for Saving a Large Open-World Game with ~100 NPCs in Godot? - Reddit](https://www.reddit.com/r/godot/comments/1gzialh/best_approach_for_saving_a_large_openworld_game/)
 > - [How are Bethesda RPG save files structured ??? (Or other large RPGS) - Reddit](https://www.reddit.com/r/gamedev/comments/czvt1l/how_are_bethesda_rpg_save_files_structured_or/)
 >
-</details>
+>___</details>

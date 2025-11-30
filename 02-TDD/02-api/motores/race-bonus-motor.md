@@ -23,6 +23,7 @@
 > - Motor independente: não conhece Point Buy, apenas aplica bônus raciais
 > - Única responsabilidade: aplicar bônus raciais nos Final Scores
 
+>___
 </details>
 
 ---
@@ -230,8 +231,8 @@ FRaceBonusMotor::ApplyRacialBonuses(RacialBonuses, ...);
 
 Este motor implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem - Raças](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#raças)** - Regras de raças D&D 5e
-- **[TDD: Character Creation Algorithm](../../../04-regras-dnd/criacao/character-creation-algorithm)** - Algoritmo técnico completo
+- **[GDD: Sistemas de Personagem - Raças](02-TDD/02-api/motores/01-GDD/02-mecanicas/sistemas-personagem.md#raças)** - Regras de raças D&D 5e
+- **[TDD: Character Creation Algorithm](02-TDD/02-api/motores/04-regras-dnd/criacao/character-creation-algorithm)** - Algoritmo técnico completo
 
 **Separação de Responsabilidades:**
 
@@ -245,14 +246,15 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - RaceBonusHelpers](../../helpers/index.md#racebonushelpers)** - Cálculo de bônus raciais
-> - **[Helpers - DataTableHelpers](../../helpers/data-table-helpers)** - Busca de rows de raças
-> - **[Índice de Motores](../index)** - Lista de todos os motores
+> - **[Helpers - RaceBonusHelpers](02-TDD/02-api/motores/02-TDD/helpers/index.md#racebonushelpers)** - Cálculo de bônus raciais
+> - **[Helpers - DataTableHelpers](02-TDD/02-api/motores/02-TDD/helpers/data-table-helpers)** - Busca de rows de raças
+> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api/index)** - Lista de todos os motores
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← MulticlassMotor](multiclass-motor) | [← Voltar para Motores](../index)
+**Navegação:** [← MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor) | [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api/index)
 
 **Última atualização:** 2024-12-27

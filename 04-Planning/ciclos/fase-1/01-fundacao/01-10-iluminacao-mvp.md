@@ -20,6 +20,7 @@
 > - Ciclo 1.1 (Setup Projeto) ✅
 > - Ciclo 4.1 (Mapa Básico MVP)
 
+>___
 </details>
 
 ---

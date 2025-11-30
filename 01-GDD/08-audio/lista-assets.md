@@ -7,6 +7,7 @@
 
 > SFX críticos, música e vozes necessárias.
 
+>___
 </details>
 
 ---
@@ -33,4 +34,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Música Dinâmica](musica-dinamica)
+**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio/index) | [→ Próxima: Música Dinâmica](01-GDD/08-audio/01-GDD/08-audio/musica-dinamica)

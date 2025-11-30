@@ -5,6 +5,7 @@
 
 > Druida ancião que conhece a localização de Cragmaw Castle. Vive em Thundertree e pode ajudar os aventureiros.
 
+>___
 </details>
 
 ---
@@ -100,4 +101,4 @@ Reidoth é um druida ancião que vive em Thundertree, uma cidade abandonada que 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/reidoth/01-GDD/03-ia-comportamento/bestiario/bestiario)

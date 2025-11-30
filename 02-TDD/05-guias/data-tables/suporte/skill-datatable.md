@@ -17,6 +17,7 @@
 > | `Description` | `FText` | Descrição da skill (localizável) |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -34,15 +35,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [💪 AbilityScoreDataTable](./ability-score-datatable) - Ability Scores associados
-- [📋 ProficiencyDataTable](./proficiency-datatable) - Proficiências de skills
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [💪 AbilityScoreDataTable](02-TDD/05-guias/data-tables/suporte/ability-score-datatable) - Ability Scores associados
+- [📋 ProficiencyDataTable](02-TDD/05-guias/data-tables/suporte/proficiency-datatable) - Proficiências de skills
 
 ---
 

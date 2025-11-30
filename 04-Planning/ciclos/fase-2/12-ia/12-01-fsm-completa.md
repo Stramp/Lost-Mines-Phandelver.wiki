@@ -20,6 +20,7 @@
 > - Ciclo 4.4 (Inimigo Goblin MVP)
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 
+>___
 </details>
 
 ---

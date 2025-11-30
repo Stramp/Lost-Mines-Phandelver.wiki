@@ -7,6 +7,7 @@
 
 > Este compêndio investiga profundamente a anatomia, a taxonomia e as estratégias de implementação de Game Design Documents (GDDs), sintetizando práticas de estúdios renomados e teorias acadêmicas para fornecer um guia exaustivo sobre como arquitetar, categorizar e explicar sistemas de jogos complexos.
 
+>___
 </details>
 
 ---
@@ -18,6 +19,7 @@
 
 > A indústria de desenvolvimento de jogos digitais opera na interseção de disciplinas radicalmente distintas: engenharia de software, composição narrativa, artes visuais, psicologia comportamental e design de som. O desafio primordial na gestão de projetos dessa natureza não reside apenas na execução técnica, mas na manutenção de uma visão coesa entre centenas de indivíduos com vocabulários profissionais divergentes. Historicamente, a ausência de uma "fonte única de verdade" (single source of truth) tem sido o catalisador primário para o fenômeno do feature creep — a expansão descontrolada do escopo — e para a desconexão sistêmica entre o que foi planejado e o que é efetivamente implementado. O Documento de Game Design (GDD), portanto, transcende a função de mero repositório de ideias; ele atua como o esqueleto estrutural que sustenta a integridade do projeto, mitigando riscos de produção e alinhando expectativas interdisciplinares.
 
+>___
 </details>
 
 <details>
@@ -25,6 +27,7 @@
 
 > A evolução do GDD reflete a própria maturação das metodologias de desenvolvimento de software. Em décadas passadas, predominava o modelo em cascata (Waterfall), onde "bíblias" monolíticas de trezentas páginas eram escritas antes de uma única linha de código ser digitada. A análise contemporânea, no entanto, sugere que documentos estáticos são inerentemente falhos em um ambiente iterativo. A prática moderna exige documentos vivos (living documents), modulares e integrados a ferramentas de gestão ágil, capazes de evoluir organicamente conforme o protótipo revela a realidade da mecânica de jogo.
 
+>___
 </details>
 
 ---
@@ -45,6 +48,7 @@
 >
 > A análise de documentos de pitch bem-sucedidos, como o original de Diablo, revela que a clareza sobre o público-alvo e a "fantasia" do jogador são mais determinantes nesta etapa do que a explicação técnica dos algoritmos. O High Concept atua como a bússola; se o desenvolvimento futuro contradizer este documento, o projeto perdeu sua identidade original.
 
+>___
 </details>
 
 <details>
@@ -57,6 +61,7 @@
 > - **Enciclopédico mas acessível:** Detalha o ciclo central de jogabilidade (Core Loop), as mecânicas segundo a segundo, a progressão do jogador, a economia interna e a interface de usuário
 > - **Documento vivo:** Diferentemente do High Concept, o GDD é um documento vivo. Se uma mecânica é alterada durante os testes, o GDD deve ser atualizado imediatamente para refletir a nova realidade, evitando a dissonância cognitiva na equipe
 
+>___
 </details>
 
 <details>
@@ -68,6 +73,7 @@
 >
 > A fusão indevida de GDD e TDD resulta em documentos ilegíveis para artistas (devido ao jargão de código) e inúteis para programadores (se a tecnologia mudar, o design se torna obsoleto).
 
+>___
 </details>
 
 <details>
@@ -86,6 +92,7 @@
 > - Compila a lore, cronologias, árvores genealógicas e roteiros ramificados
 > - Serve como a fonte canônica para a equipe de narrativa e design de missões
 
+>___
 </details>
 
 ---
@@ -104,6 +111,7 @@
 > - **Pilares de Design:** Três a cinco princípios fundamentais que servem como "norte magnético". Por exemplo, se um pilar é "Vulnerabilidade Extrema", qualquer proposta de mecânica que dê superpoderes ao jogador deve ser rejeitada por violar este pilar
 > - **Plataforma e Escopo:** Definições técnicas de hardware e limitações de escopo inicial
 
+>___
 </details>
 
 <details>
@@ -131,6 +139,7 @@
 > - Regras do mundo físico: Gravidade, atrito, colisão
 > - Como objetos interagem (ex: fogo queima madeira, gelo congela água)
 
+>___
 </details>
 
 <details>
@@ -147,6 +156,7 @@
 > - Para cada tipo de IA, o GDD deve apresentar diagramas de estado (Ocioso -> Alerta -> Investigação -> Combate -> Fuga)
 > - É crucial descrever os "gatilhos" (triggers) que causam a transição entre estados (ex: "Se o jogador entrar no raio de 10m, transitar de Ocioso para Alerta")
 
+>___
 </details>
 
 <details>
@@ -161,6 +171,7 @@
 > - **Ramificações:** Se o jogo possui narrativa não linear, fluxogramas de decisão são necessários para mapear consequências de escolhas
 > - **Ambientação (Setting):** Geografia, política, economia e regras mágicas/tecnológicas do mundo
 
+>___
 </details>
 
 <details>
@@ -181,6 +192,7 @@
 >
 > - Para jogos Free-to-Play, detalhamento da loja, moedas premium e estratégias de conversão
 
+>___
 </details>
 
 <details>
@@ -194,6 +206,7 @@
 > - **Layouts e Mapas:** Esboços 2D (top-down) indicando rotas do jogador, posicionamento de inimigos, locais de itens e eventos scriptados
 > - **Ritmo e Fluxo (Pacing):** Gráficos de tensão vs. tempo, indicando momentos de calmaria, exploração e clímax de combate
 
+>___
 </details>
 
 <details>
@@ -207,6 +220,7 @@
 > - **Fluxo de Navegação (Screen Flow):** Diagrama mostrando como o jogador transita entre telas (Menu Principal -> Opções -> Áudio -> Voltar)
 > - **Feedback:** Especificação de feedbacks visuais e sonoros para ações (ex: tela pisca vermelho ao receber dano)
 
+>___
 </details>
 
 <details>
@@ -220,6 +234,7 @@
 > - **Música Dinâmica:** Lógica de transição musical. Como a trilha muda de "Exploração" para "Combate"? Uso de camadas de intensidade
 > - **Middleware:** Especificações para implementação em ferramentas como FMOD ou Wwise
 
+>___
 </details>
 
 ---
@@ -240,6 +255,7 @@
 > - **Ação do Jogador:** (ex: Pressionar tecla 'E' dentro do raio de interação)
 > - **Reação do Sistema:** (ex: Tocar som 'click.wav', mudar estado para Ativado, acender luz vermelha, enviar sinal 'OpenDoor' para o objeto Porta)
 
+>___
 </details>
 
 <details>
@@ -257,6 +273,7 @@
 >
 > Isso remove qualquer dúvida sobre quando o chefe muda de estado e exatamente o que muda.
 
+>___
 </details>
 
 <details>
@@ -275,6 +292,7 @@
 > - Utilize tabelas linkadas ou planilhas externas (Google Sheets/Excel) para gerenciar stats de inimigos, curvas de XP e economia
 > - Isso permite ajustes em massa e simulações matemáticas
 
+>___
 </details>
 
 ---
@@ -304,6 +322,7 @@
 > - Focado em velocidade e visualização gráfica
 > - Ideal para equipes que precisam de simplicidade e rapidez
 
+>___
 </details>
 
 <details>
@@ -318,6 +337,7 @@
 > 3. **Linkagem:** Utilizando macros do Confluence, as tarefas do Jira são exibidas diretamente na página do GDD
 > 4. **Rastreabilidade:** Qualquer pessoa lendo o GDD pode ver imediatamente se a "Lógica de isca" já foi implementada ou se está em atraso
 
+>___
 </details>
 
 ---
@@ -342,6 +362,7 @@
 >
 > O GDD deve especificar parâmetros como "Variação de Pitch" para passos (para evitar repetição robótica) e "Prioridade de Vozes" (quais sons devem ser cortados se o limite de canais for atingido).
 
+>___
 </details>
 
 <details>
@@ -358,6 +379,7 @@
 > - Coleções de imagens de referência que comunicam a "vibe", iluminação e textura
 > - Devem vir acompanhadas de anotações explicando o que na imagem é relevante (ex: "Observe o desgaste no metal nesta foto, queremos isso nas armas")
 
+>___
 </details>
 
 ---
@@ -378,6 +400,7 @@
 >
 > - O texto era conciso e focado em preencher um nicho negligenciado na época (RPGs de ação visceral vs. RPGs complexos baseados em texto)
 
+>___
 </details>
 
 <details>
@@ -394,6 +417,7 @@
 >
 > - Kojima utilizava cronogramas coloridos e diagramas de fluxo de desenvolvimento extremamente detalhados para visualizar o progresso da produção
 
+>___
 </details>
 
 <details>
@@ -410,6 +434,7 @@
 >
 > - A análise do documento revela muitos puzzles que não chegaram à versão final, reforçando a importância do GDD como ferramenta de corte e escopo
 
+>___
 </details>
 
 ---
@@ -426,6 +451,7 @@
 > - Incluir a atualização do GDD na "Definition of Done" de uma tarefa
 > - Uma mecânica não está "pronta" até que o código esteja comitado, testado e a página correspondente no GDD/Wiki tenha sido atualizada para refletir a implementação final
 
+>___
 </details>
 
 <details>
@@ -443,6 +469,7 @@
 > - Cada seção do GDD deve ter um "dono" claro (ex: Lead Combat Designer cuida da seção de Combate)
 > - Documentos sem donos degradam-se rapidamente
 
+>___
 </details>
 
 <details>
@@ -450,6 +477,7 @@
 
 > Em vez de escrever 300 páginas no início (Waterfall), escreva detalhadamente apenas o que será desenvolvido nas próximas sprints. Mantenha o restante como rascunho ou High Concept. Isso evita o desperdício de tempo detalhando sistemas que podem ser cortados antes mesmo de serem prototipados.
 
+>___
 </details>
 
 ---
@@ -459,6 +487,7 @@
 
 > A elaboração de um Documento de Game Design "bom, completo e bem explicado" é um exercício contínuo de empatia e arquitetura de informação. O documento deve servir simultaneamente como mapa para a liderança, manual para a engenharia e fonte de inspiração para a arte. Ao abandonar os formatos estáticos do passado e adotar estruturas vivas, modulares e visualmente ricas, apoiadas por ferramentas modernas como bases de dados relacionais e wikis integradas, o Game Designer transforma o GDD de um artefato burocrático na espinha dorsal vibrante do desenvolvimento. O sucesso de títulos como Diablo e Metal Gear Solid demonstra que, seja através de pitches focados ou manifestos filosóficos densos, a clareza da visão documentada é o primeiro passo para a excelência do produto final.
 
+>___
 </details>
 
 ---
@@ -496,6 +525,7 @@
 > - Sprint Planning Meeting Guide
 > - Documentation and Organization in Game Audio
 
+>___
 </details>
 
 ---

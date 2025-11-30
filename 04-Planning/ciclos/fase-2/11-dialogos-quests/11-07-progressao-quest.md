@@ -20,6 +20,7 @@
 > - Ciclo 11.3 (Sistema de Quests MVP)
 > - Ciclo 11.5 (Sistema de Objetivos de Quest MVP)
 
+>___
 </details>
 
 ---

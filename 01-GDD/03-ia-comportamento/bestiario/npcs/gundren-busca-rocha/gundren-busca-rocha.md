@@ -5,6 +5,7 @@
 
 > Anão mercador que contrata os aventureiros para escoltar suprimentos até Phandalin. Irmão de Nundro e Tharden.
 
+>___
 </details>
 
 ---
@@ -84,4 +85,4 @@ Gundren é um anão mercador que descobriu uma mina perdida nas montanhas próxi
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/gundren-busca-rocha/01-GDD/03-ia-comportamento/bestiario/bestiario)

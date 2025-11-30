@@ -27,6 +27,7 @@
 > - Nome do teste deve deixar claro o que está sendo testado
 > - Se precisa testar múltiplas coisas, criar múltiplos testes
 
+>___
 </details>
 
 <details>
@@ -142,15 +143,16 @@
 > - [ ] Teste falharia se o código estivesse errado?
 > - [ ] Não há lógica de cálculo no teste?
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios)
-- [💡 Dicas](./dicas)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
+- [💡 Dicas](02-TDD/05-guias/testes/02-TDD/05-guias/testes/dicas)
 
 ---
 

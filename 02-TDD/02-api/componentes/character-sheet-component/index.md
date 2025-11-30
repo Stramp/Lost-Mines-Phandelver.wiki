@@ -19,6 +19,7 @@
 >
 > **Responsabilidade:** Fazer ponte entre Data Asset e Runtime Component, aplicar regras de raça e classe.
 
+>___
 </details>
 
 ### Propriedades
@@ -71,6 +72,7 @@ void InitializeFromDataAsset(UCharacterSheetDataAsset *DataAsset);
 > }
 > ```
 
+>___
 </details>
 
 ---
@@ -79,7 +81,7 @@ void InitializeFromDataAsset(UCharacterSheetDataAsset *DataAsset);
 
 Este componente implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem D&D 5e
+- **[GDD: Sistemas de Personagem](02-TDD/02-api/componentes/character-sheet-component/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem D&D 5e
 
 **Separação de Responsabilidades:**
 
@@ -93,8 +95,9 @@ Este componente implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterDataComponent](../character-data-component/index)** - Runtime Component que recebe os dados
-> - **[CharacterSheetDataAsset](../character-sheet-data-asset/index)** - Data Asset fonte de dados
-> - **[Índice de Componentes](../index)** - Lista de todos os componentes
+> - **[CharacterDataComponent](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes/character-data-component/index)** - Runtime Component que recebe os dados
+> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes/character-sheet-data-asset/index)** - Data Asset fonte de dados
+> - **[Índice de Componentes](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes/index)** - Lista de todos os componentes
 
+>___
 </details>

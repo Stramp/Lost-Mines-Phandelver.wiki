@@ -27,23 +27,24 @@
 > - Migração para GAS (Gameplay Ability System) - este documento explica como será implementado
 > - Feature Components (Fase 5): `USpellcastingComponent`, `USecondWindComponent`, `UActionSurgeComponent`
 
+>___
 </details>
 
 ---
 
 ## 📖 Documentação
 
-- **[Visão Geral](visao-geral)** - RPG de Mesa vs Jogo Digital
-- **[Conceitos Fundamentais](conceitos-fundamentais)** - Os 3 Pilares do GAS
-- **[Fluxos Práticos](fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
-- **[Adaptação de Regras](adaptacao-regras)** - Como adaptar regras D&D 5e
-- **[Action RPG Combate](action-rpg-combate)** - Colisão Real e Combate
-- **[Condições e Efeitos](condicoes-efeitos)** - Sistema de Condições D&D 5e
-- **[Magias e Habilidades](magias-habilidades)** - Spellcasting e Habilidades de Classe
-- **[Multiplayer](multiplayer)** - Sincronização e Autoridade
+- **[Visão Geral](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/visao-geral)** - RPG de Mesa vs Jogo Digital
+- **[Conceitos Fundamentais](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/conceitos-fundamentais)** - Os 3 Pilares do GAS
+- **[Fluxos Práticos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
+- **[Adaptação de Regras](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/adaptacao-regras)** - Como adaptar regras D&D 5e
+- **[Action RPG Combate](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/action-rpg-combate)** - Colisão Real e Combate
+- **[Condições e Efeitos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/condicoes-efeitos)** - Sistema de Condições D&D 5e
+- **[Magias e Habilidades](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/magias-habilidades)** - Spellcasting e Habilidades de Classe
+- **[Multiplayer](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/multiplayer)** - Sincronização e Autoridade
 
 ---
 
-**Navegação:** [← Voltar para Sistemas](../index) | [→ Visão Geral](visao-geral)
+**Navegação:** [← Voltar para Sistemas](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/index) | [→ Visão Geral](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/visao-geral)
 
 **Última atualização:** 2024-12-27

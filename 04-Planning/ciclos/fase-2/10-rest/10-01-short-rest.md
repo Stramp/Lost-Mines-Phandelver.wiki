@@ -20,6 +20,7 @@
 > - Ciclo 10.3 (Sistema de Hit Dice MVP)
 > - Ciclo 7.3 (Sistema de Features de Classe MVP)
 
+>___
 </details>
 
 ---

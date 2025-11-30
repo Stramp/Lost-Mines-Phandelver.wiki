@@ -7,16 +7,17 @@
 
 > Documentação do projeto e referências externas.
 
+>___
 </details>
 
 ---
 
 ## Documentação do Projeto
 
-- **[Visão do Projeto](../parte1-visao-projeto)** - High Concept e visão de alto nível
-- **[Dashboard GDD](../dashboard-template)** - Visão geral e status do GDD
-- **[Arquitetura Técnica](../../../02-TDD/01-arquitetura/principios/architecture)** - Detalhes técnicos de implementação
-- **[Roadmap](../../../04-Planning/roadmap/Roadmap)** - Fases de desenvolvimento
+- **[Visão do Projeto](01-GDD/09-referencias/01-GDD/parte1-visao-projeto)** - High Concept e visão de alto nível
+- **[Dashboard GDD](01-GDD/09-referencias/01-GDD/dashboard-template)** - Visão geral e status do GDD
+- **[Arquitetura Técnica](01-GDD/09-referencias/02-TDD/01-arquitetura/principios/architecture)** - Detalhes técnicos de implementação
+- **[Roadmap](01-GDD/09-referencias/04-Planning/roadmap/Roadmap)** - Fases de desenvolvimento
 
 ## Documentação Externa
 
@@ -26,4 +27,4 @@
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Áudio](../08-audio/index) | [← Voltar ao Dashboard](../dashboard-template)
+**Navegação Principal:** [← Seção Anterior: Áudio](01-GDD/09-referencias/01-GDD/08-audio/index) | [← Voltar ao Dashboard](01-GDD/09-referencias/01-GDD/dashboard-template)

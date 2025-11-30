@@ -18,14 +18,15 @@
 > - Erros aparecem no Output Log do Unreal Editor
 > - Corrija erros antes de continuar
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index)
-- [🐛 Problemas Comuns](./problemas-comuns)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [🐛 Problemas Comuns](02-TDD/05-guias/data-tables/designer-guide/validacao/problemas-comuns)
 
 ---
 

@@ -20,6 +20,7 @@
 > - Ciclo 11.6 (Sistema de Recompensas de Quest MVP)
 > - Ciclo 13.1 (Sistema de Loot Tables Completo)
 
+>___
 </details>
 
 ---

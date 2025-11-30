@@ -130,27 +130,29 @@ void UOptionsMenuWidget::OnApplyButtonClicked()
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index)** - Design de interface
-> - **[GDD: Fluxo de Navegação](../../../01-GDD/07-ui-ux/fluxo-navegacao)** - Navegação entre telas
-> - **[GDD: Wireframes](../../../01-GDD/07-ui-ux/wireframes)** - Esboços de UI
+> - **[GDD: UI/UX](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/index)** - Design de interface
+> - **[GDD: Fluxo de Navegação](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/fluxo-navegacao)** - Navegação entre telas
+> - **[GDD: Wireframes](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/wireframes)** - Esboços de UI
 >
 > **Separação de Responsabilidades:**
 >
 > - **GDD:** Define O QUÊ (menus, navegação, opções) e PORQUÊ (experiência do usuário)
 > - **TDD:** Define COMO implementar (estruturas C++, classes, componentes)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Componentes Relacionados</b></summary>
 
-> - **[Character Creation Widget](../../../05-guias/algoritmicos/character-creation/index)** - Criação de personagem
-> - **[Inventory Widget](inventory-widget)** - Widget de inventário
+> - **[Character Creation Widget](02-TDD/02-api/componentes/ui/02-TDD/05-guias/algoritmicos/character-creation/index)** - Criação de personagem
+> - **[Inventory Widget](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← HUD Widget](hud-widget) | [→ Voltar para Componentes](../index)
+**Navegação:** [← HUD Widget](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/ui/hud-widget) | [→ Voltar para Componentes](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/index)
 
 **Última atualização:** 2024-12-27

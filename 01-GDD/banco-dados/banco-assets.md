@@ -7,6 +7,7 @@
 
 > Este banco de dados lista todos os assets necessários para o projeto, incluindo arte, som e scripts. Organiza por tipo, status, prioridade e dependências.
 
+>___
 </details>
 
 ---
@@ -28,6 +29,7 @@
 > | **Responsável** | Texto | Pessoa/equipe responsável |
 > | **Notas** | Texto | Observações e considerações |
 
+>___
 </details>
 
 ---
@@ -48,6 +50,7 @@
 > | Animações - Combate | Arte | Personagem | 📝 Não Iniciado | Alta | Attack, Block, Dodge | Modelos Base |
 > | Animações - Interação | Arte | Personagem | 📝 Não Iniciado | Média | Talk, Pickup, Use | Modelos Base |
 
+>___
 </details>
 
 ---
@@ -66,6 +69,7 @@
 > | Worg | Arte | Inimigo | 📝 Não Iniciado | Média | Polycount: ~4000 | - |
 > | Animações - Inimigos | Arte | Inimigo | 📝 Não Iniciado | Alta | Attack, Patrol, Alert | Modelos Inimigos |
 
+>___
 </details>
 
 ---
@@ -84,6 +88,7 @@
 > | Texturas e Materiais (PBR) | Arte | Ambiente | 📝 Não Iniciado | Alta | 2K/4K resolution | - |
 > | Props (Baús, Portas, etc.) | Arte | Ambiente | 📝 Não Iniciado | Média | Modular props | - |
 
+>___
 </details>
 
 ---
@@ -101,6 +106,7 @@
 > | Shields | Arte | Equipamento | 📝 Não Iniciado | Média | Polycount: ~500 | - |
 > | Itens Mágicos (Visuais) | Arte | Equipamento | 📝 Não Iniciado | Média | VFX particles | Sistema de Itens |
 
+>___
 </details>
 
 ---
@@ -118,6 +124,7 @@
 > | UI Art (Menus, HUD) | Arte | UI | 📝 Não Iniciado | Alta | Style guide definido | Wireframes |
 > | Fontes Customizadas | Arte | UI | 📝 Não Iniciado | Média | TTF/OTF | - |
 
+>___
 </details>
 
 ---
@@ -134,6 +141,7 @@
 > | VFX - Ambiente (Fumaça, Fogo, Água) | Arte | VFX | 📝 Não Iniciado | Baixa | Particle systems | - |
 > | VFX - UI (Feedback Visual) | Arte | VFX | 📝 Não Iniciado | Média | Particle systems | UI Implementada |
 
+>___
 </details>
 
 ---
@@ -151,6 +159,7 @@
 > | SFX - Ambiente (Passos, Vento) | Som | SFX | 📝 Não Iniciado | Média | WAV/OGG, 44.1kHz | - |
 > | SFX - UI (Cliques, Notificações) | Som | SFX | 📝 Não Iniciado | Média | WAV/OGG, 44.1kHz | UI Implementada |
 
+>___
 </details>
 
 ---
@@ -168,6 +177,7 @@
 > | Música - Tensão | Som | Música | 📝 Não Iniciado | Média | OGG/MP3, loops | - |
 > | Música - Menu Principal | Som | Música | 📝 Não Iniciado | Baixa | OGG/MP3, loops | - |
 
+>___
 </details>
 
 ---
@@ -185,6 +195,7 @@
 > | Scripts de IA (FSM) | Script | Gameplay | 📝 Conceito | Alta | C++/Blueprint | Sistema de IA |
 > | Scripts de Combate | Script | Gameplay | 📝 Conceito | Alta | C++/Blueprint | Sistema de Combate |
 
+>___
 </details>
 
 ---
@@ -214,6 +225,7 @@
 > - Média: ~20
 > - Baixa: ~10
 
+>___
 </details>
 
 ---
@@ -227,31 +239,32 @@
 >
 > **Assets de Personagens:**
 >
-> - Modelos de Raças → [RaceDataTable](../../../../Content/Data/DataTable/RaceDataTable.json)
-> - Modelos de Classes → [ClassDataTable](../../../../Content/Data/DataTable/ClassDataTable%20copy.json)
-> - Animações de Features → [FeatureDataTable](../../../../Content/Data/DataTable/FeatureDataTable.json)
+> - Modelos de Raças → [RaceDataTable](01-GDD/banco-dados/Content/Data/DataTable/RaceDataTable.json)
+> - Modelos de Classes → [ClassDataTable](01-GDD/banco-dados/Content/Data/DataTable/ClassDataTable%20copy.json)
+> - Animações de Features → [FeatureDataTable](01-GDD/banco-dados/Content/Data/DataTable/FeatureDataTable.json)
 >
 > **Assets de Itens:**
 >
-> - Modelos de Armas/Armaduras → [ItemDataTable](../../../../Content/Data/DataTable/ItemDataTable%20copy.json)
-> - Ícones de Itens (UI) → [ItemDataTable](../../../../Content/Data/DataTable/ItemDataTable%20copy.json)
+> - Modelos de Armas/Armaduras → [ItemDataTable](01-GDD/banco-dados/Content/Data/DataTable/ItemDataTable%20copy.json)
+> - Ícones de Itens (UI) → [ItemDataTable](01-GDD/banco-dados/Content/Data/DataTable/ItemDataTable%20copy.json)
 >
 > **Assets de Magias:**
 >
-> - VFX de Magias → [SpellDataTable](../../../../Content/Data/DataTable/SpellDataTable%20copy.json)
-> - Ícones de Magias (UI) → [SpellDataTable](../../../../Content/Data/DataTable/SpellDataTable%20copy.json)
-> - VFX por Escola de Magia → [SpellSchoolDataTable](../../../../Content/Data/DataTable/SpellSchoolDataTable%20copy.json)
+> - VFX de Magias → [SpellDataTable](01-GDD/banco-dados/Content/Data/DataTable/SpellDataTable%20copy.json)
+> - Ícones de Magias (UI) → [SpellDataTable](01-GDD/banco-dados/Content/Data/DataTable/SpellDataTable%20copy.json)
+> - VFX por Escola de Magia → [SpellSchoolDataTable](01-GDD/banco-dados/Content/Data/DataTable/SpellSchoolDataTable%20copy.json)
 >
 > **Assets de Combate:**
 >
-> - VFX de Condições → [ConditionDataTable](../../../../Content/Data/DataTable/ConditionDataTable.json)
-> - VFX de Tipos de Dano → [DamageTypeDataTable](../../../../Content/Data/DataTable/DamageTypeDataTable.json)
+> - VFX de Condições → [ConditionDataTable](01-GDD/banco-dados/Content/Data/DataTable/ConditionDataTable.json)
+> - VFX de Tipos de Dano → [DamageTypeDataTable](01-GDD/banco-dados/Content/Data/DataTable/DamageTypeDataTable.json)
 >
 > **📖 Documentação Técnica:**
 >
-> - [Algoritmos D&D 5e (TDD)](../../../02-TDD/04-regras-dnd/index) - Documentação algorítmica
-> - [Banco de Mecânicas](banco-mecanicas) - Mecânicas com referências aos Data Tables
+> - [Algoritmos D&D 5e (TDD)](01-GDD/banco-dados/02-TDD/04-regras-dnd/index) - Documentação algorítmica
+> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas) - Mecânicas com referências aos Data Tables
 
+>___
 </details>
 
 ---
@@ -261,12 +274,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [Dashboard GDD](../dashboard-template)
-> - [Banco de Mecânicas](banco-mecanicas)
-> - [Banco de Lore & Mundo](banco-lore-mundo)
-> - [Lista de Assets de Áudio](../08-audio/lista-assets)
+> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados/index)
+> - [Dashboard GDD](01-GDD/banco-dados/01-GDD/dashboard-template)
+> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas)
+> - [Banco de Lore & Mundo](01-GDD/banco-dados/01-GDD/banco-dados/banco-lore-mundo)
+> - [Lista de Assets de Áudio](01-GDD/banco-dados/01-GDD/08-audio/lista-assets)
 
+>___
 </details>
 
 ---

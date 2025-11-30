@@ -21,6 +21,7 @@
 > - Ciclo 11.5 (Sistema de Objetivos de Quest MVP)
 > - Ciclo 11.6 (Sistema de Recompensas de Quest MVP)
 
+>___
 </details>
 
 ---

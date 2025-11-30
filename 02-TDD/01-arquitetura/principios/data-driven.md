@@ -41,6 +41,6 @@ const float DwarfConstitutionBonus = 2.0f;
 
 ---
 
-**Navegação:** [← Voltar para Princípios](index) | [→ Modularidade](modularidade)
+**Navegação:** [← Voltar para Princípios](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/index) | [→ Modularidade](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/modularidade)
 
 **Última atualização:** 2024-12-27

@@ -249,6 +249,6 @@
 
 ---
 
-**Navegação:** [← ProficiencyDataTable](../suporte/proficiency-datatable) | [→ Voltar para Índice](../index)
+**Navegação:** [← ProficiencyDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/suporte/proficiency-datatable) | [→ Voltar para Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/index)
 
 **Última atualização:** 2024-12-27

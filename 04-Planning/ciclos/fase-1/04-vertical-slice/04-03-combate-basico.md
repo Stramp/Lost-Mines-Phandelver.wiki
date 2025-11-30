@@ -23,6 +23,7 @@
 > - Ciclo 3.5 (AC Base MVP) - ou implementar HP básico primeiro
 > - Ciclo 3.6 (HP/MaxHP MVP) - ou implementar HP básico primeiro
 
+>___
 </details>
 
 ---

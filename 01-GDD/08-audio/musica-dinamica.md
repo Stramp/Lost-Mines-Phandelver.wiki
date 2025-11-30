@@ -7,6 +7,7 @@
 
 > Sistema de música e transições entre trilhas.
 
+>___
 </details>
 
 ---
@@ -30,4 +31,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Prioridades](prioridades)
+**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio/index) | [→ Próxima: Prioridades](01-GDD/08-audio/01-GDD/08-audio/prioridades)

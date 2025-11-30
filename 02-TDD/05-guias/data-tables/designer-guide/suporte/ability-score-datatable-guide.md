@@ -25,15 +25,16 @@
 >
 > **⚠️ Importante:** Não modifique os IDs dos atributos padrão (STR, DEX, CON, INT, WIS, CHA) - eles são usados como referência em outras tabelas.
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index)
-- [📖 Guia Rápido](../guia-rapido)
-- [📊 Documentação Técnica Completa](../../suporte/ability-score-datatable)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
+- [📊 Documentação Técnica Completa](02-TDD/05-guias/data-tables/suporte/ability-score-datatable)
 
 ---
 

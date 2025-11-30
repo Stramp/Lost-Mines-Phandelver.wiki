@@ -6,6 +6,7 @@
 > Este guia explica como implementar e executar testes automatizados no projeto MyProject2 usando o **Automation Test Framework** do Unreal Engine 5.7.
 >
 
+>___
 </details>
 
 ## 📚 Referências Oficiais
@@ -23,7 +24,7 @@
 >
 > **Base de navegação:** `dev.epicgames.com/documentation/en-us/unreal-engine/`
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 O Que Testar
@@ -53,7 +54,7 @@
 > - `ParseOptionsString()` em `ChoiceHelpers.cpp` - ✅ 7 testes
 > - `FindCharacterDataComponent()` em `ComponentHelpers.cpp` - ✅ 3 testes
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>❌ Não Precisa Testar</b></summary>
 
@@ -64,7 +65,7 @@
 > - ❌ Simple wrappers de Unreal API
 > - ❌ Código gerado automaticamente
 >
-</details>
+>___</details>
 ---
 
 ## 🏗️ Estrutura de Testes
@@ -97,7 +98,7 @@
 > - **Testes Unitários:** Cada módulo tem uma pasta `Tests/` com seus arquivos de teste (próximos ao código testado)
 > - **Testes de Integração:** Centralizados em `Tests/Integration/` (testam fluxos completos entre múltiplos sistemas)
 >
-</details>
+>___</details>
 ---
 
 ## 💻 Padrões de Teste
@@ -109,7 +110,7 @@
 >
 
 > ```cpp
-</details>
+>___</details>
     #include "Misc/AutomationTest.h"
     #include "Utils/ComponentHelpers.h"
 
@@ -144,7 +145,7 @@
 >
 
 > ```cpp
-</details>
+>___</details>
     #include "Misc/AutomationTest.h"
     #include "Utils/ComponentHelpers.h"
 
@@ -231,7 +232,7 @@
 > });
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🏃 Executando Testes
@@ -267,7 +268,7 @@
 > **Scripts do projeto:**
 >
 > ```bash
-</details>
+>___</details>
     # Todos os testes
     run_tests.bat
 
@@ -304,7 +305,7 @@
 > -stdout
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 📝 Nomenclatura de Testes
@@ -324,7 +325,7 @@
 >
 > **Padrão:** `<Módulo>.<Classe>.<Função>_<Condição>_<ResultadoEsperado>`
 >
-</details>
+>___</details>
 ---
 
 ## ✅ Casos de Teste Obrigatórios
@@ -351,7 +352,7 @@
 > - ✅ Com FeatName inexistente → retorna nullptr
 > - ✅ Com FeatDataTable nullptr → retorna nullptr
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Para Funções de Cálculo</b></summary>
 
@@ -374,7 +375,7 @@
 > - ✅ Com string vazia → retorna array vazio
 > - ✅ Sem chave "Prerequisites" → retorna array vazio
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 Regras de Teste
@@ -407,7 +408,7 @@
 > - Nome do teste deve deixar claro o que está sendo testado
 > - Se precisa testar múltiplas coisas, criar múltiplos testes
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🚨 REGRA CRÍTICA: Testes NUNCA Podem Ter Lógica Interna</b></summary>
 
@@ -512,7 +513,7 @@
 >
 > **Regra de Ouro:**
 >
-</details>
+>___</details>
     > **"Se você pode remover a função sendo testada e o teste ainda passa, o teste está errado."**
 
     **Checklist:**
@@ -534,7 +535,7 @@
 
     > **Guias e Documentação:**
 
-    > - **[TDD Complete Guide](tdd-complete-guide)** - Guia completo de Test-Driven Development
+    > - **[TDD Complete Guide](02-TDD/05-guias/testes/02-TDD/05-guias/testes/tdd-complete-guide)** - Guia completo de Test-Driven Development
     > - Ciclo Red-Green-Refactor
     > - Princípios fundamentais
     > - Quando aplicar TDD
@@ -543,10 +544,10 @@
 
     > **Regras e Padrões:**
 
-    > - **[Regras de TDD](../../../.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
-    > - **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
-    > - **[Clean Code](../../../.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
-    > - **[Arquitetura](../architecture)** - Arquitetura técnica do projeto
+    > - **[Regras de TDD](02-TDD/05-guias/testes/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
+    > - **[Regras de Teste](02-TDD/05-guias/testes/.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
+    > - **[Clean Code](02-TDD/05-guias/testes/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
+    > - **[Arquitetura](02-TDD/05-guias/testes/02-TDD/05-guias/architecture)** - Arquitetura técnica do projeto
 
     > **Exemplos:**
 
@@ -578,7 +579,7 @@
 >
 > **Total:** 275+ testes implementados e funcionando
 >
-</details>
+>___</details>
 ---
 
 ## 💡 Dicas
@@ -600,7 +601,7 @@
 > - ❌ Wrapper direto de Unreal API
 > - ❌ Código temporário (mas lembre-se: não deveria ter código temporário!)
 >
-</details>
+>___</details>
 ---
 
 ## 🧪 Testes de Integração End-to-End
@@ -623,7 +624,7 @@
 > - Testam interação entre múltiplos componentes
 > - Mais lentos (testam sistemas completos)
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Testes de Integração Implementados</b></summary>
 
@@ -638,7 +639,7 @@
 > **Executar Testes de Integração:**
 >
 > ```bash
-</details>
+>___</details>
     # Todos os testes de integração
     run_tests.bat MyProject2.Integration
 
@@ -646,7 +647,7 @@
     run_tests.bat MyProject2.Integration.CharacterCreation
     ```
 
-    **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README)**
+    **📖 Para mais detalhes, veja [Tests/Integration/README.md](02-TDD/05-guias/testes/Source/MyProject2/Tests/Integration/README)**
 
 ---
 
@@ -665,7 +666,7 @@
 > - ✅ Melhora qualidade do código
 > - ✅ Reduz regressões
 >
-</details>
+>___</details>
 
 ---
 

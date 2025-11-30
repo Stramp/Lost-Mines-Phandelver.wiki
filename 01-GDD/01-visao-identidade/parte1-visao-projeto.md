@@ -7,6 +7,7 @@
 
 > Este documento estabelece a visão fundamental do projeto, definindo identidade, mecânicas principais e escopo técnico. Baseado no questionário de fundação, serve como referência para todas as decisões de design e desenvolvimento.
 
+>___
 </details>
 
 ---
@@ -21,7 +22,7 @@
 > Uma versão fiel e adaptada da campanha **Minas de Phandelver** para jogar uma experiência de RPG de mesa com jogabilidade **ACTION** e não em turnos.
 >
 > "É como uma experiencia de RPG de mesa num mundo de games actions"
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏛️ A.2. Os 3 Pilares de Design</b></summary>
 
@@ -61,6 +62,7 @@
 >
 > **Regra de Corte:** Qualquer mecânica que não suporte esses pilares deve ser cortada para manter a integridade da adaptação.
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>👤 A.3. A Fantasia do Jogador</b></summary>
@@ -89,6 +91,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🌐 A.4. Público e Plataforma</b></summary>
@@ -131,6 +134,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -163,6 +167,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔄 B.2. O Loop Minuto-a-Minuto</b></summary>
@@ -199,6 +204,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏆 B.3. Condição de Vitória/Derrota</b></summary>
@@ -232,6 +238,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 B.4. A "Cola" do Sistema</b></summary>
@@ -259,6 +266,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -282,6 +290,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 C.2. Tecnologia</b></summary>
@@ -312,6 +321,7 @@
 >
 > </details>
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔊 C.3. Áudio</b></summary>
@@ -352,6 +362,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -375,6 +386,7 @@
 >
 > **Próximo Passo:** Continuar desenvolvimento seguindo o GDD completo
 
+>___
 </details>
 
 ---
@@ -384,10 +396,11 @@
 
 > **Documentos Relacionados:**
 >
-> - [Dashboard GDD](../dashboard-template) - Visão geral do projeto
-> - [📝 Versão Questionário (para preencher)](parte1-questionario-fundacao)
-> - [✅ Versão Completa (questionário preenchido)](parte1-questionario-fundacao-completo)
+> - [Dashboard GDD](01-GDD/01-visao-identidade/01-GDD/dashboard-template) - Visão geral do projeto
+> - [📝 Versão Questionário (para preencher)](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/parte1-questionario-fundacao)
+> - [✅ Versão Completa (questionário preenchido)](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/parte1-questionario-fundacao-completo)
 
+>___
 </details>
 
 ---

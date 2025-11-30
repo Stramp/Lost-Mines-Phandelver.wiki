@@ -7,6 +7,7 @@
 
 > Sistema completo de diálogos ramificados seguindo a narrativa da campanha Phandelver. Múltiplas escolhas que afetam o desenrolar da história e relacionamento com NPCs.
 
+>___
 </details>
 
 ---
@@ -33,6 +34,7 @@
 > - **Intuição:** Requer teste de Intuição (WIS)
 > - **Ação Especial:** Escolha que desbloqueia conteúdo especial
 
+>___
 </details>
 
 ---
@@ -59,6 +61,7 @@
 > - **Nezznar (Black Spider):** Drow, antagonista final
 > - **Reidoth:** Druida, Thundertree
 
+>___
 </details>
 
 ---
@@ -109,6 +112,7 @@
 > - **Opção 3 (Sucesso):** Desbloqueia facção "Guilda dos Lordes"
 > - **Opção 4:** Recompensa maior (100 GP) + atitude melhorada
 
+>___
 </details>
 
 ---
@@ -118,12 +122,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Rest](rest)
-> - [→ Próxima: Sistema de Quests](quests) | [→ Próxima: Sistema de Equipamentos](equipamentos)
-> - [📖 Narrativa - Personagens](../04-narrativa/personagens)
-> - [📊 Dashboard GDD](../dashboard-template)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Rest](01-GDD/02-mecanicas/01-GDD/02-mecanicas/rest)
+> - [→ Próxima: Sistema de Quests](01-GDD/02-mecanicas/01-GDD/02-mecanicas/quests) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
+> - [📖 Narrativa - Personagens](01-GDD/02-mecanicas/01-GDD/04-narrativa/personagens)
+> - [📊 Dashboard GDD](01-GDD/02-mecanicas/01-GDD/dashboard-template)
 
+>___
 </details>
 
 ---

@@ -22,6 +22,7 @@
 > - Ciclo 1.1 (Setup Projeto) ✅
 > - Ciclo 2.1 (Data Table de Raças) ✅
 
+>___
 </details>
 
 ---

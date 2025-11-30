@@ -17,6 +17,7 @@
 > | `Description` | `FText` | Descrição do atributo (localizável) |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -34,15 +35,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [🏋️ SkillDataTable](./skill-datatable) - Skills associadas aos Ability Scores
-- [👤 RaceDataTable](../personagem/race-datatable) - Bônus raciais de Ability Scores
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [🏋️ SkillDataTable](02-TDD/05-guias/data-tables/suporte/skill-datatable) - Skills associadas aos Ability Scores
+- [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Bônus raciais de Ability Scores
 
 ---
 

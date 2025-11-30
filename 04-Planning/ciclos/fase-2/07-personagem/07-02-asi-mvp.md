@@ -20,6 +20,7 @@
 > - Ciclo 7.1 (Sistema de Level Up MVP)
 > - Ciclo 3.3 (Ability Modifiers MVP) ✅
 
+>___
 </details>
 
 ---

@@ -20,6 +20,7 @@
 > - Ciclo 8.10 (Sistema de Venda/Compra)
 > - Ciclo 12.5 (IA de NPCs)
 
+>___
 </details>
 
 ---

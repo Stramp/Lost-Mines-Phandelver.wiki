@@ -44,6 +44,7 @@
 >
 > **Referência:** [Write C++ Tests](https://dev.epicgames.com/documentation/en-us/unreal-engine/write-cplusplus-tests-in-unreal-engine)
 
+>___
 </details>
 
 <details>
@@ -67,14 +68,15 @@
 > -stdout
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [📝 Nomenclatura de Testes](./nomenclatura)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [📝 Nomenclatura de Testes](02-TDD/05-guias/testes/02-TDD/05-guias/testes/nomenclatura)
 
 ---
 

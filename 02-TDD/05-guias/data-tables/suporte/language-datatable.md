@@ -18,6 +18,7 @@
 > | `Type` | `FName` | Tipo: "Standard", "Exotic" |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -36,15 +37,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [👤 RaceDataTable](../personagem/race-datatable) - Idiomas raciais
-- [📜 BackgroundDataTable](../personagem/background-datatable) - Idiomas de background
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Idiomas raciais
+- [📜 BackgroundDataTable](02-TDD/05-guias/data-tables/personagem/background-datatable) - Idiomas de background
 
 ---
 

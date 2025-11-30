@@ -7,6 +7,7 @@
 
 > Definições técnicas de hardware e limitações de escopo inicial.
 
+>___
 </details>
 
 ---
@@ -32,4 +33,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Mecânicas](../02-mecanicas/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/index) | [→ Próxima Seção: Mecânicas](01-GDD/01-visao-identidade/01-GDD/02-mecanicas/index)

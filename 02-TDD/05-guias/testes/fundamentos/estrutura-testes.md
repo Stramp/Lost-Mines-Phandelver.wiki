@@ -27,15 +27,16 @@
 > - **Testes Unitários:** Cada módulo tem uma pasta `Tests/` com seus arquivos de teste (próximos ao código testado)
 > - **Testes de Integração:** Centralizados em `Tests/Integration/` (testam fluxos completos entre múltiplos sistemas)
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index)
-- [🎯 O Que Testar](./o-que-testar)
-- [💻 Padrões de Teste](./padroes-teste)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/index)
+- [🎯 O Que Testar](02-TDD/05-guias/testes/fundamentos/o-que-testar)
+- [💻 Padrões de Teste](02-TDD/05-guias/testes/fundamentos/padroes-teste)
 
 ---
 

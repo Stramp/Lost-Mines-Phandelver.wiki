@@ -7,6 +7,7 @@
 
 > Sistema de combate adaptado do D&D 5e (baseado em turnos) para tempo real, mantendo fidelidade às regras oficiais do Player's Handbook (PHB). Todas as mecânicas seguem as regras D&D 5e, adaptadas para gameplay em tempo real.
 
+>___
 </details>
 
 ---
@@ -31,7 +32,7 @@
 >
 > > **Status:** Esta mecânica está sendo considerada para implementação futura, possivelmente alinhada com sistema de Surprise e emboscadas coordenadas no início do combate.
 > >
-> > - **📖 Ver mais detalhes:** [Ready Action - Ideias Futuras](ideias-futuras/ready-action-emboscada)
+> > - **📖 Ver mais detalhes:** [Ready Action - Ideias Futuras](01-GDD/02-mecanicas/01-GDD/02-mecanicas/ideias-futuras/ready-action-emboscada)
 > > - **Nota:** Não será implementada no MVP, pode ser adicionada em atualização futura
 > >
 >___
@@ -146,8 +147,9 @@
 > - **Efeito D&D 5e:** Conjura magia conforme regras de spellcasting
 > - **Adaptação:** Sistema de spellcasting em tempo real
 > - **Cooldown:** Baseado no nível da magia (nível 1 = 6s, nível 2 = 7s, nível 3 = 8s, etc.)
-> - **📖 Ver também:** [Spellcasting](../03-ia-comportamento/spellcasting)
+> - **📖 Ver também:** [Spellcasting](01-GDD/02-mecanicas/01-GDD/03-ia-comportamento/spellcasting)
 
+>___
 </details>
 
 ---
@@ -214,7 +216,7 @@
 > - **Personagem com Chain Mail (AC 16), DEX +3:** AC = **16** (sem bônus de DEX)
 > - **Personagem com Scale Mail (AC 14), DEX +4, Escudo:** AC = 14 + 2 (DEX limitado) + 2 (escudo) = **18**
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de AC](../../02-TDD/04-regras-dnd/combate/ac-calculation-algorithm)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de AC](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate/ac-calculation-algorithm)
 >
 > **✅ Decisão: Feedback Visual de AC**
 >
@@ -234,6 +236,7 @@
 > > - **AC Alto:** Partículas de defesa (aura leve) quando ataque é bloqueado
 > > - **Feedback Diferencial:** Esquiva (movimento rápido) vs Bloqueio (partículas estáticas)
 
+>___
 </details>
 
 ---
@@ -293,7 +296,7 @@
 > - **Exemplo:** Criatura com resistência a fogo recebe 10 de dano de fogo → **5 de dano**
 > - **Exemplo:** Criatura vulnerável a fogo recebe 10 de dano de fogo → **20 de dano**
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de Dano](../../02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de Dano](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
 >
 > **✅ Decisão: Feedback Visual de Resistências/Vulnerabilidades**
 >
@@ -304,6 +307,7 @@
 > > - **Texto Flutuante:** "RESISTENTE!" (laranja) ou "VULNERÁVEL!" (vermelho) quando aplicado
 > > - **Partículas:** Efeito visual sutil baseado no tipo de dano
 
+>___
 </details>
 
 ---
@@ -328,7 +332,7 @@
 > If Attack Roll < Target AC: Miss (errou)
 > ```
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Attack Roll](../../02-TDD/04-regras-dnd/combate/attack-roll-algorithm)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Attack Roll](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate/attack-roll-algorithm)
 > ```
 >
 > **Natural 20 (Crítico):**
@@ -378,6 +382,7 @@
 > - Se passar: efeito reduzido ou nenhum efeito
 > - Se falhar: efeito completo
 
+>___
 </details>
 
 ---
@@ -415,6 +420,7 @@
 > > - **Feedback:** Texto "BLOQUEADO POR COBERTURA!" quando ataque é bloqueado
 > > - **Raycast Visual:** Linha de raycast mostra quando cobertura está ativa (opcional, modo debug)
 
+>___
 </details>
 
 ---
@@ -439,6 +445,7 @@
 > - **Armas de Longo Alcance:** 60m (200 pés) - arcos longos, bestas pesadas
 > - **Desvantagem:** Ataques à distância têm desvantagem se alvo está além do alcance normal (mas dentro do alcance longo)
 
+>___
 </details>
 
 <details>
@@ -458,10 +465,11 @@
 > - **Vantagem:** Criaturas voadoras geralmente não têm cobertura (estão no ar)
 > - **Desvantagem:** Criaturas voadoras podem se mover rapidamente (dificulta acertar)
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/02-TDD/08-pseudocodigo/combate/combat-system)
 >
-> **📖 Ver detalhes completos:** [Física e Interação - Movimento Aéreo](fisica-interacao.md#movimento-aéreo-voo)
+> **📖 Ver detalhes completos:** [Física e Interação - Movimento Aéreo](01-GDD/02-mecanicas/01-GDD/02-mecanicas/fisica-interacao.md#movimento-aéreo-voo)
 
+>___
 </details>
 
 ---
@@ -505,6 +513,7 @@
 > > - **UI:** Botão "Ataque de Oportunidade" aparece quando inimigo sai do alcance
 > > - **Justificativa:** Inimigos agem automaticamente (IA), jogador tem controle tático
 
+>___
 </details>
 
 ---
@@ -575,6 +584,7 @@
 > > - **Multiplayer:** Jogadores podem usar ressurreição em aliados
 > > - **Componentes:** Componentes mágicos podem ser comprados em Phandalin
 
+>___
 </details>
 
 ---
@@ -621,6 +631,7 @@
 > > - **UI:** Mostra DC do saving throw e resultado da rolagem
 > > - **Som:** Som de sucesso (verde) ou falha (vermelho)
 
+>___
 </details>
 
 ---
@@ -697,6 +708,7 @@
 > > - **Concentração:** Condições de concentração terminam quando concentração é quebrada
 > > - **Instantânea:** Condições instantâneas terminam no final do round
 
+>___
 </details>
 
 ---
@@ -753,6 +765,7 @@
 > > - **Efeitos Visuais:** Partículas baseadas no tipo (fogo, gelo, raio, etc.)
 > > - **Som:** Som específico para cada tipo de dano
 
+>___
 </details>
 
 ---
@@ -790,6 +803,7 @@
 > > - **Velocidade Opcional:** DEX pode reduzir cooldowns em 5-10% (opcional, para balanceamento)
 > > - **Justificativa:** Mantém gameplay fluido, sem necessidade de ordem de turnos
 
+>___
 </details>
 
 ---
@@ -832,6 +846,7 @@
 > > - **SFX de Condições:** Sons específicos para cada condição (veneno, stun, etc.)
 > > - **SFX de Tipos de Dano:** Sons específicos para cada tipo (fogo, gelo, raio, etc.)
 
+>___
 </details>
 
 ---
@@ -952,6 +967,7 @@
 >
 > **Resultado:** Goblin está protegido pela cobertura, dificultando acertá-lo.
 
+>___
 </details>
 
 ---
@@ -963,7 +979,7 @@
 
 > **Adaptação de Turnos:**
 >
-> - [x] ~~Como implementar "Ready Action" em tempo real?~~ ⚠️ **Consideração Futura** - Ver [Ideias Futuras](ideias-futuras/ready-action-emboscada)
+> - [x] ~~Como implementar "Ready Action" em tempo real?~~ ⚠️ **Consideração Futura** - Ver [Ideias Futuras](01-GDD/02-mecanicas/01-GDD/02-mecanicas/ideias-futuras/ready-action-emboscada)
 > - [x] Como balancear velocidade de combate (cooldowns)? ✅ **Decidido:** Ataques básicos 6s, magias baseado no nível, cantrips sem cooldown
 >
 > **Ações:**
@@ -1026,6 +1042,7 @@
 > - [x] Quais feedbacks visuais serão implementados? ✅ **Decidido:** Dano flutuante, HP bar, acerto/erro/crítico, status, bloqueio/esquiva/resistência
 > - [x] Quais feedbacks sonoros serão implementados? ✅ **Decidido:** Ataque, erro, crítico, morte, bloqueio, esquiva, condições, tipos de dano
 
+>___
 </details>
 
 ---
@@ -1035,20 +1052,20 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistemas de Personagem](sistemas-personagem)
-> - [→ Próxima: Sistema de Equipamentos](equipamentos)
-> - [📖 Sistema de Inventário](inventario)
-> - [📖 Sistema de Rest](rest)
-> - [📖 Sistema de Spellcasting](spellcasting) - Magias em combate
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistemas de Personagem](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistemas-personagem)
+> - [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
+> - [📖 Sistema de Inventário](01-GDD/02-mecanicas/01-GDD/02-mecanicas/inventario)
+> - [📖 Sistema de Rest](01-GDD/02-mecanicas/01-GDD/02-mecanicas/rest)
+> - [📖 Sistema de Spellcasting](01-GDD/02-mecanicas/01-GDD/02-mecanicas/spellcasting) - Magias em combate
 **📖 Documentação Técnica (TDD):**
 
 Para implementação técnica, consulte:
 
-- **[TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema completo de combate
-- **[TDD: Algoritmos de Combate](../../02-TDD/04-regras-dnd/combate/index)** - Algoritmos técnicos (AC, Dano, Ataque)
-- **[TDD: Data Tables - Combate](../../02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable, DamageTypeDataTable, ConditionDataTable
-- **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de combate
+- **[TDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema completo de combate
+- **[TDD: Algoritmos de Combate](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/combate/index)** - Algoritmos técnicos (AC, Dano, Ataque)
+- **[TDD: Data Tables - Combate](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable, DamageTypeDataTable, ConditionDataTable
+- **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de combate
 
 </details>
 

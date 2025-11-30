@@ -20,6 +20,7 @@
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 > - Ciclo 3.3 (Ability Modifiers MVP) ✅
 
+>___
 </details>
 
 ---

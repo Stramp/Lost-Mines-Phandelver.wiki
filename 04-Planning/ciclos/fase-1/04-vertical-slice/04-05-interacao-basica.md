@@ -22,6 +22,7 @@
 > - Ciclo 1.7 (Sistema de Input MVP)
 > - Ciclo 4.2 (Personagem Controlável MVP)
 
+>___
 </details>
 
 ---

@@ -12,14 +12,15 @@
 > - ✅ Melhora qualidade do código
 > - ✅ Reduz regressões
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [🧪 Testes de Integração](./integracao/testes-integracao)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [🧪 Testes de Integração](02-TDD/05-guias/testes/02-TDD/05-guias/testes/integracao/testes-integracao)
 
 ---
 

@@ -6,6 +6,7 @@
 > Este guia fornece instruções passo a passo para configurar o ambiente de desenvolvimento do projeto MyProject2 do zero, permitindo replicar completamente o projeto.
 >
 
+>___
 </details>
 
 ## 🔧 Pré-requisitos
@@ -26,7 +27,7 @@
 > - **Cursor/VS Code** - IDE recomendada para desenvolvimento
 > - **LLVM/clangd** - Para autocomplete e linting (opcional)
 >
-</details>
+>___</details>
 ---
 
 ## 📥 Passo 1: Clonar o Repositório
@@ -43,7 +44,7 @@
 
 > **Nota:** Substitua `<repository-url>` pela URL real do repositório Git.
 >
-</details>
+>___</details>
 ---
 
 ## 🎮 Passo 2: Instalar Unreal Engine 5.7
@@ -60,7 +61,7 @@
 > 4. Selecione **5.7** e instale
 > 5. Aguarde a instalação completa
 >
-</details>
+>___</details>
     ### 2.2 Verificar Instalação
 
     O Unreal Engine 5.7 deve estar instalado em:
@@ -100,7 +101,7 @@
 > - O caminho completo onde você clonou o repositório
 > - Exemplo: `F:\UNREAL GAME\MyProject2`
 >
-</details>
+>___</details>
     ### 3.2 Gerar Arquivos (Método 1: Unreal Editor)
 
     **Recomendado para primeira vez:**
@@ -156,7 +157,7 @@
 >
 > **Nota:** A primeira compilação pode levar 5-15 minutos dependendo do hardware.
 >
-</details>
+>___</details>
     ### 4.2 Compilar no Cursor/VS Code
 
     1. Abra o workspace: `File → Open Workspace from File → MyProject2.code-workspace`
@@ -202,7 +203,7 @@
 > └── MyProject2Editor.target.cs  ← Deve existir
 > ```
 >
-</details>
+>___</details>
     ### 5.2 Verificar no Editor
 
     1. Abra o projeto no Unreal Editor
@@ -230,7 +231,7 @@
 > **Importante:** Antes de criar personagens, você precisa configurar os Data Tables.
 >
 
-> **📖 Para instruções completas, veja [docs/technical/guides/data-tables-setup.md](data-tables-setup)**
+> **📖 Para instruções completas, veja [docs/technical/guides/data-tables-setup.md](02-TDD/05-guias/setup/02-TDD/05-guias/setup/data-tables-setup)**
 >
 > **Resumo rápido:**
 >
@@ -244,7 +245,7 @@
 >
 > 3. Preencha com dados válidos (exemplos na documentação)
 >
-</details>
+>___</details>
 ---
 
 ## 🐛 Troubleshooting
@@ -261,7 +262,7 @@
 > 2. Verifique o caminho de instalação
 > 3. Tente abrir o projeto pelo Epic Games Launcher
 >
-</details>
+>___</details>
     ### Problema: Erro de Compilação
 
     **Solução:**
@@ -289,7 +290,7 @@
     2. Substitua pelos seus caminhos reais
     3. Use variáveis de ambiente se preferir
 
-    **📖 Para mais troubleshooting, veja [docs/technical/guides/workflows/troubleshooting.md](../workflows/troubleshooting)**
+    **📖 Para mais troubleshooting, veja [docs/technical/guides/workflows/troubleshooting.md](02-TDD/05-guias/setup/02-TDD/05-guias/workflows/troubleshooting)**
 
 ---
 
@@ -312,7 +313,7 @@
 >
 > **Se todos os itens estão marcados, o setup está completo! ✅**
 >
-</details>
+>___</details>
 ---
 
 ## 🚀 Próximos Passos
@@ -323,11 +324,11 @@
 > Após completar o setup:
 >
 
-> 1. **Leia o [Guia de Início Rápido](getting-started)** - Criar primeiro personagem
-> 2. **Configure Data Tables** - [Guia de Data Tables](data-tables-setup)
-> 3. **Explore a Arquitetura** - [ARCHITECTURE.md](../../../ARCHITECTURE)
-> 4. **Execute Testes** - [Guia de Testes](../testing/testing)
+> 1. **Leia o [Guia de Início Rápido](02-TDD/05-guias/setup/02-TDD/05-guias/setup/getting-started)** - Criar primeiro personagem
+> 2. **Configure Data Tables** - [Guia de Data Tables](02-TDD/05-guias/setup/02-TDD/05-guias/setup/data-tables-setup)
+> 3. **Explore a Arquitetura** - [ARCHITECTURE.md](02-TDD/05-guias/setup/ARCHITECTURE)
+> 4. **Execute Testes** - [Guia de Testes](02-TDD/05-guias/setup/02-TDD/05-guias/testing/testing)
 >
-> **📖 Para documentação completa, veja [docs/index.md](../../index)**
+> **📖 Para documentação completa, veja [docs/index.md](02-TDD/05-guias/setup/02-TDD/index)**
 >
-</details>
+>___</details>

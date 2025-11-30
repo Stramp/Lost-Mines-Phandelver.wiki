@@ -21,6 +21,7 @@
 > - Ciclo 14.1 (Sistema de XP por Encontro)
 > - Ciclo 14.2 (Sistema de XP por Nível)
 
+>___
 </details>
 
 ---

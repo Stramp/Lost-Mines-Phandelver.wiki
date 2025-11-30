@@ -7,6 +7,7 @@
 
 > Análise demográfica e psicográfica dos jogadores, incluindo tipos de jogadores (Bartle Types).
 
+>___
 </details>
 
 ---
@@ -33,4 +34,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Pilares de Design](pilares-design)
+**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/index) | [→ Próxima: Pilares de Design](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/pilares-design)

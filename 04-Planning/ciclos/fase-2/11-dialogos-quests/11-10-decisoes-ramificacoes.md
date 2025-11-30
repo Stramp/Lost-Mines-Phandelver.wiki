@@ -20,6 +20,7 @@
 > - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
 > - Ciclo 11.3 (Sistema de Quests MVP)
 
+>___
 </details>
 
 ---

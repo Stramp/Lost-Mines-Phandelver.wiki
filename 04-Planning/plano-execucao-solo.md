@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27
 
-**Baseado em:** [Roadmap](../../04-Planning/roadmap/Roadmap) e [Metodologia Ágil](../../Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Roadmap](04-Planning/04-Planning/roadmap/Roadmap) e [Metodologia Ágil](04-Planning/Referencias-Tecnicas/MetodologiaAgil)
 
 **Metodologia:** Personal Kanban + Micro-Milestones (2-4 horas por tarefa)
 
@@ -21,6 +21,7 @@
 >
 > **Estrutura:** Cada categoria do roadmap é quebrada em subcategorias e micro-tarefas específicas.
 
+>___
 </details>
 
 ---
@@ -1736,6 +1737,7 @@
 >
 > **Prioridade:** Sempre seguir ordem do roadmap (Fase 1 → 2 → 3)
 
+>___
 </details>
 
 ---

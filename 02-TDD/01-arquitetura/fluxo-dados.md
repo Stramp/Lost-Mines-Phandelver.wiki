@@ -90,10 +90,11 @@
 > 2. **Servidor:** CharacterSheetComponent carrega do Data Asset → Aplica regras → CharacterDataComponent armazena dados replicáveis
 > 3. **Cliente:** CharacterDataComponent recebe dados replicados → Feature Components usam os dados
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](index) | [→ CreateSheet](createsheet)
+**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/02-TDD/01-arquitetura/index) | [→ CreateSheet](02-TDD/01-arquitetura/02-TDD/01-arquitetura/createsheet)
 
 **Última atualização:** 2024-12-27

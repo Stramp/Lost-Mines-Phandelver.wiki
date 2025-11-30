@@ -15,6 +15,7 @@
 
 > Sistema modular com motores desacoplados para cálculo de ability scores finais. Arquitetura genérica que funciona tanto no Data Asset quanto em Widgets.
 
+>___
 </details>
 
 ## FCharacterSheetCore
@@ -256,17 +257,18 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 >     style Validate fill:#fff3e0
 > ```
 >
-> **📖 [Ver documentação completa do Core](../../01-arquitetura/createsheet)**
+> **📖 [Ver documentação completa do Core](02-TDD/02-api/motores/02-TDD/01-arquitetura/createsheet)**
 
+>___
 </details>
 
 ---
 
 ## 📖 Motores Disponíveis
 
-- **[PointBuyMotor](point-buy-motor)** - Motor de Point Buy para criação de personagem
-- **[MulticlassMotor](multiclass-motor)** - Motor de Multiclasse para validação e aplicação de regras
-- **[RaceBonusMotor](race-bonus-motor)** - Motor de Bônus Raciais para aplicação de bônus
+- **[PointBuyMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/point-buy-motor)** - Motor de Point Buy para criação de personagem
+- **[MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor)** - Motor de Multiclasse para validação e aplicação de regras
+- **[RaceBonusMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/race-bonus-motor)** - Motor de Bônus Raciais para aplicação de bônus
 
 ---
 
@@ -275,8 +277,9 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes](../componentes/index)** - Componentes que usam os motores
-> - **[Helpers](../helpers/index)** - Funções helper usadas pelos motores
-> - **[Índice da API](../index)** - Organização da API
+> - **[Componentes](02-TDD/02-api/motores/02-TDD/02-api/componentes/index)** - Componentes que usam os motores
+> - **[Helpers](02-TDD/02-api/motores/02-TDD/02-api/helpers/index)** - Funções helper usadas pelos motores
+> - **[Índice da API](02-TDD/02-api/motores/02-TDD/02-api/index)** - Organização da API
 
+>___
 </details>

@@ -14,6 +14,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - **Estilo acadêmico mas acessível** para conteúdo denso em informação
 > - **Referências concretas** a exemplos reais (jogos, desenvolvedores, ferramentas)
 
+>___
 </details>
 
 ---
@@ -45,6 +46,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Linguagem acadêmica mas acessível
 > - Parágrafos longos e densos em informação
 
+>___
 </details>
 
 ---
@@ -78,6 +80,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Numeração hierárquica mantida dentro dos colapsos
 > - Blocos de citação (`>`) para hierarquia visual adicional
 
+>___
 </details>
 
 ---
@@ -113,6 +116,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Referências a exemplos concretos
 > - Linguagem descritiva e precisa
 
+>___
 </details>
 
 ---
@@ -148,6 +152,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Tabelas podem estar dentro de colapsos para melhor navegação
 > - Usar blocos de citação (`>`) quando dentro de seções colapsadas
 
+>___
 </details>
 
 ---
@@ -186,6 +191,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Exemplos podem estar em colapsos separados por categoria
 > - Usar emojis descritivos (✅ para correto, ❌ para errado)
 
+>___
 </details>
 
 ---
@@ -234,6 +240,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Usar hierarquia visual com blocos de citação aninhados
 > - Emojis descritivos (📚 para estudos, 💡 para insights)
 
+>___
 </details>
 
 ---
@@ -277,6 +284,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Subcategorias em colapsos aninhados
 > - Usar emojis (🎯 para recomendações, 🔧 para tecnologia)
 
+>___
 </details>
 
 ---
@@ -308,6 +316,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Seção de referências pode estar em colapso no final
 > - Links organizados em lista dentro de blocos de citação
 
+>___
 </details>
 
 ---
@@ -323,6 +332,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 >
 > **Micro-Milestones:** Quebre tarefas grandes em unidades que possam ser concluídas em uma sessão de 2 a 4 horas. Isso gera motivação constante e ajuda a identificar erros de arquitetura cedo. A fragmentação de tarefas macro (ex: "Implementar sistema de magias") em micro-tarefas atômicas (ex: "Configurar estrutura de dados para o feitiço 'Mísseis Mágicos'", "Criar efeito visual de impacto do projétil de força", "Implementar subtração de slots de magia ao conjurar") não apenas facilita o rastreamento de progresso, mas também expõe dependências arquiteturais e problemas de design antes que sejam incorporados profundamente no código. Cada micro-milestone concluído representa um incremento verificável de funcionalidade, criando um ciclo de feedback positivo que mantém o desenvolvedor engajado mesmo em projetos de longa duração.
 
+>___
 </details>
 
 ---
@@ -336,6 +346,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 >
 > **Composição sobre Herança:** Em vez de hierarquias rígidas, use componentes modulares (ex: um objeto tem componente Inflamável e Comestível). Isso permite interações sistêmicas emergentes como em Caves of Qud. A herança tradicional (ex: `class Item : public GameObject`, `class Weapon : public Item`, `class Sword : public Weapon`) cria árvores de herança profundas e rígidas que dificultam a combinação de características. A composição por componentes (ex: um objeto pode ter `UFlammableComponent`, `UEdibleComponent`, `UWeaponComponent`, `UPoisonableComponent`) permite que características sejam combinadas dinamicamente, criando comportamentos emergentes. Um item pode ser simultaneamente uma arma, inflamável, e comestível, permitindo interações como "comer uma espada envenenada que está em chamas" - comportamento que não foi explicitamente programado, mas emerge da interação dos componentes. Este padrão é fundamental em jogos como Caves of Qud, onde a complexidade sistêmica emerge de componentes simples combinados de forma não-linear.
 
+>___
 </details>
 
 ---
@@ -349,6 +360,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 >
 > **Pilares de Design:** Defina 3 pilares imutáveis (ex: "Combate Tático", "Interação Elemental", "Narrativa Ramificada"). Se uma ideia não fortalece um desses pilares, ela deve ser cortada impiedosamente. Para um desenvolvedor solo, a disciplina de escopo é crítica. Cada feature adicionada multiplica a complexidade de manutenção, testes, e integração. Os pilares de design servem como filtro objetivo para decisões de escopo: se uma mecânica proposta não contribui diretamente para um dos três pilares fundamentais, ela deve ser rejeitada, independentemente de quão "legal" ou "interessante" pareça. Esta disciplina previne o "feature creep" que é a causa de morte de muitos projetos solo ambiciosos.
 
+>___
 </details>
 
 ---
@@ -362,6 +374,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 >
 > **Ferramentas Próprias:** Gaste tempo criando ferramentas de edição dentro da engine. É mais rápido criar um "Gerador de Quests" do que escrever 100 quests à mão. Para um desenvolvedor solo, o investimento inicial em ferramentas de automação paga dividendos exponenciais. Um editor de quests customizado dentro do Unreal Engine, por exemplo, pode permitir que o desenvolvedor crie quests através de uma interface visual, com validação automática de pré-requisitos, geração automática de objetivos secundários, e integração direta com sistemas de diálogo e recompensas. O tempo investido em criar esta ferramenta (ex: 1-2 semanas) é recuperado após criar apenas algumas dezenas de quests, e continua gerando economia de tempo para centenas de quests futuras. Esta filosofia de "automatizar o repetitivo, manualizar o único" é fundamental para projetos solo de grande escala.
 
+>___
 </details>
 
 ---
@@ -388,6 +401,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Listas com marcadores para itens relacionados
 > - Hierarquia clara com indentação
 
+>___
 </details>
 
 ---
@@ -438,6 +452,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 >   - ❌ Informações secundárias
 >   - ❌ Sub-seções aninhadas
 
+>___
 </details>
 
 ---
@@ -529,6 +544,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Melhor organização de conteúdo extenso
 > - Separadores `---` entre seções principais
 
+>___
 </details>
 
 ---
@@ -568,6 +584,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - [ ] Estrutura hierárquica está clara?
 > - [ ] Separadores `---` entre seções principais?
 
+>___
 </details>
 
 ---
@@ -577,7 +594,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 
 > **Documentação Relacionada:**
 >
-> - [Markdown Organization Rules](../../../../.cursor/rules/markdown-organization.mdc) - Padrões completos de organização visual
+> - [Markdown Organization Rules](Referencias-Tecnicas/.cursor/rules/markdown-organization.mdc) - Padrões completos de organização visual
 > - [GitHub Flavored Markdown - Details](https://github.github.com/gfm/)
 > - [HTML Details Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
 >
@@ -588,6 +605,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 > - Mantenha consistência nos estilos e emojis
 > - O objetivo é melhorar a legibilidade e organização, não complicar
 
+>___
 </details>
 
 ---

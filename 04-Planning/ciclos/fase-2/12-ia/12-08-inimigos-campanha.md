@@ -20,6 +20,7 @@
 > - Ciclo 5.2 (Data Table de Inimigos/Bestiário MVP)
 > - Ciclo 12.1 (FSM Completa para Inimigos)
 
+>___
 </details>
 
 ---

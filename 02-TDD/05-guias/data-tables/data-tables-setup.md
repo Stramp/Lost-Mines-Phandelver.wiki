@@ -6,6 +6,7 @@
 > Este guia explica como criar e configurar os Data Tables necessários para o sistema de fichas de personagem D&D 5e funcionar corretamente.
 >
 
+>___
 </details>
 
 ## 🎯 Data Tables Necessários
@@ -23,7 +24,7 @@
 >
 > **Importante:** Todos os Data Tables devem ser configurados antes de criar personagens.
 >
-</details>
+>___</details>
 ---
 
 ## 🏗️ Estrutura dos Data Tables
@@ -43,17 +44,17 @@
 >
 > **📖 Para estruturas completas, veja:**
 >
-> - **[RaceDataTable.h](../../../Source/MyProject2/Data/Tables/RaceDataTable.h)** - Estrutura `FRaceDataRow`
-> - **[ClassDataTable.h](../../../Source/MyProject2/Data/Tables/ClassDataTable.h)** - Estrutura `FClassDataRow`
-> - **[BackgroundDataTable.h](../../../Source/MyProject2/Data/Tables/BackgroundDataTable.h)** - Estrutura `FBackgroundDataRow`
-> - **[FeatDataTable.h](../../../Source/MyProject2/Data/Tables/FeatDataTable.h)** - Estrutura `FFeatDataRow`
+> - **[RaceDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/RaceDataTable.h)** - Estrutura `FRaceDataRow`
+> - **[ClassDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/ClassDataTable.h)** - Estrutura `FClassDataRow`
+> - **[BackgroundDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/BackgroundDataTable.h)** - Estrutura `FBackgroundDataRow`
+> - **[FeatDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/FeatDataTable.h)** - Estrutura `FFeatDataRow`
 >
 > **📖 Para mais detalhes sobre arquitetura de dados, veja:**
 >
-> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report)
-> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report)
+> - [Estrutura de Dados Ideal](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/ideal-data-structure-report)
+> - [Arquiteturas de Alta Performance](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/high-performance-architectures-report)
 >
-</details>
+>___</details>
 ---
 
 ## 🎨 Passo 1: Criar Race Data Table
@@ -69,7 +70,7 @@
 > 3. Selecione **Race Data Row** como Row Structure
 > 4. Nomeie como `DT_Races`
 >
-</details>
+>___</details>
     ### 1.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -101,7 +102,7 @@
     Traits: [] (sem traits base)
     ```
 
-    **📖 Para estrutura completa, veja [RaceDataTable.h](../../../Source/MyProject2/Data/Tables/RaceDataTable.h)**
+    **📖 Para estrutura completa, veja [RaceDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/RaceDataTable.h)**
 
 ---
 
@@ -117,7 +118,7 @@
 > 2. Selecione **Class Data Row** como Row Structure
 > 3. Nomeie como `DT_Classes`
 >
-</details>
+>___</details>
     ### 2.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -145,7 +146,7 @@
     ]
     ```
 
-    **📖 Para estrutura completa, veja [ClassDataTable.h](../../../Source/MyProject2/Data/Tables/ClassDataTable.h)**
+    **📖 Para estrutura completa, veja [ClassDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/ClassDataTable.h)**
 
 ---
 
@@ -161,7 +162,7 @@
 > 2. Selecione **Background Data Row** como Row Structure
 > 3. Nomeie como `DT_Backgrounds`
 >
-</details>
+>___</details>
     ### 3.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -185,7 +186,7 @@
     Equipment: ["Holy Symbol", "Prayer Book", "5 sticks of incense", ...]
     ```
 
-    **📖 Para estrutura completa, veja [BackgroundDataTable.h](../../../Source/MyProject2/Data/Tables/BackgroundDataTable.h)**
+    **📖 Para estrutura completa, veja [BackgroundDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/BackgroundDataTable.h)**
 
 ---
 
@@ -201,7 +202,7 @@
 > 2. Selecione **Feat Data Row** como Row Structure
 > 3. Nomeie como `DT_Feats`
 >
-</details>
+>___</details>
     ### 4.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -234,7 +235,7 @@
     }
     ```
 
-    **📖 Para estrutura completa, veja [FeatDataTable.h](../../../Source/MyProject2/Data/Tables/FeatDataTable.h)**
+    **📖 Para estrutura completa, veja [FeatDataTable.h](02-TDD/05-guias/data-tables/Source/MyProject2/Data/Tables/FeatDataTable.h)**
 
 ---
 
@@ -250,7 +251,7 @@
 > 2. Selecione **Character Sheet Data Asset**
 > 3. Nomeie como `DA_CharacterSheet_Test`
 >
-</details>
+>___</details>
     ### 5.2 Atribuir Data Tables
 
     No `CharacterSheetDataAsset` criado, na categoria **Data Tables**:
@@ -288,7 +289,7 @@
 > - [ ] Dropdowns aparecem no editor
 > - [ ] Sistema valida dados corretamente
 >
-</details>
+>___</details>
     ### Testar Configuração
 
     1. Crie um `CharacterSheetDataAsset`
@@ -303,12 +304,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](getting-started)** - Usar Data Tables para criar personagem
-> - **[API Reference](../../api)** - Estruturas completas dos Data Tables
-> - **[Arquitetura](../../architecture)** - Como Data Tables se integram ao sistema
-> - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais para referência
+> - **[Guia de Início Rápido](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/getting-started)** - Usar Data Tables para criar personagem
+> - **[API Reference](02-TDD/05-guias/data-tables/02-TDD/api)** - Estruturas completas dos Data Tables
+> - **[Arquitetura](02-TDD/05-guias/data-tables/02-TDD/architecture)** - Como Data Tables se integram ao sistema
+> - **[Regras D&D 5e](02-TDD/05-guias/data-tables/03 - TDD/dnd-rules/)** - Regras oficiais para referência
 >
 
+>___
 </details>
 
 ## 🐛 Troubleshooting
@@ -325,7 +327,7 @@
 > 2. Verifique se os Data Tables têm dados (não estão vazios)
 > 3. Verifique se a estrutura (Row Structure) está correta
 >
-</details>
+>___</details>
     ### Problema: Estrutura não encontrada
 
     **Solução:**

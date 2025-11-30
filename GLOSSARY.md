@@ -19,7 +19,7 @@ last_updated: 2024-12-27
 > - Cada entrada inclui definição, características, onde encontrar e conceitos relacionados
 > - Links diretos para documentação relevante
 >
-</details>
+>___</details>
 ---
 
 ## Conceitos Fundamentais
@@ -44,7 +44,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data Tables, UDataAsset, Normalização, FDataTableRowHandle
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -67,7 +67,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UActorComponent, Separation of Concerns, Modularity, GAS
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -91,7 +91,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Ability Scores, FPointBuyMotor, FPointBuyValidator, PointBuyHelpers
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -115,7 +115,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** FMulticlassMotor, FMulticlassClassFeature, Class Features, Character Level
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -144,7 +144,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterDataComponent, Feature Components, Attributes, Abilities
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -166,7 +166,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** ECS (Entity Component System), Performance, Memory Layout
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -187,7 +187,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data-Oriented Design, Component-Based Architecture, Performance
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -211,7 +211,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** FDataTableRowHandle, Gameplay Tags, Master Data, Referências Type-Safe
 >
-</details>
+>___</details>
 ---
 
 ## Padrões de Design
@@ -231,11 +231,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture)
-> - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
+> - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Factory Pattern, Command Pattern, Template Method Pattern
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -253,11 +253,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture)
-> - [CharacterSheetDataAssetInitializers](../Source/MyProject2/Characters/Data/Initializers/CharacterSheetDataAssetInitializers.h)
+> - [CharacterSheetDataAssetInitializers](Source/MyProject2/Characters/Data/Initializers/CharacterSheetDataAssetInitializers.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -274,11 +274,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture)
-> - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
+> - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Command Pattern
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -295,11 +295,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Guia Algorítmico](technical/guides/algorithmic/character-creation)
-> - [CharacterSheetCore](../Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
+> - [CharacterSheetCore](Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -316,11 +316,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture)
-> - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
+> - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Factory Pattern
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -336,11 +336,11 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [CharacterSheetDataAssetHelpers](../Source/MyProject2/Characters/Data/Helpers/CharacterSheetDataAssetHelpers.h)
+> - [CharacterSheetDataAssetHelpers](Source/MyProject2/Characters/Data/Helpers/CharacterSheetDataAssetHelpers.h)
 >
 > **Relacionado:** Guard Pattern, Clean Code
 >
-</details>
+>___</details>
 ---
 
 ## Componentes e Estruturas
@@ -365,7 +365,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetComponent, UCharacterDataComponent, Data-Driven Design
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -388,7 +388,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetDataAsset, UCharacterDataComponent, FCharacterSheetCore
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -411,7 +411,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetComponent, GAS Attributes, Replication
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -429,11 +429,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [API Reference](technical/api.md#charactersheetcore)
-> - [CharacterSheetCore](../Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
+> - [CharacterSheetCore](Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
 >
 > **Relacionado:** FPointBuyMotor, FMulticlassMotor, FRaceBonusMotor
 >
-</details>
+>___</details>
 ---
 
 ## Sistemas de Jogo
@@ -457,7 +457,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Point Buy System, Modifiers, Saving Throws
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -481,7 +481,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Skills, Saving Throws, Weapon Proficiencies
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -503,7 +503,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Class Features, Race Features, Feats
 >
-</details>
+>___</details>
 ---
 
 ## Estruturas de Dados
@@ -527,7 +527,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data Tables, Normalização, Referências Type-Safe
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -545,11 +545,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
-> - [MyProject2Tags.ini](../Content/Data/GameplayTags/MyProject2Tags.ini)
+> - [MyProject2Tags.ini](Content/Data/GameplayTags/MyProject2Tags.ini)
 >
 > **Relacionado:** TypeTags, Categorização, FGameplayTagContainer
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -570,7 +570,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Soft References, Lazy Loading, Performance
 >
-</details>
+>___</details>
 ---
 
 ## Testes
@@ -594,7 +594,7 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Unit Tests, Integration Tests, Clean Code
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -611,11 +611,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Testing Guide](technical/guides/testing/testing)
-> - [Source/MyProject2/Utils/Tests/](../Source/MyProject2/Utils/Tests/)
+> - [Source/MyProject2/Utils/Tests/](Source/MyProject2/Utils/Tests/)
 >
 > **Relacionado:** Integration Tests, TDD, Test Coverage
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -632,11 +632,11 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Testing Guide](technical/guides/testing/testing)
-> - [Source/MyProject2/Tests/Integration/](../Source/MyProject2/Tests/Integration/)
+> - [Source/MyProject2/Tests/Integration/](Source/MyProject2/Tests/Integration/)
 >
 > **Relacionado:** Unit Tests, E2E Tests, Test Coverage
 >
-</details>
+>___</details>
 ---
 
 ## Referências Cruzadas
@@ -682,7 +682,7 @@ last_updated: 2024-12-27
 > - Unit Tests
 > - Integration Tests
 >
-</details>
+>___</details>
 ---
 
 ## Como Usar Este Glossário
@@ -696,6 +696,7 @@ last_updated: 2024-12-27
 > 4. **Navegação:** Use [NAVIGATION.md](NAVIGATION) para encontrar documentos específicos
 >
 
+>___
 </details>
 
 **Última atualização:** 2024-12-27

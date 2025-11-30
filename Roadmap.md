@@ -1,5 +1,5 @@
 # Roadmap do Projeto
-
+e ai pai 
 **Data:** 2024-12-27
 
 **Baseado em:** [Plano de Projeto](00%20-%20Executando/plano-projeto-comeco-meio-fim)
@@ -17,6 +17,7 @@
 >
 > **📝 Plano de Execução:** [Plano de Execução Solo](04-Planning/plano-execucao-solo)
 
+>___
 </details>
 
 ---
@@ -33,6 +34,7 @@
 > - [3. Criação de Personagem MVP](04-Planning/roadmap/fase-1-comeco/03-criacao-personagem-mvp-tdd) - 10 itens
 > - [4. Vertical Slice - Cragmaw Hideout](04-Planning/roadmap/fase-1-comeco/04-vertical-slice-cragmaw-hideout) - 18 itens
 
+>___
 </details>
 
 ---
@@ -55,6 +57,7 @@
 > - [13. Sistema de Economia e Loot](04-Planning/roadmap/fase-2-meio/13-sistema-economia-loot) - 8 itens
 > - [14. Sistema de Progressão e XP](04-Planning/roadmap/fase-2-meio/14-sistema-progressao-xp) - 5 itens
 
+>___
 </details>
 
 ---
@@ -75,6 +78,7 @@
 > - [21. Polimento e Balanceamento](04-Planning/roadmap/fase-3-fim/21-polimento-balanceamento) - 1 item
 > - [22. Finalização](04-Planning/roadmap/fase-3-fim/22-finalizacao) - 1 item
 
+>___
 </details>
 
 ---

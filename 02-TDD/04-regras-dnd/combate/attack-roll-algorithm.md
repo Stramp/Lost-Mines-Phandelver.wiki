@@ -298,21 +298,23 @@ FAttackResult Result = VerifyAttack(Attacker, Target, TEXT("Longsword"), true);
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate - Ataques](../../../../01-GDD/02-mecanicas/sistema-combate.md#ataques-e-acertos)** - Regras de ataque D&D 5e
+> - **[GDD: Sistema de Combate - Ataques](02-TDD/04-regras-dnd/combate/01-GDD/02-mecanicas/sistema-combate.md#ataques-e-acertos)** - Regras de ataque D&D 5e
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](ac-calculation-algorithm) - Algoritmo de AC
-> - [Damage Calculation Algorithm](damage-calculation-algorithm) - Algoritmo de dano
-> - [Pseudocódigo de Combate](../../../08-pseudocodigo/combate/) - Implementação técnica
+> - [AC Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo de AC
+> - [Damage Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo de dano
+> - [Pseudocódigo de Combate](02-TDD/04-regras-dnd/combate/08-pseudocodigo/combate/) - Implementação técnica
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Damage Calculation](damage-calculation-algorithm) | [→ Progressão Algorithms](../progressao/index)
+**Navegação:** [← Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) | [→ Progressão Algorithms](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/progressao/index)
 
 **Última atualização:** 2024-12-27

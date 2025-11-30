@@ -25,6 +25,6 @@ Antes de criar novo código, verifique:
 
 ---
 
-**Navegação:** [← Regras de Implementação](regras-implementacao) | [→ Estrutura de Arquivos](estrutura-arquivos)
+**Navegação:** [← Regras de Implementação](02-TDD/01-arquitetura/02-TDD/01-arquitetura/regras-implementacao) | [→ Estrutura de Arquivos](02-TDD/01-arquitetura/02-TDD/01-arquitetura/estrutura-arquivos)
 
 **Última atualização:** 2024-12-27

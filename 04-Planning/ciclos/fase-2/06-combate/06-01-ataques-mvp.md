@@ -20,6 +20,7 @@
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 > - Ciclo 3.3 (Ability Modifiers MVP) ✅
 
+>___
 </details>
 
 ---

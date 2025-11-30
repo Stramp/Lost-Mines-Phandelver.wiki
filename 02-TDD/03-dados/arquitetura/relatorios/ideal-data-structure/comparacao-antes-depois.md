@@ -14,9 +14,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index)
-- [✅ Checklist de Migração](./checklist-migracao)
-- [📖 Benefícios](./beneficios)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [✅ Checklist de Migração](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/checklist-migracao)
+- [📖 Benefícios](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/beneficios)
 
 ---
 

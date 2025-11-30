@@ -21,6 +21,7 @@
 > - Ciclo 7.5 (Sistema de Feats MVP)
 > - Ciclo 7.6 (Sistema de Skills Completo)
 
+>___
 </details>
 
 ---

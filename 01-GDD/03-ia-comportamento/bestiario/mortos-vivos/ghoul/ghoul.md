@@ -5,6 +5,7 @@
 
 > Morto-vivo que se alimenta de carne, capaz de paralisar vítimas com seu toque.
 
+>___
 </details>
 
 ---
@@ -76,4 +77,4 @@ Uma criatura que falhar em um teste de resistência de Constituição CD 10 cont
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/mortos-vivos/ghoul/01-GDD/03-ia-comportamento/bestiario)

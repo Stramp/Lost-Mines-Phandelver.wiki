@@ -19,6 +19,7 @@
 >
 > **Responsabilidade:** Armazenar dados replicáveis do personagem em runtime.
 
+>___
 </details>
 
 ### Propriedades Replicáveis
@@ -179,6 +180,7 @@ bool ValidateDataIntegrity() const;
 > }
 > ```
 
+>___
 </details>
 
 #### LogCharacterSheet()
@@ -249,11 +251,12 @@ void UCharacterDataComponent::GetLifetimeReplicatedProps(TArray<FLifetimePropert
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetComponent](../character-sheet-component/index)** - Bridge Component que inicializa este componente
-> - **[CharacterSheetDataAsset](../character-sheet-data-asset/index)** - Data Asset fonte de dados
-> - **[Helpers](../../helpers/index)** - Funções helper para trabalhar com este componente
-> - **[Índice de Componentes](../index)** - Lista de todos os componentes
+> - **[CharacterSheetComponent](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes/character-sheet-component/index)** - Bridge Component que inicializa este componente
+> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes/character-sheet-data-asset/index)** - Data Asset fonte de dados
+> - **[Helpers](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/helpers/index)** - Funções helper para trabalhar com este componente
+> - **[Índice de Componentes](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes/index)** - Lista de todos os componentes
 
+>___
 </details>
 
 ---
@@ -288,6 +291,7 @@ void UCharacterDataComponent::GetLifetimeReplicatedProps(TArray<FLifetimePropert
 > }
 > ```
 
+>___
 </details>
 
 ---
@@ -304,4 +308,5 @@ void UCharacterDataComponent::GetLifetimeReplicatedProps(TArray<FLifetimePropert
 > - **Validação implementada:** Pode ser migrada para GAS validators
 > - **Estrutura modular:** Lógica pode ser migrada para GAS Abilities
 
+>___
 </details>

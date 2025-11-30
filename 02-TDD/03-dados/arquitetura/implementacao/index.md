@@ -21,13 +21,13 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
+> - **[Regras D&D 5e](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
 >
-> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
+> - **[GAS + D&D Adaptation](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
 >
-> - **[Arquitetura Técnica](../architecture)** - Arquitetura completa do projeto
+> - **[Arquitetura Técnica](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/architecture)** - Arquitetura completa do projeto
 >
-</details>
+>___</details>
 ---
 
 ## Documentos Principais
@@ -36,7 +36,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔬 Relatórios de Pesquisa</b></summary>
 
-> **[high-performance-architectures-report.md](high-performance-architectures-report)** - Relatório completo sobre arquiteturas de alta performance:
+> **[high-performance-architectures-report.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/high-performance-architectures-report)** - Relatório completo sobre arquiteturas de alta performance:
 >
 > - Data-Oriented Design (DOD) vs OOP
 >
@@ -54,15 +54,16 @@
 >
 > - Governança, analytics e evolução de schema
 >
-> [Ver relatório completo](high-performance-architectures-report)
+> [Ver relatório completo](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/high-performance-architectures-report)
 >
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Estrutura de Dados Ideal</b></summary>
 
-> **[ideal-data-structure-report.md](ideal-data-structure-report)** - Relatório completo sobre estrutura de dados ideal:
+> **[ideal-data-structure-report.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)** - Relatório completo sobre estrutura de dados ideal:
 >
 > - Análise completa dos JSONs existentes
 >
@@ -82,15 +83,16 @@
 >
 > - Benefícios e prioridades de implementação
 >
-> [Ver relatório completo](ideal-data-structure-report)
+> [Ver relatório completo](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)
 >
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🗄️ Arquitetura de Banco de Dados</b></summary>
 
-> **[database-architecture.md](database-architecture)** - Documentação completa da arquitetura de banco de dados implementada:
+> **[database-architecture.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/database-architecture)** - Documentação completa da arquitetura de banco de dados implementada:
 >
 > - Padrão "ID + Tags + Payload"
 >
@@ -108,15 +110,16 @@
 >
 > - Checklist de implementação
 >
-> [Ver arquitetura completa](database-architecture)
+> [Ver arquitetura completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/database-architecture)
 >
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚡ Carregamento Centralizado (Data Registry)</b></summary>
 
-> **[data-registry-architecture.md](data-registry-architecture)** - Arquitetura de alto desempenho para carregamento centralizado:
+> **[data-registry-architecture.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/data-registry-architecture)** - Arquitetura de alto desempenho para carregamento centralizado:
 >
 > - UDataRegistrySubsystem: Solução nativa da Epic Games
 >
@@ -136,15 +139,16 @@
 >
 > - Guia completo de implementação C++
 >
-> [Ver arquitetura completa](data-registry-architecture)
+> [Ver arquitetura completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/data-registry-architecture)
 >
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔍 Revisão Estrutural</b></summary>
 
-> **[structural-review-report.md](../reviews/structural-review-report)** - Relatório completo de revisão estrutural:
+> **[structural-review-report.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report)** - Relatório completo de revisão estrutural:
 >
 > - Análise da estrutura atual (JSON, Data Tables, Documentação)
 >
@@ -158,9 +162,10 @@
 >
 > - Comparação com padrões da indústria
 >
-> [Ver revisão estrutural](../reviews/structural-review-report)
+> [Ver revisão estrutural](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report)
 >
 
+>___
 </details>
 ---
 
@@ -172,27 +177,27 @@
 > **Documentação Principal:**
 >
 
-> - [Relatório de Arquiteturas de Alta Performance](high-performance-architectures-report) - Pesquisa completa sobre sistemas de dados complexos
+> - [Relatório de Arquiteturas de Alta Performance](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/high-performance-architectures-report) - Pesquisa completa sobre sistemas de dados complexos
 >
-> - [Estrutura de Dados Ideal](ideal-data-structure-report) - Análise e recomendações para o projeto
+> - [Estrutura de Dados Ideal](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report) - Análise e recomendações para o projeto
 >
-> - [Revisão Estrutural Completa](../reviews/structural-review-report) - Análise e melhorias sugeridas
+> - [Revisão Estrutural Completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report) - Análise e melhorias sugeridas
 >
-> - [Arquitetura de Banco de Dados](database-architecture) - Padrão "ID + Tags + Payload"
+> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/database-architecture) - Padrão "ID + Tags + Payload"
 >
-> - [Carregamento Centralizado (Data Registry)](data-registry-architecture) - Arquitetura de alto desempenho
+> - [Carregamento Centralizado (Data Registry)](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/data-registry-architecture) - Arquitetura de alto desempenho
 >
-> - [JSON Schema](json-schema) - Validação e versionamento
+> - [JSON Schema](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/json-schema) - Validação e versionamento
 >
 > **Outras Seções:**
 >
-> - [Arquitetura Técnica](../architecture) - Arquitetura completa do projeto
+> - [Arquitetura Técnica](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/architecture) - Arquitetura completa do projeto
 >
-> - [API Reference](../api) - Referência de classes
+> - [API Reference](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/api) - Referência de classes
 >
-> - [Guias Práticos](../guides/) - Guias passo a passo
+> - [Guias Práticos](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/) - Guias passo a passo
 >
-</details>
+>___</details>
 ---
 
 **Última atualização:** 2024-12-27

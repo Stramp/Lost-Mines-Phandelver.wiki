@@ -20,6 +20,7 @@
 >
 > **Dependências:** Ciclo 1.1 (Setup Projeto) ✅
 
+>___
 </details>
 
 ---

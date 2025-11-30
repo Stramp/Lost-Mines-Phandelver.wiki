@@ -19,6 +19,7 @@
 >
 > **Responsabilidade:** Armazenar configuração estática editável no editor.
 
+>___
 </details>
 
 ### Propriedades Principais
@@ -109,11 +110,12 @@ Quando o usuário atribui uma Data Table no editor, o sistema valida automaticam
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetComponent](../character-sheet-component/index)** - Bridge Component que usa este Data Asset
-> - **[CharacterDataComponent](../character-data-component/index)** - Runtime Component que recebe os dados
-> - **[Estruturas Relacionadas](../estruturas-relacionadas/index)** - Structs auxiliares
-> - **[Motores](../../motores/index)** - Motores de criação de personagem
-> - **[Helpers](../../helpers/index)** - Funções helper para trabalhar com este Data Asset
-> - **[Índice de Componentes](../index)** - Lista de todos os componentes
+> - **[CharacterSheetComponent](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/character-sheet-component/index)** - Bridge Component que usa este Data Asset
+> - **[CharacterDataComponent](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/character-data-component/index)** - Runtime Component que recebe os dados
+> - **[Estruturas Relacionadas](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/estruturas-relacionadas/index)** - Structs auxiliares
+> - **[Motores](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/motores/index)** - Motores de criação de personagem
+> - **[Helpers](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/helpers/index)** - Funções helper para trabalhar com este Data Asset
+> - **[Índice de Componentes](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/index)** - Lista de todos os componentes
 
+>___
 </details>

@@ -5,6 +5,7 @@
 
 > Aberração distorcida com um olho gigante, capaz de ler mentes e usar magia arcanica.
 
+>___
 </details>
 
 ---
@@ -78,4 +79,4 @@ O nothic pode ver até 36m na escuridão como se fosse luz fraca.
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/aberracoes/nothic/01-GDD/03-ia-comportamento/bestiario)

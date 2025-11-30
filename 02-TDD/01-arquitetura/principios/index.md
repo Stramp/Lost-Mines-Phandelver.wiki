@@ -21,20 +21,21 @@
 > 4. **Multiplayer-Ready** - Preparado para multiplayer desde o início
 > 5. **Separation of Concerns** - Separação clara de responsabilidades
 
+>___
 </details>
 
 ---
 
 ## 📖 Princípios
 
-- **[1. Data-Driven](data-driven)** - Todas as regras vêm de Data Tables/Assets
-- **[2. Modularidade](modularidade)** - Código organizado por domínio
-- **[3. Editor-Friendly](editor-friendly)** - Sistema funciona no editor
-- **[4. Multiplayer-Ready](multiplayer-ready)** - Preparado para multiplayer
-- **[5. Separation of Concerns](separation-of-concerns)** - Separação de responsabilidades
+- **[1. Data-Driven](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/data-driven)** - Todas as regras vêm de Data Tables/Assets
+- **[2. Modularidade](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/modularidade)** - Código organizado por domínio
+- **[3. Editor-Friendly](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/editor-friendly)** - Sistema funciona no editor
+- **[4. Multiplayer-Ready](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/multiplayer-ready)** - Preparado para multiplayer
+- **[5. Separation of Concerns](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/separation-of-concerns)** - Separação de responsabilidades
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](../index) | [→ Camadas](../camadas/index)
+**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/index) | [→ Camadas](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/index)
 
 **Última atualização:** 2024-12-27

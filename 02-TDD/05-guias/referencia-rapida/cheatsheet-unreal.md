@@ -67,10 +67,11 @@ UE_LOG(LogTemp, Error, TEXT("Error: %d"), IntValue);
 > - [Unreal Engine Documentation](https://docs.unrealengine.com/5.7/)
 > - [Unreal Engine C++ API Reference](https://docs.unrealengine.com/5.7/en-US/API/)
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← C++ Cheatsheet](cheatsheet-cpp) | [→ UPROPERTY Cheatsheet](cheatsheet-uproperty)
+**Navegação:** [← C++ Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-cpp) | [→ UPROPERTY Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-uproperty)
 
 **Última atualização:** 2024-12-27

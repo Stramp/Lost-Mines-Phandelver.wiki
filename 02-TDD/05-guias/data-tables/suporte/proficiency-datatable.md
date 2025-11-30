@@ -18,6 +18,7 @@
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 > | `ProficiencyData` | `TMap<FName, FString>` | Dados estruturados opcionais |
 
+>___
 </details>
 
 ---
@@ -33,6 +34,7 @@
 > - **"SavingThrow"**: Proficiências com saving throws (ex: Strength, Dexterity)
 > - **"Language"**: Proficiências com idiomas (ex: Common, Elvish)
 
+>___
 </details>
 
 ---
@@ -51,16 +53,17 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [👤 RaceDataTable](../personagem/race-datatable) - Proficiências raciais
-- [🎓 ClassDataTable](../personagem/class-datatable) - Proficiências de classe
-- [📜 BackgroundDataTable](../personagem/background-datatable) - Proficiências de background
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Proficiências raciais
+- [🎓 ClassDataTable](02-TDD/05-guias/data-tables/personagem/class-datatable) - Proficiências de classe
+- [📜 BackgroundDataTable](02-TDD/05-guias/data-tables/personagem/background-datatable) - Proficiências de background
 
 ---
 

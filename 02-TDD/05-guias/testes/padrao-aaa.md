@@ -27,15 +27,16 @@
 > });
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [💻 Padrões de Teste](./fundamentos/padroes-teste)
-- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [💻 Padrões de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/fundamentos/padroes-teste)
+- [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
 
 ---
 

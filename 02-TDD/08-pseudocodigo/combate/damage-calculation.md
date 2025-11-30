@@ -202,25 +202,27 @@ int32 UCombatComponent::ApplyResistanceAndVulnerability(
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate - Dano](../../../01-GDD/02-mecanicas/sistema-combate.md#cálculo-de-dano)** - Regras de dano D&D 5e
+> - **[GDD: Sistema de Combate - Dano](01-GDD/02-mecanicas/sistema-combate.md#cálculo-de-dano)** - Regras de dano D&D 5e
 >
 > - **GDD:** Define O QUÊ (dano base, modificadores, críticos, resistências) e PORQUÊ (combate D&D 5e)
 > - **TDD Seção 04:** Define algoritmos técnicos (como calcular dano)
 > - **TDD Seção 08:** Define pseudocódigo técnico (estruturas C++, classes, componentes)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Damage Calculation Algorithm](../../04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo técnico
-> - [Combat System](combat-system) - Sistema completo
+> - [Damage Calculation Algorithm](02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo técnico
+> - [Combat System](02-TDD/08-pseudocodigo/combate/combat-system) - Sistema completo
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← AC Calculation](ac-calculation) | [→ Attack Verification](attack-verification)
+**Navegação:** [← AC Calculation](02-TDD/08-pseudocodigo/combate/ac-calculation) | [→ Attack Verification](02-TDD/08-pseudocodigo/combate/attack-verification)
 
 ---
 

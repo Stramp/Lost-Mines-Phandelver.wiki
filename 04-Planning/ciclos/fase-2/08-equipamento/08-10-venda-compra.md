@@ -20,6 +20,7 @@
 > - Ciclo 8.5 (Sistema de Moedas)
 > - Ciclo 5.4 (Data Table de NPCs MVP)
 
+>___
 </details>
 
 ---

@@ -58,10 +58,11 @@ TArray<FName> Inventory;
 
 > - [UPROPERTY Documentation](https://docs.unrealengine.com/5.7/en-US/unreal-engine-uproperty/)
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Unreal Engine Cheatsheet](cheatsheet-unreal) | [→ UFUNCTION Cheatsheet](cheatsheet-ufunction)
+**Navegação:** [← Unreal Engine Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-unreal) | [→ UFUNCTION Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-ufunction)
 
 **Última atualização:** 2024-12-27

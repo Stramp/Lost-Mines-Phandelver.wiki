@@ -20,6 +20,7 @@
 > - Ciclo 2.5 (Data Table de Proficiências) ✅
 > - Ciclo 3.4 (Proficiency Bonus MVP) ✅
 
+>___
 </details>
 
 ---

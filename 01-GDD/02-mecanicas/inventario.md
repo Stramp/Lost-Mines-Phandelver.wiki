@@ -7,6 +7,7 @@
 
 > Sistema completo de gerenciamento de inventário seguindo regras D&D 5e. Capacidade de carga, organização, itens consumíveis e sistema de moedas.
 
+>___
 </details>
 
 ---
@@ -53,6 +54,7 @@
 > - **Se adicionar 150 lbs:** 264 lbs > 240 → **Encumbered** (velocidade -3m)
 > - **Se adicionar 400 lbs:** 514 lbs > 480 → **Heavily Encumbered** (velocidade -6m, desvantagem)
 
+>___
 </details>
 
 ---
@@ -87,6 +89,7 @@
 > - **Boss (Klarg):** 3d6 GP (3-18 GP)
 > - **Boss Final (Nezznar):** 5d10 GP (5-50 GP)
 
+>___
 </details>
 
 ---
@@ -120,6 +123,7 @@
 > - **Peso Total:** Soma de todos os itens (incluindo equipados)
 > - **Organização:** Jogador pode organizar manualmente ou por categoria
 
+>___
 </details>
 
 ---
@@ -154,6 +158,7 @@
 > | Ração | Alimenta por 1 dia | 2 lb | 5 SP |
 > | Água | Necessária para sobrevivência | 1 lb | 1 CP |
 
+>___
 </details>
 
 ---
@@ -213,6 +218,7 @@
 >
 > **Resultado:** Fighter recupera HP suficiente para continuar lutando.
 
+>___
 </details>
 
 ---
@@ -222,17 +228,18 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Equipamentos](equipamentos)
-> - [→ Próxima: Sistema de Equipamentos](equipamentos) | [→ Próxima: Controles e Inputs](controles-inputs)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
+> - [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos) | [→ Próxima: Controles e Inputs](01-GDD/02-mecanicas/01-GDD/02-mecanicas/controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: UI Components - Inventory Widget](../../02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
-> - **[TDD: Data Tables](../../02-TDD/05-guias/data-tables/index)** - Data Tables de itens
+> - **[TDD: UI Components - Inventory Widget](01-GDD/02-mecanicas/02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
+> - **[TDD: Data Tables](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/index)** - Data Tables de itens
 >
 
+>___
 </details>
 
 ---

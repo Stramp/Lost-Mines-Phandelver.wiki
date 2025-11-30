@@ -7,6 +7,7 @@
 
 > Sistema completo de conjuração de magias seguindo fielmente as regras oficiais D&D 5e. Todas as mecânicas de spellcasting seguem o Player's Handbook (PHB) da 5ª Edição, adaptadas para gameplay em tempo real.
 
+>___
 </details>
 
 ---
@@ -33,6 +34,7 @@
 >
 > - **Warlock:** Carisma (CHA) - Magias conhecidas (sistema especial de slots)
 
+>___
 </details>
 
 ---
@@ -82,6 +84,7 @@
 > - **Warlock:** Recupera todos os spell slots em **Short Rest** (1 hora)
 > - **Wizard (Arcane Recovery):** Pode recuperar alguns spell slots durante Short Rest (nível 1+)
 
+>___
 </details>
 
 ---
@@ -116,6 +119,7 @@
 > - **Sacred Flame:** Ataque à distância (1d8 de dano radiante) - Cleric
 > - **Shocking Grasp:** Ataque corpo a corpo (1d8 de dano de raio)
 
+>___
 </details>
 
 ---
@@ -153,6 +157,7 @@
 > - Escolhe 6 magias da lista de Cleric (níveis 1-2)
 > - Pode mudar lista após Long Rest
 
+>___
 </details>
 
 ---
@@ -184,6 +189,7 @@
 > - Spell Attack = 2 + 4 = **+6**
 > - Rola d20 + 6 para acertar com magias de ataque
 
+>___
 </details>
 
 ---
@@ -220,6 +226,7 @@
 > - **Druidic Focus:** Caule de visco, ramo de azevinho (Druid)
 > - **Instrument:** Instrumento musical (Bard)
 
+>___
 </details>
 
 ---
@@ -262,6 +269,7 @@
 > - **10 minutos:** Cooldown de 600 segundos (rituais)
 > - **1 hora:** Cooldown de 3600 segundos (rituais longos)
 
+>___
 </details>
 
 ---
@@ -292,6 +300,7 @@
 > - Jogador pode ajustar posição e direção da área
 > - Confirmação necessária antes de conjurar (evita erros)
 
+>___
 </details>
 
 ---
@@ -343,6 +352,7 @@
 > - **Invisibility:** Invisibilidade
 > - **Fly:** Voo
 
+>___
 </details>
 
 ---
@@ -387,6 +397,7 @@
 > - **Flameskull:** Fireball, Ray of Frost
 > - **Green Dragon:** Breath Weapon (não é magia, mas similar)
 
+>___
 </details>
 
 ---
@@ -423,6 +434,7 @@
 > - Confirmação necessária (botão ou clique)
 > - Área de efeito persiste por duração da magia (se aplicável)
 
+>___
 </details>
 
 ---
@@ -507,6 +519,7 @@
 >
 > **Resultado:** Fighter recupera HP rapidamente sem perder ação do clérigo.
 
+>___
 </details>
 
 ---
@@ -516,18 +529,19 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Física e Interação](fisica-interacao)
-> - [→ Próxima: Sistema de Rest](rest)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Física e Interação](01-GDD/02-mecanicas/01-GDD/02-mecanicas/fisica-interacao)
+> - [→ Próxima: Sistema de Rest](01-GDD/02-mecanicas/01-GDD/02-mecanicas/rest)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Algoritmo de Spellcasting](../../02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)** - Algoritmo técnico completo
-> - **[TDD: Data Tables - Spells](../../02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable
-> - **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de spellcasting
+> - **[TDD: Algoritmo de Spellcasting](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)** - Algoritmo técnico completo
+> - **[TDD: Data Tables - Spells](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable
+> - **[TDD: API de Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de spellcasting
 >
 
+>___
 </details>
 
 ---

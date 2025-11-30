@@ -20,8 +20,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index)
-- [🚨 Problemas Críticos Identificados](./problemas-criticos)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [🚨 Problemas Críticos Identificados](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/problemas-criticos)
 
 ---
 

@@ -19,6 +19,7 @@
 > **Dependências:** 
 > - Todos os ciclos 5.1 a 5.6 (Data Tables Completas)
 
+>___
 </details>
 
 ---

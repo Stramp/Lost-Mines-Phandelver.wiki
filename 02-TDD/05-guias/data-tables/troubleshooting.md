@@ -26,6 +26,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -36,6 +37,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](index) | [← Boas Práticas](boas-praticas)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/index) | [← Boas Práticas](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/boas-praticas)
 
 **Última atualização:** 2024-12-27

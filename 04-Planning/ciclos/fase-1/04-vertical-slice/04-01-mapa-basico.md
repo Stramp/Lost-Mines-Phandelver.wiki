@@ -22,6 +22,7 @@
 > - Ciclo 1.1 (Setup Projeto) ✅
 > - Ciclo 1.10 (Sistema de Iluminação MVP)
 
+>___
 </details>
 
 ---

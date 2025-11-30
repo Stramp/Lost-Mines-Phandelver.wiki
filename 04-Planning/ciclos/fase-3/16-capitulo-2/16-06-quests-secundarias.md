@@ -20,6 +20,7 @@
 > - Ciclo 11.3 (Sistema de Quests MVP)
 > - Ciclo 16.3 (Todos os NPCs do Capítulo 2)
 
+>___
 </details>
 
 ---

@@ -20,6 +20,7 @@
 > - Ciclo 13.3 (Sistema de Raridade de Itens)
 > - Ciclo 2.6 (Data Table de Itens Básicos) ✅
 
+>___
 </details>
 
 ---

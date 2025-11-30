@@ -9,6 +9,7 @@
 >
 > Este é um sistema de criação de fichas de personagem D&D 5e para Unreal Engine 5.7, baseado na campanha **Lost Mine of Phandelver**.
 
+>___
 </details>
 
 ---
@@ -25,6 +26,7 @@
 > 3. **[Guia de Setup](02-TDD/05-guias/setup/index)** - Configure o ambiente de desenvolvimento
 > 4. **[API Reference](02-TDD/02-api/index)** - Referência completa de classes e funções
 
+>___
 </details>
 
 ---
@@ -39,6 +41,7 @@
 > 3. **[Mecânicas](01-GDD/02-mecanicas/index)** - Sistemas de gameplay
 > 4. **[Narrativa](01-GDD/04-narrativa/index)** - História e mundo do jogo
 
+>___
 </details>
 
 ---
@@ -61,6 +64,7 @@
 > - **Áudio** - Música, efeitos sonoros
 > - **Banco de Dados** - Mecânicas, assets, lore
 
+>___
 </details>
 
 ---
@@ -78,6 +82,7 @@
 > - **Guias** - Setup, workflows, testes, troubleshooting
 > - **Pseudocódigo** - Lógica de sistemas críticos
 
+>___
 </details>
 
 ---
@@ -91,6 +96,7 @@
 > - **Roadmap** - Fases e itens de desenvolvimento
 > - **Metodologia** - Personal Kanban + Desenvolvimento em Espiral
 
+>___
 </details>
 
 ---
@@ -104,6 +110,7 @@
 > - **[Navegação](NAVIGATION)** - Mapa completo da documentação
 > - **[Glossário](GLOSSARY)** - Termos e conceitos
 
+>___
 </details>
 
 ---
@@ -122,6 +129,7 @@
 > - **Tenho um problema** → [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
 > - **Quero escrever testes** → [Guia de Testes](02-TDD/05-guias/testes/index)
 
+>___
 </details>
 
 ---
@@ -137,6 +145,7 @@
 > - **Multiclassing** → [Regras D&D](02-TDD/04-regras-dnd/criacao/multiclassing)
 > - **Gameplay Ability System (GAS)** → [Preparação GAS](02-TDD/01-arquitetura/gas-preparation)
 
+>___
 </details>
 
 ---
@@ -154,6 +163,7 @@
 > - **[Roadmap](Roadmap)** - Planejamento de desenvolvimento
 > - **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
 
+>___
 </details>
 
 ---
@@ -168,6 +178,7 @@
 > - **[Navegação](NAVIGATION)** - Mapa completo
 > - **[Glossário](GLOSSARY)** - Busca por termos
 
+>___
 </details>
 
 ---

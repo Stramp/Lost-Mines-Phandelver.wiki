@@ -7,6 +7,7 @@
 
 > Esta seção contém a referência completa de todas as classes, funções e componentes disponíveis no projeto.
 
+>___
 </details>
 
 ---
@@ -60,22 +61,23 @@
 >     style Helpers fill:#f3e5f5
 > ```
 >
-> **📖 [Ver documentação completa da API](componentes/index)**
+> **📖 [Ver documentação completa da API](02-TDD/02-api/02-TDD/02-api/componentes/index)**
 
+>___
 </details>
 
 ---
 
 ## Navegação
 
-- [2.1. Componentes](componentes/index) - Componentes principais e UI
-- [2.2. Motores](motores/index) - Motores de criação de personagem
-- [2.3. Helpers](helpers/index) - Funções utilitárias reutilizáveis
-- [2.4. Interfaces](interfaces/) (a ser documentado)
+- [2.1. Componentes](02-TDD/02-api/02-TDD/02-api/componentes/index) - Componentes principais e UI
+- [2.2. Motores](02-TDD/02-api/02-TDD/02-api/motores/index) - Motores de criação de personagem
+- [2.3. Helpers](02-TDD/02-api/02-TDD/02-api/helpers/index) - Funções utilitárias reutilizáveis
+- [2.4. Interfaces](02-TDD/02-api/02-TDD/02-api/interfaces/) (a ser documentado)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Arquitetura](../01-arquitetura/index) | [→ Próxima Seção: Dados](../03-dados/index)
+**Navegação Principal:** [← Seção Anterior: Arquitetura](02-TDD/02-api/02-TDD/01-arquitetura/index) | [→ Próxima Seção: Dados](02-TDD/02-api/02-TDD/03-dados/index)
 
 ---
 

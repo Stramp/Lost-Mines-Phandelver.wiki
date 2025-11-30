@@ -192,6 +192,6 @@ style MulticlassMotor fill:#c8e6c9
 
 ---
 
-**Navegação:** [← Fluxo de Dados](fluxo-dados) | [→ Data-Oriented Design](data-oriented-design)
+**Navegação:** [← Fluxo de Dados](02-TDD/01-arquitetura/02-TDD/01-arquitetura/fluxo-dados) | [→ Data-Oriented Design](02-TDD/01-arquitetura/02-TDD/01-arquitetura/data-oriented-design)
 
 **Última atualização:** 2024-12-27

@@ -20,6 +20,7 @@
 > - Ciclo 5.2 (Data Table de Inimigos/Bestiário MVP)
 > - Ciclo 11.6 (Sistema de Recompensas de Quest MVP)
 
+>___
 </details>
 
 ---

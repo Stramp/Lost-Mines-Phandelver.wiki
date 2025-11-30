@@ -105,13 +105,14 @@ FCharacterBuilder& FCharacterBuilder::SetAlignment(EAlignment Alignment)
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](../../../../04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
-> - [Design Patterns](design-patterns) - Padrões utilizados
+> - [Character Creation Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
+> - [Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns) - Padrões utilizados
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Passo 3: Ability Scores](passo-3-ability-scores) | [→ Passo 5: Equipment](passo-5-equipment)
+**Navegação:** [← Passo 3: Ability Scores](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-3-ability-scores) | [→ Passo 5: Equipment](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-5-equipment)
 
 **Última atualização:** 2024-12-27

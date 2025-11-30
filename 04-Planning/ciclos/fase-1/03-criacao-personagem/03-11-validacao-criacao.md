@@ -20,6 +20,7 @@
 > - Ciclo 3.1 (Point Buy MVP)
 > - Ciclo 3.10 (Tela de Criação Completa MVP)
 
+>___
 </details>
 
 ---

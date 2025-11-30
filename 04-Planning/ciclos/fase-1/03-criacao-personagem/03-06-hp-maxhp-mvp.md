@@ -22,6 +22,7 @@
 > - Ciclo 2.2 (Data Table de Classes) ✅
 > - Ciclo 3.3 (Ability Modifiers MVP) ✅
 
+>___
 </details>
 
 ---

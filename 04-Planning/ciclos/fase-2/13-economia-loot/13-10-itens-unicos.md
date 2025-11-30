@@ -20,6 +20,7 @@
 > - Ciclo 8.9 (Sistema de Itens Mágicos Básicos)
 > - Ciclo 5.5 (Data Table de Itens Mágicos MVP)
 
+>___
 </details>
 
 ---

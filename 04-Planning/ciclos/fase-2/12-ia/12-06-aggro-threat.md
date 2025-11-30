@@ -20,6 +20,7 @@
 > - Ciclo 12.2 (IA de Combate)
 > - Ciclo 6.1 (Sistema de Ataques MVP)
 
+>___
 </details>
 
 ---

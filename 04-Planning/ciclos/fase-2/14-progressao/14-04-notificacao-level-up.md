@@ -20,6 +20,7 @@
 > - Ciclo 14.3 (Sistema de Level Up Automático)
 > - Ciclo 20.9 (SFX de UI)
 
+>___
 </details>
 
 ---

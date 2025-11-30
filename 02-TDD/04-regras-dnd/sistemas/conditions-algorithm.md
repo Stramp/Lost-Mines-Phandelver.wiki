@@ -153,7 +153,7 @@ void RemoveCondition(FCharacterData& CharacterData, FName ConditionName)
 {
     // Remover da lista
     CharacterData.ActiveConditions.RemoveAll(
-        [ConditionName](const FCondition& Condition)
+        [ConditionName](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/const FCondition& Condition)
         {
             return Condition.ConditionName == ConditionName;
         }
@@ -187,7 +187,7 @@ void RemoveConditionEffects(FCharacterData& CharacterData, FName ConditionName)
 bool HasCondition(const FCharacterData& CharacterData, FName ConditionName)
 {
     return CharacterData.ActiveConditions.ContainsByPredicate(
-        [ConditionName](const FCondition& Condition)
+        [ConditionName](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/const FCondition& Condition)
         {
             return Condition.ConditionName == ConditionName;
         }
@@ -201,7 +201,7 @@ bool HasCondition(const FCharacterData& CharacterData, FName ConditionName)
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: Sistema de Combate - Condições](../../../../01-GDD/02-mecanicas/sistema-combate.md#condições-conditions)** - Regras de condições D&D 5e
+- **[GDD: Sistema de Combate - Condições](02-TDD/04-regras-dnd/sistemas/01-GDD/02-mecanicas/sistema-combate.md#condições-conditions)** - Regras de condições D&D 5e
 
 ---
 
@@ -210,14 +210,15 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Rest Algorithm](rest-algorithm) - Algoritmo de descanso
-> - [API - Componentes](../../../02-api/componentes/index) - Componentes de combate
+> - [Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) - Algoritmo de descanso
+> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes/index) - Componentes de combate
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Rest Algorithm](rest-algorithm) | [→ Voltar para Index](../index)
+**Navegação:** [← Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) | [→ Voltar para Index](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/index)
 
 ---
 

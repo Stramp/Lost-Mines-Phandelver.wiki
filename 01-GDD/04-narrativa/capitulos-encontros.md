@@ -7,6 +7,7 @@
 
 > Estrutura detalhada de cada capítulo, encontros principais e progressão da campanha oficial. A campanha é dividida em 4 capítulos principais, cada um com encontros específicos e objetivos claros.
 
+>___
 </details>
 
 ---
@@ -25,6 +26,7 @@
 >
 > Cada capítulo possui encontros específicos e objetivos claros.
 
+>___
 </details>
 
 ---
@@ -36,6 +38,7 @@
 
 > Levar suprimentos até Phandalin, investigar o ataque à caravana (se descobrirem) e decidir se vão ao esconderijo dos goblins ou direto para Phandalin.
 
+>___
 </details>
 
 ### ⚔️ Encontros Principais
@@ -82,6 +85,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ### 📈 Progressão
@@ -110,6 +114,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -121,6 +126,7 @@
 
 > Chegar à vila, resolver problemas locais e descobrir informações sobre Cragmaw Castle e a mina perdida.
 
+>___
 </details>
 
 ### ⚔️ Encontros Principais
@@ -168,6 +174,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ### 📈 Progressão
@@ -177,6 +184,7 @@
 
 > Após resolver os problemas em Phandalin, os jogadores devem encontrar Cragmaw Castle para resgatar Gundren.
 
+>___
 </details>
 
 ---
@@ -188,6 +196,7 @@
 
 > Encontrar e explorar Cragmaw Castle, resgatar Gundren e descobrir a localização da mina perdida.
 
+>___
 </details>
 
 ### ⚔️ Encontros Principais
@@ -206,6 +215,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ### 📈 Progressão
@@ -215,6 +225,7 @@
 
 > Com Gundren resgatado e mapa da mina em mãos, os jogadores podem finalmente ir para a Caverna do Eco Ondulante.
 
+>___
 </details>
 
 ---
@@ -226,6 +237,7 @@
 
 > Explorar a mina perdida, derrotar o Black Spider e acessar a Forja das Magias.
 
+>___
 </details>
 
 ### ⚔️ Encontros Principais
@@ -295,6 +307,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ### 📈 Progressão
@@ -304,6 +317,7 @@
 
 > Após derrotar o Black Spider, os jogadores podem acessar a Forja das Magias e concluir a campanha.
 
+>___
 </details>
 
 ---
@@ -333,6 +347,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -374,6 +389,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -403,6 +419,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -412,12 +429,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [→ Voltar à Narrativa](../index)
-> - [📖 Sinopse e Plot](sinopse-plot) - Contexto dos capítulos
-> - [🌳 Ramificações e Decisões](ramificacoes-decisoes) - Decisões em cada encontro
-> - [👹 Bestiário](../../03-ia-comportamento/bestiario) - Inimigos de cada encontro
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
+> - [→ Voltar à Narrativa](01-GDD/04-narrativa/01-GDD/index)
+> - [📖 Sinopse e Plot](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot) - Contexto dos capítulos
+> - [🌳 Ramificações e Decisões](01-GDD/04-narrativa/01-GDD/04-narrativa/ramificacoes-decisoes) - Decisões em cada encontro
+> - [👹 Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario) - Inimigos de cada encontro
 
+>___
 </details>
 
 ---

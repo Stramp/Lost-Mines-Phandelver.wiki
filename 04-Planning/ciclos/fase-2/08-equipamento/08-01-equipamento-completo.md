@@ -20,6 +20,7 @@
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 > - Ciclo 2.6 (Data Table de Itens Básicos) ✅
 
+>___
 </details>
 
 ---

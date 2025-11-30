@@ -20,6 +20,7 @@
 > - Ciclo 5.1 (Data Table de Magias MVP)
 > - Ciclo 9.1 (Sistema de Spell Slots por Nível MVP)
 
+>___
 </details>
 
 ---

@@ -9,6 +9,7 @@
 >
 > **Struct:** `FFeatDataRow`
 
+>___
 </details>
 
 ---
@@ -23,6 +24,7 @@
 > | `Prerequisites` | `TArray<FName>` | Pré-requisitos para adquirir o feat |
 > | `Benefits` | `TMap<FName, FString>` | Benefícios estruturados (dados programáticos) |
 
+>___
 </details>
 
 ---
@@ -66,6 +68,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -76,6 +79,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index) | [→ FeatureDataTable](feature-datatable)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/index) | [→ FeatureDataTable](02-TDD/05-guias/data-tables/suporte/feature-datatable)
 
 **Última atualização:** 2024-12-27

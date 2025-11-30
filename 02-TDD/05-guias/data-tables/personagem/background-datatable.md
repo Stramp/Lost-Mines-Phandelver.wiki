@@ -9,6 +9,7 @@
 >
 > **Struct:** `FBackgroundDataRow`
 
+>___
 </details>
 
 ---
@@ -26,6 +27,7 @@
 > | `FeatureName` | `FName` | Nome da feature especial do background |
 > | `FeatureDescription` | `FText` | Descrição da feature |
 
+>___
 </details>
 
 ---
@@ -46,6 +48,7 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
@@ -56,6 +59,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index) | [→ ClassDataTable](class-datatable)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/personagem/02-TDD/05-guias/data-tables/index) | [→ ClassDataTable](02-TDD/05-guias/data-tables/personagem/02-TDD/05-guias/data-tables/personagem/class-datatable)
 
 **Última atualização:** 2024-12-27

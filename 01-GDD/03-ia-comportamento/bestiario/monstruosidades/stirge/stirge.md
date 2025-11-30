@@ -5,6 +5,7 @@
 
 > Criatura voadora pequena que se alimenta de sangue, semelhante a um mosquito gigante.
 
+>___
 </details>
 
 ---
@@ -68,4 +69,4 @@ O stirge pode se desprender gastando 1.5m de movimento. Ele faz isso após sugar
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/monstruosidades/stirge/01-GDD/03-ia-comportamento/bestiario)

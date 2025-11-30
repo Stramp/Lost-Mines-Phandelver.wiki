@@ -20,6 +20,7 @@
 > - Ciclo 12.1 (FSM Completa para Inimigos)
 > - Ciclo 6.1 (Sistema de Ataques MVP)
 
+>___
 </details>
 
 ---

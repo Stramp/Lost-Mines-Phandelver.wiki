@@ -21,6 +21,7 @@
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 > - Ciclo 4.5 (Sistema de Interação Básico MVP)
 
+>___
 </details>
 
 ---

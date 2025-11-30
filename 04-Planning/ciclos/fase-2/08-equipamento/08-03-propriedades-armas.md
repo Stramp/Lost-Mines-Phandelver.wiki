@@ -20,6 +20,7 @@
 > - Ciclo 8.1 (Sistema de Equipamento Completo)
 > - Ciclo 6.1 (Sistema de Ataques MVP)
 
+>___
 </details>
 
 ---

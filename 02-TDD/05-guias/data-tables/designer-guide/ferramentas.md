@@ -22,15 +22,16 @@
 > - ❌ Não use tabs, use espaços
 > - ❌ Não adicione vírgulas extras no final
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](./index)
-- [📋 Introdução](./introducao)
-- [📖 Guia Rápido por Data Table](./guia-rapido)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/index)
+- [📋 Introdução](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/introducao)
+- [📖 Guia Rápido por Data Table](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
 
 ---
 

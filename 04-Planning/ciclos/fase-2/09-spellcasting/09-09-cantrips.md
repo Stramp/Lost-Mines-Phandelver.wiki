@@ -20,6 +20,7 @@
 > - Ciclo 5.1 (Data Table de Magias MVP)
 > - Ciclo 6.2 (Sistema de Magias MVP)
 
+>___
 </details>
 
 ---

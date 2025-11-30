@@ -21,6 +21,7 @@
 > - Ciclo 8.10 (Sistema de Venda/Compra)
 > - Ciclo 11.3 (Sistema de Quests MVP)
 
+>___
 </details>
 
 ---

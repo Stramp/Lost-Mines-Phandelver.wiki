@@ -22,6 +22,7 @@
 > - Ciclo 8.5 (Sistema de Moedas)
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 
+>___
 </details>
 
 ---

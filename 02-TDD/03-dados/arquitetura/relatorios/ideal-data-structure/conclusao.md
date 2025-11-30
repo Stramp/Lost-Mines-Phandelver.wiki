@@ -16,7 +16,7 @@
 - ⏳ Serialização diferencial para saves complexos
 
 **Referências:**
-- [Arquitetura de Banco de Dados](../database-architecture) - Documentação completa da implementação atual
+- [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/database-architecture) - Documentação completa da implementação atual
 - [Gameplay Tags (Epic Games)](https://docs.unrealengine.com/5.7/en-US/gameplay-tags-in-unreal-engine/) - Documentação oficial
 - [FDataTableRowHandle (Epic Games)](https://docs.unrealengine.com/5.7/en-US/data-table-row-handle-in-unreal-engine/) - Documentação oficial
 
@@ -24,8 +24,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index)
-- [🎯 Prioridade de Implementação](./prioridade-implementacao)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [🎯 Prioridade de Implementação](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/prioridade-implementacao)
 
 ---
 

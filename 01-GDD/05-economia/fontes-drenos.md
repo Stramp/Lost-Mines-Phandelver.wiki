@@ -7,6 +7,7 @@
 
 > Mapeamento de como recursos entram e saem do sistema.
 
+>___
 </details>
 
 ---
@@ -32,6 +33,7 @@
 > - 1 GP = 10 SP = 100 CP
 > - Valores médios calculados: (min + max) / 2
 
+>___
 </details>
 
 ### 1. Recompensas de Quests
@@ -59,6 +61,7 @@
 > - 4 quests secundárias: ~175 GP total
 > - **Total médio por campanha:** ~675 GP
 
+>___
 </details>
 
 ### 2. Loot de Inimigos
@@ -91,6 +94,7 @@
 > - Encontro difícil (2 bugbears + 4 goblins): 2 × 0.55 + 4 × 0.035 = **1.24 GP**
 > - Boss (Doppelganger): **7 GP**
 
+>___
 </details>
 
 ### 3. Venda de Itens
@@ -115,6 +119,7 @@
 > - Item incomum ocasional: **25 GP**
 > - **Total médio por sessão:** ~30-50 GP
 
+>___
 </details>
 
 ### 4. Descobertas e Tesouros
@@ -140,6 +145,7 @@
 > - 5-10 baús/esconderijos: ~300 GP total
 > - **Total médio:** ~1200 GP por campanha
 
+>___
 </details>
 
 ---
@@ -163,6 +169,7 @@
 >
 > **Nota:** Valores baseados em D&D 5e Player's Handbook.
 
+>___
 </details>
 
 ### 1. Compra de Itens
@@ -203,6 +210,7 @@
 > - **Nível 3:** Upgrade de armadura/arma: ~150 GP
 > - **Nível 5:** Equipamento avançado: ~350 GP
 
+>___
 </details>
 
 ### 2. Reparo de Equipamentos
@@ -226,6 +234,7 @@
 > - Armaduras precisam reparo após combates intensos
 > - **Custo médio por sessão:** 5-15 GP
 
+>___
 </details>
 
 ### 3. Serviços
@@ -255,6 +264,7 @@
 > - Identificação: 1-2 vezes por campanha (75 GP)
 > - **Total médio por sessão:** ~5-10 GP
 
+>___
 </details>
 
 ### 4. Aluguel e Sustento
@@ -279,6 +289,7 @@
 > - Long Rest requer hospedagem/comida: **1-2 GP/dia**
 > - Em 10 dias de aventura: **10-20 GP total**
 
+>___
 </details>
 
 ---
@@ -288,7 +299,7 @@
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚖️ Modelagem Matemática</b></summary>
 
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Economia](../../02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Economia](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
 >
 
 > **Cálculo por Sessão de Jogo (4 horas):**
@@ -335,6 +346,7 @@
 > - Não há escassez extrema (ouro suficiente para necessidades)
 > - **Equilíbrio:** ✅ Adequado para campanha D&D 5e
 
+>___
 </details>
 
 ---
@@ -362,6 +374,7 @@
 > - Ajustar valores baseado em playtesting
 > - Manter valores dentro de faixa D&D 5e (Starting Gold + Treasure per Level)
 
+>___
 </details>
 
 ---
@@ -372,4 +385,4 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Modelagem matemática de fontes e drenos baseada em D&D 5e |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Tabelas de Loot](tabelas-loot)
+**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia/index) | [→ Próxima: Tabelas de Loot](01-GDD/05-economia/01-GDD/05-economia/tabelas-loot)

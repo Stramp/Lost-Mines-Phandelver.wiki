@@ -232,21 +232,23 @@ int32 AC = CalculateAC(CharacterData);
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate - AC](../../../../01-GDD/02-mecanicas/sistema-combate.md#armor-class-ac---classe-de-armadura)** - Regras de AC D&D 5e
+> - **[GDD: Sistema de Combate - AC](02-TDD/04-regras-dnd/combate/01-GDD/02-mecanicas/sistema-combate.md#armor-class-ac---classe-de-armadura)** - Regras de AC D&D 5e
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Damage Calculation Algorithm](damage-calculation-algorithm) - Algoritmo de dano
-> - [Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo de ataque
-> - [Pseudocódigo de Combate](../../../08-pseudocodigo/combate/) - Implementação técnica
+> - [Damage Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo de dano
+> - [Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de ataque
+> - [Pseudocódigo de Combate](02-TDD/04-regras-dnd/combate/08-pseudocodigo/combate/) - Implementação técnica
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index) | [→ Damage Calculation](damage-calculation-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/index) | [→ Damage Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
 
 **Última atualização:** 2024-12-27

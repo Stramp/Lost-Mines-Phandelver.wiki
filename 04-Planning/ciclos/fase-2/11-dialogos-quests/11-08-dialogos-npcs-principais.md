@@ -20,6 +20,7 @@
 > - Ciclo 5.4 (Data Table de NPCs MVP)
 > - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
 
+>___
 </details>
 
 ---

@@ -20,6 +20,7 @@
 > - Ciclo 10.1 (Sistema de Short Rest MVP)
 > - Ciclo 10.2 (Sistema de Long Rest MVP)
 
+>___
 </details>
 
 ---

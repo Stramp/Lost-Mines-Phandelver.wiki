@@ -14,14 +14,15 @@
 >
 > **Padrão:** `<Módulo>.<Classe>.<Função>_<Condição>_<ResultadoEsperado>`
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
 
 ---
 

@@ -197,8 +197,8 @@ Antes de atualizar schema:
 
 ## 📚 Referências
 
-- [JSON Schema Documentation](../data-architecture/json-schema) - Estrutura completa dos schemas
-- [Structural Review Report](../reviews/structural-review-report) - Análise completa da estrutura
+- [JSON Schema Documentation](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/json-schema) - Estrutura completa dos schemas
+- [Structural Review Report](02-TDD/05-guias/data-tables/02-TDD/05-guias/reviews/structural-review-report) - Análise completa da estrutura
 - [Semantic Versioning](https://semver.org/) - Especificação de versionamento semântico
 
 ---

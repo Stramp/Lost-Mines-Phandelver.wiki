@@ -20,6 +20,7 @@
 > - Ciclo 2.2 (Data Table de Classes) ✅
 > - Ciclo 7.1 (Sistema de Level Up MVP)
 
+>___
 </details>
 
 ---

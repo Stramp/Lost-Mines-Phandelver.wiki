@@ -22,6 +22,7 @@
 > - Ciclo 3.8 (UI de Seleção de Classe MVP)
 > - Ciclo 3.9 (UI de Seleção de Background MVP)
 
+>___
 </details>
 
 ---

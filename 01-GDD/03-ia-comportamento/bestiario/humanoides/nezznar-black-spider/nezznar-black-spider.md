@@ -5,6 +5,7 @@
 
 > Boss final da campanha. Drow (elfo negro) mago que busca controlar a Caverna do Eco Ondulante e a Forja das Magias.
 
+>___
 </details>
 
 ---
@@ -119,4 +120,4 @@ Nezznar, conhecido como "Black Spider" (Aranha Negra), é um drow que busca cont
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/humanoides/nezznar-black-spider/01-GDD/03-ia-comportamento/bestiario)

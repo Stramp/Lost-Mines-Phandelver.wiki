@@ -20,6 +20,7 @@
 > - Ciclo 13.4 (Sistema de Tesouros de Masmorras)
 > - Ciclo 4.5 (Sistema de Interação Básico MVP)
 
+>___
 </details>
 
 ---

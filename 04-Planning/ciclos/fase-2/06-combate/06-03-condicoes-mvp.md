@@ -18,6 +18,7 @@
 >
 > **Dependências:** Ciclo 6.1 (Sistema de Ataques MVP)
 
+>___
 </details>
 
 ---

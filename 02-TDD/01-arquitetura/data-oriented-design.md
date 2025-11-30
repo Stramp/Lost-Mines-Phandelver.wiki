@@ -37,12 +37,12 @@ O projeto segue princípios de **Data-Oriented Design (DOD)** e está preparado 
 
 **📖 Para detalhes completos sobre DOD, ECS e arquiteturas de alta performance, veja:**
 
-- [Relatório de Arquiteturas de Alta Performance](../../Estudos/high-performance-architectures-report)
-- [Relatório de Estrutura de Dados Ideal](../../Estudos/ideal-data-structure-report)
-- [Arquitetura de Carregamento Centralizado (Data Registry)](../../Estudos/data-registry-architecture) - Carregamento único e acesso O(1)
+- [Relatório de Arquiteturas de Alta Performance](02-TDD/01-arquitetura/Estudos/high-performance-architectures-report)
+- [Relatório de Estrutura de Dados Ideal](02-TDD/01-arquitetura/Estudos/ideal-data-structure-report)
+- [Arquitetura de Carregamento Centralizado (Data Registry)](02-TDD/01-arquitetura/Estudos/data-registry-architecture) - Carregamento único e acesso O(1)
 
 ---
 
-**Navegação:** [← CreateSheet](createsheet) | [→ GAS](gas-preparation)
+**Navegação:** [← CreateSheet](02-TDD/01-arquitetura/02-TDD/01-arquitetura/createsheet) | [→ GAS](02-TDD/01-arquitetura/02-TDD/01-arquitetura/gas-preparation)
 
 **Última atualização:** 2024-12-27

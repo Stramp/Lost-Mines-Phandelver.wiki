@@ -20,6 +20,7 @@
 > - Ciclo 2.2 (Data Table de Classes) ✅
 > - Ciclo 3.7 (UI de Seleção de Raça MVP)
 
+>___
 </details>
 
 ---

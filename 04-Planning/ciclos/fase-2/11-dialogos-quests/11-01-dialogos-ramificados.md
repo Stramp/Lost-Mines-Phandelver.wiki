@@ -20,6 +20,7 @@
 > - Ciclo 4.6 (Sistema de Diálogo Básico MVP)
 > - Ciclo 5.4 (Data Table de NPCs MVP)
 
+>___
 </details>
 
 ---

@@ -7,6 +7,7 @@
 
 > Sistema completo de salvamento e carregamento de progresso. Múltiplos slots de save, salvamento automático e manual, com pontos de salvamento estratégicos.
 
+>___
 </details>
 
 ---
@@ -45,6 +46,7 @@
 >   - Acesso rápido (tecla F5)
 >   - Carregamento rápido (tecla F9)
 
+>___
 </details>
 
 ---
@@ -84,6 +86,7 @@
 > - Área atual
 > - Estado do mundo (portas abertas, baús saqueados, etc.)
 
+>___
 </details>
 
 ---
@@ -138,6 +141,7 @@
 >
 > **Resultado:** Jogador pode voltar a qualquer ponto salvo anteriormente.
 
+>___
 </details>
 
 ---
@@ -147,11 +151,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Quests](quests)
-> - [→ Próxima: Controles e Inputs](controles-inputs) | [→ Próxima: Sistema de Equipamentos](equipamentos)
-> - [📊 Dashboard GDD](../dashboard-template)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Quests](01-GDD/02-mecanicas/01-GDD/02-mecanicas/quests)
+> - [→ Próxima: Controles e Inputs](01-GDD/02-mecanicas/01-GDD/02-mecanicas/controles-inputs) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
+> - [📊 Dashboard GDD](01-GDD/02-mecanicas/01-GDD/dashboard-template)
 
+>___
 </details>
 
 ---

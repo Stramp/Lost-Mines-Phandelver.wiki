@@ -19,6 +19,7 @@
 > **Dependências:** 
 > - Ciclo 5.7 (Validação Completa MVP)
 
+>___
 </details>
 
 ---

@@ -8,7 +8,7 @@
 
 > **Objetivo:** Permitir que designers modifiquem regras, adicionem novas raças, classes, itens, etc. sem precisar alterar código C.
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 O Que São Data Tables?
@@ -32,7 +32,7 @@
 > - Schemas de validação: `Content/Data/JSON/Schemas/`
 > - Importados no Unreal Editor como Data Tables
 >
-</details>
+>___</details>
 ---
 
 ## 📝 Formato JSON Básico
@@ -85,7 +85,7 @@
 > ]
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🛠️ Ferramentas Recomendadas
@@ -100,7 +100,7 @@
 > - **Notepad** - Com plugin JSON
 > - **Qualquer editor de texto** - Mas cuidado com formatação
 >
-</details>
+>___</details>
     ### Validadores Online
 
     - **JSONLint** (https://jsonlint.com/) - Valida sintaxe JSON
@@ -129,7 +129,7 @@
 > 3. **[BackgroundDataTable](#backgrounddatatable)** - Backgrounds
 > 4. **[FeatDataTable](#featdatatable)** - Feats
 >
-</details>
+>___</details>
     ### Data Tables de Referência (Master Data)
 
     5. **[AbilityScoreDataTable](#abilityscoredatatable)** - Atributos (STR, DEX, etc.)
@@ -198,7 +198,7 @@
 >
 > **💡 Dica:** Use `AbilityID` ao invés de `AbilityName`. Os IDs estão em `AbilityScoreDataTable`.
 >
-</details>
+>___</details>
 ---
 
 ## ⚔️ ClassDataTable
@@ -241,9 +241,9 @@
 > }
 > ```
 >
-> **💡 Dica:** A progressão é complexa. Consulte a documentação completa em [data-tables.md](data-tables.md#classdatatable).
+> **💡 Dica:** A progressão é complexa. Consulte a documentação completa em [data-tables.md](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/data-tables.md#classdatatable).
 >
-</details>
+>___</details>
 ---
 
 ## 📚 BackgroundDataTable
@@ -276,7 +276,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## ⭐ FeatDataTable
@@ -310,7 +310,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 💪 AbilityScoreDataTable
@@ -341,7 +341,7 @@
 >
 > **⚠️ Importante:** Não modifique os IDs dos atributos padrão (STR, DEX, CON, INT, WIS, CHA) - eles são usados como referência em outras tabelas.
 >
-</details>
+>___</details>
 ---
 
 ## 🏋️ SkillDataTable
@@ -372,7 +372,7 @@
 >
 > **💡 Dica:** O `AbilityID` deve referenciar um ID válido de `AbilityScoreDataTable`.
 >
-</details>
+>___</details>
 ---
 
 ## 🗣️ LanguageDataTable
@@ -403,7 +403,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 ProficiencyDataTable
@@ -432,7 +432,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🏷️ TraitDataTable
@@ -463,7 +463,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🔮 SpellDataTable
@@ -498,7 +498,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🎓 SpellSchoolDataTable
@@ -525,7 +525,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🔥 DamageTypeDataTable
@@ -552,7 +552,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## ⚠️ ConditionDataTable
@@ -579,7 +579,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🎒 ItemDataTable
@@ -618,7 +618,7 @@
 > - `ITM_TOL_*` = Tool
 > - `ITM_GOLD_*` = Gold
 >
-</details>
+>___</details>
 ---
 
 ## ⚙️ FeatureDataTable
@@ -652,7 +652,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## ✅ Checklist de Validação
@@ -676,7 +676,7 @@
 > - Erros aparecem no Output Log do Unreal Editor
 > - Corrija erros antes de continuar
 >
-</details>
+>___</details>
 ---
 
 ## 🐛 Problemas Comuns
@@ -692,7 +692,7 @@
 > - Verifique aspas fechadas corretamente
 > - Use um validador JSON online
 >
-</details>
+>___</details>
     ### Erro: "Missing required field"
 
     **Solução:**
@@ -720,12 +720,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Documentação Completa de Data Tables](data-tables)** - Referência completa de todas as Data Tables
-> - **[Guia de Setup](data-tables-setup)** - Como criar e configurar Data Tables no editor
-> - **[JSON Schema Validation](../data-architecture/json-schema)** - Validação automática de schemas
-> - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais para referência
+> - **[Documentação Completa de Data Tables](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/data-tables)** - Referência completa de todas as Data Tables
+> - **[Guia de Setup](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/data-tables-setup)** - Como criar e configurar Data Tables no editor
+> - **[JSON Schema Validation](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/json-schema)** - Validação automática de schemas
+> - **[Regras D&D 5e](02-TDD/05-guias/data-tables/03 - TDD/dnd-rules/)** - Regras oficiais para referência
 >
 
+>___
 </details>
 
 ---

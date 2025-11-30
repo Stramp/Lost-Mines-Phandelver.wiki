@@ -5,6 +5,7 @@
 
 > Guerreiros brutais e agressivos, conhecidos por sua força e ferocidade em combate.
 
+>___
 </details>
 
 ---
@@ -73,4 +74,4 @@ Como ação bônus em seu turno, o orc pode se mover até sua velocidade em dire
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/humanoides/orc/01-GDD/03-ia-comportamento/bestiario)

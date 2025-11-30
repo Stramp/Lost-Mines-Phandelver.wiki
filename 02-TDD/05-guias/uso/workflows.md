@@ -6,6 +6,7 @@
 > Este guia documenta os fluxos principais do sistema, explicando passo a passo como cada processo funciona de ponta a ponta.
 >
 
+>___
 </details>
 
 ## 🎯 Fluxo 1: Criação Completa de Personagem
@@ -18,7 +19,7 @@
 
 > Este fluxo documenta o processo completo desde a criação no editor até a inicialização em runtime.
 >
-</details>
+>___</details>
     ### Passo 1: Configurar no Editor
 
     1. **Criar CharacterSheetDataAsset**
@@ -81,7 +82,7 @@
     ✅ Todos os dados estão válidos
     ```
 
-    **📖 Para guia passo a passo, veja [getting-started.md](getting-started)**
+    **📖 Para guia passo a passo, veja [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)**
 
 ---
 
@@ -95,7 +96,7 @@
 
 > O sistema Point Buy permite alocar 27 pontos entre os 6 ability scores, com cada score entre 8 e 15.
 >
-</details>
+>___</details>
     ### Fórmula de Custo
 
     ```
@@ -137,7 +138,7 @@
     Total: 27 pontos ✅
     ```
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/point-buy.md](../../../03 - TDD/dnd-rules/point-buy)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/point-buy.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/point-buy)**
 
 ---
 
@@ -151,7 +152,7 @@
 
 > O sistema permite que um personagem tenha múltiplas classes, cada uma com seu próprio nível.
 >
-</details>
+>___</details>
     ### Regras de Multiclassing
 
     1. **Nível Total:** Soma de todos os níveis de classe (máximo 20)
@@ -186,7 +187,7 @@
     - Calcula features disponíveis
     - Calcula proficiências combinadas
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/multiclassing.md](../../../03 - TDD/dnd-rules/multiclassing)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/multiclassing.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/multiclassing)**
 
 ---
 
@@ -200,7 +201,7 @@
 
 > Variant Human permite escolher 2 atributos para +1 cada, 1 feat e 1 skill proficiente.
 >
-</details>
+>___</details>
     ### Fluxo de Configuração
 
     1. **Selecionar Variant Human:**
@@ -231,7 +232,7 @@
     - Feat adicionado às features disponíveis
     - Skill adicionado às proficiências
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/races.md](../../../03 - TDD/dnd-rules/races)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/races.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/races)**
 
 ---
 
@@ -245,7 +246,7 @@
 
 > O sistema valida dados automaticamente e corrige problemas quando possível.
 >
-</details>
+>___</details>
     ### Fluxo de Validação
 
     1. **Trigger:** Mudança em qualquer propriedade do Data Asset
@@ -276,7 +277,7 @@
     - Background não selecionado → Erro crítico
     - Dados inconsistentes → Erro crítico
 
-    **📖 Para detalhes técnicos, veja [architecture.md](../../architecture.md#sistema-de-validação)**
+    **📖 Para detalhes técnicos, veja [architecture.md](02-TDD/05-guias/uso/02-TDD/architecture.md#sistema-de-validação)**
 
 ---
 
@@ -305,9 +306,9 @@
 > ```
 >
 
-> **📖 Para diagramas completos, veja [ARCHITECTURE.md](../../../ARCHITECTURE)**
+> **📖 Para diagramas completos, veja [ARCHITECTURE.md](02-TDD/05-guias/uso/ARCHITECTURE)**
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 Casos de Uso Comuns
@@ -324,7 +325,7 @@
 > 4. Class: Fighter Level 1
 > 5. Resultado: Personagem válido com todas as features de Fighter nível 1
 >
-</details>
+>___</details>
     ### Caso 2: Criar Variant Human Wizard
 
     1. Race: Human (Variant Human)
@@ -346,7 +347,7 @@
     - Wizard Level 1
     5. Resultado: Total Level 2, features de ambas as classes
 
-    **📖 Para mais exemplos, veja [getting-started.md](getting-started)**
+    **📖 Para mais exemplos, veja [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)**
 
 ---
 
@@ -355,10 +356,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](getting-started)** - Criar primeiro personagem
-> - **[Arquitetura](../../architecture)** - Como os fluxos se integram
-> - **[API Reference](../../api)** - Classes e métodos usados nos fluxos
-> - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais
+> - **[Guia de Início Rápido](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)** - Criar primeiro personagem
+> - **[Arquitetura](02-TDD/05-guias/uso/02-TDD/architecture)** - Como os fluxos se integram
+> - **[API Reference](02-TDD/05-guias/uso/02-TDD/api)** - Classes e métodos usados nos fluxos
+> - **[Regras D&D 5e](02-TDD/05-guias/uso/03 - TDD/dnd-rules/)** - Regras oficiais
 >
 
+>___
 </details>

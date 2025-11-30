@@ -7,6 +7,7 @@
 
 > Ordem cronológica da campanha e hubs de acesso.
 
+>___
 </details>
 
 ---
@@ -28,4 +29,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Layouts e Mapas](layouts-mapas)
+**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design/index) | [→ Próxima: Layouts e Mapas](01-GDD/06-level-design/01-GDD/06-level-design/layouts-mapas)

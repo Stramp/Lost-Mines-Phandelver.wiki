@@ -7,6 +7,7 @@
 
 > Esboços 2D (top-down) indicando rotas, posicionamento e eventos.
 
+>___
 </details>
 
 ---
@@ -106,6 +107,7 @@ graph TB
 > - **Rotas Alternativas:** Entrada pela cachoeira (se descoberta)
 > - **Tesouros:** Escondidos em áreas específicas
 
+>___
 </details>
 
 ### Layout Top-Down: Phandalin (Hub Central)
@@ -160,6 +162,7 @@ graph TB
 > - **Alderleaf Farm:** Qelline Alderleaf (informações)
 > - **Redbrand Hideout:** Entrada secreta sob a vila
 
+>___
 </details>
 
 ### Layout Top-Down: Redbrand Hideout
@@ -203,6 +206,7 @@ graph TB
 > - **Área 4:** Quarto de Glasstaff (Iarno Albrek) - boss
 > - **Objetivo:** Derrotar Glasstaff, libertar prisioneiros
 
+>___
 </details>
 
 ### Layout Top-Down: Wave Echo Cave (Masmorra Final)
@@ -245,6 +249,7 @@ graph TB
 > - **Área 5:** Câmara do Boss - Nezznar (Black Spider)
 > - **Objetivo Final:** Derrotar Nezznar, recuperar a mina
 
+>___
 </details>
 
 ### Legenda de Símbolos
@@ -276,6 +281,7 @@ graph TB
 > - **Laranja:** Masmorras Principais (Cragmaw, Redbrand)
 > - **Roxo:** Masmorras Secundárias
 
+>___
 </details>
 
 ---
@@ -286,4 +292,4 @@ graph TB
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Esboços 2D top-down de todas as áreas da campanha |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Ritmo e Fluxo](ritmo-pacing)
+**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design/index) | [→ Próxima: Ritmo e Fluxo](01-GDD/06-level-design/01-GDD/06-level-design/ritmo-pacing)

@@ -20,6 +20,7 @@
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 > - Ciclo 6.3 (Sistema de Condições MVP)
 
+>___
 </details>
 
 ---

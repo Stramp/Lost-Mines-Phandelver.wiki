@@ -23,6 +23,7 @@
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 > - Ciclo 5.2 (Data Table de Inimigos/Bestiário MVP) - ou criar stats básicos primeiro
 
+>___
 </details>
 
 ---

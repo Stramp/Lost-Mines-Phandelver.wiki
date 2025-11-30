@@ -20,6 +20,7 @@
 > - Ciclo 12.8 (Implementação de Inimigos da Campanha)
 > - Ciclo 4.1 (Mapa Básico MVP)
 
+>___
 </details>
 
 ---

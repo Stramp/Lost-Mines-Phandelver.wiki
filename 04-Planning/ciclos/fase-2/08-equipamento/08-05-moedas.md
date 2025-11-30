@@ -18,6 +18,7 @@
 >
 > **Dependências:** Ciclo 4.7 (Sistema de Inventário Básico MVP)
 
+>___
 </details>
 
 ---

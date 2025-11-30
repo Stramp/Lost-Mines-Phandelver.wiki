@@ -9,6 +9,7 @@
 >
 > **Struct:** `FFeatureDataRow`
 
+>___
 </details>
 
 ---
@@ -28,6 +29,7 @@
 > | `AvailableChoices` | `TArray<FFeatureChoice>` | Escolhas disponíveis para features do tipo "Choice" |
 > | `bAllowMultipleChoices` | `bool` | Permite múltiplas escolhas (padrão: false) |
 
+>___
 </details>
 
 ---
@@ -41,6 +43,7 @@
 > - **"ASI"**: Ability Score Improvement
 > - **"FeatSelection"**: Jogador pode escolher um Feat ao invés de ASI
 
+>___
 </details>
 
 ---
@@ -93,6 +96,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -103,6 +107,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index) | [← FeatDataTable](feat-datatable)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/index) | [← FeatDataTable](02-TDD/05-guias/data-tables/suporte/feat-datatable)
 
 **Última atualização:** 2024-12-27

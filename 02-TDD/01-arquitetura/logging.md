@@ -54,10 +54,10 @@ O throttle usa `FTimerHandle` estático compartilhado:
 - ✅ Configurável (delay ajustável)
 - ✅ Nomes descritivos indicam comportamento exato
 
-**📖 Para documentação completa da API, veja [API Reference](../../02-api/reference.md#sistema-de-logging-floggingsystem)**
+**📖 Para documentação completa da API, veja [API Reference](02-TDD/01-arquitetura/02-api/reference.md#sistema-de-logging-floggingsystem)**
 
 ---
 
-**Navegação:** [← Estrutura de Arquivos](estrutura-arquivos) | [→ Referências](referencias)
+**Navegação:** [← Estrutura de Arquivos](02-TDD/01-arquitetura/02-TDD/01-arquitetura/estrutura-arquivos) | [→ Referências](02-TDD/01-arquitetura/02-TDD/01-arquitetura/referencias)
 
 **Última atualização:** 2024-12-27

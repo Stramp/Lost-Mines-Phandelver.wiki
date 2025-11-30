@@ -14,46 +14,47 @@
 > - **Separação Static/Dynamic**: Data Tables contêm apenas definições estáticas (o que o item "é"), não estado dinâmico (o que o item "tem" agora)
 > - **Composição sobre Herança**: Use referências por ID ao invés de estruturas aninhadas complexas
 
+>___
 </details>
 
 ---
 
 ## 📖 Documentação
 
-- **[Visão Geral](visao-geral)** - Introdução e filosofia de estrutura
-- **[Estrutura de Relacionamento](estrutura-relacionamento)** - Diagrama de relacionamento entre Data Tables
-- **[Estrutura Comum](estrutura-comum)** - Padrões e estruturas compartilhadas
+- **[Visão Geral](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/visao-geral)** - Introdução e filosofia de estrutura
+- **[Estrutura de Relacionamento](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/estrutura-relacionamento)** - Diagrama de relacionamento entre Data Tables
+- **[Estrutura Comum](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/estrutura-comum)** - Padrões e estruturas compartilhadas
 
 ### 👤 Personagem
 
-- **[RaceDataTable](personagem/race-datatable)** - Estrutura de raças
-- **[ClassDataTable](personagem/class-datatable)** - Estrutura de classes
-- **[BackgroundDataTable](personagem/background-datatable)** - Estrutura de backgrounds
+- **[RaceDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/personagem/race-datatable)** - Estrutura de raças
+- **[ClassDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/personagem/class-datatable)** - Estrutura de classes
+- **[BackgroundDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/personagem/background-datatable)** - Estrutura de backgrounds
 
 ### 🛠️ Suporte
 
-- **[FeatDataTable](suporte/feat-datatable)** - Estrutura de feats
-- **[FeatureDataTable](suporte/feature-datatable)** - Estrutura de features
-- **[ProficiencyDataTable](suporte/proficiency-datatable)** - Estrutura de proficiências
-- **[SkillDataTable](suporte/skill-datatable)** - Estrutura de skills
-- **[LanguageDataTable](suporte/language-datatable)** - Estrutura de idiomas
-- **[AbilityScoreDataTable](suporte/ability-score-datatable)** - Estrutura de atributos
-- **[TraitDataTable](suporte/trait-datatable)** - Estrutura de traits
-- **[ItemDataTable](suporte/item-datatable)** - Estrutura de itens
+- **[FeatDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/feat-datatable)** - Estrutura de feats
+- **[FeatureDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/feature-datatable)** - Estrutura de features
+- **[ProficiencyDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/proficiency-datatable)** - Estrutura de proficiências
+- **[SkillDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/skill-datatable)** - Estrutura de skills
+- **[LanguageDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/language-datatable)** - Estrutura de idiomas
+- **[AbilityScoreDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/ability-score-datatable)** - Estrutura de atributos
+- **[TraitDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/trait-datatable)** - Estrutura de traits
+- **[ItemDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/suporte/item-datatable)** - Estrutura de itens
 
 ### ⚔️ Combate
 
-- **[SpellDataTable](combate/spell-datatable)** - Estrutura de magias
-- **[SpellSchoolDataTable](combate/spell-school-datatable)** - Estrutura de escolas de magia
-- **[DamageTypeDataTable](combate/damage-type-datatable)** - Estrutura de tipos de dano
-- **[ConditionDataTable](combate/condition-datatable)** - Estrutura de condições
+- **[SpellDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/combate/spell-datatable)** - Estrutura de magias
+- **[SpellSchoolDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/combate/spell-school-datatable)** - Estrutura de escolas de magia
+- **[DamageTypeDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/combate/damage-type-datatable)** - Estrutura de tipos de dano
+- **[ConditionDataTable](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/combate/condition-datatable)** - Estrutura de condições
 
 ### 🔧 Integração e Referência
 
-- **[Integração com Sistema](integracao/integracao-sistema)** - Como criar/editar Data Tables no editor e validações aplicadas
-- **[Exemplos de JSON](exemplos/exemplos-json)** - Exemplos completos de JSON válido
-- **[Boas Práticas](boas-praticas)** - Recomendações e melhores práticas
-- **[Troubleshooting](troubleshooting)** - Problemas comuns e soluções
+- **[Integração com Sistema](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/integracao/integracao-sistema)** - Como criar/editar Data Tables no editor e validações aplicadas
+- **[Exemplos de JSON](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/exemplos/exemplos-json)** - Exemplos completos de JSON válido
+- **[Boas Práticas](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/boas-praticas)** - Recomendações e melhores práticas
+- **[Troubleshooting](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/troubleshooting)** - Problemas comuns e soluções
 
 ---
 
@@ -64,6 +65,6 @@
 | v2.0 | 2024-12-27 | Índice atualizado após subdivisão de data-tables.md |
 | v1.0 | 2024-12-27 | Índice criado após divisão de data-tables.md |
 
-**Navegação:** [← Voltar para Guias](../index) | [→ Visão Geral](visao-geral)
+**Navegação:** [← Voltar para Guias](02-TDD/05-guias/data-tables/02-TDD/05-guias/index) | [→ Visão Geral](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/visao-geral)
 
 **Última atualização:** 2024-12-27

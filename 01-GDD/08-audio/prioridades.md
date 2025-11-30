@@ -7,6 +7,7 @@
 
 > Ordem de implementação e especificações técnicas.
 
+>___
 </details>
 
 ---
@@ -27,4 +28,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Referências](../09-referencias/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio/index) | [→ Próxima Seção: Referências](01-GDD/08-audio/01-GDD/09-referencias/index)

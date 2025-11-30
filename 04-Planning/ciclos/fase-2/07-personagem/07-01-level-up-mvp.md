@@ -20,6 +20,7 @@
 > - Ciclo 14.2 (Sistema de XP por Nível MVP)
 > - Ciclo 3.6 (HP/MaxHP MVP)
 
+>___
 </details>
 
 ---

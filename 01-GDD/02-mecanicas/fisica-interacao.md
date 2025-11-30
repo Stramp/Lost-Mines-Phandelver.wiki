@@ -7,6 +7,7 @@
 
 > Regras do mundo físico e como objetos interagem entre si.
 
+>___
 </details>
 
 ---
@@ -40,6 +41,7 @@
 >   - **Atravessável:** Permite movimento (grama, fumaça)
 >   - **Interagível:** Pode ser usado (portas, baús, alavancas)
 
+>___
 </details>
 
 ### Velocidade e Movimento
@@ -65,6 +67,7 @@
 > - **Condição Exaustão:** -25% a -50% velocidade (dependendo do nível)
 > - **Magia Haste:** +100% velocidade (dobra)
 
+>___
 </details>
 
 ### Pulo e Queda
@@ -95,6 +98,7 @@
 > - Queda de 20m = 6d6 de dano
 > - Queda de 60m+ = 20d6 de dano (máximo)
 
+>___
 </details>
 
 ### Movimento Aéreo (Voo)
@@ -114,6 +118,7 @@
 > - Velocidade de voo é geralmente maior que velocidade terrestre
 > - Criaturas voadoras podem cair se forem derrubadas (reduzidas a 0 HP ou efeitos especiais)
 
+>___
 </details>
 
 <details>
@@ -145,6 +150,7 @@
 >    - **Tooltip:** "Voador" aparece ao passar mouse sobre criatura
 >    - **Feedback Visual:** Criatura voadora tem outline ou brilho diferente
 
+>___
 </details>
 
 <details>
@@ -174,6 +180,7 @@
 >   - Aplica dano de queda (regras D&D 5e)
 >   - Criatura perde capacidade de voo até recuperar HP ou efeito ser removido
 
+>___
 </details>
 
 <details>
@@ -197,15 +204,17 @@
 > - **Vulnerabilidade:** Ataques à distância são mais eficazes (sem cobertura)
 > - **Queda:** Se derrubadas, sofrem dano de queda adicional
 >
-> **📖 Ver detalhes completos:** [Sistema de Combate - Alcance e Posicionamento](sistema-combate.md#alcance-e-posicionamento)
+> **📖 Ver detalhes completos:** [Sistema de Combate - Alcance e Posicionamento](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate.md#alcance-e-posicionamento)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">💻 Pseudocódigo - Sistema de Voo</summary>
 
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/02-TDD/08-pseudocodigo/combate/combat-system)
 
+>___
 </details>
 
 ## Interações entre Objetos
@@ -228,6 +237,7 @@
 > - **Pedra/Metal:** Não pega fogo (apenas aquece)
 > - **Planta:** Pega fogo em 1s, queima por 8s, propaga rapidamente
 
+>___
 </details>
 
 <details>
@@ -246,6 +256,7 @@
 > - **Área Úmida:** Área molhada previne fogo por 10 segundos
 > - **Chuva:** Extingue todos os fogos em área grande
 
+>___
 </details>
 
 <details>
@@ -258,6 +269,7 @@
 > - **Dano:** Dano de eletricidade aplicado a todos na área molhada
 > - **Isolamento:** Objetos secos não conduzem (madeira, couro, borracha)
 
+>___
 </details>
 
 ## Sistema de Interação
@@ -278,6 +290,7 @@
 > - **Cor:** Verde (pode interagir), Amarelo (precisa condição), Vermelho (bloqueado)
 > - **Ícone:** Ícone de interação aparece acima do objeto
 
+>___
 </details>
 
 ### Tipos de Interação (Modelo Objeto-Ação-Reação)
@@ -317,6 +330,7 @@
 >   - Toca som 'door_close.wav'
 >   - Restaura colisão
 
+>___
 </details>
 
 <details>
@@ -352,6 +366,7 @@
 >   - Mostra mensagem "Vazio" (cinza)
 >   - Não permite interação
 
+>___
 </details>
 
 <details>
@@ -386,6 +401,7 @@
 >   - Não permite interação
 >   - NPC ataca se jogador se aproximar
 
+>___
 </details>
 
 <details>
@@ -421,6 +437,7 @@
 >   - Se sim: adiciona à pilha
 >   - Se não: mostra mensagem "Você já possui este item"
 
+>___
 </details>
 
 <details>
@@ -455,6 +472,7 @@
 >   - Mostra mensagem "Bloqueado" ou condição necessária
 >   - Não ativa
 
+>___
 </details>
 
 ---
@@ -491,6 +509,7 @@
 > - **Força:** Baseada em teste de Força (STR) vs. Força do alvo
 > - **Resultado:** Alvo é empurrado 1.5m na direção escolhida
 
+>___
 </details>
 
 ---
@@ -520,6 +539,7 @@
 > - **Baús:** Bloqueiam movimento, mas podem ser abertos
 > - **Alavancas:** Não bloqueiam movimento, apenas interagíveis
 
+>___
 </details>
 
 ---
@@ -547,6 +567,7 @@
 > - **Exemplos:** Vegetação densa, escombros, gelo escorregadio
 > - **Efeito:** Velocidade reduzida pela metade
 
+>___
 </details>
 
 ---
@@ -558,4 +579,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Regras físicas e interações baseadas em D&D 5e e Unreal Engine |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: IA e Comportamento](../03-ia-comportamento/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [→ Próxima Seção: IA e Comportamento](01-GDD/02-mecanicas/01-GDD/03-ia-comportamento/index)

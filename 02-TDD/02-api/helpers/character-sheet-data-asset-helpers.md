@@ -15,6 +15,7 @@
 > - Seguem princípios de Clean Code (DRY, Single Responsibility, Testability)
 > - Status de Testes: ✅ 18 testes implementados (`CharacterSheetDataAssetHelpersTests.cpp`)
 
+>___
 </details>
 
 ---
@@ -498,7 +499,7 @@ static void ForEachMultipleChoiceFeature(
 ```cpp
 FCharacterSheetDataAssetHelpers::ForEachMultipleChoiceFeature(
     Asset,
-    [](FMulticlassClassFeature& Feature, const TArray<FName>& ValidChoices)
+    [](02-TDD/02-api/helpers/02-TDD/02-api/helpers/FMulticlassClassFeature& Feature, const TArray<FName>& ValidChoices)
     {
         // Processa cada feature de múltiplas escolhas
         CleanInvalidChoices(Feature.SelectedChoices, ValidChoices);
@@ -637,7 +638,7 @@ void CleanAllFeatureChoices(UCharacterSheetDataAsset* Asset)
 {
     FCharacterSheetDataAssetHelpers::ForEachMultipleChoiceFeature(
         Asset,
-        [](FMulticlassClassFeature& Feature, const TArray<FName>& ValidChoices)
+        [](02-TDD/02-api/helpers/02-TDD/02-api/helpers/FMulticlassClassFeature& Feature, const TArray<FName>& ValidChoices)
         {
             // Limpar escolhas inválidas e duplicatas
             FCharacterSheetDataAssetHelpers::CleanInvalidAndDuplicateChoices(
@@ -683,7 +684,7 @@ void CleanAllFeatureChoices(UCharacterSheetDataAsset* Asset)
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code)** - Princípios de Clean Code (DRY, Single Responsibility, Testability)
+- **[TDD: Arquitetura - Clean Code](02-TDD/02-api/helpers/01-arquitetura/principios/clean-code)** - Princípios de Clean Code (DRY, Single Responsibility, Testability)
 
 **Separação de Responsabilidades:**
 
@@ -697,15 +698,16 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes - CharacterSheetDataAsset](../componentes/character-sheet-component/index)** - Componente que usa estes helpers
-> - **[Helpers - CharacterSheetHelpers](character-sheet-helpers)** - Helpers relacionados
-> - **[Índice de Helpers](../index)** - Lista de todos os helpers
+> - **[Componentes - CharacterSheetDataAsset](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-sheet-component/index)** - Componente que usa estes helpers
+> - **[Helpers - CharacterSheetHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/character-sheet-helpers)** - Helpers relacionados
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index)
+**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
 
 ---
 

@@ -20,6 +20,7 @@
 > - Ciclo 3.10 (Tela de Criação Completa MVP)
 > - Ciclo 3.11 (Validação de Criação MVP)
 
+>___
 </details>
 
 ---

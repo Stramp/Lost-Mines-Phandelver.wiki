@@ -21,6 +21,7 @@
 > - Ciclo 14.2 (Sistema de XP por Nível)
 > - Ciclo 14.3 (Sistema de Level Up Automático)
 
+>___
 </details>
 
 ---

@@ -13,6 +13,7 @@
 >
 > **Objetivo:** Manter um registro de ideias interessantes sem poluir o GDD principal, permitindo avaliação posterior sem perder o contexto.
 
+>___
 </details>
 
 ---
@@ -22,12 +23,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💡 Lista de Ideias</b></summary>
 
-> **1. [Ready Action + Sistema de Surprise](ready-action-emboscada)**
+> **1. [Ready Action + Sistema de Surprise](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/ideias-futuras/ready-action-emboscada)**
 >
 > - Status: **Em Consideração**
 > - Relacionado: Sistema de Combate, Surprise
 > - Descrição: Mecânica de preparar ação coordenada no início do combate, alinhada com sistema de emboscadas
 
+>___
 </details>
 
 ---
@@ -37,10 +39,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Mecânicas](../index)
-> - [Sistema de Combate](../sistema-combate)
-> - [Dashboard GDD](../../dashboard-template)
+> - [← Voltar ao Índice de Mecânicas](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/index)
+> - [Sistema de Combate](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/sistema-combate)
+> - [Dashboard GDD](01-GDD/02-mecanicas/ideias-futuras/01-GDD/dashboard-template)
 
+>___
 </details>
 
 ---

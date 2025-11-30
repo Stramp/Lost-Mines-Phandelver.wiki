@@ -20,6 +20,7 @@
 >
 > **Dependências:** Nenhuma (ciclo inicial)
 
+>___
 </details>
 
 ---

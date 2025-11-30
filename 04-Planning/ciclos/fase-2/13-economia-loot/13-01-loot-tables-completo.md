@@ -20,6 +20,7 @@
 > - Ciclo 5.6 (Data Table de Loot Tables MVP)
 > - Ciclo 2.6 (Data Table de Itens Básicos) ✅
 
+>___
 </details>
 
 ---

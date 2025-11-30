@@ -12,7 +12,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > - Projeto MyProject2 compilado e aberto no editor
 > - Data Tables configurados (Race, Class, Background, Feat)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -21,6 +21,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > Antes de criar personagens, é necessário configurar os Data Tables no `CharacterSheetDataAsset`.
 >
 
+>___
 </details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">1.1 Criar CharacterSheetDataAsset</summary>
 
@@ -54,6 +55,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">2.1 Informações Básicas</summary>
 >
 
+>___
 </details>
     >
     > - **Character Name:** Nome do personagem (ex: "Elias")
@@ -139,6 +141,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">3.1 Criar Actor</summary>
 >
 
+>___
 </details>
     > 2. Selecione o Actor
 
@@ -175,6 +178,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">4.1 Executar no Editor</summary>
 >
 
+>___
 </details>
     > 2. O sistema executará automaticamente:
     >    - `CharacterSheetComponent::BeginPlay()` inicializa dados
@@ -232,6 +236,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Acessar Ability Scores em C++</summary>
 >
 
+>___
 </details>
     > // Em um componente que precisa dos dados do personagem
     > UCharacterDataComponent* DataComponent = GetCharacterDataComponent();
@@ -361,6 +366,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Problema: Categorias não aparecem no editor</summary>
 >
 
+>___
 </details>
 
     </details>
@@ -409,6 +415,6 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > 3. **HP Calculation:** Implementar cálculo de HP baseado em Constitution
 > 4. **Features:** Implementar features de classes (spells, abilities, etc.)
 >
-> Veja [ARCHITECTURE.md](../../ARCHITECTURE) para mais detalhes sobre a arquitetura do sistema.
+> Veja [ARCHITECTURE.md](02-TDD/05-guias/setup/02-TDD/ARCHITECTURE) para mais detalhes sobre a arquitetura do sistema.
 >
-</details>
+>___</details>

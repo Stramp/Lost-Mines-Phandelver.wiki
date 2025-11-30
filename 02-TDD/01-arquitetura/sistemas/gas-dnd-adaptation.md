@@ -23,16 +23,16 @@
 
 Este documento foi dividido em seções menores para melhor navegação. Consulte a documentação completa em:
 
-**[📁 gas-dnd-adaptation/](gas-dnd-adaptation/index)** - Documentação completa dividida em seções:
+**[📁 gas-dnd-adaptation/](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)** - Documentação completa dividida em seções:
 
-1. **[Visão Geral](gas-dnd-adaptation/visao-geral)** - RPG de Mesa vs Jogo Digital
-2. **[Conceitos Fundamentais](gas-dnd-adaptation/conceitos-fundamentais)** - Os 3 Pilares do GAS
-3. **[Fluxos Práticos](gas-dnd-adaptation/fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
-4. **[Adaptação de Regras](gas-dnd-adaptation/adaptacao-regras)** - Como adaptar regras D&D 5e
-5. **[Action RPG Combate](gas-dnd-adaptation/action-rpg-combate)** - Colisão Real e Combate
-6. **[Condições e Efeitos](gas-dnd-adaptation/condicoes-efeitos)** - Sistema de Condições D&D 5e
-7. **[Magias e Habilidades](gas-dnd-adaptation/magias-habilidades)** - Spellcasting e Habilidades de Classe
-8. **[Multiplayer](gas-dnd-adaptation/multiplayer)** - Sincronização e Autoridade
+1. **[Visão Geral](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/visao-geral)** - RPG de Mesa vs Jogo Digital
+2. **[Conceitos Fundamentais](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/conceitos-fundamentais)** - Os 3 Pilares do GAS
+3. **[Fluxos Práticos](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
+4. **[Adaptação de Regras](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/adaptacao-regras)** - Como adaptar regras D&D 5e
+5. **[Action RPG Combate](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/action-rpg-combate)** - Colisão Real e Combate
+6. **[Condições e Efeitos](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/condicoes-efeitos)** - Sistema de Condições D&D 5e
+7. **[Magias e Habilidades](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/magias-habilidades)** - Spellcasting e Habilidades de Classe
+8. **[Multiplayer](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/multiplayer)** - Sincronização e Autoridade
 
 ---
 
@@ -46,6 +46,7 @@ Este documento foi dividido em seções menores para melhor navegação. Consult
 > - [D&D Beyond Basic Rules](https://www.dndbeyond.com/sources/dnd/br-2024) - Regras oficiais de D&D 5e
 > - [D&D 5e SRD](https://dnd.wizards.com/resources/systems-reference-document) - System Reference Document
 
+>___
 </details>
 
 <details>
@@ -54,6 +55,7 @@ Este documento foi dividido em seções menores para melhor navegação. Consult
 > - [GAS Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-ability-system-for-unreal-engine) - Documentação oficial do GAS
 > - [GAS Community Wiki](https://github.com/tranek/GASDocumentation) - Documentação da comunidade
 
+>___
 </details>
 
 ---
@@ -77,6 +79,6 @@ Este documento foi dividido em seções menores para melhor navegação. Consult
 
 ---
 
-**Navegação:** [← Voltar para Sistemas](index) | [→ Documentação Completa](gas-dnd-adaptation/index)
+**Navegação:** [← Voltar para Sistemas](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/index) | [→ Documentação Completa](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index)
 
 **Última atualização:** 2024-12-27

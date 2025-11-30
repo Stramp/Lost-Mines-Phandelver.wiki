@@ -20,6 +20,7 @@
 > - Ciclo 15.1 (Mapa Completo da Cragmaw Hideout)
 > - Ciclo 12.8 (Implementação de Inimigos da Campanha)
 
+>___
 </details>
 
 ---

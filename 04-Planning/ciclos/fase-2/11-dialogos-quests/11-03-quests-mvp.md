@@ -20,6 +20,7 @@
 > - Ciclo 5.3 (Data Table de Quests MVP)
 > - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
 
+>___
 </details>
 
 ---

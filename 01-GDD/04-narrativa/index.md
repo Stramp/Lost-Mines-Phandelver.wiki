@@ -7,6 +7,7 @@
 
 > Narrativa completa e detalhada da campanha "Lost Mine of Phandelver" (Minas de Phandelver). Esta seção contém toda a documentação narrativa da campanha oficial adaptada para o jogo.
 
+>___
 </details>
 
 ---
@@ -16,16 +17,17 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🗂️ Seções da Narrativa</b></summary>
 
-> - **[4.1. Sinopse e Plot Completo](sinopse-plot)** - Resumo da trama e pontos de virada narrativa
+> - **[4.1. Sinopse e Plot Completo](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot)** - Resumo da trama e pontos de virada narrativa
 >
-> - **[4.2. Personagens e NPCs](personagens)** - Personagens principais e NPCs importantes
+> - **[4.2. Personagens e NPCs](01-GDD/04-narrativa/01-GDD/04-narrativa/personagens)** - Personagens principais e NPCs importantes
 >
-> - **[4.3. Ambientação e Locais](ambientacao)** - Geografia, locais e mundo da campanha
+> - **[4.3. Ambientação e Locais](01-GDD/04-narrativa/01-GDD/04-narrativa/ambientacao)** - Geografia, locais e mundo da campanha
 >
-> - **[4.4. Ramificações e Decisões](ramificacoes-decisoes)** - Narrativa não-linear e consequências
+> - **[4.4. Ramificações e Decisões](01-GDD/04-narrativa/01-GDD/04-narrativa/ramificacoes-decisoes)** - Narrativa não-linear e consequências
 >
-> - **[4.5. Capítulos e Encontros](capitulos-encontros)** - Estrutura detalhada de cada capítulo
+> - **[4.5. Capítulos e Encontros](01-GDD/04-narrativa/01-GDD/04-narrativa/capitulos-encontros)** - Estrutura detalhada de cada capítulo
 
+>___
 </details>
 
 ---
@@ -37,15 +39,16 @@
 
 > **Bestiário e NPCs:**
 >
-> - [👹 Bestiário Completo](../../03-ia-comportamento/bestiario) - Todos os inimigos e NPCs da campanha
-> - [👥 NPCs no Bestiário](../../03-ia-comportamento/bestiario.md#npcs) - Referências detalhadas de personagens
+> - [👹 Bestiário Completo](01-GDD/04-narrativa/03-ia-comportamento/bestiario) - Todos os inimigos e NPCs da campanha
+> - [👥 NPCs no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario.md#npcs) - Referências detalhadas de personagens
 >
 > **Navegação Principal:**
 >
-> - [← Voltar à Narrativa](../index)
-> - [→ Próxima Seção: Economia](../../05-economia/index)
-> - [📊 Dashboard GDD](../../dashboard-template)
+> - [← Voltar à Narrativa](01-GDD/04-narrativa/01-GDD/index)
+> - [→ Próxima Seção: Economia](01-GDD/04-narrativa/05-economia/index)
+> - [📊 Dashboard GDD](01-GDD/04-narrativa/dashboard-template)
 
+>___
 </details>
 
 ---

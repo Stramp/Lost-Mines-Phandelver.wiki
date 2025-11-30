@@ -109,7 +109,7 @@ Ao invés de um JSON profundo e aninhado (que o importador do Unreal odeia e que
 3. **Separação Static/Dynamic**: Definições em Data Tables, estado em componentes runtime
 4. **Composição sobre Herança**: Usar composição de componentes ao invés de árvores de herança
 
-**Para mais detalhes sobre DOD e ECS, veja [high-performance-architectures-report.md](./high-performance-architectures-report)**
+**Para mais detalhes sobre DOD e ECS, veja [high-performance-architectures-report.md](02-TDD/03-dados/arquitetura/relatorios/02-TDD/03-dados/arquitetura/relatorios/high-performance-architectures-report)**
 
 ## Tabelas de Referência (Master Data) - Prioridade 1
 
@@ -609,7 +609,7 @@ ITM_<Category>_<Name> → ITM_ARM_ChainMail
 - ⏳ Serialização diferencial para saves complexos
 
 **Referências:**
-- [Arquitetura de Banco de Dados](./database-architecture) - Documentação completa da implementação atual
+- [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/relatorios/02-TDD/03-dados/arquitetura/relatorios/database-architecture) - Documentação completa da implementação atual
 - [Gameplay Tags (Epic Games)](https://docs.unrealengine.com/5.7/en-US/gameplay-tags-in-unreal-engine/) - Documentação oficial
 - [FDataTableRowHandle (Epic Games)](https://docs.unrealengine.com/5.7/en-US/data-table-row-handle-in-unreal-engine/) - Documentação oficial
 

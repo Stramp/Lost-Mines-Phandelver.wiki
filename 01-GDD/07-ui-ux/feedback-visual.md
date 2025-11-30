@@ -7,6 +7,7 @@
 
 > Especificação de feedbacks visuais e sonoros para ações.
 
+>___
 </details>
 
 ---
@@ -36,4 +37,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Áudio](../08-audio/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux/index) | [→ Próxima Seção: Áudio](01-GDD/07-ui-ux/01-GDD/08-audio/index)

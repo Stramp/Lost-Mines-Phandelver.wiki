@@ -11,9 +11,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index)
-- [📖 Benefícios](./beneficios)
-- [🎯 Conclusão](./conclusao)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [📖 Benefícios](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/beneficios)
+- [🎯 Conclusão](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/conclusao)
 
 ---
 

@@ -7,6 +7,7 @@
 >
 > **Status:** ✅ Implementado | ⏳ Parcial | 🔴 Pendente
 
+>___
 </details>
 
 </details>
@@ -31,6 +32,7 @@
 > - ✅ Reutilização de traits, languages, skills via referências
 > - ✅ Manutenção simplificada (alterar trait uma vez reflete em todas as raças)
 
+>___
 </details>
 
 </details>
@@ -62,7 +64,7 @@
 > - ✅ Estado dinâmico separado facilita serialização de saves
 > - ✅ Preparado para serialização diferencial (apenas deltas)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -96,6 +98,7 @@
 > - ✅ TypeTags permitem queries flexíveis
 > - ✅ Payload organizado e extensível
 
+>___
 </details>
 
 </details>
@@ -163,7 +166,7 @@
 > - ✅ Manutenção (alterar uma vez reflete em todas as referências)
 > - ✅ Integridade (validação automática)
 >
-</details>
+>___</details>
 ---
 
 ## ⏳ Melhorias Parciais
@@ -204,7 +207,7 @@
 >
 > **Prioridade:** 🔴 Crítico (inconsistência entre código e dados)
 >
-</details>
+>___</details>
 ---
 
 ## 🔴 Melhorias Pendentes
@@ -227,7 +230,7 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -248,7 +251,7 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
-</details>
+>___</details>
 ---
 
 ## 📊 Comparação: planos5.md vs Implementação Atual
@@ -275,6 +278,7 @@
 > **Princípios Aplicados de BG3:**
 >
 
+>___
 </details>
 
     - ✅ **Normalização:** Dados organizados em tabelas relacionais (similar ao sistema de BG3)
@@ -308,7 +312,7 @@
 > - [x] Estrutura JSON "Flat"
 > - [x] Normalização Completa
 >
-</details>
+>___</details>
     ### ⏳ Parcial (1/7)
 
     - [ ] MulticlassRequirements (50% migrado - precisa completar)
@@ -333,7 +337,7 @@
 > - Validar JSON após migração
 > - Testar no Unreal Engine
 >
-</details>
+>___</details>
     ### 🟡 Médio (Próximas 2 Semanas)
 
     2. **Auditoria de consistência:**
@@ -356,4 +360,4 @@
 
 **Última atualização:** 2024-12-27
 **Versão:** 1.0
-**Referência:** [planos5.md](../../../memorias/planos5)
+**Referência:** [planos5.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/memorias/planos5)

@@ -7,6 +7,7 @@
 
 > Sistema completo de armas, armaduras e inventário seguindo regras D&D 5e. Todas as armas, armaduras e propriedades seguem fielmente o Player's Handbook (PHB) da 5ª Edição.
 
+>___
 </details>
 
 ---
@@ -78,6 +79,7 @@
 > - **Carregamento:** Requer ação para recarregar após cada tiro
 > - **Especial:** Tem regras especiais (ex: rede prende alvo)
 
+>___
 </details>
 
 ---
@@ -128,6 +130,7 @@
 > - **Armadura Pesada:** AC = Armor Base AC (sem bônus de DEX)
 > - **Escudo:** +2 AC (adiciona ao AC atual)
 
+>___
 </details>
 
 ---
@@ -170,6 +173,7 @@
 > | Pergaminho de Magic Missile | Pergaminho | Wave Echo Cave | Conjura Magic Missile (nível 1) |
 > | Pergaminho de Fireball | Pergaminho | Wave Echo Cave | Conjura Fireball (nível 3) |
 
+>___
 </details>
 
 ---
@@ -218,6 +222,7 @@
 >
 > **Resultado:** Wizard tem defesa melhorada e pode se proteger em emergências.
 
+>___
 </details>
 
 ---
@@ -227,17 +232,18 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Combate](sistema-combate)
-> - [→ Próxima: Sistema de Inventário](inventario) | [→ Próxima: Controles e Inputs](controles-inputs)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Combate](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate)
+> - [→ Próxima: Sistema de Inventário](01-GDD/02-mecanicas/01-GDD/02-mecanicas/inventario) | [→ Próxima: Controles e Inputs](01-GDD/02-mecanicas/01-GDD/02-mecanicas/controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Data Tables - Equipment](../../02-TDD/05-guias/data-tables/index)** - EquipmentDataTable
-> - **[TDD: API - Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de equipamento
+> - **[TDD: Data Tables - Equipment](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables/index)** - EquipmentDataTable
+> - **[TDD: API - Componentes](01-GDD/02-mecanicas/02-TDD/02-api/componentes/index)** - Componentes de equipamento
 >
 
+>___
 </details>
 
 ---

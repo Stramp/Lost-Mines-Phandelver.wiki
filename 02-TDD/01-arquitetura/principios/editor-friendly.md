@@ -42,6 +42,6 @@ void UCharacterSheetDataAsset::PostEditChangeProperty(FPropertyChangedEvent& Pro
 
 ---
 
-**Navegação:** [← Modularidade](modularidade) | [→ Multiplayer-Ready](multiplayer-ready)
+**Navegação:** [← Modularidade](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/modularidade) | [→ Multiplayer-Ready](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/multiplayer-ready)
 
 **Última atualização:** 2024-12-27

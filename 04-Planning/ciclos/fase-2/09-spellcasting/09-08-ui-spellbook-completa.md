@@ -21,6 +21,7 @@
 > - Ciclo 9.3 (Sistema de Magias Conhecidas MVP)
 > - Ciclo 9.1 (Sistema de Spell Slots por Nível MVP)
 
+>___
 </details>
 
 ---

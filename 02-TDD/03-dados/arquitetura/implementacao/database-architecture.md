@@ -17,11 +17,11 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
-> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
-> - **[Ideal Data Structure Report](ideal-data-structure-report)** - Análise completa e recomendações
+> - **[Regras D&D 5e](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
+> - **[GAS + D&D Adaptation](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
+> - **[Ideal Data Structure Report](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)** - Análise completa e recomendações
 >
-</details>
+>___</details>
 ---
 
 ## 🎯 Padrão "Name + ID + Tags + Payload"
@@ -72,7 +72,7 @@
 > - ✅ **Separação de Responsabilidades:** Name pode ser traduzido, ID permanece estável
 > - ✅ **Type Safety:** Editor valida referências automaticamente via `FDataTableRowHandle`
 >
-</details>
+>___</details>
 ---
 
 ## 🔗 FDataTableRowHandle: Referências Type-Safe
@@ -124,7 +124,7 @@
 > }
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🏷️ Gameplay Tags: Categorização Flexível
@@ -138,7 +138,7 @@
 > **Configuração:**
 >
 > ```ini
-</details>
+>___</details>
     # Content/Data/GameplayTags/MyProject2Tags.ini
     [GameplayTags]
     +GameplayTagList=(Tag="Race.Elf",DevComment="Elf race")
@@ -209,7 +209,7 @@
 > - ✅ **Memória:** Reduz uso de memória em runtime
 > - ✅ **Streaming:** Suporta streaming de assets
 >
-</details>
+>___</details>
 ---
 
 ## 📊 Estrutura de Data Tables
@@ -230,7 +230,7 @@
 > 8. **`ConditionDataTable`** - Condições (Poisoned, Charmed, etc.)
 > 9. **`ProficiencyDataTable`** - Proficiências (Armor, Weapons, etc.)
 >
-</details>
+>___</details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📊 Tabelas Principais</b></summary>
 
@@ -259,7 +259,7 @@
 > - Referencia: `SpellDataTable` (via `SpellHandle`)
 > - Usa: `IconTexture`, `MeshReference` (Soft References)
 >
-</details>
+>___</details>
 ---
 
 ## 🔄 Migração de Dados
@@ -286,7 +286,7 @@
 > - ✅ Normalização de dados duplicados
 > - ✅ Estrutura "flat" (sem aninhamento profundo)
 >
-</details>
+>___</details>
 ---
 
 ## 🛠️ Helpers e Utilitários
@@ -337,7 +337,7 @@
 > bool IsSoftReferenceValid(const TSoftObjectPtr<AssetType>& SoftRef);
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 📋 Checklist de Implementação
@@ -359,7 +359,7 @@
 > - [ ] Documentar referências e dependências
 > - [ ] Criar JSON correspondente com `Name` e `ID` como primeiros campos
 >
-</details>
+>___</details>
 ---
 
 ## 📚 Referências
@@ -367,13 +367,14 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Arquitetura Completa](../architecture)** - Arquitetura geral do projeto
-> - **[Estrutura de Dados Ideal](./ideal-data-structure-report)** - Relatório completo da estrutura ideal
-> - **[Guia de Data Tables](../guides/data-tables/data-tables)** - Como usar Data Tables
+> - **[Arquitetura Completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/architecture)** - Arquitetura geral do projeto
+> - **[Estrutura de Dados Ideal](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)** - Relatório completo da estrutura ideal
+> - **[Guia de Data Tables](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/data-tables/data-tables)** - Como usar Data Tables
 > - **[Gameplay Tags (Epic Games)](https://docs.unrealengine.com/5.3/en-US/gameplay-tags-in-unreal-engine/)** - Documentação oficial
 > - **[FDataTableRowHandle (Epic Games)](https://docs.unrealengine.com/5.3/en-US/data-table-row-handle-in-unreal-engine/)** - Documentação oficial
 >
 
+>___
 </details>
 
 ---
@@ -386,6 +387,7 @@
 > **Todas as 15 Data Tables seguem o padrão Name + ID + Tags + Payload:**
 >
 
+>___
 </details>
 
     1. ✅ **`AbilityScoreDataTable`** - 6 atributos (Strength, Dexterity, etc.)

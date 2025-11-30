@@ -20,6 +20,7 @@
 > - Ciclo 13.1 (Sistema de Loot Tables Completo)
 > - Ciclo 4.5 (Sistema de Interação Básico MVP)
 
+>___
 </details>
 
 ---

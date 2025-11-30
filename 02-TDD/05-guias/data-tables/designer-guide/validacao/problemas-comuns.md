@@ -30,14 +30,15 @@
 > - Verifique se o JSON foi importado corretamente
 > - Verifique os logs do editor para erros
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index)
-- [✅ Checklist de Validação](./checklist-validacao)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [✅ Checklist de Validação](02-TDD/05-guias/data-tables/designer-guide/validacao/checklist-validacao)
 
 ---
 

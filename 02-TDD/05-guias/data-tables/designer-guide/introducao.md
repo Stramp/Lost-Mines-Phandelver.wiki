@@ -7,6 +7,7 @@
 >
 > **Objetivo:** Permitir que designers modifiquem regras, adicionem novas raças, classes, itens, etc. sem precisar alterar código C++.
 
+>___
 </details>
 
 ---
@@ -31,6 +32,7 @@
 > - Schemas de validação: `Content/Data/JSON/Schemas/`
 > - Importados no Unreal Editor como Data Tables
 
+>___
 </details>
 
 ---
@@ -84,15 +86,16 @@
 > ]
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](./index)
-- [🛠️ Ferramentas Recomendadas](./ferramentas)
-- [📖 Guia Rápido por Data Table](./guia-rapido)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/index)
+- [🛠️ Ferramentas Recomendadas](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/ferramentas)
+- [📖 Guia Rápido por Data Table](02-TDD/05-guias/data-tables/designer-guide/02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
 
 ---
 

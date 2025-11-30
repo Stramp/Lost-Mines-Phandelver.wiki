@@ -12,6 +12,7 @@ last_updated: 2024-12-27
 
 > Este documento fornece um **mapa completo** de toda a documentação do projeto, organizado por diferentes perspectivas para facilitar a navegação e localização de informações.
 
+>___
 </details>
 
 ## Ponto de Entrada Principal
@@ -22,11 +23,11 @@ last_updated: 2024-12-27
 > **Documentos principais do projeto:**
 >
 
-> - [README.md](../README) - Visão geral do projeto, estrutura, como começar
-> - [ARCHITECTURE.md](../ARCHITECTURE) - Resumo executivo da arquitetura
+> - [README.md](README) - Visão geral do projeto, estrutura, como começar
+> - [ARCHITECTURE.md](ARCHITECTURE) - Resumo executivo da arquitetura
 > - [docs/index.md](index) - Índice completo da documentação
 >
-</details>
+>___</details>
 ---
 
 ## Navegação por Categoria
@@ -55,6 +56,7 @@ last_updated: 2024-12-27
 > - [Spellcasting](03 - TDD/dnd-rules/spellcasting)
 >
 
+>___
 </details>
 
 <details>
@@ -92,6 +94,7 @@ last_updated: 2024-12-27
 > - [Algorítmico](technical/guides/algorithmic/character-creation)
 >
 
+>___
 </details>
 
 <details>
@@ -106,6 +109,7 @@ last_updated: 2024-12-27
 > - [Planos Técnicos](planning/roadmaps/roadmap-tecnico-itens-iniciais) - Planos detalhados de implementação
 >
 
+>___
 </details>
 ---
 
@@ -119,12 +123,14 @@ last_updated: 2024-12-27
 
 >
 
-</details>>     1. [README.md](../README) - Entender o projeto
+>___
+</details>>     1. [README.md](README) - Entender o projeto
 >     2. [docs/technical/guides/setup/setup.md](technical/guides/setup/setup) - Configurar ambiente
 >     3. [docs/technical/guides/data-tables-setup.md](technical/guides/data-tables-setup) - Criar Data Tables
 >     4. [docs/technical/guides/setup/getting-started.md](technical/guides/setup/getting-started) - Criar primeiro personagem
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>👤 Quero criar um personagem</b></summary>
 
@@ -134,15 +140,17 @@ last_updated: 2024-12-27
 >     4. [docs/technical/guides/algorithmic/character-creation.md](technical/guides/algorithmic/character-creation) - Algoritmo completo
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Quero entender a arquitetura</b></summary>
 
->     1. [ARCHITECTURE.md](../ARCHITECTURE) - Resumo executivo
+>     1. [ARCHITECTURE.md](ARCHITECTURE) - Resumo executivo
 >     2. [docs/technical/architecture.md](technical/architecture) - Arquitetura completa
 >     3. [docs/technical/data-architecture/index.md](technical/data-architecture/index) - Arquitetura de dados
 >     4. [docs/technical/api.md](technical/api) - Referência de API
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚙️ Quero implementar uma feature</b></summary>
 
@@ -153,6 +161,7 @@ last_updated: 2024-12-27
 >     5. [docs/planning/roadmaps/roadmap.md](planning/roadmaps/roadmap) - Ver planejamento
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🐛 Tenho um problema</b></summary>
 
@@ -161,6 +170,7 @@ last_updated: 2024-12-27
 >     3. [docs/technical/guides/](technical/guides/) - Consultar guias
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🧪 Quero escrever testes</b></summary>
 
@@ -169,6 +179,7 @@ last_updated: 2024-12-27
 >     3. [docs/technical/guides/testing-implementation-plan.md](technical/guides/testing-implementation-plan) - Plano de implementação
 >
 
+>___
 </details>
 
 ## Navegação por Conceito
@@ -181,19 +192,22 @@ last_updated: 2024-12-27
 
 >
 
+>___
 </details>>     - [Arquitetura Técnica](technical/architecture.md#data-driven)
 >     - [Arquitetura de Dados](technical/data-architecture/database-architecture)
 >     - [Glossário](GLOSSARY.md#data-driven-design)
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Component-Based Architecture</b></summary>
 
->     - [ARCHITECTURE.md](../ARCHITECTURE.md#arquitetura-em-4-camadas)
+>     - [ARCHITECTURE.md](ARCHITECTURE.md#arquitetura-em-4-camadas)
 >     - [Arquitetura Técnica](technical/architecture.md#component-based-architecture)
 >     - [Glossário](GLOSSARY.md#component-based-architecture)
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💰 Point Buy System</b></summary>
 
@@ -202,6 +216,7 @@ last_updated: 2024-12-27
 >     - [Glossário](GLOSSARY.md#point-buy-system)
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎭 Multiclassing</b></summary>
 
@@ -210,6 +225,7 @@ last_updated: 2024-12-27
 >     - [Glossário](GLOSSARY.md#multiclassing)
 >
 
+>___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚡ Gameplay Ability System (GAS)</b></summary>
 
@@ -218,6 +234,7 @@ last_updated: 2024-12-27
 >     - [Glossário](GLOSSARY.md#gameplay-ability-system)
 >
 
+>___
 </details>
 
 ## Navegação por Tipo de Documento
@@ -231,6 +248,7 @@ last_updated: 2024-12-27
 > - [JSON Schema](technical/data-architecture/json-schema) - Estrutura de dados
 >
 
+>___
 </details>
 
 <details>
@@ -243,6 +261,7 @@ last_updated: 2024-12-27
 > - [Troubleshooting](technical/guides/troubleshooting) - Problemas comuns
 >
 
+>___
 </details>
 
 <details>
@@ -252,6 +271,7 @@ last_updated: 2024-12-27
 > - [Ideal Data Structure](technical/data-architecture/ideal-data-structure-report) - Estrutura ideal
 >
 
+>___
 </details>
 
 <details>
@@ -262,6 +282,7 @@ last_updated: 2024-12-27
 > - [Planos Técnicos](planning/roadmap-tecnico-itens-iniciais) - Implementação detalhada
 >
 
+>___
 </details>
 
 ## Busca Rápida
@@ -282,11 +303,11 @@ last_updated: 2024-12-27
 >
 > **"Testes"** → [Testing](technical/guides/testing/testing), [TDD](technical/guides/testing/tdd-complete-guide)
 >
-> **"Arquitetura"** → [Resumo](../ARCHITECTURE), [Completo](technical/architecture)
+> **"Arquitetura"** → [Resumo](ARCHITECTURE), [Completo](technical/architecture)
 >
 > **"API"** → [API Reference](technical/api)
 >
-</details>
+>___</details>
 ---
 
 ## Dicas de Navegação
@@ -301,6 +322,7 @@ last_updated: 2024-12-27
 > 5. **Documentos grandes** têm TOC (Table of Contents) no início
 >
 
+>___
 </details>
 
 **Última atualização:** 2024-12-27

@@ -7,6 +7,7 @@
 
 > Os três pilares fundamentais que servem como "norte magnético" para todas as decisões de design.
 
+>___
 </details>
 
 ---
@@ -24,6 +25,7 @@
 > - Classes, raças, backgrounds
 > - Spellcasting, habilidades, recursos
 
+>___
 </details>
 
 <details>
@@ -36,6 +38,7 @@
 > - Multiplayer cooperativo (host/DM)
 > - Adaptação de turnos para tempo real (cooldowns baseados em rounds)
 
+>___
 </details>
 
 <details>
@@ -47,6 +50,7 @@
 > - Progressão por capítulos da campanha
 > - Decisões do jogador dentro dos limites da campanha oficial
 
+>___
 </details>
 
 ## Regra de Corte
@@ -55,4 +59,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Plataforma e Escopo](plataforma-escopo)
+**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/index) | [→ Próxima: Plataforma e Escopo](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/plataforma-escopo)

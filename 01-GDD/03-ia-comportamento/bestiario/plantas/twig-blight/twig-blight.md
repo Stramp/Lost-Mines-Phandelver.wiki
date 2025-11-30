@@ -5,6 +5,7 @@
 
 > Planta animada pequena que se parece com um arbusto seco, capaz de se camuflar perfeitamente em ambientes naturais.
 
+>___
 </details>
 
 ---
@@ -72,4 +73,4 @@ O twig blight tem vantagem em testes de Furtividade feitos para se esconder em a
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/plantas/twig-blight/01-GDD/03-ia-comportamento/bestiario)

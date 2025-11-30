@@ -9,15 +9,16 @@
 >
 > **Diferença:** Pseudocódigo de **regras de gameplay** está no GDD, pseudocódigo de **implementação técnica** está aqui.
 
+>___
 </details>
 
 ---
 
 ## Navegação
 
-- [8.1. IA e Comportamento](ia/fsm-implementation)
-- [8.2. Economia](economia/loot-tables)
-- [8.3. Componentes](componentes/components)
+- [8.1. IA e Comportamento](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/ia/fsm-implementation)
+- [8.2. Economia](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/economia/loot-tables)
+- [8.3. Componentes](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/componentes/components)
 
 ---
 
@@ -39,6 +40,7 @@
 >
 > **Exemplo:** Define como calcular AC seguindo regras D&D 5e
 
+>___
 </details>
 
 <details>
@@ -57,6 +59,7 @@
 >
 > **Exemplo:** Define estruturas `FArmorData`, `FACCalculationResult`, funções C++
 
+>___
 </details>
 
 <details>
@@ -75,6 +78,7 @@
 >
 > **Exemplo:** Guia passo a passo de criação de personagem usando Builder Pattern
 
+>___
 </details>
 
 ---
@@ -83,13 +87,13 @@
 
 Para entender **O QUÊ** e **PORQUÊ** (regras de design), consulte:
 
-- **[Sistemas de Personagem (GDD)](../../../01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação D&D 5e
-- **[Sistema de Combate (GDD)](../../../01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
-- **[Spellcasting (GDD)](../../../01-GDD/02-mecanicas/spellcasting)** - Regras de magias D&D 5e
+- **[Sistemas de Personagem (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação D&D 5e
+- **[Sistema de Combate (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
+- **[Spellcasting (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/spellcasting)** - Regras de magias D&D 5e
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Guias](../05-guias/index) | [→ Voltar ao Dashboard](../../../01-GDD/dashboard-template)
+**Navegação Principal:** [← Seção Anterior: Guias](02-TDD/08-pseudocodigo/02-TDD/05-guias/index) | [→ Voltar ao Dashboard](02-TDD/08-pseudocodigo/01-GDD/dashboard-template)
 
 ---
 

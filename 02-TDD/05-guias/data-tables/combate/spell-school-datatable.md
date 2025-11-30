@@ -16,6 +16,7 @@
 > | `Description` | `FText` | Descrição da escola (localizável) |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -32,14 +33,15 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [🔮 SpellDataTable](./spell-datatable) - Magias que usam esta escola
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/index)
+- [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/combate/spell-datatable) - Magias que usam esta escola
 
 ---
 

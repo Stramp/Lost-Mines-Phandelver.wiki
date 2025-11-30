@@ -22,6 +22,7 @@
 > - Ciclo 4.5 (Sistema de Interação Básico MVP)
 > - Ciclo 5.4 (Data Table de NPCs MVP) - ou criar estrutura básica primeiro
 
+>___
 </details>
 
 ---

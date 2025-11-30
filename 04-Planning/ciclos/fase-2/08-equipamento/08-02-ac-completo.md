@@ -20,6 +20,7 @@
 > - Ciclo 3.5 (AC Base MVP)
 > - Ciclo 8.1 (Sistema de Equipamento Completo)
 
+>___
 </details>
 
 ---

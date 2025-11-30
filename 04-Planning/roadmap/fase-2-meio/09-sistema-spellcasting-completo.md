@@ -24,8 +24,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Spellcasting](../../../01-GDD/02-mecanicas/spellcasting)
-- [Data Table de Magias](../../../02-TDD/03-dados/data-tables/index)
+- [Sistema de Spellcasting](01-GDD/02-mecanicas/spellcasting)
+- [Data Table de Magias](02-TDD/03-dados/data-tables/index)
 
 ---
 

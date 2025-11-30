@@ -5,6 +5,7 @@
 
 > Prefeito de Phandalin. Covarde e ineficiente, mais preocupado com sua segurança do que com o bem da cidade.
 
+>___
 </details>
 
 ---
@@ -77,4 +78,4 @@ Harbin é o prefeito de Phandalin, mas é completamente ineficiente e covarde. E
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/harbin-wester/01-GDD/03-ia-comportamento/bestiario/bestiario)

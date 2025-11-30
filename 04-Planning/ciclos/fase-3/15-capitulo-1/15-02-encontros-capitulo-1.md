@@ -21,6 +21,7 @@
 > - Ciclo 12.10 (Sistema de Spawn)
 > - Ciclo 5.2 (Data Table de Inimigos/Bestiário MVP)
 
+>___
 </details>
 
 ---

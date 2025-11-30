@@ -30,8 +30,8 @@ struct FRaceDataSoA {
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](../index)
-- [✅ Checklist de Migração](../checklist-migracao)
+- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/performance/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/index)
+- [✅ Checklist de Migração](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/performance/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/checklist-migracao)
 
 ---
 

@@ -7,6 +7,7 @@
 
 > Este banco de dados organiza todo o conteúdo narrativo da campanha oficial D&D 5e "Lost Mine of Phandelver", incluindo personagens, locais, eventos e quests. Mantém a fidelidade à campanha original.
 
+>___
 </details>
 
 ---
@@ -26,6 +27,7 @@
 > | **Relacionamentos** | Relação | Outras entidades relacionadas |
 > | **Notas** | Texto | Observações e adaptações para o jogo |
 
+>___
 </details>
 
 ---
@@ -48,6 +50,7 @@
 > | Toblen Stonehill | Personagem | Secundário | 📝 Não Iniciado | Cap. 2 | Phandalin | Dono da taverna |
 > | Linene Graywind | Personagem | Secundário | 📝 Não Iniciado | Cap. 2 | Phandalin | Comerciante de equipamentos |
 
+>___
 </details>
 
 ---
@@ -69,6 +72,7 @@
 > | Wyvern Tor | Local | Secundário | 📝 Não Iniciado | Cap. 3 | Orcs, Quest | Acampamento de orcs |
 > | Conyberry | Local | Secundário | 📝 Não Iniciado | Cap. 3 | Agatha, Quest | Vila abandonada |
 
+>___
 </details>
 
 ---
@@ -91,6 +95,7 @@
 > | Thundertree | Quest | Secundário | 📝 Não Iniciado | Cap. 3 | Reidoth | Quest de Reidoth |
 > | Banshee's Bargain | Quest | Secundário | 📝 Não Iniciado | Cap. 3 | Sister Garaele, Agatha | Parte da quest de Agatha |
 
+>___
 </details>
 
 ---
@@ -114,6 +119,7 @@
 > | Young Green Dragon (Venomfang) | Inimigo | Principal | 📝 Não Iniciado | MM | Thundertree | Boss opcional |
 > | Black Spider (Nezznar) | Inimigo | Principal | 📝 Não Iniciado | LMoP | Wave Echo Cave | Boss final |
 
+>___
 </details>
 
 ---
@@ -130,6 +136,7 @@
 > | Forge of Spells | Item de Lore | Principal | 📝 Não Iniciado | Cap. 4 | Wave Echo Cave, Final | Objetivo final |
 > | Livros e Documentos | Item de Lore | Ambientação | 📝 Não Iniciado | Vários | Locais diversos | Lore do mundo |
 
+>___
 </details>
 
 ---
@@ -147,6 +154,7 @@
 > | Descoberta de Gundren | Evento | Principal | 📝 Não Iniciado | Cap. 3 | Gundren, Cragmaw Castle | Revelação |
 > | Confronto Final | Evento | Principal | 📝 Não Iniciado | Cap. 4 | Black Spider, Wave Echo Cave | Clímax da campanha |
 
+>___
 </details>
 
 ---
@@ -179,6 +187,7 @@
 > - Secundário: ~15
 > - Ambientação: ~5
 
+>___
 </details>
 
 ---
@@ -188,14 +197,15 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [Dashboard GDD](../dashboard-template)
-> - [Banco de Mecânicas](banco-mecanicas)
-> - [Banco de Assets](banco-assets)
-> - [Narrativa - Sinopse](../04-narrativa/sinopse-plot)
-> - [Narrativa - Personagens](../04-narrativa/personagens)
-> - [Bestiário](../03-ia-comportamento/bestiario)
+> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados/index)
+> - [Dashboard GDD](01-GDD/banco-dados/01-GDD/dashboard-template)
+> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas)
+> - [Banco de Assets](01-GDD/banco-dados/01-GDD/banco-dados/banco-assets)
+> - [Narrativa - Sinopse](01-GDD/banco-dados/01-GDD/04-narrativa/sinopse-plot)
+> - [Narrativa - Personagens](01-GDD/banco-dados/01-GDD/04-narrativa/personagens)
+> - [Bestiário](01-GDD/banco-dados/01-GDD/03-ia-comportamento/bestiario)
 
+>___
 </details>
 
 ---

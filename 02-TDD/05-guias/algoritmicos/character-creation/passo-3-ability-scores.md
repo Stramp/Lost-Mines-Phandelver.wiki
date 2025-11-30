@@ -162,14 +162,15 @@ TMap<FName, int32> FRollStrategy::AllocateAbilityScores()
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Point Buy Algorithm](../../../../04-regras-dnd/criacao/point-buy-algorithm) - Algoritmo técnico
-> - [Point Buy Motor](../../../../02-api/motores/index) - Motor de Point Buy
-> - [Design Patterns](design-patterns) - Padrões utilizados
+> - [Point Buy Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/point-buy-algorithm) - Algoritmo técnico
+> - [Point Buy Motor](02-TDD/05-guias/algoritmicos/character-creation/02-api/motores/index) - Motor de Point Buy
+> - [Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns) - Padrões utilizados
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Passo 2: Class](passo-2-class) | [→ Passo 4: Describe](passo-4-describe)
+**Navegação:** [← Passo 2: Class](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-2-class) | [→ Passo 4: Describe](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-4-describe)
 
 **Última atualização:** 2024-12-27

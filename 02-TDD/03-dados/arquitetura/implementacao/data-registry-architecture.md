@@ -25,6 +25,7 @@
 >
 > **Diretriz Arquitetural:** Tabelas Centralizadas são **estritamente imutáveis (Estáticas)** durante a sessão de jogo
 
+>___
 </details>
 
 </details>
@@ -431,6 +432,7 @@ TSoftObjectPtr<UStaticMesh> WorldMesh;  // Apenas caminho (string leve)
 > - [ ] Prevenir saturação de memória na inicialização
 > - [ ] Carregamento sob demanda via `UAssetManager` ou `StreamableManager`
 
+>___
 </details>
 
 </details>

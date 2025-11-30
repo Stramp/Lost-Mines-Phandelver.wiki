@@ -18,6 +18,7 @@
 >
 > **Dependências:** Ciclo 7.1 (Sistema de Level Up MVP)
 
+>___
 </details>
 
 ---

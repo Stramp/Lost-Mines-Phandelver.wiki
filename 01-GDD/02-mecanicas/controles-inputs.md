@@ -7,6 +7,7 @@
 
 > Mapeamento exato dos botões para todos os dispositivos suportados e feedback visual/sonoro. Cada ação segue o modelo Objeto-Ação-Reação para especificação precisa do comportamento do sistema.
 
+>___
 </details>
 
 ---
@@ -27,6 +28,7 @@
 > | **Abrir Mapa** | M | Abre/fecha mapa do mundo |
 > | **Pausar** | ESC | Pausa o jogo e abre menu principal |
 
+>___
 </details>
 
 <details>
@@ -40,6 +42,7 @@
 > | **Usar Habilidades** | Hotbar (inferior) | Toque na habilidade para ativar |
 > | **Abrir Menus** | Botões de Menu | Abre/fecha menus (inventário, ficha, mapa) |
 
+>___
 </details>
 
 ---
@@ -89,6 +92,7 @@
 > - Som de passos (varia conforme terreno: pedra, grama, água)
 > - Volume ajustado conforme velocidade
 
+>___
 </details>
 
 ### Combate
@@ -148,6 +152,7 @@
 > - Som de impacto (varia conforme alvo: carne, metal, madeira)
 > - Som de crítico (se aplicável)
 
+>___
 </details>
 
 ### Interação
@@ -196,6 +201,7 @@
 > - Som de interação (varia conforme tipo de objeto)
 > - Som de erro (se bloqueado)
 
+>___
 </details>
 
 ### Habilidades
@@ -260,6 +266,7 @@
 > - Som característico da habilidade (varia conforme tipo)
 > - Som de erro (se não pode usar)
 
+>___
 </details>
 
 ### Menus e Interface
@@ -309,6 +316,7 @@
 > - Som de abertura/fechamento de menu
 > - Som de erro (se bloqueado)
 
+>___
 </details>
 
 <details>
@@ -348,6 +356,7 @@
 >
 > - Som de abertura/fechamento de menu
 
+>___
 </details>
 
 <details>
@@ -389,6 +398,7 @@
 >
 > - Som de abertura/fechamento de menu
 
+>___
 </details>
 
 <details>
@@ -433,6 +443,7 @@
 >
 > - Som de pausa/retomada
 
+>___
 </details>
 
 ---
@@ -476,6 +487,7 @@
 >
 > - Nenhum (som de passos é do personagem, não do analógico)
 
+>___
 </details>
 
 ---
@@ -506,6 +518,7 @@
 > - Números flutuantes para dano/recursos
 > - Indicadores de cooldown claros
 
+>___
 </details>
 
 <details>
@@ -524,6 +537,7 @@
 > - Pitch varia conforme contexto (ex: ataque crítico = pitch mais alto)
 > - Spatial audio para sons 3D (se aplicável)
 
+>___
 </details>
 
 ---
@@ -535,4 +549,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Mapeamento de controles PC e Mobile com modelo Objeto-Ação-Reação |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
 
-**Navegação:** [← Voltar ao Índice](index) | [← Anterior: Sistema de Inventário](inventario) | [→ Próxima: Física e Interação](fisica-interacao)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [← Anterior: Sistema de Inventário](01-GDD/02-mecanicas/01-GDD/02-mecanicas/inventario) | [→ Próxima: Física e Interação](01-GDD/02-mecanicas/01-GDD/02-mecanicas/fisica-interacao)

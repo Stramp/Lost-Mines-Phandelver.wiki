@@ -7,6 +7,7 @@
 
 > Sistema completo de descanso seguindo fielmente as regras oficiais D&D 5e. Short Rest e Long Rest com todas as regras de recuperação de recursos.
 
+>___
 </details>
 
 ---
@@ -54,6 +55,7 @@
 > - **HP Final:** 8 + 16 = **24/25 HP**
 > - **Hit Dice Restantes:** 1 (de 3)
 
+>___
 </details>
 
 ---
@@ -97,6 +99,7 @@
 >   - Spell Slots: **4/4** (nível 1), **2/2** (nível 2) (recuperados completamente)
 >   - Hit Dice: **2/3** (recupera metade de 2 gastos = 1, mínimo 1)
 
+>___
 </details>
 
 ---
@@ -122,6 +125,7 @@
 > - **Rogue - Cunning Action:** Sempre disponível (não precisa recuperar)
 > - **Sorcerer - Sorcery Points:** Recupera todos
 
+>___
 </details>
 
 ---
@@ -173,6 +177,7 @@
 >
 > **Resultado:** Grupo não recupera recursos e precisa descansar novamente.
 
+>___
 </details>
 
 ---
@@ -182,16 +187,17 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Spellcasting](spellcasting)
-> - [→ Próxima: Sistema de Diálogos](dialogos) | [→ Próxima: Sistema de Equipamentos](equipamentos)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Spellcasting](01-GDD/02-mecanicas/01-GDD/02-mecanicas/spellcasting)
+> - [→ Próxima: Sistema de Diálogos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/dialogos) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Rest Algorithm](../../02-TDD/04-regras-dnd/sistemas/rest-algorithm)** - Algoritmo técnico completo
+> - **[TDD: Rest Algorithm](01-GDD/02-mecanicas/02-TDD/04-regras-dnd/sistemas/rest-algorithm)** - Algoritmo técnico completo
 >
 
+>___
 </details>
 
 ---

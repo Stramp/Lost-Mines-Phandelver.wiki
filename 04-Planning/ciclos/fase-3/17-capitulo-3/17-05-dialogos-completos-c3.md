@@ -20,6 +20,7 @@
 > - Ciclo 17.3 (Todos os NPCs do Capítulo 3)
 > - Ciclo 11.1 (Sistema de Diálogos Ramificados MVP)
 
+>___
 </details>
 
 ---

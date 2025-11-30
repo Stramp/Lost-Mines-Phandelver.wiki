@@ -20,6 +20,7 @@
 > - Ciclo 6.7 (Sistema de Death Saving Throws MVP)
 > - Ciclo 5.1 (Data Table de Magias MVP)
 
+>___
 </details>
 
 ---

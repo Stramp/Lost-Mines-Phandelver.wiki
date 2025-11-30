@@ -7,6 +7,7 @@
 
 > O ciclo de atividades repetitivas e gratificantes que define a experiência do jogo.
 
+>___
 </details>
 
 ---
@@ -203,6 +204,7 @@ flowchart TD
 > - Loot: 50 GP + item mágico
 > - Quests: 1 completa, 1 nova desbloqueada
 
+>___
 </details>
 
 ---
@@ -213,4 +215,4 @@ flowchart TD
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Core Loop baseado em D&D 5e (Exploração, Combate, Interação Social) |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Sistemas de Personagem](sistemas-personagem)
+**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index) | [→ Próxima: Sistemas de Personagem](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistemas-personagem)

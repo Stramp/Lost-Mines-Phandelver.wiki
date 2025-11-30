@@ -23,6 +23,7 @@
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 > - Ciclo 4.6 (Sistema de Diálogo Básico MVP)
 
+>___
 </details>
 
 ---

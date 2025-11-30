@@ -14,7 +14,7 @@
 > - ✅ **Alinhamento com planos5.md verificado**
 > - ✅ **Comparação com Baldur's Gate 3 realizada**
 >
-</details>
+>___</details>
 ---
 
 ## ✅ Melhorias Críticas Aplicadas
@@ -31,7 +31,7 @@
 >
 > **Status:** ✅ Corrigido
 >
-</details>
+>___</details>
     ### 2. ⚠️ MulticlassRequirements - Migração Parcial
 
     **Problema:** 12 classes ainda usam formato antigo (string).
@@ -56,7 +56,7 @@
 > - ✅ Estrutura JSON "Flat"
 > - ✅ Normalização Completa
 >
-</details>
+>___</details>
     ### ⏳ Parcial (1/7)
 
     - ⏳ MulticlassRequirements (50% migrado)
@@ -76,27 +76,27 @@
 > ### Novos Documentos
 >
 
-> 1. **[data-architecture-review-improvements.md](data-architecture-review-improvements)**
+> 1. **[data-architecture-review-improvements.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/data-architecture-review-improvements)**
 > - Problemas identificados e soluções
 > - Checklist de correções
 > - Comparação antes vs depois
 >
-> 2. **[planos5-improvements-summary.md](planos5-improvements-summary)**
+> 2. **[planos5-improvements-summary.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/planos5-improvements-summary)**
 > - Alinhamento com princípios de planos5.md
 > - Comparação com Baldur's Gate 3
 > - Status de implementação
 >
-</details>
+>___</details>
     ### Documentos Atualizados
 
-    1. **[ideal-data-structure-report.md](ideal-data-structure-report)**
+    1. **[ideal-data-structure-report.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/ideal-data-structure-report)**
     - Exemplo de MulticlassRequirements corrigido
 
-    2. **[index.md](index)**
+    2. **[index.md](02-TDD/03-dados/arquitetura/revisoes/02-TDD/03-dados/arquitetura/revisoes/index)**
     - Links para novos documentos
     - Status atualizado
 
-    3. **[DataTableSchemaValidator.cpp](../../../Source/MyProject2/Utils/DataTableSchemaValidator.cpp)**
+    3. **[DataTableSchemaValidator.cpp](02-TDD/03-dados/arquitetura/revisoes/02-TDD/Source/MyProject2/Utils/DataTableSchemaValidator.cpp)**
     - Prefixo de Language corrigido (`LANG_` → `PL_`)
 
 ---
@@ -121,7 +121,7 @@
 > python scripts/validate_json_schemas.py
 > ```
 >
-</details>
+>___</details>
     ### 🟡 Médio (Próximas 2 Semanas)
 
     3. **Auditoria de consistência:**
@@ -156,7 +156,7 @@
 
 > **Conclusão:** Arquitetura sólida com pequenas melhorias pendentes.
 >
-</details>
+>___</details>
 ---
 
 **Última atualização:** 2024-12-27

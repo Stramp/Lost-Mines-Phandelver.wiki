@@ -5,6 +5,7 @@
 
 > Guerreiro humano veterano e membro da Guilda dos Lordes. Acompanha Gundren e é capturado pelos goblins.
 
+>___
 </details>
 
 ---
@@ -87,4 +88,4 @@ Sildar é um veterano guerreiro da Guilda dos Lordes que acompanha Gundren em su
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/sildar-hallwinter/01-GDD/03-ia-comportamento/bestiario/bestiario)

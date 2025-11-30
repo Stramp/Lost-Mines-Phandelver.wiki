@@ -7,6 +7,7 @@
 
 > Diagramas de estado e gatilhos de transição para cada tipo de IA.
 
+>___
 </details>
 
 ---
@@ -74,6 +75,7 @@ Ocioso → Alerta → Investigação → Combate → Fuga
 > - Aliados chegam para ajudar
 > - HP recuperado significativamente
 
+>___
 </details>
 
 ## Diagrama Visual
@@ -136,6 +138,7 @@ stateDiagram-v2
 >     Fuga --> [*]: Morte
 > ```
 
+>___
 </details>
 
 <details>
@@ -165,6 +168,7 @@ stateDiagram-v2
 >     Combate --> [*]: Morte
 > ```
 
+>___
 </details>
 
 <details>
@@ -191,6 +195,7 @@ stateDiagram-v2
 >     Fuga --> [*]: Morte (raro)
 > ```
 
+>___
 </details>
 
 <details>
@@ -221,6 +226,7 @@ stateDiagram-v2
 >     Patrulha --> [*]: Despawn
 > ```
 
+>___
 </details>
 
 ## Comportamentos Específicos por Criatura
@@ -235,6 +241,7 @@ stateDiagram-v2
 > - **Raio de Detecção:** 12-15m
 > - **Especial:** Goblins preferem emboscadas, Bugbears são líderes
 
+>___
 </details>
 
 <details>
@@ -247,6 +254,7 @@ stateDiagram-v2
 > - **Raio de Detecção:** 10-12m
 > - **Especial:** Continuam atacando mesmo com HP baixo
 
+>___
 </details>
 
 <details>
@@ -259,6 +267,7 @@ stateDiagram-v2
 > - **Raio de Detecção:** 15-20m (percepção aguçada)
 > - **Especial:** Usa Weird Insight para ler jogador
 
+>___
 </details>
 
 <details>
@@ -271,6 +280,7 @@ stateDiagram-v2
 > - **Raio de Detecção:** 30-40m (sentidos aguçados)
 > - **Especial:** Usa Breath Weapon estrategicamente, voa para vantagem
 
+>___
 </details>
 
 <details>
@@ -283,6 +293,7 @@ stateDiagram-v2
 > - **Raio de Detecção:** 5-8m (limitado)
 > - **Especial:** Surprise Attack quando jogador passa próximo
 
+>___
 </details>
 
 ---
@@ -315,6 +326,7 @@ stateDiagram-v2
 > - `OnTrailFound`: Rastro encontrado (sangue, pegadas)
 > - `OnCornered`: Sem saída durante fuga
 
+>___
 </details>
 
 <details>
@@ -341,6 +353,7 @@ stateDiagram-v2
 > - Sobrescrever transições específicas
 > - Configurar parâmetros por tipo de criatura
 
+>___
 </details>
 
 ---
@@ -349,7 +362,7 @@ stateDiagram-v2
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: FSM Implementation](../../02-TDD/08-pseudocodigo/ia/fsm-implementation)** - Implementação técnica completa
+- **[TDD: FSM Implementation](01-GDD/03-ia-comportamento/02-TDD/08-pseudocodigo/ia/fsm-implementation)** - Implementação técnica completa
 
 
 ---
@@ -360,4 +373,4 @@ Para detalhes de implementação técnica, consulte:
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagramas FSM completos com gatilhos de transição |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Narrativa](../04-narrativa/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/03-ia-comportamento/01-GDD/03-ia-comportamento/index) | [→ Próxima Seção: Narrativa](01-GDD/03-ia-comportamento/01-GDD/04-narrativa/index)

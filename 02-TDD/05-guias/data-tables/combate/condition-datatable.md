@@ -16,6 +16,7 @@
 > | `Description` | `FText` | Descrição da condição (localizável) |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -32,15 +33,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [🔮 SpellDataTable](./spell-datatable) - Magias que causam condições
-- [📋 TDD - Condições](../../04-regras-dnd/sistemas/conditions-algorithm)
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/index)
+- [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/combate/spell-datatable) - Magias que causam condições
+- [📋 TDD - Condições](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/04-regras-dnd/sistemas/conditions-algorithm)
 
 ---
 

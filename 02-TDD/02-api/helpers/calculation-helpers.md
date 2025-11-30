@@ -24,6 +24,7 @@
 > - Todas as funções < 50 linhas
 > - Status de Testes: ✅ 28 testes implementados (`CalculationHelpersTests.cpp`)
 
+>___
 </details>
 
 ---
@@ -333,8 +334,8 @@ Estas funções são usadas pelos motores:
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem - Ability Scores](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#-atributos-ability-scores)** - Regras de ability scores D&D 5e
-- **[TDD: Algoritmos de Criação](../../../04-regras-dnd/criacao/index)** - Algoritmos técnicos de criação
+- **[GDD: Sistemas de Personagem - Ability Scores](02-TDD/02-api/helpers/01-GDD/02-mecanicas/sistemas-personagem.md#-atributos-ability-scores)** - Regras de ability scores D&D 5e
+- **[TDD: Algoritmos de Criação](02-TDD/02-api/helpers/04-regras-dnd/criacao/index)** - Algoritmos técnicos de criação
 
 **Separação de Responsabilidades:**
 
@@ -348,14 +349,15 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Motores - PointBuyMotor](../motores/point-buy-motor)** - Motor que usa estas funções
-> - **[Helpers - ValidationHelpers](validation-helpers)** - Validação de ability scores
-> - **[Índice de Helpers](../index)** - Lista de todos os helpers
+> - **[Motores - PointBuyMotor](02-TDD/02-api/helpers/02-TDD/02-api/motores/point-buy-motor)** - Motor que usa estas funções
+> - **[Helpers - ValidationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/validation-helpers)** - Validação de ability scores
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← ComponentHelpers](component-helpers) | [→ ValidationHelpers](validation-helpers) | [← Voltar para Helpers](../index)
+**Navegação:** [← ComponentHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/component-helpers) | [→ ValidationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/validation-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
 
 **Última atualização:** 2024-12-27

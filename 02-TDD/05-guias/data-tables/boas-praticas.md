@@ -11,6 +11,7 @@
 > 4. **Dados estruturados:** Use `TMap<FName, FString>` para dados programáticos quando necessário
 > 5. **Validação:** Sempre valide JSON antes de importar (use validação JSON online)
 
+>___
 </details>
 
 ---
@@ -21,6 +22,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](index) | [→ Troubleshooting](troubleshooting)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/index) | [→ Troubleshooting](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/troubleshooting)
 
 **Última atualização:** 2024-12-27

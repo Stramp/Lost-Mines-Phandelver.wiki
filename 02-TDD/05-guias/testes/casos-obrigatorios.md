@@ -21,6 +21,7 @@
 > - ✅ Com FeatName inexistente → retorna nullptr
 > - ✅ Com FeatDataTable nullptr → retorna nullptr
 
+>___
 </details>
 
 <details>
@@ -44,15 +45,16 @@
 > - ✅ Com string vazia → retorna array vazio
 > - ✅ Sem chave "Prerequisites" → retorna array vazio
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [🎯 Padrão AAA](./padrao-aaa)
-- [🎯 Regras de Teste](./regras-teste)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [🎯 Padrão AAA](02-TDD/05-guias/testes/02-TDD/05-guias/testes/padrao-aaa)
+- [🎯 Regras de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/regras-teste)
 
 ---
 

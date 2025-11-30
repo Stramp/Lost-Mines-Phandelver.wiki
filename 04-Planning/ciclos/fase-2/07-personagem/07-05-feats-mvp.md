@@ -20,6 +20,7 @@
 > - Ciclo 2.1 (Data Table de Raças) ✅
 > - Ciclo 7.2 (Sistema de ASI MVP)
 
+>___
 </details>
 
 ---

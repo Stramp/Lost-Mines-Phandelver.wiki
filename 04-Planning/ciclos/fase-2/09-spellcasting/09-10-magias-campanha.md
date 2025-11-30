@@ -20,6 +20,7 @@
 > - Ciclo 5.1 (Data Table de Magias MVP)
 > - Ciclo 9.8 (UI de Spellbook Completa)
 
+>___
 </details>
 
 ---

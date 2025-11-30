@@ -48,6 +48,6 @@ public:
 
 ---
 
-**Navegação:** [← Voltar para Camadas](index) | [→ Camada 2](layer-2-bridge-components)
+**Navegação:** [← Voltar para Camadas](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/index) | [→ Camada 2](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-2-bridge-components)
 
 **Última atualização:** 2024-12-27

@@ -67,10 +67,11 @@ void OnCharacterCreated();
 
 > - [UFUNCTION Documentation](https://docs.unrealengine.com/5.7/en-US/unreal-engine-ufunction/)
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← UPROPERTY Cheatsheet](cheatsheet-uproperty) | [→ Tabelas de Referência](tabelas-referencia)
+**Navegação:** [← UPROPERTY Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-uproperty) | [→ Tabelas de Referência](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/tabelas-referencia)
 
 **Última atualização:** 2024-12-27

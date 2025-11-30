@@ -23,6 +23,7 @@
 > - Sem efeitos colaterais, parametrizadas e testáveis isoladamente
 > - Status de Testes: ✅ 7 testes implementados (`ChoiceHelpersTests.cpp`)
 
+>___
 </details>
 
 ---
@@ -177,7 +178,7 @@ Estas funções são usadas para processar escolhas de features de classes:
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code)** - Princípios de Clean Code (DRY)
+- **[TDD: Arquitetura - Clean Code](02-TDD/02-api/helpers/01-arquitetura/principios/clean-code)** - Princípios de Clean Code (DRY)
 
 **Separação de Responsabilidades:**
 
@@ -191,13 +192,14 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Guia - Data Tables](../../../05-guias/data-tables/index)** - Guia de Data Tables
-> - **[Índice de Helpers](../index)** - Lista de todos os helpers
+> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables/index)** - Guia de Data Tables
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← FormattingHelpers](formatting-helpers) | [→ ProficiencyHelpers](proficiency-helpers) | [← Voltar para Helpers](../index)
+**Navegação:** [← FormattingHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/formatting-helpers) | [→ ProficiencyHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/proficiency-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
 
 **Última atualização:** 2024-12-27

@@ -19,7 +19,7 @@
 
 > **Público-alvo:** Desenvolvedores e designers que precisam trabalhar com dados do jogo.
 >
-</details>
+>___</details>
 ---
 
 ## Data Tables Disponíveis
@@ -27,52 +27,52 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎯 Principais (Personagem) - Documentação Completa</b></summary>
 
-> - **[RaceDataTable](race-datatable)** ✅ - Raças e sub-raças D&D 5e
+> - **[RaceDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/race-datatable)** ✅ - Raças e sub-raças D&D 5e
 >
 
-> - **[ClassDataTable](class-datatable)** ✅ - Classes D&D 5e com multiclassing
+> - **[ClassDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/class-datatable)** ✅ - Classes D&D 5e com multiclassing
 >
-> - **[BackgroundDataTable](background-datatable)** ⏳ - Backgrounds D&D 5e
+> - **[BackgroundDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/background-datatable)** ⏳ - Backgrounds D&D 5e
 >
-> - **[FeatDataTable](feat-datatable)** ⏳ - Feats D&D 5e
+> - **[FeatDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/feat-datatable)** ⏳ - Feats D&D 5e
 >
-> - **[FeatureDataTable](feature-datatable)** ⏳ - Features de classes/raças
+> - **[FeatureDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/feature-datatable)** ⏳ - Features de classes/raças
 >
-</details>
+>___</details>
 ---
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 Suporte (Sistemas) - Sistemas de Suporte</b></summary>
 
-> - **[ProficiencyDataTable](proficiency-datatable)** ⏳ - Proficiências (armas, armaduras, ferramentas)
+> - **[ProficiencyDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/proficiency-datatable)** ⏳ - Proficiências (armas, armaduras, ferramentas)
 >
 
-> - **[SkillDataTable](skill-datatable)** ⏳ - Skills D&D 5e
+> - **[SkillDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/skill-datatable)** ⏳ - Skills D&D 5e
 >
-> - **[AbilityScoreDataTable](abilityscore-datatable)** ⏳ - Ability Scores (STR, DEX, CON, etc.)
+> - **[AbilityScoreDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/abilityscore-datatable)** ⏳ - Ability Scores (STR, DEX, CON, etc.)
 >
-> - **[TraitDataTable](trait-datatable)** ⏳ - Traits especiais (Darkvision, Fey Ancestry, etc.)
+> - **[TraitDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/trait-datatable)** ⏳ - Traits especiais (Darkvision, Fey Ancestry, etc.)
 >
-> - **[LanguageDataTable](language-datatable)** ⏳ - Idiomas D&D 5e
+> - **[LanguageDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/language-datatable)** ⏳ - Idiomas D&D 5e
 >
-</details>
+>___</details>
 ---
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚔️ Magia e Combate</b></summary>
 
-> - **[SpellDataTable](spell-datatable)** ⏳ - Spells D&D 5e
+> - **[SpellDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/spell-datatable)** ⏳ - Spells D&D 5e
 >
 
-> - **[SpellSchoolDataTable](spellschool-datatable)** ⏳ - Escolas de magia
+> - **[SpellSchoolDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/spellschool-datatable)** ⏳ - Escolas de magia
 >
-> - **[DamageTypeDataTable](damagetype-datatable)** ⏳ - Tipos de dano
+> - **[DamageTypeDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/damagetype-datatable)** ⏳ - Tipos de dano
 >
-> - **[ConditionDataTable](condition-datatable)** ⏳ - Condições (Poisoned, Stunned, etc.)
+> - **[ConditionDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/condition-datatable)** ⏳ - Condições (Poisoned, Stunned, etc.)
 >
-> - **[ItemDataTable](item-datatable)** ⏳ - Itens (armas, armaduras, consumíveis)
+> - **[ItemDataTable](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/item-datatable)** ⏳ - Itens (armas, armaduras, consumíveis)
 >
-</details>
+>___</details>
 ---
 
 ## Status de Documentação
@@ -82,8 +82,8 @@
 
 > | Data Table | Status | Documentação |
 > |------------|--------|--------------|
-> | RaceDataTable | ✅ Completo | [race-datatable.md](race-datatable) |
-> | ClassDataTable | ✅ Completo | [class-datatable.md](class-datatable) |
+> | RaceDataTable | ✅ Completo | [race-datatable.md](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/race-datatable) |
+> | ClassDataTable | ✅ Completo | [class-datatable.md](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-tables/class-datatable) |
 > | BackgroundDataTable | ⏳ Pendente | - |
 > | FeatDataTable | ⏳ Pendente | - |
 > | FeatureDataTable | ⏳ Pendente | - |
@@ -101,7 +101,7 @@
 
 > **Progresso:** 2/15 (13%) ✅
 >
-</details>
+>___</details>
 ---
 
 ## Referências Rápidas
@@ -120,20 +120,20 @@
 >
 > - ✅ Referências type-safe (`FDataTableRowHandle`)
 >
-</details>
+>___</details>
 ---
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Guias Relacionados</b></summary>
 
-> - **[JSON Schema Validation Guide](../guides/json-schema-validation-guide)** - Como validar schemas
+> - **[JSON Schema Validation Guide](02-TDD/03-dados/data-tables/02-TDD/03-dados/guides/json-schema-validation-guide)** - Como validar schemas
 >
 
-> - **[Schema Versioning Guide](../guides/schema-versioning-guide)** - Versionamento de schemas
+> - **[Schema Versioning Guide](02-TDD/03-dados/data-tables/02-TDD/03-dados/guides/schema-versioning-guide)** - Versionamento de schemas
 >
-> - **[Data Architecture](../data-architecture/index)** - Arquitetura de dados do projeto
+> - **[Data Architecture](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-architecture/index)** - Arquitetura de dados do projeto
 >
-</details>
+>___</details>
 ---
 
 **Última atualização:** 2024-12-27

@@ -7,6 +7,7 @@
 
 > Resumo completo da trama, pontos de virada narrativa e estrutura da campanha oficial "Lost Mine of Phandelver" (Minas Perdidas de Phandelver).
 
+>___
 </details>
 
 ---
@@ -24,6 +25,7 @@
 >
 > **Duração Estimada:** 20-30 horas de gameplay
 
+>___
 </details>
 
 ---
@@ -41,6 +43,7 @@
 >
 > A campanha culmina na descoberta de que **Nezznar, o "Black Spider" (Aranha Negra)**, um drow mago, está por trás de tudo, buscando controlar a poderosa Forja das Magias na Caverna do Eco Ondulante.
 
+>___
 </details>
 
 ---
@@ -135,6 +138,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -201,6 +205,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -220,6 +225,7 @@
 >
 > - **🏆 Conquista:** Recuperar a mina perdida e a Forja das Magias
 
+>___
 </details>
 
 ---
@@ -229,11 +235,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [→ Próxima: Personagens](personagens)
-> - [📖 Capítulos e Encontros](capitulos-encontros) - Detalhes de cada capítulo
-> - [🌳 Ramificações e Decisões](ramificacoes-decisoes) - Consequências de escolhas
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
+> - [→ Próxima: Personagens](01-GDD/04-narrativa/01-GDD/04-narrativa/personagens)
+> - [📖 Capítulos e Encontros](01-GDD/04-narrativa/01-GDD/04-narrativa/capitulos-encontros) - Detalhes de cada capítulo
+> - [🌳 Ramificações e Decisões](01-GDD/04-narrativa/01-GDD/04-narrativa/ramificacoes-decisoes) - Consequências de escolhas
 
+>___
 </details>
 
 ---

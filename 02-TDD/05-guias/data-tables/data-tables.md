@@ -16,10 +16,11 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > >
 > **📖 Para mais detalhes sobre arquitetura de dados, veja:**
 > >
-> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report)
-> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report)
+> - [Estrutura de Dados Ideal](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/ideal-data-structure-report)
+> - [Arquiteturas de Alta Performance](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/high-performance-architectures-report)
 >
 
+>___
 </details>
 
 <details>
@@ -36,6 +37,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > ```
 >
 
+>___
 </details>
 
 <details>
@@ -46,7 +48,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FRaceDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -184,7 +186,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FClassDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -305,7 +307,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FBackgroundDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -349,7 +351,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FFeatDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -408,7 +410,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FFeatureDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -492,7 +494,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FProficiencyDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -546,7 +548,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FSkillDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -585,7 +587,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FLanguageDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -626,7 +628,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FSpellDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -682,7 +684,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FSpellSchoolDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -719,7 +721,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FDamageTypeDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -756,7 +758,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FConditionDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -793,7 +795,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FAbilityScoreDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -832,7 +834,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FTraitDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -875,7 +877,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 
 > **Struct:** `FItemDataRow`
 >
-</details>
+>___</details>
     <details>
     <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Campos</summary>
 
@@ -930,6 +932,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">1. Criar Data Table</summary>
 >
 
+>___
 </details>
     > 2. Clique com botão direito → **Miscellaneous** → **Data Table**
     > 3. Selecione o struct apropriado:
@@ -986,6 +989,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">RaceDataTable</summary>
 >
 
+>___
 </details>
     > - **Custom ASI:** Variant Human com `AbilityName = "Custom"` é tratado especialmente
     > - **Traits:** Traits `FeatChoice` e `SkillChoice` habilitam escolhas do jogador
@@ -1036,6 +1040,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Raça Completa (Dwarf)</summary>
 >
 
+>___
 </details>
     > {
     >   "Name": "Dwarf",
@@ -1136,6 +1141,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > 5. **Validação:** Sempre valide JSON antes de importar (use validação JSON online)
 >
 
+>___
 </details>
 
 <details>
@@ -1145,6 +1151,7 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Problema: Sub-raça não aparece no dropdown</summary>
 >
 
+>___
 </details>
 
     </details>

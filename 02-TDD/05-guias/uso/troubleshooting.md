@@ -9,6 +9,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Editor crash ao selecionar raça</summary>
 >
 
+>___
 </details>
     > - Editor fecha inesperadamente ao selecionar uma raça no dropdown
     > - Erro de acesso de memória (`EXCEPTION_ACCESS_VIOLATION`)
@@ -102,6 +103,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Validação falhando</summary>
 >
 
+>___
 </details>
     > - `ValidateDataIntegrity()` retorna `false`
     > - Logs mostram erros de validação
@@ -249,6 +251,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Dados não replicando em multiplayer</summary>
 >
 
+>___
 </details>
     > - Dados do personagem não aparecem no cliente
     > - Ability scores, raça, background não sincronizam
@@ -326,6 +329,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Erro: "Non-type template argument is not a constant expression"</summary>
 >
 
+>___
 </details>
     > - Erro de compilação em `ensureMsgf()` ou macros similares
     > - Erro ao usar `GetOwner()->GetName()` em macros
@@ -408,6 +412,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">Editor lento ao modificar propriedades</summary>
 >
 
+>___
 </details>
     > - Editor fica lento ao modificar ability scores ou outras propriedades
     > - Lag ao digitar valores
@@ -444,7 +449,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > - Use template de bug report
 > - Inclua todas as informações coletadas
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -469,7 +474,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > - Sempre compile antes de fazer commit
 > - Resolva warnings antes de commitar
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -478,8 +483,8 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > Para mais ajuda, consulte:
 >
 
-> - [getting-started.md](getting-started) - Guia de início
-> - [API.md](../API) - Referência da API
-> - [ARCHITECTURE.md](../../ARCHITECTURE) - Arquitetura do projeto
+> - [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started) - Guia de início
+> - [API.md](02-TDD/05-guias/uso/02-TDD/05-guias/API) - Referência da API
+> - [ARCHITECTURE.md](02-TDD/05-guias/uso/02-TDD/ARCHITECTURE) - Arquitetura do projeto
 >
-</details>
+>___</details>

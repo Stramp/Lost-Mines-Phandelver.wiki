@@ -32,9 +32,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Criação de Personagem](../../../02-TDD/04-regras-dnd/criacao/index)
-- [TDD Guide](../../../Estudos/tdd-complete-guide)
-- [Point Buy Algorithm](../../../02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
+- [Sistema de Criação de Personagem](02-TDD/04-regras-dnd/criacao/index)
+- [TDD Guide](Estudos/tdd-complete-guide)
+- [Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
 
 ---
 

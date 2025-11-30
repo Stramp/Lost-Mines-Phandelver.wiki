@@ -136,27 +136,29 @@ void UHUDWidget::OnTakeDamage(int32 Damage, FVector HitLocation, bool bIsCritica
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index)** - Design de interface
-> - **[GDD: Feedback Visual](../../../01-GDD/07-ui-ux/feedback-visual)** - Feedback de ações
-> - **[GDD: Sistema de Combate](../../../01-GDD/02-mecanicas/sistema-combate)** - Sistema de combate
+> - **[GDD: UI/UX](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/index)** - Design de interface
+> - **[GDD: Feedback Visual](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/07-ui-ux/feedback-visual)** - Feedback de ações
+> - **[GDD: Sistema de Combate](02-TDD/02-api/componentes/ui/02-TDD/01-GDD/02-mecanicas/sistema-combate)** - Sistema de combate
 >
 > **Separação de Responsabilidades:**
 >
 > - **GDD:** Define O QUÊ (HUD mostra HP, Mana, dano) e PORQUÊ (feedback visual claro)
 > - **TDD:** Define COMO implementar (estruturas C++, classes, componentes)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Componentes Relacionados</b></summary>
 
-> - **[CharacterDataComponent](../character-data-component/index)** - Componente que armazena dados de HP/Mana
-> - **[CombatComponent](../../../08-pseudocodigo/combate/combat-system)** - Sistema de combate
+> - **[CharacterDataComponent](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/character-data-component/index)** - Componente que armazena dados de HP/Mana
+> - **[CombatComponent](02-TDD/02-api/componentes/ui/02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema de combate
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Inventory Widget](inventory-widget) | [→ Menu Widget](menu-widget)
+**Navegação:** [← Inventory Widget](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/ui/inventory-widget) | [→ Menu Widget](02-TDD/02-api/componentes/ui/02-TDD/02-api/componentes/ui/menu-widget)
 
 **Última atualização:** 2024-12-27

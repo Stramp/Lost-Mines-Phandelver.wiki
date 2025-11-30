@@ -37,17 +37,18 @@
 > }
 > ```
 >
-> **💡 Dica:** A progressão é complexa. Consulte a documentação completa em [data-tables.md](../../data-tables.md#classdatatable).
+> **💡 Dica:** A progressão é complexa. Consulte a documentação completa em [data-tables.md](02-TDD/05-guias/data-tables/data-tables.md#classdatatable).
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index)
-- [📖 Guia Rápido](../guia-rapido)
-- [📊 Documentação Técnica Completa](../../personagem/class-datatable)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
+- [📊 Documentação Técnica Completa](02-TDD/05-guias/data-tables/personagem/class-datatable)
 
 ---
 

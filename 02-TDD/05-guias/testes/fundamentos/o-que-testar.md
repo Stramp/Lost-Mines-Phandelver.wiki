@@ -24,6 +24,7 @@
 > - `ParseOptionsString()` em `ChoiceHelpers.cpp` - ✅ 7 testes
 > - `FindCharacterDataComponent()` em `ComponentHelpers.cpp` - ✅ 3 testes
 
+>___
 </details>
 
 <details>
@@ -35,15 +36,16 @@
 > - ❌ Simple wrappers de Unreal API
 > - ❌ Código gerado automaticamente
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index)
-- [🏗️ Estrutura de Testes](./estrutura-testes)
-- [💻 Padrões de Teste](./padroes-teste)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/index)
+- [🏗️ Estrutura de Testes](02-TDD/05-guias/testes/fundamentos/estrutura-testes)
+- [💻 Padrões de Teste](02-TDD/05-guias/testes/fundamentos/padroes-teste)
 
 ---
 

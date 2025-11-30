@@ -5,6 +5,7 @@
 
 > Morto-vivo persistente que continua lutando mesmo após sofrer dano fatal, movendo-se lentamente mas implacavelmente.
 
+>___
 </details>
 
 ---
@@ -72,4 +73,4 @@ Se o dano reduzir o zumbi a 0 pontos de vida, ele deve fazer um teste de resist�
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/mortos-vivos/zombie/01-GDD/03-ia-comportamento/bestiario)

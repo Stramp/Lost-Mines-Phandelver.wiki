@@ -20,6 +20,7 @@
 > - Ciclo 13.1 (Sistema de Loot Tables Completo)
 > - Ciclo 5.2 (Data Table de Inimigos/Bestiário MVP)
 
+>___
 </details>
 
 ---

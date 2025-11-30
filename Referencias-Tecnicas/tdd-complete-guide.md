@@ -8,7 +8,7 @@ difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
 
-**Navegação:** [Home](../../../README) > [Documentação](index) > [Técnico](../technical/index) > [Guias](guides/index) > TDD Complete Guide
+**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas/Referencias-Tecnicas/index) > [Técnico](Referencias-Tecnicas/technical/index) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides/index) > TDD Complete Guide
 
 # 📚 TDD - Conhecimento Completo Consolidado
 
@@ -387,7 +387,7 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > - Point Buy System
 > - Validações de Variant Human
 >
-</details>
+>___</details>
 ### ⚠️ Test-After Aceitável (Exceções)
 
 <details>
@@ -427,7 +427,7 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > It("deve corrigir bug X", [this]() { /* reproduz bug */ });
 > ```
 >
-</details>
+>___</details>
 ---
 
 ## 🏗️ TDD na Unreal Engine 5.7
@@ -608,7 +608,7 @@ It("deve calcular modificador correto para score 15", [this]()
 >
 > **Regra de Ouro:**
 >
-</details>
+>___</details>
     > **"Se você pode remover a função sendo testada e o teste ainda passa, o teste está errado."**
 
     **Checklist:**
@@ -983,7 +983,7 @@ It("deve processar após cooldown", [this]()
 > - Padrões e práticas
 > - Exemplos práticos
 >
-</details>
+>___</details>
 ### Livros Recomendados
 
 - **"Test Driven Development: By Example"** - Kent Beck
@@ -1034,6 +1034,7 @@ It("deve processar após cooldown", [this]()
 > 5. **Redução de Dívida Técnica** - Código testado é mais fácil de manter
 >
 
+>___
 </details>
 
 <details>
@@ -1046,6 +1047,7 @@ It("deve processar após cooldown", [this]()
 > 5. **Padrão AAA (Arrange-Act-Assert)**
 >
 
+>___
 </details>
 
 ## 📝 Conclusão
@@ -1065,11 +1067,11 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 ## 🔗 Referências do Projeto
 
 **Documentação Relacionada:**
-- **[Guia de Testes](testing)** - Como implementar e executar testes
-- **[Plano de Implementação de Testes](testing-implementation-plan)** - Status e próximos passos
-- **[Regras de TDD](../../../.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias do projeto
-- **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Padrões e estrutura de testes
-- **[Clean Code](../../../.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
+- **[Guia de Testes](Referencias-Tecnicas/Referencias-Tecnicas/testing)** - Como implementar e executar testes
+- **[Plano de Implementação de Testes](Referencias-Tecnicas/Referencias-Tecnicas/testing-implementation-plan)** - Status e próximos passos
+- **[Regras de TDD](Referencias-Tecnicas/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias do projeto
+- **[Regras de Teste](Referencias-Tecnicas/.cursor/rules/testing.mdc)** - Padrões e estrutura de testes
+- **[Clean Code](Referencias-Tecnicas/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
 
 ---
 

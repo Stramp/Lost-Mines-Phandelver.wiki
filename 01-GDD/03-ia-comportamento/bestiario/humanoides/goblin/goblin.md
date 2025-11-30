@@ -5,6 +5,7 @@
 
 > Pequenos humanoides traiçoeiros que preferem emboscadas e táticas sorrateiras.
 
+>___
 </details>
 
 ---
@@ -72,4 +73,4 @@ O goblin pode usar a ação de Desengajar ou Esconder como ação bônus em cada
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/humanoides/goblin/01-GDD/03-ia-comportamento/bestiario)

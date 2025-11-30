@@ -5,6 +5,7 @@
 
 > Ooze amarelo que se move lentamente, capaz de se dividir quando cortado e dissolver materiais orgânicos.
 
+>___
 </details>
 
 ---
@@ -79,4 +80,4 @@ O ochre jelly é cego, mas pode detectar criaturas e objetos a até 9m através 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/oozes/ochre-jelly/01-GDD/03-ia-comportamento/bestiario)

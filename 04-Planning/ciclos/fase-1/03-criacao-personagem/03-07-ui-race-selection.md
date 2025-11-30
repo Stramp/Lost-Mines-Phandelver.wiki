@@ -20,6 +20,7 @@
 > - Ciclo 2.1 (Data Table de Raças) ✅
 > - Ciclo 3.2 (Race Bonus MVP)
 
+>___
 </details>
 
 ---

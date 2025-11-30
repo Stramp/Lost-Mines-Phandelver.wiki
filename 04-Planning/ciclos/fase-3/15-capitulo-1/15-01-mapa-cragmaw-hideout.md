@@ -20,6 +20,7 @@
 > - Ciclo 4.1 (Mapa Básico MVP)
 > - Ciclo 1.10 (Sistema de Iluminação MVP)
 
+>___
 </details>
 
 ---

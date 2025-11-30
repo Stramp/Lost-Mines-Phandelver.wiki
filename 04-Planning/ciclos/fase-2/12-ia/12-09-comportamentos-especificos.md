@@ -20,6 +20,7 @@
 > - Ciclo 12.8 (Implementação de Inimigos da Campanha)
 > - Ciclo 12.2 (IA de Combate)
 
+>___
 </details>
 
 ---

@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Core Loop](../../../01-GDD/02-mecanicas/core-loop)
-- [Sistema de Combate](../../../01-GDD/02-mecanicas/sistema-combate)
-- [Cragmaw Hideout](../../../01-GDD/04-narrativa/capitulos-encontros)
+- [Core Loop](01-GDD/02-mecanicas/core-loop)
+- [Sistema de Combate](01-GDD/02-mecanicas/sistema-combate)
+- [Cragmaw Hideout](01-GDD/04-narrativa/capitulos-encontros)
 
 ---
 

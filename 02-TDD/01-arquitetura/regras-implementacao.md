@@ -44,6 +44,6 @@
 
 ---
 
-**Navegação:** [← GAS Preparation](gas-preparation) | [→ Checklist](checklist)
+**Navegação:** [← GAS Preparation](02-TDD/01-arquitetura/02-TDD/01-arquitetura/gas-preparation) | [→ Checklist](02-TDD/01-arquitetura/02-TDD/01-arquitetura/checklist)
 
 **Última atualização:** 2024-12-27

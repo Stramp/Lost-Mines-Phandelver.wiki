@@ -15,6 +15,7 @@
 
 > Estruturas auxiliares usadas no sistema de fichas:
 
+>___
 </details>
 
 ## FFeatDataRow
@@ -112,7 +113,8 @@ struct MYPROJECT2_API FAbilityScoreEntry
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetDataAsset](../character-sheet-data-asset/index)** - Data Asset que usa estas estruturas
-> - **[Índice de Componentes](../index)** - Lista de todos os componentes
+> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/estruturas-relacionadas/02-TDD/02-api/componentes/character-sheet-data-asset/index)** - Data Asset que usa estas estruturas
+> - **[Índice de Componentes](02-TDD/02-api/componentes/estruturas-relacionadas/02-TDD/02-api/componentes/index)** - Lista de todos os componentes
 
+>___
 </details>

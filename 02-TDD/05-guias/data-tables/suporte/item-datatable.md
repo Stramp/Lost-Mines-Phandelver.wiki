@@ -19,6 +19,7 @@
 > | `Description` | `FText` | Descrição do item (localizável) |
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 
+>___
 </details>
 
 ---
@@ -34,6 +35,7 @@
 > - **ITM_OTH_*** = Item Other
 > - **ITM_GOLD_*** = Item Gold (ouro)
 
+>___
 </details>
 
 ---
@@ -53,15 +55,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-- [📋 TDD - Equipamentos](../../04-regras-dnd/sistemas/equipment-system)
-- [📋 TDD - Inventário](../../04-regras-dnd/sistemas/inventory-system)
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+- [📋 TDD - Equipamentos](02-TDD/05-guias/04-regras-dnd/sistemas/equipment-system)
+- [📋 TDD - Inventário](02-TDD/05-guias/04-regras-dnd/sistemas/inventory-system)
 
 ---
 

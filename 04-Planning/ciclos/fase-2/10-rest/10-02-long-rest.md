@@ -20,6 +20,7 @@
 > - Ciclo 10.1 (Sistema de Short Rest MVP)
 > - Ciclo 9.1 (Sistema de Spell Slots por Nível MVP)
 
+>___
 </details>
 
 ---

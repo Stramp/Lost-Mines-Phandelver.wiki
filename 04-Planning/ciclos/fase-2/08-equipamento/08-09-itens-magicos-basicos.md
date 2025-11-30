@@ -20,6 +20,7 @@
 > - Ciclo 5.5 (Data Table de Itens Mágicos MVP)
 > - Ciclo 8.1 (Sistema de Equipamento Completo)
 
+>___
 </details>
 
 ---

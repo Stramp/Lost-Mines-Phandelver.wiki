@@ -20,6 +20,7 @@
 > - Ciclo 3.4 (Proficiency Bonus MVP) ✅
 > - Ciclo 7.1 (Sistema de Level Up MVP)
 
+>___
 </details>
 
 ---

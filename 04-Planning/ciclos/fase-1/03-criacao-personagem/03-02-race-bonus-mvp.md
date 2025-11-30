@@ -22,6 +22,7 @@
 > - Ciclo 2.1 (Data Table de Raças) ✅
 > - Ciclo 3.1 (Point Buy MVP)
 
+>___
 </details>
 
 ---

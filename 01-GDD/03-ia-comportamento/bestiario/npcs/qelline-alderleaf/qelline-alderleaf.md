@@ -5,6 +5,7 @@
 
 > Halfling fazendeira que vive em Phandalin com seu filho Carp. Oferece hospitalidade e informações sobre a região.
 
+>___
 </details>
 
 ---
@@ -92,4 +93,4 @@ Qelline é uma halfling fazendeira que vive em Phandalin com seu filho Carp. Ela
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/qelline-alderleaf/01-GDD/03-ia-comportamento/bestiario/bestiario)

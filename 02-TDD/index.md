@@ -21,17 +21,17 @@
 
 > Explore os documentos abaixo organizados por categoria para entender a arquitetura, API, estrutura de dados e guias práticos.
 >
-</details>
+>___</details>
 ---
 
 ## 📋 Seções Principais
 
-- **[1. Arquitetura](01-arquitetura/index)** - Princípios e camadas arquiteturais
-- **[2. API Reference](02-api/index)** - Classes, funções e componentes
-- **[3. Dados](03-dados/index)** - Arquitetura de dados e Data Tables
-- **[4. Regras D&D Algorítmicas](04-regras-dnd/index)** - Algoritmos técnicos D&D 5e
-- **[5. Guias Práticos](05-guias/index)** - Guias passo a passo
-- **[8. Pseudocódigo Técnico](08-pseudocodigo/index)** - Especificações de implementação
+- **[1. Arquitetura](02-TDD/02-TDD/01-arquitetura/index)** - Princípios e camadas arquiteturais
+- **[2. API Reference](02-TDD/02-TDD/02-api/index)** - Classes, funções e componentes
+- **[3. Dados](02-TDD/02-TDD/03-dados/index)** - Arquitetura de dados e Data Tables
+- **[4. Regras D&D Algorítmicas](02-TDD/02-TDD/04-regras-dnd/index)** - Algoritmos técnicos D&D 5e
+- **[5. Guias Práticos](02-TDD/02-TDD/05-guias/index)** - Guias passo a passo
+- **[8. Pseudocódigo Técnico](02-TDD/02-TDD/08-pseudocodigo/index)** - Especificações de implementação
 
 ---
 
@@ -40,7 +40,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Arquitetura</b></summary>
 
-> **[1. Arquitetura Técnica](01-arquitetura/index)** - Documentação completa da arquitetura do projeto
+> **[1. Arquitetura Técnica](02-TDD/02-TDD/01-arquitetura/index)** - Documentação completa da arquitetura do projeto
 
     | Característica | Descrição |
     |----------------|-----------|
@@ -50,13 +50,13 @@
     | **Motores** | Motores Desacoplados em `CreateSheet/` |
     | **GAS** | Preparação para migração futura ao Gameplay Ability System |
 
-    [Ver arquitetura completa](01-arquitetura/principios/architecture)
+    [Ver arquitetura completa](02-TDD/02-TDD/01-arquitetura/principios/architecture)
 
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 API Reference</b></summary>
 
-> **[2. Referência de API](02-api/index)** - Referência completa de todas as classes e funções
+> **[2. Referência de API](02-TDD/02-TDD/02-api/index)** - Referência completa de todas as classes e funções
 
     | Componente | Descrição |
     |------------|-----------|
@@ -66,13 +66,13 @@
     | `CreateSheet/` | Motores de criação (PointBuy, Multiclass, RaceBonus) |
     | `Helpers/` | Funções utilitárias reutilizáveis |
 
-    [Ver API completa](02-api/componentes/api)
+    [Ver API completa](02-TDD/02-TDD/02-api/componentes/api)
 
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📊 Arquitetura de Dados</b></summary>
 
-> **[3. Arquitetura de Dados](03-dados/index)** - Documentação sobre organização de dados
+> **[3. Arquitetura de Dados](02-TDD/02-TDD/03-dados/index)** - Documentação sobre organização de dados
 
     | Documento | Descrição |
     |-----------|-----------|
@@ -81,13 +81,13 @@
     | **Database** | Arquitetura de banco de dados implementada |
     | **JSON Schema** | Validação e versionamento de schemas |
 
-    [Ver arquitetura de dados](03-dados/arquitetura/implementacao/index)
+    [Ver arquitetura de dados](02-TDD/02-TDD/03-dados/arquitetura/implementacao/index)
 
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 Regras D&D Algorítmicas</b></summary>
 
-> **[4. Regras D&D Algorítmicas](04-regras-dnd/index)** - Algoritmos técnicos de implementação
+> **[4. Regras D&D Algorítmicas](02-TDD/02-TDD/04-regras-dnd/index)** - Algoritmos técnicos de implementação
 
     | Categoria | Algoritmos Disponíveis |
     |------------|----------------------|
@@ -96,14 +96,14 @@
     | **Progressão** | Level Up, Spellcasting |
     | **Sistemas** | Rest, Conditions |
 
-    [Ver todos os algoritmos](04-regras-dnd/index)
+    [Ver todos os algoritmos](02-TDD/02-TDD/04-regras-dnd/index)
 
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Guias Práticos</b></summary>
 
-> **[5. Guias Práticos](05-guias/index)** - Guias organizados por categoria
+> **[5. Guias Práticos](02-TDD/02-TDD/05-guias/index)** - Guias organizados por categoria
 
     | Categoria | Guias Disponíveis |
     |------------|-------------------|
@@ -111,7 +111,7 @@
     | **Uso** | Getting Started, Workflows, Data Tables |
     | **Técnico** | Testes, TDD, Troubleshooting |
 
-    [Ver todos os guias](05-guias/index)
+    [Ver todos os guias](02-TDD/02-TDD/05-guias/index)
 
 ---
 
@@ -149,9 +149,9 @@
 >
 > - `RaceBonusMotor` - Aplicação de bônus de raça
 >
-> [Ver arquitetura completa](01-arquitetura/principios/architecture)
+> [Ver arquitetura completa](02-TDD/02-TDD/01-arquitetura/principios/architecture)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -182,9 +182,9 @@
 >
 > - `ValidationHelpers` - Validações reutilizáveis
 >
-> [Ver API completa](02-api/componentes/api)
+> [Ver API completa](02-TDD/02-TDD/02-api/componentes/api)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -210,9 +210,9 @@
 >
 > - **Performance**: Estruturas otimizadas para cache
 >
-> [Ver arquitetura de dados](03-dados/arquitetura/implementacao/index)
+> [Ver arquitetura de dados](02-TDD/02-TDD/03-dados/arquitetura/implementacao/index)
 >
-</details>
+>___</details>
 ---
 
 <details>
@@ -221,29 +221,29 @@
 > **Setup e Configuração:**
 >
 
-> - [Setup Completo](guides/setup) - Configurar ambiente do zero
+> - [Setup Completo](02-TDD/02-TDD/guides/setup) - Configurar ambiente do zero
 >
-> - [Data Tables Setup](guides/data-tables-setup) - Criar e configurar Data Tables
+> - [Data Tables Setup](02-TDD/02-TDD/guides/data-tables-setup) - Criar e configurar Data Tables
 >
 > **Uso do Sistema:**
 >
-> - [Getting Started](guides/getting-started) - Criar primeiro personagem
+> - [Getting Started](02-TDD/02-TDD/guides/getting-started) - Criar primeiro personagem
 >
-> - [Workflows](guides/workflows) - Fluxos principais do sistema
+> - [Workflows](02-TDD/02-TDD/guides/workflows) - Fluxos principais do sistema
 >
-> - [Data Tables](guides/data-tables) - Estrutura e uso dos Data Tables
+> - [Data Tables](02-TDD/02-TDD/guides/data-tables) - Estrutura e uso dos Data Tables
 >
 > **Desenvolvimento Técnico:**
 >
-> - [Testes Automatizados](guides/testing) - Implementação e execução
+> - [Testes Automatizados](02-TDD/02-TDD/guides/testing) - Implementação e execução
 >
-> - [TDD Complete Guide](guides/tdd-complete-guide) - Test-Driven Development
+> - [TDD Complete Guide](02-TDD/02-TDD/guides/tdd-complete-guide) - Test-Driven Development
 >
-> - [Troubleshooting](guides/troubleshooting) - Problemas comuns e soluções
+> - [Troubleshooting](02-TDD/02-TDD/guides/troubleshooting) - Problemas comuns e soluções
 >
-> [Ver todos os guias](guides/index)
+> [Ver todos os guias](02-TDD/02-TDD/guides/index)
 >
-</details>
+>___</details>
 ---
 
 ## Estrutura do Projeto
@@ -268,6 +268,7 @@
 > ```
 >
 
+>___
 </details>
 
 <details>
@@ -282,6 +283,7 @@
 > | **Clean Code** | Funções pequenas, testáveis, DRY |
 >
 
+>___
 </details>
 
 ## Links Úteis
@@ -292,25 +294,25 @@
 > **Documentação Principal:**
 >
 
-> - [Home](../../README) - Visão geral do projeto
+> - [Home](02-TDD/README) - Visão geral do projeto
 >
-> - [Documentação](../index) - Índice completo
+> - [Documentação](02-TDD/index) - Índice completo
 >
-> - [ARCHITECTURE.md](../../ARCHITECTURE) - Resumo da arquitetura
+> - [ARCHITECTURE.md](02-TDD/ARCHITECTURE) - Resumo da arquitetura
 >
 > **Outras Seções:**
 >
-> - [Design](../design/) - Regras D&D 5e e GDD
+> - [Design](02-TDD/design/) - Regras D&D 5e e GDD
 >
-> - [Planejamento](../planning/) - Roadmap e planos
+> - [Planejamento](02-TDD/planning/) - Roadmap e planos
 >
 > **Recursos:**
 >
-> - [Glossário](../GLOSSARY) - Conceitos e termos
+> - [Glossário](02-TDD/GLOSSARY) - Conceitos e termos
 >
-> - [Mapa de Navegação](../NAVIGATION) - Navegação completa
+> - [Mapa de Navegação](02-TDD/NAVIGATION) - Navegação completa
 >
-</details>
+>___</details>
 ---
 
 **Última atualização:** 2024-12-27

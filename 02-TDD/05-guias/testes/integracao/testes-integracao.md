@@ -17,6 +17,7 @@
 > - Testam interação entre múltiplos componentes
 > - Mais lentos (testam sistemas completos)
 
+>___
 </details>
 
 <details>
@@ -39,17 +40,18 @@
 > run_tests.bat MyProject2.Integration.CharacterCreation
 > ```
 >
-> **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README)**
+> **📖 Para mais detalhes, veja [Tests/Integration/README.md](02-TDD/Source/MyProject2/Tests/Integration/README)**
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index)
-- [💡 Dicas](../dicas)
-- [📖 Benefícios](../beneficios)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/index)
+- [💡 Dicas](02-TDD/05-guias/testes/dicas)
+- [📖 Benefícios](02-TDD/05-guias/testes/beneficios)
 
 ---
 

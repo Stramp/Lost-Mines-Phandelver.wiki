@@ -20,6 +20,7 @@
 > - Ciclo 9.1 (Sistema de Spell Slots por Nível MVP)
 > - Ciclo 7.1 (Sistema de Level Up MVP)
 
+>___
 </details>
 
 ---

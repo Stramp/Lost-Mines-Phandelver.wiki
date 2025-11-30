@@ -1,7 +1,7 @@
 # Lista de Arquivos Pendentes de Organização
 
 **Data:** 2024-12-27  
-**Padrão de Referência:** [markdown-organization.mdc](../../MyProject2/.cursor/rules/markdown-organization.mdc)
+**Padrão de Referência:** [markdown-organization.mdc](00 - Executando/MyProject2/.cursor/rules/markdown-organization.mdc)
 
 ---
 
@@ -19,6 +19,7 @@
 > - ⚠️ Alguns arquivos de referências podem precisar de ajustes menores
 > - ⚠️ Arquivos muito curtos (< 50 linhas) podem não precisar de organização completa
 
+>___
 </details>
 
 ---
@@ -45,6 +46,7 @@
 >
 > **Nota:** Todos os arquivos principais do GDD já seguem o padrão de organização com `<details>` e blocos de citação.
 
+>___
 </details>
 
 ---
@@ -61,6 +63,7 @@
 >
 > **Nota:** Todos os arquivos de planejamento já seguem o padrão.
 
+>___
 </details>
 
 ---
@@ -76,6 +79,7 @@
 >
 > **Nota:** Todos os 159 arquivos de ciclos de execução já seguem o padrão de organização.
 
+>___
 </details>
 
 ---
@@ -98,6 +102,7 @@
 >
 > **Recomendação:** Estes arquivos já seguem o padrão básico. Organização adicional pode não ser necessária devido ao tamanho reduzido.
 
+>___
 </details>
 
 ---
@@ -120,6 +125,7 @@
 >
 > **Nota:** Arquivos muito curtos (< 50 linhas) podem seguir padrão simplificado.
 
+>___
 </details>
 
 ---
@@ -137,6 +143,7 @@
 >
 > **Status:** Todos os arquivos principais agora seguem o padrão completo de organização.
 
+>___
 </details>
 
 ---
@@ -167,6 +174,7 @@
 > 2. Aplicar padrão quando arquivos curtos crescerem
 > 3. Revisar periodicamente arquivos que expandirem
 
+>___
 </details>
 
 ---

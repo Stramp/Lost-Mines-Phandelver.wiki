@@ -5,6 +5,7 @@
 
 > Aberração que pode assumir a forma de qualquer humanóide que tenha visto, perfeita para infiltração e espionagem.
 
+>___
 </details>
 
 ---
@@ -78,4 +79,4 @@ Se o doppelganger surpreender uma criatura e acertar durante o primeiro turno do
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/humanoides/doppelganger/01-GDD/03-ia-comportamento/bestiario)

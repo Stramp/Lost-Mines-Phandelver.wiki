@@ -21,6 +21,7 @@
 > - Ciclo 14.2 (Sistema de XP por Nível)
 > - Ciclo 7.1 (Sistema de Level Up MVP)
 
+>___
 </details>
 
 ---

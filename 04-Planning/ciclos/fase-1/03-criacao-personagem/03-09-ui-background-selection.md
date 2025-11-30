@@ -20,6 +20,7 @@
 > - Ciclo 2.3 (Data Table de Backgrounds) ✅
 > - Ciclo 3.8 (UI de Seleção de Classe MVP)
 
+>___
 </details>
 
 ---

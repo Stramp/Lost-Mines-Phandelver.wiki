@@ -20,6 +20,7 @@
 > - Ciclo 5.1 (Data Table de Magias MVP)
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 
+>___
 </details>
 
 ---

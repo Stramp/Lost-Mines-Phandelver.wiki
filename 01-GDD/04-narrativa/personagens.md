@@ -5,8 +5,9 @@
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>👤 Personagens e NPCs</b></summary>
 
-> Personagens principais, NPCs importantes e suas relações na campanha oficial. Para informações técnicas detalhadas (estatísticas, comportamentos), consulte o [Bestiário](../../03-ia-comportamento/bestiario).
+> Personagens principais, NPCs importantes e suas relações na campanha oficial. Para informações técnicas detalhadas (estatísticas, comportamentos), consulte o [Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario).
 
+>___
 </details>
 
 ---
@@ -37,7 +38,7 @@
 > > - **Motivação:** Reabrir a mina perdida de Phandelver com seus irmãos
 > > - **Localização:** Capturado pelos goblins, levado para Cragmaw Castle
 > > - **Importância:** Objetivo principal de resgate, conhece a localização da mina
-> > - **📖 Ver detalhes técnicos:** [Gundren Busca-Rocha no Bestiário](../../03-ia-comportamento/bestiario/npcs/gundren-busca-rocha/gundren-busca-rocha)
+> > - **📖 Ver detalhes técnicos:** [Gundren Busca-Rocha no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/gundren-busca-rocha/gundren-busca-rocha)
 >
 > </details>
 >
@@ -50,7 +51,7 @@
 > > - **Motivação:** Proteger Gundren e restaurar ordem em Phandalin
 > > - **Localização:** Capturado, resgatado na Cragmaw Hideout
 > > - **Importância:** Fornece informações sobre a campanha e quests
-> > - **📖 Ver detalhes técnicos:** [Sildar Hallwinter no Bestiário](../../03-ia-comportamento/bestiario/npcs/sildar-hallwinter/sildar-hallwinter)
+> > - **📖 Ver detalhes técnicos:** [Sildar Hallwinter no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/sildar-hallwinter/sildar-hallwinter)
 >
 > </details>
 >
@@ -63,10 +64,11 @@
 > > - **Motivação:** Controlar a Forja das Magias na Caverna do Eco Ondulante
 > > - **Localização:** Caverna do Eco Ondulante (Wave Echo Cave)
 > > - **Importância:** Boss final, por trás de toda a conspiração
-> > - **📖 Ver detalhes técnicos:** [Nezznar no Bestiário](../../03-ia-comportamento/bestiario/humanoides/nezznar-black-spider/nezznar-black-spider)
+> > - **📖 Ver detalhes técnicos:** [Nezznar no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/humanoides/nezznar-black-spider/nezznar-black-spider)
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -85,7 +87,7 @@
 > > - **Motivação:** Controlar Phandalin através de intimidação
 > > - **Localização:** Mansão Tresendar (Phandalin)
 > > - **Importância:** Antagonista secundário, conexão com Black Spider
-> > - **📖 Ver detalhes técnicos:** [Iarno no Bestiário](../../03-ia-comportamento/bestiario/npcs/iarno-cajavidro/iarno-cajavidro)
+> > - **📖 Ver detalhes técnicos:** [Iarno no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/iarno-cajavidro/iarno-cajavidro)
 >
 > </details>
 >
@@ -98,7 +100,7 @@
 > > - **Motivação:** Negócios justos e comunidade forte
 > > - **Localização:** Empório Leão, Phandalin
 > > - **Importância:** Fornece quests e informações sobre a região
-> > - **📖 Ver detalhes técnicos:** [Linene no Bestiário](../../03-ia-comportamento/bestiario/npcs/linene-graywind/linene-graywind)
+> > - **📖 Ver detalhes técnicos:** [Linene no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/linene-graywind/linene-graywind)
 >
 > </details>
 >
@@ -111,7 +113,7 @@
 > > - **Motivação:** Segurança pessoal (covarde)
 > > - **Localização:** Prefeitura, Phandalin
 > > - **Importância:** Representa a ineficiência do governo local
-> > - **📖 Ver detalhes técnicos:** [Harbin no Bestiário](../../03-ia-comportamento/bestiario/npcs/harbin-wester/harbin-wester)
+> > - **📖 Ver detalhes técnicos:** [Harbin no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/harbin-wester/harbin-wester)
 >
 > </details>
 >
@@ -124,7 +126,7 @@
 > > - **Motivação:** Justiça e proteção dos inocentes
 > > - **Localização:** Fazenda, Phandalin
 > > - **Importância:** Oferece quests e conselhos sobre combate
-> > - **📖 Ver detalhes técnicos:** [Daran no Bestiário](../../03-ia-comportamento/bestiario/npcs/daran-edermath/daran-edermath)
+> > - **📖 Ver detalhes técnicos:** [Daran no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/daran-edermath/daran-edermath)
 >
 > </details>
 >
@@ -137,7 +139,7 @@
 > > - **Motivação:** Trazer sorte para os corajosos
 > > - **Localização:** Santuário da Sorte, Phandalin
 > > - **Importância:** Oferece serviços de cura e quests relacionadas à magia
-> > - **📖 Ver detalhes técnicos:** [Sister Garaele no Bestiário](../../03-ia-comportamento/bestiario/npcs/sister-garaele/sister-garaele)
+> > - **📖 Ver detalhes técnicos:** [Sister Garaele no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/sister-garaele/sister-garaele)
 >
 > </details>
 >
@@ -150,7 +152,7 @@
 > > - **Motivação:** Família e comunidade
 > > - **Localização:** Fazenda, Phandalin
 > > - **Importância:** Oferece hospitalidade e informações sobre a região
-> > - **📖 Ver detalhes técnicos:** [Qelline no Bestiário](../../03-ia-comportamento/bestiario/npcs/qelline-alderleaf/qelline-alderleaf)
+> > - **📖 Ver detalhes técnicos:** [Qelline no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/qelline-alderleaf/qelline-alderleaf)
 >
 > </details>
 >
@@ -163,10 +165,11 @@
 > > - **Motivação:** Equilíbrio e harmonia com a natureza
 > > - **Localização:** Thundertree
 > > - **Importância:** Conhece a localização de Cragmaw Castle
-> > - **📖 Ver detalhes técnicos:** [Reidoth no Bestiário](../../03-ia-comportamento/bestiario/npcs/reidoth/reidoth)
+> > - **📖 Ver detalhes técnicos:** [Reidoth no Bestiário](01-GDD/04-narrativa/03-ia-comportamento/bestiario/npcs/reidoth/reidoth)
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -203,6 +206,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -232,6 +236,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -241,11 +246,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [→ Próxima: Ambientação](ambientacao)
-> - [👹 Bestiário Completo](../../03-ia-comportamento/bestiario) - Estatísticas e comportamentos de todos os NPCs
-> - [📖 Sinopse e Plot](sinopse-plot) - Contexto narrativo dos personagens
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
+> - [→ Próxima: Ambientação](01-GDD/04-narrativa/01-GDD/04-narrativa/ambientacao)
+> - [👹 Bestiário Completo](01-GDD/04-narrativa/03-ia-comportamento/bestiario) - Estatísticas e comportamentos de todos os NPCs
+> - [📖 Sinopse e Plot](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot) - Contexto narrativo dos personagens
 
+>___
 </details>
 
 ---

@@ -20,6 +20,7 @@
 > - Ciclo 1.1 (Setup Projeto) ✅
 > - Ciclo 1.9 (Sistema de Física MVP) - ou criar Character básico primeiro
 
+>___
 </details>
 
 ---

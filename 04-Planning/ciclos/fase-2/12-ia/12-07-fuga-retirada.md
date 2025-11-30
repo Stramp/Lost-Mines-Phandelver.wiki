@@ -20,6 +20,7 @@
 > - Ciclo 12.1 (FSM Completa para Inimigos)
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 
+>___
 </details>
 
 ---

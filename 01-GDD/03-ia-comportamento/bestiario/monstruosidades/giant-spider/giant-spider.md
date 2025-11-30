@@ -5,6 +5,7 @@
 
 > Aranha gigante venenosa capaz de escalar superfícies e tecer teias para capturar presas.
 
+>___
 </details>
 
 ---
@@ -77,4 +78,4 @@ A aranha lança teia (atacada como uma arma de alcance) em uma criatura a até 9
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/monstruosidades/giant-spider/01-GDD/03-ia-comportamento/bestiario)

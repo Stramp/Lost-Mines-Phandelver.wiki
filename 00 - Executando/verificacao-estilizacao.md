@@ -1,7 +1,7 @@
 # Verificação de Estilização da Documentação
 
 **Data:** 2024-12-27  
-**Padrão de Referência:** [markdown-organization.mdc](../../MyProject2/.cursor/rules/markdown-organization.mdc)
+**Padrão de Referência:** [markdown-organization.mdc](00 - Executando/MyProject2/.cursor/rules/markdown-organization.mdc)
 
 ---
 
@@ -21,6 +21,7 @@
 > - ✅ Links corrigidos no índice de ciclos
 > - ⚠️ Padrão `>___` antes de `</details>` não é crítico (opcional)
 
+>___
 </details>
 
 ---
@@ -37,13 +38,14 @@
 > **Correção Aplicada:**
 >
 > - ✅ Removido `ciclos/` do início de todos os links
-> - ✅ Links agora corretos: `fase-1/01-fundacao/01-01-setup-projeto.md`
+> - ✅ Links agora corretos: `fase-1/01-fundacao/01-01-setup-projeto` (sem extensão .md)
 > - ✅ Todos os links da Fase 1, 2 e 3 corrigidos
 >
 > **Arquivos Afetados:**
 >
 > - `04-Planning/ciclos/00-indice-ciclos.md` - 30+ links corrigidos
 
+>___
 </details>
 
 ---
@@ -72,6 +74,7 @@
 > - [x] Separadores `---` entre seções principais
 > - [ ] Blocos de citação fechados com `>___` antes de `</details>` (opcional, não crítico)
 
+>___
 </details>
 
 ---
@@ -99,6 +102,7 @@
 > - ✅ Lista de arquivos pendentes bem formatada
 > - ✅ Ciclos individuais seguem padrão básico
 
+>___
 </details>
 
 ---
@@ -121,6 +125,7 @@
 > - Manter como está (funciona perfeitamente)
 > - Aplicar `>___` apenas em novos arquivos se preferir fechamento visual mais explícito
 
+>___
 </details>
 
 ---
@@ -153,6 +158,7 @@
 > - Aplicar padrão `>___` opcionalmente em refatorações futuras
 > - Continuar seguindo checklist ao criar novos documentos
 
+>___
 </details>
 
 ---

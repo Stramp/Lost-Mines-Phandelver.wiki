@@ -192,8 +192,9 @@ protected:
 >     style CheckCrit fill:#fff3e0
 > ```
 >
-> **📖 [Ver algoritmo técnico completo](../../04-regras-dnd/combate/attack-roll-algorithm)**
+> **📖 [Ver algoritmo técnico completo](02-TDD/04-regras-dnd/combate/attack-roll-algorithm)**
 
+>___
 </details>
 
 ---
@@ -237,26 +238,28 @@ FCombatResult UCombatComponent::PerformCombatAction(
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate](../../../01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
+> - **[GDD: Sistema de Combate](01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
 >
 > - **GDD:** Define O QUÊ (combate em tempo real adaptado de D&D 5e) e PORQUÊ (experiência fiel)
 > - **TDD Seção 04:** Define algoritmos técnicos (como calcular AC, dano, acerto)
 > - **TDD Seção 08:** Define pseudocódigo técnico (estruturas C++, classes, componentes)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](../../04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo técnico
-> - [Damage Calculation Algorithm](../../04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo técnico
-> - [Attack Roll Algorithm](../../04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo técnico
+> - [AC Calculation Algorithm](02-TDD/04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo técnico
+> - [Damage Calculation Algorithm](02-TDD/04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo técnico
+> - [Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo técnico
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index) | [→ AC Calculation](ac-calculation)
+**Navegação:** [← Voltar](02-TDD/08-pseudocodigo/combate/index) | [→ AC Calculation](02-TDD/08-pseudocodigo/combate/ac-calculation)
 
 ---
 

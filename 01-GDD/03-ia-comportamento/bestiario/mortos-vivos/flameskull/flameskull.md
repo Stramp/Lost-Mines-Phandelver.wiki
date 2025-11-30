@@ -5,6 +5,7 @@
 
 > Caveira animada envolta em chamas, capaz de lançar magias poderosas e se regenerar após ser destruída.
 
+>___
 </details>
 
 ---
@@ -88,4 +89,4 @@ O flameskull tem vantagem em testes de resistência contra magias e outros efeit
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/mortos-vivos/flameskull/01-GDD/03-ia-comportamento/bestiario)

@@ -24,8 +24,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Guia de Data Tables](../../../02-TDD/05-guias/data-tables/data-tables)
-- [Arquitetura de Dados](../../../02-TDD/03-dados/arquitetura/index)
+- [Guia de Data Tables](02-TDD/05-guias/data-tables/data-tables)
+- [Arquitetura de Dados](02-TDD/03-dados/arquitetura/index)
 
 ---
 

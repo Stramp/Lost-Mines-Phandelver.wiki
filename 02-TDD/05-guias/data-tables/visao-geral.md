@@ -23,8 +23,8 @@ Os Data Tables armazenam dados estruturados de D&D 5e (raças, classes, backgrou
 
 **📖 Para mais detalhes sobre arquitetura de dados, veja:**
 
-- [Estrutura de Dados Ideal](../../Estudos/ideal-data-structure-report)
-- [Arquiteturas de Alta Performance](../../Estudos/high-performance-architectures-report)
+- [Estrutura de Dados Ideal](02-TDD/05-guias/data-tables/02-TDD/Estudos/ideal-data-structure-report)
+- [Arquiteturas de Alta Performance](02-TDD/05-guias/data-tables/02-TDD/Estudos/high-performance-architectures-report)
 
 ---
 
@@ -42,6 +42,6 @@ CharacterSheetDataAsset }o--|| FeatDataTable : uses
 
 ---
 
-**Navegação:** [← Índice](index) | [→ Estrutura Comum](estrutura-comum)
+**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/index) | [→ Estrutura Comum](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/estrutura-comum)
 
 **Última atualização:** 2024-12-27

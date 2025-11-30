@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27  
 **Autor:** Análise Automatizada  
-**Baseado em:** [Índice de Ciclos](../04-Planning/ciclos/00-indice-ciclos), [Plano de Execução Solo](../04-Planning/plano-execucao-solo) e [Metodologia Ágil](../Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Índice de Ciclos](00 - Executando/04-Planning/ciclos/00-indice-ciclos), [Plano de Execução Solo](00 - Executando/04-Planning/plano-execucao-solo) e [Metodologia Ágil](00 - Executando/Referencias-Tecnicas/MetodologiaAgil)
 
 ---
 

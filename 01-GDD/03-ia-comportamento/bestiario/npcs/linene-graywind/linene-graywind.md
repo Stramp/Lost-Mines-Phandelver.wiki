@@ -5,6 +5,7 @@
 
 > Proprietária do Empório Leão, a principal loja de equipamentos de Phandalin. Oferece missões e informações.
 
+>___
 </details>
 
 ---
@@ -77,4 +78,4 @@ Linene é uma comerciante experiente que gerencia o Empório Leão, a principal 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/linene-graywind/01-GDD/03-ia-comportamento/bestiario/bestiario)

@@ -21,6 +21,7 @@
 > - Ciclo 11.3 (Sistema de Quests MVP)
 > - Ciclo 4.7 (Sistema de Inventário Básico MVP)
 
+>___
 </details>
 
 ---

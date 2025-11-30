@@ -20,6 +20,7 @@
 > - Ciclo 1.4 (Data Tables Base MVP) ✅
 > - Ciclo 2.6 (Data Table de Itens Básicos) ✅
 
+>___
 </details>
 
 ---

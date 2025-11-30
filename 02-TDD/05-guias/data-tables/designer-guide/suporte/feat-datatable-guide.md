@@ -28,15 +28,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index)
-- [📖 Guia Rápido](../guia-rapido)
-- [📊 Documentação Técnica Completa](../../suporte/feat-datatable)
+- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide/index)
+- [📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
+- [📊 Documentação Técnica Completa](02-TDD/05-guias/data-tables/suporte/feat-datatable)
 
 ---
 

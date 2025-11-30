@@ -20,6 +20,7 @@
 > - Ciclo 6.2 (Sistema de Magias MVP)
 > - Ciclo 7.7 (Sistema de Saving Throws Completo)
 
+>___
 </details>
 
 ---

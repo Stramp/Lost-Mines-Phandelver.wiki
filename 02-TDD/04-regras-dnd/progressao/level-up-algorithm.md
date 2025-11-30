@@ -324,23 +324,25 @@ FLevelUpResult Result = PerformLevelUp(
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistemas de Personagem - Level Up](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#progressão-de-níveis-level-up)** - Regras de level up D&D 5e
+> - **[GDD: Sistemas de Personagem - Level Up](02-TDD/04-regras-dnd/progressao/01-GDD/02-mecanicas/sistemas-personagem.md#progressão-de-níveis-level-up)** - Regras de level up D&D 5e
 >
 > - **GDD:** Define O QUÊ (HP gain, features, ASI/Feats) e PORQUÊ (progressão D&D 5e)
 > - **TDD:** Define COMO (algoritmo de level up, cálculo HP, aplicação de features, estruturas C++)
 
+>___
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Spellcasting Algorithm](spellcasting-algorithm) - Algoritmo de spellcasting
-> - [API - Componentes](../../../02-api/componentes/index) - Componentes de personagem
+> - [Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm) - Algoritmo de spellcasting
+> - [API - Componentes](02-TDD/04-regras-dnd/progressao/02-api/componentes/index) - Componentes de personagem
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index) | [→ Spellcasting Algorithm](spellcasting-algorithm)
+**Navegação:** [← Voltar](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/index) | [→ Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)
 
 **Última atualização:** 2024-12-27

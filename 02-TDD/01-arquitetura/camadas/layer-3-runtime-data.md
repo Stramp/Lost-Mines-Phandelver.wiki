@@ -55,6 +55,6 @@ public:
 
 ---
 
-**Navegação:** [← Camada 2](layer-2-bridge-components) | [→ Camada 4](layer-4-feature-components)
+**Navegação:** [← Camada 2](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-2-bridge-components) | [→ Camada 4](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-4-feature-components)
 
 **Última atualização:** 2024-12-27

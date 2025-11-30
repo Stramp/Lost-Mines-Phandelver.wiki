@@ -20,6 +20,7 @@
 > - Ciclo 13.5 (Sistema de Recompensas de Quests)
 > - Ciclo 13.6 (Sistema de Compra/Venda com NPCs)
 
+>___
 </details>
 
 ---

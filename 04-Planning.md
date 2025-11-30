@@ -9,6 +9,7 @@
 
 > Este índice organiza toda a documentação de planejamento do projeto, incluindo roadmap, fases de desenvolvimento e metodologia.
 
+>___
 </details>
 
 ---
@@ -22,6 +23,7 @@
 >
 > - [Roadmap Completo](04-Planning/roadmap/Roadmap)
 
+>___
 </details>
 
 ---
@@ -36,6 +38,7 @@
 > - [Criação de Personagem MVP](04-Planning/roadmap/fase-1-comeco/03-criacao-personagem-mvp-tdd)
 > - [Vertical Slice - Cragmaw Hideout](04-Planning/roadmap/fase-1-comeco/04-vertical-slice-cragmaw-hideout)
 
+>___
 </details>
 
 ---
@@ -56,6 +59,7 @@
 > - [Economia e Loot](04-Planning/roadmap/fase-2-meio/13-sistema-economia-loot)
 > - [Progressão e XP](04-Planning/roadmap/fase-2-meio/14-sistema-progressao-xp)
 
+>___
 </details>
 
 ---
@@ -74,6 +78,7 @@
 > - [Polimento e Balanceamento](04-Planning/roadmap/fase-3-fim/21-polimento-balanceamento)
 > - [Finalização](04-Planning/roadmap/fase-3-fim/22-finalizacao)
 
+>___
 </details>
 
 ---
@@ -86,6 +91,7 @@
 > - [Personal Kanban + Espiral](04-Planning/metodologia/personal-kanban-espiral)
 > - [Plano de Execução Solo](04-Planning/plano-execucao-solo)
 
+>___
 </details>
 
 ---

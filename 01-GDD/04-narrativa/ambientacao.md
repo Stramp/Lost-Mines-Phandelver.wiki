@@ -7,6 +7,7 @@
 
 > Geografia, locais importantes, política, economia e regras mágicas do mundo da campanha "Lost Mine of Phandelver".
 
+>___
 </details>
 
 ---
@@ -20,6 +21,7 @@
 >
 > A campanha se passa na região ao redor de Phandalin, uma pequena vila na Costa da Espada (Sword Coast), ao norte de Neverwinter.
 
+>___
 </details>
 
 ---
@@ -85,6 +87,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -129,6 +132,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -165,6 +169,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -201,6 +206,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -230,6 +236,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -239,11 +246,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [→ Próxima: Ramificações e Decisões](ramificacoes-decisoes)
-> - [👤 Personagens](personagens) - NPCs relacionados aos locais
-> - [📖 Capítulos e Encontros](capitulos-encontros) - Encontros em cada local
+> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa/index)
+> - [→ Próxima: Ramificações e Decisões](01-GDD/04-narrativa/01-GDD/04-narrativa/ramificacoes-decisoes)
+> - [👤 Personagens](01-GDD/04-narrativa/01-GDD/04-narrativa/personagens) - NPCs relacionados aos locais
+> - [📖 Capítulos e Encontros](01-GDD/04-narrativa/01-GDD/04-narrativa/capitulos-encontros) - Encontros em cada local
 
+>___
 </details>
 
 ---

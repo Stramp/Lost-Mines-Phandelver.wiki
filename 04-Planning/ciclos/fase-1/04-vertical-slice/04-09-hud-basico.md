@@ -22,6 +22,7 @@
 > - Ciclo 4.2 (Personagem Controlável MVP)
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 
+>___
 </details>
 
 ---

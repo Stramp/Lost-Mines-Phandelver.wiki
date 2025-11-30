@@ -7,6 +7,7 @@
 
 > Sistema completo de missões seguindo a estrutura da campanha oficial "Minas de Phandelver". Quests principais, secundárias e de facção com rastreamento de progresso e recompensas.
 
+>___
 </details>
 
 ---
@@ -34,6 +35,7 @@
 > - Desbloqueiam benefícios de facção
 > - Exemplos: "Missão da Guilda", "Tarefa dos Harpers"
 
+>___
 </details>
 
 ---
@@ -76,6 +78,7 @@
 >   - Recompensa: 500 GP + itens mágicos + conclusão da campanha
 >   - XP: 500 XP
 
+>___
 </details>
 
 ---
@@ -106,6 +109,7 @@
 > - **Status:** Completa
 > - **Recompensa:** 50 GP + informação
 
+>___
 </details>
 
 ---
@@ -144,6 +148,7 @@
 >
 > **Resultado:** Quest completa, recompensas recebidas, progresso na campanha.
 
+>___
 </details>
 
 ---
@@ -153,12 +158,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index)
-> - [← Anterior: Sistema de Diálogos](dialogos)
-> - [→ Próxima: Sistema de Save/Load](save-load) | [→ Próxima: Sistema de Equipamentos](equipamentos)
-> - [📖 Narrativa - Quests](../04-narrativa/capitulos-encontros)
-> - [📊 Dashboard GDD](../dashboard-template)
+> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas/index)
+> - [← Anterior: Sistema de Diálogos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/dialogos)
+> - [→ Próxima: Sistema de Save/Load](01-GDD/02-mecanicas/01-GDD/02-mecanicas/save-load) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
+> - [📖 Narrativa - Quests](01-GDD/02-mecanicas/01-GDD/04-narrativa/capitulos-encontros)
+> - [📊 Dashboard GDD](01-GDD/02-mecanicas/01-GDD/dashboard-template)
 
+>___
 </details>
 
 ---

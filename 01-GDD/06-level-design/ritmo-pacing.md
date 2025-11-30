@@ -7,6 +7,7 @@
 
 > Gráfico de tensão vs. tempo e ritmo da campanha. Mapeamento visual da progressão emocional e de dificuldade ao longo de toda a campanha "Minas de Phandelver".
 
+>___
 </details>
 
 ---
@@ -83,6 +84,7 @@ graph LR
 > - 🔴 **Vermelho (Tensão 8-9):** Boss fights, encontros muito difíceis
 > - ⚫ **Vermelho Escuro (Tensão 10):** Clímax máximo, confronto final
 
+>___
 </details>
 
 ---
@@ -111,6 +113,7 @@ graph LR
 > - Alternância clara entre calmaria e tensão
 > - Primeiro boss fight serve como introdução ao sistema de combate
 
+>___
 </details>
 
 <details>
@@ -136,6 +139,7 @@ graph LR
 > - **Pico opcional** (Venomfang) para jogadores que buscam desafio
 > - **Momentos de descanso** entre combates intensos
 
+>___
 </details>
 
 <details>
@@ -158,6 +162,7 @@ graph LR
 > - **Tensão crescente** até o confronto final do capítulo
 > - **Resolução satisfatória** com progressão narrativa importante
 
+>___
 </details>
 
 <details>
@@ -184,6 +189,7 @@ graph LR
 > - **Clímax máximo** no confronto final
 > - **Resolução satisfatória** com recompensas finais
 
+>___
 </details>
 
 ---
@@ -223,6 +229,7 @@ graph LR
 > - Permite jogadores escolherem nível de desafio
 > - Não bloqueia progressão principal
 
+>___
 </details>
 
 ---
@@ -248,6 +255,7 @@ graph LR
 > | Black Spider | 4 | 10 | Clímax Final |
 > | Forja das Magias | 4 | 1 | Resolução |
 
+>___
 </details>
 
 ---
@@ -281,6 +289,7 @@ graph LR
 > - Teste se momentos de descanso são suficientes
 > - Valide se picos de tensão são satisfatórios
 
+>___
 </details>
 
 ---
@@ -291,4 +300,4 @@ graph LR
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Gráficos de tensão vs. tempo para campanha completa |
 
-**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: UI/UX](../07-ui-ux/index)
+**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design/index) | [→ Próxima Seção: UI/UX](01-GDD/06-level-design/01-GDD/07-ui-ux/index)

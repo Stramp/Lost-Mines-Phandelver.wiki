@@ -9,11 +9,12 @@
 >
 > **Relacionado:**
 >
-> - [Sistema de Combate](../sistema-combate)
+> - [Sistema de Combate](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/sistema-combate)
 > - Sistema de Surprise (a ser implementado)
 >
 > **Descrição:** Mecânica de "Ready Action" adaptada para funcionar apenas no início do combate, alinhada com sistema de Surprise e emboscadas coordenadas.
 
+>___
 </details>
 
 ---
@@ -36,6 +37,7 @@
 > - Alinha com sistema de Surprise (D&D 5e tem Surprise Round)
 > - Permite gameplay mais tático e estratégico
 
+>___
 </details>
 
 ---
@@ -74,6 +76,7 @@
 > - Ready Action consome Action do primeiro round?
 > - Como mostrar visualmente (UI de preparação)?
 
+>___
 </details>
 
 ---
@@ -106,6 +109,7 @@
 > - Pode ser opcional (ativar/desativar nas opções)
 > - Pode ser simplificado (apenas "atacar quando combate começar")
 
+>___
 </details>
 
 ---
@@ -127,6 +131,7 @@
 > - Sistema de Iniciativa (se implementar)
 > - Sistema de Coordenação (se multiplayer)
 
+>___
 </details>
 
 ---
@@ -148,6 +153,7 @@
 > - Ou apenas para Surprise Round (se grupo surpreender inimigos)
 > - Ou remover completamente se não adicionar valor suficiente
 
+>___
 </details>
 
 ---
@@ -169,6 +175,7 @@
 >
 > - **2024-12-27:** Ideia documentada, aguardando decisão sobre sistema de Surprise
 
+>___
 </details>
 
 ---
@@ -178,10 +185,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Ideias Futuras](index)
-> - [Sistema de Combate](../sistema-combate)
-> - [Dashboard GDD](../../dashboard-template)
+> - [← Voltar ao Índice de Ideias Futuras](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/ideias-futuras/index)
+> - [Sistema de Combate](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/sistema-combate)
+> - [Dashboard GDD](01-GDD/02-mecanicas/ideias-futuras/01-GDD/dashboard-template)
 
+>___
 </details>
 
 ---

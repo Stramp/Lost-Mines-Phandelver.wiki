@@ -20,6 +20,7 @@
 > - Ciclo 1.1 (Setup Projeto) ✅
 > - Ciclo 1.7 (Sistema de Input MVP)
 
+>___
 </details>
 
 ---

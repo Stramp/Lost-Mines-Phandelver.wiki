@@ -5,6 +5,7 @@
 
 > Mago humano traidor e líder secreto dos Redbrands. Antigo membro da Guilda dos Lordes que se corrompeu.
 
+>___
 </details>
 
 ---
@@ -95,4 +96,4 @@ Iarno era um membro promissor da Guilda dos Lordes enviado para investigar probl
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/iarno-cajavidro/01-GDD/03-ia-comportamento/bestiario/bestiario)

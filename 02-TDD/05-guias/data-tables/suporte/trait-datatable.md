@@ -18,6 +18,7 @@
 > | `TypeTags` | `FGameplayTagContainer` | Tags para categorização |
 > | `SpellReference` | `FDataTableRowHandle` | Referência a uma magia (se aplicável) |
 
+>___
 </details>
 
 ---
@@ -38,15 +39,16 @@
 > }
 > ```
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index)
-> - [👤 RaceDataTable](../personagem/race-datatable) - Traits raciais
-> - [🔮 SpellDataTable](../combate/spell-datatable) - Referências a magias
+- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/index)
+> - [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Traits raciais
+> - [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/spell-datatable) - Referências a magias
 
 ---
 

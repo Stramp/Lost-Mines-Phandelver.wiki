@@ -21,6 +21,7 @@
 > - Ciclo 10.2 (Sistema de Long Rest MVP)
 > - Ciclo 4.3 (Sistema de Combate Básico MVP)
 
+>___
 </details>
 
 ---

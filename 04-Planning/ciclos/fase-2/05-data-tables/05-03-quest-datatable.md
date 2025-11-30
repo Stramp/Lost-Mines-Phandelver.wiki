@@ -18,6 +18,7 @@
 >
 > **Dependências:** Ciclo 1.4 (Data Tables Base MVP) ✅
 
+>___
 </details>
 
 ---

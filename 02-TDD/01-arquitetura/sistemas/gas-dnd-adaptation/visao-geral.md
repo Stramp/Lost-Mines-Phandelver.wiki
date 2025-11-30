@@ -49,6 +49,6 @@ Em uma sessão de RPG de mesa, temos três elementos principais:
 
 ---
 
-**Navegação:** [← Índice](index) | [→ Conceitos Fundamentais](conceitos-fundamentais)
+**Navegação:** [← Índice](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/index) | [→ Conceitos Fundamentais](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/conceitos-fundamentais)
 
 **Última atualização:** 2024-12-27

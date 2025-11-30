@@ -24,6 +24,7 @@
 > - Todas as funções < 50 linhas
 > - Status de Testes: ✅ 36 testes implementados (`CharacterSheetHelpersTests.cpp`)
 
+>___
 </details>
 
 ---
@@ -343,8 +344,8 @@ if (FeatRow)
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Data-Driven](../../../01-arquitetura/principios/data-driven)** - Princípio Data-Driven
-- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem
+- **[TDD: Arquitetura - Data-Driven](02-TDD/02-api/helpers/01-arquitetura/principios/data-driven)** - Princípio Data-Driven
+- **[GDD: Sistemas de Personagem](02-TDD/02-api/helpers/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem
 
 **Separação de Responsabilidades:**
 
@@ -359,15 +360,16 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - DataTableHelpers](data-table-helpers)** - Busca de rows em Data Tables
-> - **[Motores - PointBuyMotor](../motores/point-buy-motor)** - Motor que usa estas funções
-> - **[Guia - Data Tables](../../../05-guias/data-tables/index)** - Guia completo de Data Tables
-> - **[Índice de Helpers](../index)** - Lista de todos os helpers
+> - **[Helpers - DataTableHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/data-table-helpers)** - Busca de rows em Data Tables
+> - **[Motores - PointBuyMotor](02-TDD/02-api/helpers/02-TDD/02-api/motores/point-buy-motor)** - Motor que usa estas funções
+> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables/index)** - Guia completo de Data Tables
+> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)** - Lista de todos os helpers
 
+>___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index)
+**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api/index)
 
 **Última atualização:** 2024-12-27

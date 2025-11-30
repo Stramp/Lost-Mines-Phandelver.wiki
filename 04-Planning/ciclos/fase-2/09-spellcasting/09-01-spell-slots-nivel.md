@@ -20,6 +20,7 @@
 > - Ciclo 2.2 (Data Table de Classes) ✅
 > - Ciclo 5.1 (Data Table de Magias MVP)
 
+>___
 </details>
 
 ---

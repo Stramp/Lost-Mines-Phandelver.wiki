@@ -177,6 +177,6 @@ struct FRaceTrait
 
 ---
 
-**Navegação:** [← Estrutura Comum](../estrutura-comum) | [→ ClassDataTable](class-datatable)
+**Navegação:** [← Estrutura Comum](02-TDD/05-guias/data-tables/estrutura-comum) | [→ ClassDataTable](02-TDD/05-guias/data-tables/personagem/class-datatable)
 
 **Última atualização:** 2024-12-27

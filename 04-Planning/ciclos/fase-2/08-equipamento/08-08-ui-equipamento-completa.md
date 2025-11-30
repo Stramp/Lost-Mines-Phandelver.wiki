@@ -20,6 +20,7 @@
 > - Ciclo 8.1 (Sistema de Equipamento Completo)
 > - Ciclo 8.7 (UI de Inventário Completa)
 
+>___
 </details>
 
 ---

@@ -5,6 +5,7 @@
 
 > Clériga de Tymora, deusa da sorte. Gerencia o Santuário da Sorte e oferece missões relacionadas à magia.
 
+>___
 </details>
 
 ---
@@ -102,4 +103,4 @@ Sister Garaele é uma clériga dedicada de Tymora que gerencia o Santuário da S
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario)
+**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/sister-garaele/01-GDD/03-ia-comportamento/bestiario/bestiario)

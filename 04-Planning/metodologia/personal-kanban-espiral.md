@@ -2,7 +2,7 @@
 
 **Metodologia:** Personal Kanban + Desenvolvimento em Espiral
 **Data:** 2024-12-27
-**Baseado em:** [Roadmap](../roadmap/Roadmap) e [Metodologia Ágil](../../Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Roadmap](04-Planning/roadmap/Roadmap) e [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil)
 
 ---
 
@@ -11,6 +11,7 @@
 
 > Este plano integra **Personal Kanban** (visualização de fluxo) com **Desenvolvimento em Espiral** (ciclos incrementais) aplicado ao roadmap de 211 itens em 3 fases. Cada ciclo espiral valida a arquitetura antes de expandir, garantindo que problemas sejam descobertos cedo e motivação seja mantida através de micro-milestones constantes.
 
+>___
 </details>
 
 ---
@@ -31,6 +32,7 @@
 >
 > **Micro-Milestones:** Cada tarefa deve ser completável em 2-4 horas.
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>2. Desenvolvimento em Espiral - Ciclos Incrementais</b></summary>
@@ -51,6 +53,7 @@
 > - Flexibilidade para ajustar direção
 > - Menos risco de refatoração massiva
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>3. Micro-Tarefas - Unidades Atômicas</b></summary>
@@ -74,6 +77,7 @@
 > - Facilita rastreamento de progresso
 > - Mantém motivação alta
 
+>___
 </details>
 
 ---
@@ -129,6 +133,7 @@
 > - [x] Setup projeto Unreal Engine 5.7 (2024-12-27) ✅
 > - [x] Sistema de logging básico (2024-12-27) ✅
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔄 Fluxo de Trabalho Diário</b></summary>
@@ -159,6 +164,7 @@
 > 3. **Ajustar Próximo Ciclo:** Baseado em aprendizados
 > 4. **Iniciar Próximo Ciclo:** MVP → Teste → Expansão
 
+>___
 </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔄 Progressão do Ciclo 1</b></summary>
@@ -221,6 +227,7 @@
 >
 > **Próximo Ciclo:** Ciclo 2 - MVP Data Tables
 
+>___
 </details>
 
 ---
@@ -242,6 +249,7 @@
 >
 > **Se ALGUM critério falha:** → Corrigir antes de avançar
 
+>___
 </details>
 
 ---
@@ -270,6 +278,7 @@
 > - **Tarefas Concluídas:** X de 211 tarefas
 > - **Progresso:** X% completo
 
+>___
 </details>
 
 ---
@@ -285,6 +294,7 @@
 > 4. **Arquitetura:** Nunca ignorar problemas arquiteturais (corrigir cedo)
 > 5. **Testes:** Nunca pular testes quando aplicável (TDD para código crítico)
 
+>___
 </details>
 
 ---
@@ -294,10 +304,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - [Roadmap do Projeto](../roadmap/Roadmap) - 211 itens em 3 fases
-> - [Metodologia Ágil](../../Referencias-Tecnicas/MetodologiaAgil) - Personal Kanban e Desenvolvimento em Espiral
-> - [Arquitetura do Projeto](../../02-TDD/01-arquitetura/index) - Estrutura técnica
+> - [Roadmap do Projeto](04-Planning/roadmap/Roadmap) - 211 itens em 3 fases
+> - [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil) - Personal Kanban e Desenvolvimento em Espiral
+> - [Arquitetura do Projeto](02-TDD/01-arquitetura/index) - Estrutura técnica
 
+>___
 </details>
 
 ---

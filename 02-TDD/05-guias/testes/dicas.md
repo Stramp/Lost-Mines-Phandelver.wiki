@@ -16,6 +16,7 @@
 > - ❌ Wrapper direto de Unreal API
 > - ❌ Código temporário (mas lembre-se: não deveria ter código temporário!)
 
+>___
 </details>
 
 ---
@@ -43,15 +44,16 @@
 >
 > **Total:** 275+ testes implementados e funcionando
 
+>___
 </details>
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index)
-- [🎯 Regras de Teste](./regras-teste)
-- [🧪 Testes de Integração](./integracao/testes-integracao)
+- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes/index)
+- [🎯 Regras de Teste](02-TDD/05-guias/testes/02-TDD/05-guias/testes/regras-teste)
+- [🧪 Testes de Integração](02-TDD/05-guias/testes/02-TDD/05-guias/testes/integracao/testes-integracao)
 
 ---
 

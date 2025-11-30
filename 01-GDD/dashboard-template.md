@@ -9,6 +9,7 @@
 >
 > **Última Atualização:** 2024-12-27
 
+>___
 </details>
 
 ---
@@ -22,6 +23,7 @@
 >
 > "É como uma experiência de RPG de mesa num mundo de games actions"
 
+>___
 </details>
 
 ---
@@ -52,6 +54,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -151,7 +154,7 @@
 > > - [ ] Sistema de Fichas
 > > - [ ] Sistema de Dados Runtime
 > >
-> > **📖 Especificações Técnicas:** Ver [Components Implementation (TDD)](../../02-TDD/08-pseudocodigo/componentes/components)
+> > **📖 Especificações Técnicas:** Ver [Components Implementation (TDD)](01-GDD/02-TDD/08-pseudocodigo/componentes/components)
 > > - [ ] Sistema Point Buy
 > > - [ ] Sistema Race Bonus
 > > - [ ] Sistema Multiclassing
@@ -424,6 +427,7 @@
 >
 > **Progresso Atual:** 12/150+ (~8%)
 
+>___
 </details>
 
 ---
@@ -448,6 +452,7 @@
 > - 🎨 Arte: 0% (Ainda não iniciado)
 > - 🔊 Áudio: 0% (Ainda não iniciado)
 
+>___
 </details>
 
 ---
@@ -459,60 +464,61 @@
 
 > Este GDD está organizado em módulos. Navegue pelas seções abaixo para acessar cada parte do documento.
 >
-> **1. [Visão Geral e Identidade do Projeto](01-visao-identidade/index)**
+> **1. [Visão Geral e Identidade do Projeto](01-GDD/01-GDD/01-visao-identidade/index)**
 >
-> - [1.1. Conceito e Gênero](01-visao-identidade/conceito-genero)
-> - [1.2. Público-Alvo e Personas](01-visao-identidade/publico-alvo)
-> - [1.3. Pilares de Design](01-visao-identidade/pilares-design)
-> - [1.4. Plataforma e Escopo](01-visao-identidade/plataforma-escopo)
+> - [1.1. Conceito e Gênero](01-GDD/01-GDD/01-visao-identidade/conceito-genero)
+> - [1.2. Público-Alvo e Personas](01-GDD/01-GDD/01-visao-identidade/publico-alvo)
+> - [1.3. Pilares de Design](01-GDD/01-GDD/01-visao-identidade/pilares-design)
+> - [1.4. Plataforma e Escopo](01-GDD/01-GDD/01-visao-identidade/plataforma-escopo)
 >
-> **2. [Mecânicas de Jogo (Game Mechanics)](02-mecanicas/index)**
+> **2. [Mecânicas de Jogo (Game Mechanics)](01-GDD/01-GDD/02-mecanicas/index)**
 >
-> - [2.1. Core Loop (Loop Central)](02-mecanicas/core-loop)
-> - [2.2. Sistemas de Personagem](02-mecanicas/sistemas-personagem)
-> - [2.3. Sistema de Combate](02-mecanicas/sistema-combate)
-> - [2.4. Sistema de Equipamentos](02-mecanicas/equipamentos)
-> - [2.5. Controles e Inputs](02-mecanicas/controles-inputs)
-> - [2.6. Física e Interação](02-mecanicas/fisica-interacao)
+> - [2.1. Core Loop (Loop Central)](01-GDD/01-GDD/02-mecanicas/core-loop)
+> - [2.2. Sistemas de Personagem](01-GDD/01-GDD/02-mecanicas/sistemas-personagem)
+> - [2.3. Sistema de Combate](01-GDD/01-GDD/02-mecanicas/sistema-combate)
+> - [2.4. Sistema de Equipamentos](01-GDD/01-GDD/02-mecanicas/equipamentos)
+> - [2.5. Controles e Inputs](01-GDD/01-GDD/02-mecanicas/controles-inputs)
+> - [2.6. Física e Interação](01-GDD/01-GDD/02-mecanicas/fisica-interacao)
 >
-> **3. [Inteligência Artificial e Comportamento de Entidades](03-ia-comportamento/index)**
+> **3. [Inteligência Artificial e Comportamento de Entidades](01-GDD/01-GDD/03-ia-comportamento/index)**
 >
-> - [3.1. Bestiário](03-ia-comportamento/bestiario)
-> - [3.2. Máquinas de Estados Finitos (FSM)](03-ia-comportamento/fsm)
+> - [3.1. Bestiário](01-GDD/01-GDD/03-ia-comportamento/bestiario)
+> - [3.2. Máquinas de Estados Finitos (FSM)](01-GDD/01-GDD/03-ia-comportamento/fsm)
 >
-> **4. [Narrativa e Worldbuilding](04-narrativa/index)**
+> **4. [Narrativa e Worldbuilding](01-GDD/01-GDD/04-narrativa/index)**
 >
-> - [4.1. Sinopse e Plot](04-narrativa/sinopse-plot)
-> - [4.2. Personagens](04-narrativa/personagens)
-> - [4.3. Ramificações e Decisões](04-narrativa/ramificacoes-decisoes)
-> - [4.4. Ambientação (Setting)](04-narrativa/ambientacao)
+> - [4.1. Sinopse e Plot](01-GDD/01-GDD/04-narrativa/sinopse-plot)
+> - [4.2. Personagens](01-GDD/01-GDD/04-narrativa/personagens)
+> - [4.3. Ramificações e Decisões](01-GDD/01-GDD/04-narrativa/ramificacoes-decisoes)
+> - [4.4. Ambientação (Setting)](01-GDD/01-GDD/04-narrativa/ambientacao)
 >
-> **5. [Economia do Jogo e Progressão](05-economia/index)**
+> **5. [Economia do Jogo e Progressão](01-GDD/01-GDD/05-economia/index)**
 >
-> - [5.1. Fontes e Drenos (Sources and Sinks)](05-economia/fontes-drenos)
-> - [5.2. Tabelas de Loot](05-economia/tabelas-loot)
-> - [5.3. Monetização](05-economia/monetizacao)
+> - [5.1. Fontes e Drenos (Sources and Sinks)](01-GDD/01-GDD/05-economia/fontes-drenos)
+> - [5.2. Tabelas de Loot](01-GDD/01-GDD/05-economia/tabelas-loot)
+> - [5.3. Monetização](01-GDD/01-GDD/05-economia/monetizacao)
 >
-> **6. [Design de Níveis (Level Design)](06-level-design/index)**
+> **6. [Design de Níveis (Level Design)](01-GDD/01-GDD/06-level-design/index)**
 >
-> - [6.1. Lista de Níveis](06-level-design/lista-niveis)
-> - [6.2. Layouts e Mapas](06-level-design/layouts-mapas)
-> - [6.3. Ritmo e Fluxo (Pacing)](06-level-design/ritmo-pacing)
+> - [6.1. Lista de Níveis](01-GDD/01-GDD/06-level-design/lista-niveis)
+> - [6.2. Layouts e Mapas](01-GDD/01-GDD/06-level-design/layouts-mapas)
+> - [6.3. Ritmo e Fluxo (Pacing)](01-GDD/01-GDD/06-level-design/ritmo-pacing)
 >
-> **7. [Interface de Usuário (UI/UX)](07-ui-ux/index)**
+> **7. [Interface de Usuário (UI/UX)](01-GDD/01-GDD/07-ui-ux/index)**
 >
-> - [7.1. Wireframes](07-ui-ux/wireframes)
-> - [7.2. Fluxo de Navegação (Screen Flow)](07-ui-ux/fluxo-navegacao)
-> - [7.3. Feedback Visual e Sonoro](07-ui-ux/feedback-visual)
+> - [7.1. Wireframes](01-GDD/01-GDD/07-ui-ux/wireframes)
+> - [7.2. Fluxo de Navegação (Screen Flow)](01-GDD/01-GDD/07-ui-ux/fluxo-navegacao)
+> - [7.3. Feedback Visual e Sonoro](01-GDD/01-GDD/07-ui-ux/feedback-visual)
 >
-> **8. [Áudio e Sonoplastia](08-audio/index)**
+> **8. [Áudio e Sonoplastia](01-GDD/01-GDD/08-audio/index)**
 >
-> - [8.1. Lista de Assets](08-audio/lista-assets)
-> - [8.2. Música Dinâmica](08-audio/musica-dinamica)
-> - [8.3. Prioridades de Áudio](08-audio/prioridades)
+> - [8.1. Lista de Assets](01-GDD/01-GDD/08-audio/lista-assets)
+> - [8.2. Música Dinâmica](01-GDD/01-GDD/08-audio/musica-dinamica)
+> - [8.3. Prioridades de Áudio](01-GDD/01-GDD/08-audio/prioridades)
 >
-> **9. [Referências e Documentação Relacionada](09-referencias/index)**
+> **9. [Referências e Documentação Relacionada](01-GDD/01-GDD/09-referencias/index)**
 
+>___
 </details>
 
 ---
@@ -524,23 +530,24 @@
 
 > **Documentos Principais:**
 >
-> - [📝 Visão do Projeto](parte1-visao-projeto) - High Concept e visão de alto nível
-> - [📊 Dashboard](dashboard-template) - Este documento (visão geral e status)
+> - [📝 Visão do Projeto](01-GDD/01-GDD/parte1-visao-projeto) - High Concept e visão de alto nível
+> - [📊 Dashboard](01-GDD/01-GDD/dashboard-template) - Este documento (visão geral e status)
 >
 > **Bancos de Dados Relacionais:**
 >
-> - [🗄️ Bancos de Dados](banco-dados/index) - Índice dos bancos relacionais
-> - [🎮 Banco de Mecânicas](banco-dados/banco-mecanicas) - Lista de todas as mecânicas planejadas
-> - [🎨 Banco de Assets](banco-dados/banco-assets) - Lista de arte, som e scripts necessários
-> - [📚 Banco de Lore & Mundo](banco-dados/banco-lore-mundo) - Personagens, locais, eventos da campanha
+> - [🗄️ Bancos de Dados](01-GDD/01-GDD/banco-dados/index) - Índice dos bancos relacionais
+> - [🎮 Banco de Mecânicas](01-GDD/01-GDD/banco-dados/banco-mecanicas) - Lista de todas as mecânicas planejadas
+> - [🎨 Banco de Assets](01-GDD/01-GDD/banco-dados/banco-assets) - Lista de arte, som e scripts necessários
+> - [📚 Banco de Lore & Mundo](01-GDD/01-GDD/banco-dados/banco-lore-mundo) - Personagens, locais, eventos da campanha
 >
 > **Documentação Técnica:**
 >
-> - [📖 Arquitetura Técnica](../../02-TDD/01-arquitetura/principios/architecture) - Detalhes técnicos de implementação
-> - [⚔️ Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index) - Documentação algorítmica das regras
-> - [📅 Roadmap](../../04-Planning/roadmap/Roadmap) - Fases de desenvolvimento
-> - [📖 Compêndio de Arquitetura](../../Estudos/compendio-arquitetura-design-jogos)
+> - [📖 Arquitetura Técnica](01-GDD/02-TDD/01-arquitetura/principios/architecture) - Detalhes técnicos de implementação
+> - [⚔️ Algoritmos D&D 5e (TDD)](01-GDD/02-TDD/04-regras-dnd/index) - Documentação algorítmica das regras
+> - [📅 Roadmap](01-GDD/04-Planning/roadmap/Roadmap) - Fases de desenvolvimento
+> - [📖 Compêndio de Arquitetura](01-GDD/Estudos/compendio-arquitetura-design-jogos)
 
+>___
 </details>
 
 ---
@@ -564,6 +571,7 @@
 > - [ ] Mapear assets necessários
 > - [ ] Iniciar documentação de Lore & Mundo (Phandelver)
 
+>___
 </details>
 
 ---
@@ -586,6 +594,7 @@
 > - Documento vivo - será atualizado conforme desenvolvimento avança
 > - Estrutura pronta para expansão com detalhes específicos
 
+>___
 </details>
 
 ---
@@ -615,6 +624,7 @@
 > - **UI/UX:** Game Designer + UI Designer
 > - **Áudio:** Game Designer + Sound Designer
 
+>___
 </details>
 
 ---

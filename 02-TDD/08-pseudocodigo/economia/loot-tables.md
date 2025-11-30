@@ -15,6 +15,7 @@
 >
 > **Nota:** Valores devem ser configuráveis em Data Tables para facilitar balanceamento.
 
+>___
 </details>
 
 ---
@@ -23,15 +24,15 @@
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: Tabelas de Loot](../../../../01-GDD/05-economia/tabelas-loot)** - Probabilidades de drop e regras de design
-- **[GDD: Economia](../../../../01-GDD/05-economia/index)** - Visão geral do sistema econômico
+- **[GDD: Tabelas de Loot](01-GDD/05-economia/tabelas-loot)** - Probabilidades de drop e regras de design
+- **[GDD: Economia](01-GDD/05-economia/index)** - Visão geral do sistema econômico
 
 
 ---
 
 ## 🔗 Referências Técnicas
 
-- **[Data Tables Guide](../../05-guias/data-tables/index)** - Documentação de Data Tables
+- **[Data Tables Guide](02-TDD/05-guias/data-tables/index)** - Documentação de Data Tables
 
 ---
 
