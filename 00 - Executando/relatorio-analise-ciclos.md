@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27  
 **Autor:** Análise Automatizada  
-**Baseado em:** [Índice de Ciclos](00-indice-ciclos), [Plano de Execução Solo](../04-Planning/plano-execucao-solo) e [Metodologia Ágil](../Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Índice de Ciclos](../04-Planning/ciclos/00-indice-ciclos), [Plano de Execução Solo](../04-Planning/plano-execucao-solo) e [Metodologia Ágil](../Referencias-Tecnicas/MetodologiaAgil)
 
 ---
 
@@ -64,7 +64,8 @@
 > - Mapeamento de dependências
 > - Critérios de sucesso
 > - Implementação de TDD (quando aplicável)
-
+>
+>___
 </details>
 
 ---
@@ -94,7 +95,8 @@
 > **Status:** ⏳ Pendente / 🔄 Em Progresso / ✅ Completo
 > **Prioridade:** 🔴 Crítica / 🟡 Média / 🟢 Baixa
 > ```
-
+>
+>___
 </details>
 
 ---
@@ -123,6 +125,7 @@
 >
 > **Observação:** Algumas micro-tarefas poderiam ser mais específicas sobre validação (ex: "Como verificar que testes falham?"), mas no geral estão bem estruturadas.
 
+>___
 </details>
 
 ---
@@ -156,6 +159,7 @@
 > | Dependências circulares | 0 | ✅ Nenhuma encontrada |
 > | Ciclos sem dependências | 1 (1.1) | ✅ Correto (ciclo inicial) |
 
+>___
 </details>
 
 ---
@@ -175,6 +179,7 @@
 >
 > **Recomendação:** Tornar WIP explícito adicionando nota no início de cada ciclo: "WIP: Máximo 1-2 tarefas simultâneas"
 
+>___
 </details>
 
 ---
@@ -194,6 +199,7 @@
 >
 > - **Ciclo 3.1.1:** "Escrever testes de Point Buy (Red) (2h)" - Completável em uma sessão, gera valor verificável (testes escritos)
 
+>___
 </details>
 
 ---
@@ -214,6 +220,7 @@
 > - **Ciclo 3.2 (Race Bonus):** Depende de **Ciclo 2.1 (Data Table de Raças)** ✅
 > - **Ciclo 3.1 (Point Buy):** Depende de **Ciclo 2.1 (Data Table de Raças)** ✅
 
+>___
 </details>
 
 ---
@@ -246,6 +253,7 @@
 > ### Fase 4: Expansão (se necessário)
 > ```
 
+>___
 </details>
 
 ---
@@ -274,6 +282,7 @@
 > 9. **Ciclo 4.9:** HUD Básico
 > 10. **Ciclo 4.10:** Teste Completo da Vertical Slice ✅
 
+>___
 </details>
 
 ---
@@ -304,7 +313,8 @@
 > - **Plano:** Micro-tarefas agrupadas por categoria
 > - **Ciclo:** Micro-tarefas organizadas por fase (Red-Green-Refactor)
 > - **Análise:** Ciclos têm melhor organização para execução
-
+>
+>___
 </details>
 
 ---
@@ -327,6 +337,7 @@
 > - Manter plano como visão de alto nível
 > - Usar ciclos como guia de execução detalhado
 
+>___
 </details>
 
 ---
@@ -347,6 +358,7 @@
 > | **Ciclos com Tempo Estimado** | 40 | 100% |
 > | **Ciclos com Critério de Sucesso** | 40 | 100% |
 
+>___
 </details>
 
 ---
@@ -362,6 +374,7 @@
 > | **4. Vertical Slice** | 10 | 0 | 0 | 10 | 0% |
 > | **TOTAL** | 40 | 13 | 1 | 26 | 32.5% |
 
+>___
 </details>
 
 ---
@@ -381,6 +394,7 @@
 >
 > **Observação:** Tempos são estimativas e podem variar baseado em experiência e complexidade encontrada.
 
+>___
 </details>
 
 ---
@@ -416,6 +430,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -449,6 +464,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -482,6 +498,7 @@
 >
 > </details>
 
+>___
 </details>
 
 ---
@@ -507,6 +524,7 @@
 > - **Prazo:** 1 dia
 > - **Responsável:** Desenvolvedor
 
+>___
 </details>
 
 ---
@@ -531,6 +549,7 @@
 > - **Sincronização:** Automática ou manual
 > - **Prazo:** 1-2 dias
 
+>___
 </details>
 
 ---
@@ -552,6 +571,7 @@
 > - **Prazo:** 1-2 dias
 > - **Decisão:** Adicionar (recomendado) ou remover
 
+>___
 </details>
 
 ---
@@ -581,6 +601,7 @@
 >
 > **Recomendação:** A estrutura atual é **funcional e pode ser usada como está**, com refinamentos incrementais conforme identificado nas recomendações.
 
+>___
 </details>
 
 ---
@@ -605,6 +626,7 @@
 >    - Sincronizar status entre índice e ciclos
 >    - Aplicar padrões estabelecidos em novos ciclos
 
+>___
 </details>
 
 ---
@@ -636,6 +658,7 @@
 > - Validar tempos em todos os ciclos
 > - Sincronizar status entre índice e ciclos
 
+>___
 </details>
 
 ---

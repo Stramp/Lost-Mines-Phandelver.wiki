@@ -50,6 +50,7 @@
 >   - `nome-ciclo` = Nome descritivo do ciclo
 >   - Arquivos organizados em subpastas por categoria para melhor navegação
 
+>___
 </details>
 
 ---
@@ -80,6 +81,7 @@ Cada ciclo segue este padrão:
 > **Tempo Estimado:** [X-Y horas]
 > **Dependências:** [Ciclos anteriores necessários]
 
+>___
 </details>
 ```
 
@@ -201,7 +203,7 @@ Após MVP funcionar, expandir gradualmente.
 
 ## 📚 Referências
 
-- [Índice de Ciclos](../00-indice-ciclos) - Lista completa de todos os ciclos
+- [Índice de Ciclos](00-indice-ciclos) - Lista completa de todos os ciclos
 - [Estrutura de Organização](ESTRUTURA) - Documentação detalhada da estrutura de pastas
 - [Plano de Execução Solo](../04-Planning/plano-execucao-solo) - Lista completa de micro-tarefas
 - [Metodologia Personal Kanban + Espiral](../04-Planning/metodologia/personal-kanban-espiral) - Metodologia aplicada
