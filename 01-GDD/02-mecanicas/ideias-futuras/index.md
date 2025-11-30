@@ -22,7 +22,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💡 Lista de Ideias</b></summary>
 
-> **1. [Ready Action + Sistema de Surprise](ready-action-emboscada.md)**
+> **1. [Ready Action + Sistema de Surprise](ready-action-emboscada)**
 >
 > - Status: **Em Consideração**
 > - Relacionado: Sistema de Combate, Surprise
@@ -37,9 +37,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Mecânicas](../index.md)
-> - [Sistema de Combate](../sistema-combate.md)
-> - [Dashboard GDD](../../dashboard-template.md)
+> - [← Voltar ao Índice de Mecânicas](../index)
+> - [Sistema de Combate](../sistema-combate)
+> - [Dashboard GDD](../../dashboard-template)
 
 </details>
 

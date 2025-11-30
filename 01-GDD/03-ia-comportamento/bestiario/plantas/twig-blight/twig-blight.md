@@ -72,4 +72,4 @@ O twig blight tem vantagem em testes de Furtividade feitos para se esconder em a
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

@@ -56,6 +56,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index.md) | [→ ClassDataTable](class-datatable.md)
+**Navegação:** [← Índice](../index) | [→ ClassDataTable](class-datatable)
 
 **Última atualização:** 2024-12-27

@@ -9,7 +9,7 @@
 >
 > **Relacionado:**
 >
-> - [Sistema de Combate](../sistema-combate.md)
+> - [Sistema de Combate](../sistema-combate)
 > - Sistema de Surprise (a ser implementado)
 >
 > **Descrição:** Mecânica de "Ready Action" adaptada para funcionar apenas no início do combate, alinhada com sistema de Surprise e emboscadas coordenadas.
@@ -178,9 +178,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Ideias Futuras](index.md)
-> - [Sistema de Combate](../sistema-combate.md)
-> - [Dashboard GDD](../../dashboard-template.md)
+> - [← Voltar ao Índice de Ideias Futuras](index)
+> - [Sistema de Combate](../sistema-combate)
+> - [Dashboard GDD](../../dashboard-template)
 
 </details>
 

@@ -26,10 +26,10 @@
 
 ## 📖 Camadas
 
-- **[Camada 1: Data Assets](layer-1-data-assets.md)** - Editor/Configuração
-- **[Camada 2: Bridge Components](layer-2-bridge-components.md)** - Aplicação de Regras
-- **[Camada 3: Runtime Data Components](layer-3-runtime-data.md)** - Dados Replicáveis
-- **[Camada 4: Feature Components](layer-4-feature-components.md)** - Lógica Específica
+- **[Camada 1: Data Assets](layer-1-data-assets)** - Editor/Configuração
+- **[Camada 2: Bridge Components](layer-2-bridge-components)** - Aplicação de Regras
+- **[Camada 3: Runtime Data Components](layer-3-runtime-data)** - Dados Replicáveis
+- **[Camada 4: Feature Components](layer-4-feature-components)** - Lógica Específica
 
 ---
 
@@ -69,6 +69,6 @@ style Layer4 fill:#e8f5e9
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](../index.md) | [→ Princípios](../principios/index.md)
+**Navegação:** [← Voltar para Arquitetura](../index) | [→ Princípios](../principios/index)
 
 **Última atualização:** 2024-12-27

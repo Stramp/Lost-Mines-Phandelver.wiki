@@ -40,7 +40,7 @@
 >     style Step6 fill:#f3e5f5
 > ```
 >
-> **📖 [Ver algoritmo completo](character-creation-algorithm.md)**
+> **📖 [Ver algoritmo completo](character-creation-algorithm)**
 
 </details>
 
@@ -48,12 +48,12 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Character Creation Algorithm](character-creation-algorithm.md)** - Algoritmo completo passo a passo
-- **[Point Buy Algorithm](point-buy-algorithm.md)** - Validação e cálculo de Point Buy
-- **[Multiclass Algorithm](multiclass-algorithm.md)** - Validação e aplicação de multiclassing
+- **[Character Creation Algorithm](character-creation-algorithm)** - Algoritmo completo passo a passo
+- **[Point Buy Algorithm](point-buy-algorithm)** - Validação e cálculo de Point Buy
+- **[Multiclass Algorithm](multiclass-algorithm)** - Validação e aplicação de multiclassing
 
 ---
 
-**Navegação:** [← Voltar](../index.md) | [→ Próxima Seção: Combate](../combate/index.md)
+**Navegação:** [← Voltar](../index) | [→ Próxima Seção: Combate](../combate/index)
 
 **Última atualização:** 2024-12-27

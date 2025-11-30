@@ -213,14 +213,14 @@ int32 UCombatComponent::ApplyResistanceAndVulnerability(
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Damage Calculation Algorithm](../../04-regras-dnd/combate/damage-calculation-algorithm.md) - Algoritmo técnico
-> - [Combat System](combat-system.md) - Sistema completo
+> - [Damage Calculation Algorithm](../../04-regras-dnd/combate/damage-calculation-algorithm) - Algoritmo técnico
+> - [Combat System](combat-system) - Sistema completo
 
 </details>
 
 ---
 
-**Navegação:** [← AC Calculation](ac-calculation.md) | [→ Attack Verification](attack-verification.md)
+**Navegação:** [← AC Calculation](ac-calculation) | [→ Attack Verification](attack-verification)
 
 ---
 

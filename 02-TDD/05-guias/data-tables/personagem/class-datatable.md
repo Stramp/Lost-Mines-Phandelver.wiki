@@ -189,6 +189,6 @@ struct FClassFeature
 
 ---
 
-**Navegação:** [← RaceDataTable](race-datatable.md) | [→ ProficiencyDataTable](../suporte/proficiency-datatable.md)
+**Navegação:** [← RaceDataTable](race-datatable) | [→ ProficiencyDataTable](../suporte/proficiency-datatable)
 
 **Última atualização:** 2024-12-27

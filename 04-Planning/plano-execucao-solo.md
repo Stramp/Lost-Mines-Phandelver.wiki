@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27
 
-**Baseado em:** [Roadmap](../../04-Planning/roadmap/Roadmap.md) e [Metodologia Ágil](../../Referencias-Tecnicas/MetodologiaAgil.md)
+**Baseado em:** [Roadmap](../../04-Planning/roadmap/Roadmap) e [Metodologia Ágil](../../Referencias-Tecnicas/MetodologiaAgil)
 
 **Metodologia:** Personal Kanban + Micro-Milestones (2-4 horas por tarefa)
 

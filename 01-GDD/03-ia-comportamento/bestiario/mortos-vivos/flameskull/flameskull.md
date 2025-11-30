@@ -88,4 +88,4 @@ O flameskull tem vantagem em testes de resistência contra magias e outros efeit
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

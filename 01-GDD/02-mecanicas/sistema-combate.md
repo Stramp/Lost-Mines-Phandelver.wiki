@@ -31,7 +31,7 @@
 >
 > > **Status:** Esta mecânica está sendo considerada para implementação futura, possivelmente alinhada com sistema de Surprise e emboscadas coordenadas no início do combate.
 > >
-> > - **📖 Ver mais detalhes:** [Ready Action - Ideias Futuras](ideias-futuras/ready-action-emboscada.md)
+> > - **📖 Ver mais detalhes:** [Ready Action - Ideias Futuras](ideias-futuras/ready-action-emboscada)
 > > - **Nota:** Não será implementada no MVP, pode ser adicionada em atualização futura
 > >
 >___
@@ -146,7 +146,7 @@
 > - **Efeito D&D 5e:** Conjura magia conforme regras de spellcasting
 > - **Adaptação:** Sistema de spellcasting em tempo real
 > - **Cooldown:** Baseado no nível da magia (nível 1 = 6s, nível 2 = 7s, nível 3 = 8s, etc.)
-> - **📖 Ver também:** [Spellcasting](../03-ia-comportamento/spellcasting.md)
+> - **📖 Ver também:** [Spellcasting](../03-ia-comportamento/spellcasting)
 
 </details>
 
@@ -214,7 +214,7 @@
 > - **Personagem com Chain Mail (AC 16), DEX +3:** AC = **16** (sem bônus de DEX)
 > - **Personagem com Scale Mail (AC 14), DEX +4, Escudo:** AC = 14 + 2 (DEX limitado) + 2 (escudo) = **18**
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de AC](../../02-TDD/04-regras-dnd/combate/ac-calculation-algorithm.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de AC](../../02-TDD/04-regras-dnd/combate/ac-calculation-algorithm)
 >
 > **✅ Decisão: Feedback Visual de AC**
 >
@@ -293,7 +293,7 @@
 > - **Exemplo:** Criatura com resistência a fogo recebe 10 de dano de fogo → **5 de dano**
 > - **Exemplo:** Criatura vulnerável a fogo recebe 10 de dano de fogo → **20 de dano**
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de Dano](../../02-TDD/04-regras-dnd/combate/damage-calculation-algorithm.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Cálculo de Dano](../../02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)
 >
 > **✅ Decisão: Feedback Visual de Resistências/Vulnerabilidades**
 >
@@ -328,7 +328,7 @@
 > If Attack Roll < Target AC: Miss (errou)
 > ```
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Attack Roll](../../02-TDD/04-regras-dnd/combate/attack-roll-algorithm.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Attack Roll](../../02-TDD/04-regras-dnd/combate/attack-roll-algorithm)
 > ```
 >
 > **Natural 20 (Crítico):**
@@ -458,7 +458,7 @@
 > - **Vantagem:** Criaturas voadoras geralmente não têm cobertura (estão no ar)
 > - **Desvantagem:** Criaturas voadoras podem se mover rapidamente (dificulta acertar)
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system)
 >
 > **📖 Ver detalhes completos:** [Física e Interação - Movimento Aéreo](fisica-interacao.md#movimento-aéreo-voo)
 
@@ -963,7 +963,7 @@
 
 > **Adaptação de Turnos:**
 >
-> - [x] ~~Como implementar "Ready Action" em tempo real?~~ ⚠️ **Consideração Futura** - Ver [Ideias Futuras](ideias-futuras/ready-action-emboscada.md)
+> - [x] ~~Como implementar "Ready Action" em tempo real?~~ ⚠️ **Consideração Futura** - Ver [Ideias Futuras](ideias-futuras/ready-action-emboscada)
 > - [x] Como balancear velocidade de combate (cooldowns)? ✅ **Decidido:** Ataques básicos 6s, magias baseado no nível, cantrips sem cooldown
 >
 > **Ações:**
@@ -1035,20 +1035,20 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistemas de Personagem](sistemas-personagem.md)
-> - [→ Próxima: Sistema de Equipamentos](equipamentos.md)
-> - [📖 Sistema de Inventário](inventario.md)
-> - [📖 Sistema de Rest](rest.md)
-> - [📖 Sistema de Spellcasting](spellcasting.md) - Magias em combate
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistemas de Personagem](sistemas-personagem)
+> - [→ Próxima: Sistema de Equipamentos](equipamentos)
+> - [📖 Sistema de Inventário](inventario)
+> - [📖 Sistema de Rest](rest)
+> - [📖 Sistema de Spellcasting](spellcasting) - Magias em combate
 **📖 Documentação Técnica (TDD):**
 
 Para implementação técnica, consulte:
 
-- **[TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system.md)** - Sistema completo de combate
-- **[TDD: Algoritmos de Combate](../../02-TDD/04-regras-dnd/combate/index.md)** - Algoritmos técnicos (AC, Dano, Ataque)
-- **[TDD: Data Tables - Combate](../../02-TDD/05-guias/data-tables/combate/spell-datatable.md)** - SpellDataTable, DamageTypeDataTable, ConditionDataTable
-- **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index.md)** - Componentes de combate
+- **[TDD: Pseudocódigo de Combate](../../02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema completo de combate
+- **[TDD: Algoritmos de Combate](../../02-TDD/04-regras-dnd/combate/index)** - Algoritmos técnicos (AC, Dano, Ataque)
+- **[TDD: Data Tables - Combate](../../02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable, DamageTypeDataTable, ConditionDataTable
+- **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de combate
 
 </details>
 

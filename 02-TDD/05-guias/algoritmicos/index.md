@@ -26,7 +26,7 @@
 
 ## 📖 Guias Disponíveis
 
-- **[Character Creation](character-creation/index.md)** - Guia completo de criação de personagem com Design Patterns
+- **[Character Creation](character-creation/index)** - Guia completo de criação de personagem com Design Patterns
 
 ---
 
@@ -35,20 +35,20 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎮 Design (GDD)</b></summary>
 
-> - [Sistemas de Personagem (GDD)](../../../01-GDD/02-mecanicas/sistemas-personagem.md) - Regras de criação D&D 5e
+> - [Sistemas de Personagem (GDD)](../../../01-GDD/02-mecanicas/sistemas-personagem) - Regras de criação D&D 5e
 
 </details>
 
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Algoritmos de Criação](../../04-regras-dnd/criacao/index.md) - Algoritmos técnicos
-> - [Character Creation Algorithm](../../04-regras-dnd/criacao/character-creation-algorithm.md) - Algoritmo técnico
+> - [Algoritmos de Criação](../../04-regras-dnd/criacao/index) - Algoritmos técnicos
+> - [Character Creation Algorithm](../../04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Guias](../index.md) | [→ Character Creation](character-creation/index.md)
+**Navegação:** [← Voltar para Guias](../index) | [→ Character Creation](character-creation/index)
 
 **Última atualização:** 2024-12-27

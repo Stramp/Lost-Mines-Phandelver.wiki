@@ -59,9 +59,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [📋 TDD - Equipamentos](../../04-regras-dnd/sistemas/equipment-system.md)
-- [📋 TDD - Inventário](../../04-regras-dnd/sistemas/inventory-system.md)
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [📋 TDD - Equipamentos](../../04-regras-dnd/sistemas/equipment-system)
+- [📋 TDD - Inventário](../../04-regras-dnd/sistemas/inventory-system)
 
 ---
 

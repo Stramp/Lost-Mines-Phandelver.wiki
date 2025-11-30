@@ -234,7 +234,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Links Úteis</b></summary>
 
-> - **[Guia de Testes](testing.md)** - Guia completo de testes
+> - **[Guia de Testes](testing)** - Guia completo de testes
 > - **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Regras do projeto
 > - **[Documentação Epic Games](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)** - Framework oficial
 >

@@ -73,8 +73,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index.md)
-- [📝 Nomenclatura de Testes](./nomenclatura.md)
+- [📚 Guia de Testes - Índice](./index)
+- [📝 Nomenclatura de Testes](./nomenclatura)
 
 ---
 

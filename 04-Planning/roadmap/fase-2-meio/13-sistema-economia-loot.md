@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Economia](../../../01-GDD/05-economia/index.md)
-- [Tabelas de Loot](../../../01-GDD/05-economia/tabelas-loot.md)
-- [Loot Tables Pseudocódigo](../../../02-TDD/08-pseudocodigo/economia/loot-tables.md)
+- [Economia](../../../01-GDD/05-economia/index)
+- [Tabelas de Loot](../../../01-GDD/05-economia/tabelas-loot)
+- [Loot Tables Pseudocódigo](../../../02-TDD/08-pseudocodigo/economia/loot-tables)
 
 ---
 

@@ -161,14 +161,14 @@ int32 UCombatComponent::CalculateShieldBonus() const
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](../../04-regras-dnd/combate/ac-calculation-algorithm.md) - Algoritmo técnico
-> - [Combat System](combat-system.md) - Sistema completo
+> - [AC Calculation Algorithm](../../04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo técnico
+> - [Combat System](combat-system) - Sistema completo
 
 </details>
 
 ---
 
-**Navegação:** [← Combat System](combat-system.md) | [→ Damage Calculation](damage-calculation.md)
+**Navegação:** [← Combat System](combat-system) | [→ Damage Calculation](damage-calculation)
 
 ---
 

@@ -72,4 +72,4 @@ Se o dano reduzir o zumbi a 0 pontos de vida, ele deve fazer um teste de resist�
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

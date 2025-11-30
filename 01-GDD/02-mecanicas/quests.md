@@ -153,11 +153,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistema de Diálogos](dialogos.md)
-> - [→ Próxima: Sistema de Save/Load](save-load.md) | [→ Próxima: Sistema de Equipamentos](equipamentos.md)
-> - [📖 Narrativa - Quests](../04-narrativa/capitulos-encontros.md)
-> - [📊 Dashboard GDD](../dashboard-template.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistema de Diálogos](dialogos)
+> - [→ Próxima: Sistema de Save/Load](save-load) | [→ Próxima: Sistema de Equipamentos](equipamentos)
+> - [📖 Narrativa - Quests](../04-narrativa/capitulos-encontros)
+> - [📊 Dashboard GDD](../dashboard-template)
 
 </details>
 

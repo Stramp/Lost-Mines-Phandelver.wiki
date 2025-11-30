@@ -253,6 +253,6 @@ CharacterSheetComponent → GAS Gameplay Effects
 
 ---
 
-**Navegação:** [← Data-Oriented Design](data-oriented-design.md) | [→ Regras de Implementação](regras-implementacao.md)
+**Navegação:** [← Data-Oriented Design](data-oriented-design) | [→ Regras de Implementação](regras-implementacao)
 
 **Última atualização:** 2024-12-27

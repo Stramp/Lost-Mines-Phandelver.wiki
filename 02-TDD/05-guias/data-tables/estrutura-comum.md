@@ -177,6 +177,6 @@ struct FClassFeature
 
 ---
 
-**Navegação:** [← Visão Geral](visao-geral.md) | [→ RaceDataTable](personagem/race-datatable.md)
+**Navegação:** [← Visão Geral](visao-geral) | [→ RaceDataTable](personagem/race-datatable)
 
 **Última atualização:** 2024-12-27

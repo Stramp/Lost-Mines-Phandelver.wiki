@@ -287,7 +287,7 @@ FRestResult ApplyLongRest(FCharacterData& CharacterData)
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Rest](../../../../01-GDD/02-mecanicas/rest.md)** - Regras de descanso D&D 5e
+> - **[GDD: Sistema de Rest](../../../../01-GDD/02-mecanicas/rest)** - Regras de descanso D&D 5e
 >
 
 </details>
@@ -295,13 +295,13 @@ FRestResult ApplyLongRest(FCharacterData& CharacterData)
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Conditions Algorithm](conditions-algorithm.md) - Algoritmo de condições
-> - [API - Componentes](../../../02-api/componentes/index.md) - Componentes de personagem
+> - [Conditions Algorithm](conditions-algorithm) - Algoritmo de condições
+> - [API - Componentes](../../../02-api/componentes/index) - Componentes de personagem
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index.md) | [→ Conditions Algorithm](conditions-algorithm.md)
+**Navegação:** [← Voltar](index) | [→ Conditions Algorithm](conditions-algorithm)
 
 **Última atualização:** 2024-12-27

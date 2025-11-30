@@ -78,4 +78,4 @@ O nothic pode ver até 36m na escuridão como se fosse luz fraca.
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

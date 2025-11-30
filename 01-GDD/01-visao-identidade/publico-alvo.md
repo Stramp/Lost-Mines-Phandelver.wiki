@@ -33,4 +33,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Pilares de Design](pilares-design.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Pilares de Design](pilares-design)

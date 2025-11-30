@@ -225,7 +225,7 @@ SaveCharacter(CharacterData);
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem.md)** - Regras de criação D&D 5e
+- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação D&D 5e
 - **[GDD: Ordem de Criação](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#ordem-de-criação-de-personagem)** - Ordem oficial D&D 5e
 
 
@@ -236,15 +236,15 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Point Buy Algorithm](point-buy-algorithm.md) - Algoritmo de Point Buy
-> - [Multiclass Algorithm](multiclass-algorithm.md) - Algoritmo de Multiclassing
-> - [API - Motores](../../../02-api/motores/index.md) - Motores de criação
-> - [API - Componentes](../../../02-api/componentes/index.md) - Componentes de personagem
+> - [Point Buy Algorithm](point-buy-algorithm) - Algoritmo de Point Buy
+> - [Multiclass Algorithm](multiclass-algorithm) - Algoritmo de Multiclassing
+> - [API - Motores](../../../02-api/motores/index) - Motores de criação
+> - [API - Componentes](../../../02-api/componentes/index) - Componentes de personagem
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index.md) | [→ Point Buy Algorithm](point-buy-algorithm.md)
+**Navegação:** [← Voltar](index) | [→ Point Buy Algorithm](point-buy-algorithm)
 
 **Última atualização:** 2024-12-27

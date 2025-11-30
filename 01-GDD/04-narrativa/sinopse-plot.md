@@ -229,10 +229,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [→ Próxima: Personagens](personagens.md)
-> - [📖 Capítulos e Encontros](capitulos-encontros.md) - Detalhes de cada capítulo
-> - [🌳 Ramificações e Decisões](ramificacoes-decisoes.md) - Consequências de escolhas
+> - [← Voltar ao Índice](index)
+> - [→ Próxima: Personagens](personagens)
+> - [📖 Capítulos e Encontros](capitulos-encontros) - Detalhes de cada capítulo
+> - [🌳 Ramificações e Decisões](ramificacoes-decisoes) - Consequências de escolhas
 
 </details>
 

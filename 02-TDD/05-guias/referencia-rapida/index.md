@@ -21,15 +21,15 @@
 
 ## 📖 Cheatsheets Disponíveis
 
-- **[C++ Cheatsheet](cheatsheet-cpp.md)** - Referência rápida de C++
-- **[Unreal Engine Cheatsheet](cheatsheet-unreal.md)** - Referência rápida de Unreal Engine
-- **[UPROPERTY Cheatsheet](cheatsheet-uproperty.md)** - Referência rápida de UPROPERTY
-- **[UFUNCTION Cheatsheet](cheatsheet-ufunction.md)** - Referência rápida de UFUNCTION
-- **[Tabelas de Referência](tabelas-referencia.md)** - Tabelas D&D 5e
-- **[Exemplos Comuns](exemplos-comuns.md)** - Exemplos de código comuns
+- **[C++ Cheatsheet](cheatsheet-cpp)** - Referência rápida de C++
+- **[Unreal Engine Cheatsheet](cheatsheet-unreal)** - Referência rápida de Unreal Engine
+- **[UPROPERTY Cheatsheet](cheatsheet-uproperty)** - Referência rápida de UPROPERTY
+- **[UFUNCTION Cheatsheet](cheatsheet-ufunction)** - Referência rápida de UFUNCTION
+- **[Tabelas de Referência](tabelas-referencia)** - Tabelas D&D 5e
+- **[Exemplos Comuns](exemplos-comuns)** - Exemplos de código comuns
 
 ---
 
-**Navegação:** [← Voltar para Guias](../index.md) | [→ C++ Cheatsheet](cheatsheet-cpp.md)
+**Navegação:** [← Voltar para Guias](../index) | [→ C++ Cheatsheet](cheatsheet-cpp)
 
 **Última atualização:** 2024-12-27

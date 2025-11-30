@@ -213,7 +213,7 @@ void UCharacterDataComponent::LogCharacterSheet()
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code.md)** - Princípios de Clean Code
+- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code)** - Princípios de Clean Code
 
 **Separação de Responsabilidades:**
 
@@ -227,13 +227,13 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes - CharacterDataComponent](../componentes/character-data-component/index.md)** - Componente que usa estas funções
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Componentes - CharacterDataComponent](../componentes/character-data-component/index)** - Componente que usa estas funções
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index.md) | [→ ChoiceHelpers](choice-helpers.md)
+**Navegação:** [← Voltar para Helpers](../index) | [→ ChoiceHelpers](choice-helpers)
 
 **Última atualização:** 2024-12-27

@@ -42,9 +42,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [👤 RaceDataTable](../personagem/race-datatable.md) - Idiomas raciais
-- [📜 BackgroundDataTable](../personagem/background-datatable.md) - Idiomas de background
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [👤 RaceDataTable](../personagem/race-datatable) - Idiomas raciais
+- [📜 BackgroundDataTable](../personagem/background-datatable) - Idiomas de background
 
 ---
 

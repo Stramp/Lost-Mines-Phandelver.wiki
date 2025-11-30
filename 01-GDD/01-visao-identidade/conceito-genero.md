@@ -28,4 +28,4 @@ O jogo se posiciona como uma adaptação fiel da campanha oficial D&D 5e "Minas 
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Público-Alvo](publico-alvo.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Público-Alvo](publico-alvo)

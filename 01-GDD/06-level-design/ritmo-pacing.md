@@ -291,4 +291,4 @@ graph LR
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Gráficos de tensão vs. tempo para campanha completa |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: UI/UX](../07-ui-ux/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: UI/UX](../07-ui-ux/index)

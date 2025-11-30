@@ -102,4 +102,4 @@ Sister Garaele é uma clériga dedicada de Tymora que gerencia o Santuário da S
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

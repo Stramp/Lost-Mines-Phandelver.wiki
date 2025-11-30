@@ -32,4 +32,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: Mecânicas](../02-mecanicas/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Mecânicas](../02-mecanicas/index)

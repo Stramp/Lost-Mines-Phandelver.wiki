@@ -221,7 +221,7 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 
 **Responsabilidade:** Sistema centralizado de logging com suporte a popups no editor e throttle para evitar poluição visual.
 
-**Documentação:** [Sistema de Logging](./logging-system/index.md)
+**Documentação:** [Sistema de Logging](./logging-system/index)
 
 **Status de Testes:** Sistema de logging não requer testes (wrapper de UE_LOG e notificações do editor)
 
@@ -231,25 +231,25 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 
 ### Helpers Principais (Documentação Completa)
 
-- **[ComponentHelpers](component-helpers.md)** - Busca e manipulação de componentes
-- **[CalculationHelpers](calculation-helpers.md)** - Cálculos de dados de personagem D&D 5e
-- **[ValidationHelpers](validation-helpers.md)** - Validação de dados de personagem D&D 5e
-- **[DataTableHelpers](data-table-helpers.md)** - Busca de rows em Data Tables
+- **[ComponentHelpers](component-helpers)** - Busca e manipulação de componentes
+- **[CalculationHelpers](calculation-helpers)** - Cálculos de dados de personagem D&D 5e
+- **[ValidationHelpers](validation-helpers)** - Validação de dados de personagem D&D 5e
+- **[DataTableHelpers](data-table-helpers)** - Busca de rows em Data Tables
 
 ### Helpers Secundários (Documentação Completa)
 
-- **[FormattingHelpers](formatting-helpers.md)** - Formatação de dados de personagem
-- **[ChoiceHelpers](choice-helpers.md)** - Parsing e formatação de strings de escolhas
-- **[CharacterSheetHelpers](character-sheet-helpers.md)** - Leitura, filtragem e validação de Data Tables
-- **[ProficiencyHelpers](proficiency-helpers.md)** - Leitura e processamento de ProficiencyData
+- **[FormattingHelpers](formatting-helpers)** - Formatação de dados de personagem
+- **[ChoiceHelpers](choice-helpers)** - Parsing e formatação de strings de escolhas
+- **[CharacterSheetHelpers](character-sheet-helpers)** - Leitura, filtragem e validação de Data Tables
+- **[ProficiencyHelpers](proficiency-helpers)** - Leitura e processamento de ProficiencyData
 
 ### Helpers Específicos (Documentação Completa)
 
-- **[CharacterSheetDataAssetHelpers](character-sheet-data-asset-helpers.md)** - Helpers reutilizáveis para CharacterSheetDataAsset (18 testes)
+- **[CharacterSheetDataAssetHelpers](character-sheet-data-asset-helpers)** - Helpers reutilizáveis para CharacterSheetDataAsset (18 testes)
 
 ### Outros Helpers (Documentação no Index)
 
-- `Sistema de Logging (FLoggingSystem)` - Sistema centralizado de logging ([Documentação](./logging-system/index.md))
+- `Sistema de Logging (FLoggingSystem)` - Sistema centralizado de logging ([Documentação](./logging-system/index))
 
 ---
 
@@ -258,8 +258,8 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes](../componentes/index.md)** - Componentes que usam os helpers
-> - **[Motores](../motores/index.md)** - Motores que usam os helpers
-> - **[Índice da API](../index.md)** - Organização da API
+> - **[Componentes](../componentes/index)** - Componentes que usam os helpers
+> - **[Motores](../motores/index)** - Motores que usam os helpers
+> - **[Índice da API](../index)** - Organização da API
 
 </details>

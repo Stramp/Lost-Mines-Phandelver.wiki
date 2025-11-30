@@ -33,9 +33,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index.md)
-- [🎯 O Que Testar](./o-que-testar.md)
-- [💻 Padrões de Teste](./padroes-teste.md)
+- [📚 Guia de Testes - Índice](../index)
+- [🎯 O Que Testar](./o-que-testar)
+- [💻 Padrões de Teste](./padroes-teste)
 
 ---
 

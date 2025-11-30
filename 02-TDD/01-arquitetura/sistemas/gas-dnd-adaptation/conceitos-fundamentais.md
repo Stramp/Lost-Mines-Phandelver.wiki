@@ -68,6 +68,6 @@
 
 ---
 
-**Navegação:** [← Visão Geral](visao-geral.md) | [→ Fluxos Práticos](fluxos-praticos.md)
+**Navegação:** [← Visão Geral](visao-geral) | [→ Fluxos Práticos](fluxos-praticos)
 
 **Última atualização:** 2024-12-27

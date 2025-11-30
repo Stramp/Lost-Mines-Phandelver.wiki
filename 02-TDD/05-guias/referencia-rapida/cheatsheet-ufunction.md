@@ -71,6 +71,6 @@ void OnCharacterCreated();
 
 ---
 
-**Navegação:** [← UPROPERTY Cheatsheet](cheatsheet-uproperty.md) | [→ Tabelas de Referência](tabelas-referencia.md)
+**Navegação:** [← UPROPERTY Cheatsheet](cheatsheet-uproperty) | [→ Tabelas de Referência](tabelas-referencia)
 
 **Última atualização:** 2024-12-27

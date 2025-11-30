@@ -55,4 +55,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Plataforma e Escopo](plataforma-escopo.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Plataforma e Escopo](plataforma-escopo)

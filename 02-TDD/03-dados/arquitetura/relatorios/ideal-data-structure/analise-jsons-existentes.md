@@ -20,8 +20,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [🚨 Problemas Críticos Identificados](./problemas-criticos.md)
+- [📚 Relatório - Índice](./index)
+- [🚨 Problemas Críticos Identificados](./problemas-criticos)
 
 ---
 

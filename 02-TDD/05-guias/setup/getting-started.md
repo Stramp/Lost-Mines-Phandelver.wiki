@@ -409,6 +409,6 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > 3. **HP Calculation:** Implementar cálculo de HP baseado em Constitution
 > 4. **Features:** Implementar features de classes (spells, abilities, etc.)
 >
-> Veja [ARCHITECTURE.md](../../ARCHITECTURE.md) para mais detalhes sobre a arquitetura do sistema.
+> Veja [ARCHITECTURE.md](../../ARCHITECTURE) para mais detalhes sobre a arquitetura do sistema.
 >
 </details>

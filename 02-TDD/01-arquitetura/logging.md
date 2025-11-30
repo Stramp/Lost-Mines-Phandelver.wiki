@@ -58,6 +58,6 @@ O throttle usa `FTimerHandle` estático compartilhado:
 
 ---
 
-**Navegação:** [← Estrutura de Arquivos](estrutura-arquivos.md) | [→ Referências](referencias.md)
+**Navegação:** [← Estrutura de Arquivos](estrutura-arquivos) | [→ Referências](referencias)
 
 **Última atualização:** 2024-12-27

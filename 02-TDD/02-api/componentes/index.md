@@ -21,7 +21,7 @@ Referência completa da API das classes principais do sistema de fichas de perso
 
 **Responsabilidade:** Armazenar dados replicáveis do personagem em runtime.
 
-**Documentação:** [CharacterDataComponent](./character-data-component/index.md)
+**Documentação:** [CharacterDataComponent](./character-data-component/index)
 
 ---
 
@@ -31,7 +31,7 @@ Referência completa da API das classes principais do sistema de fichas de perso
 
 **Responsabilidade:** Fazer ponte entre Data Asset e Runtime Component, aplicar regras de raça e classe.
 
-**Documentação:** [CharacterSheetComponent](./character-sheet-component/index.md)
+**Documentação:** [CharacterSheetComponent](./character-sheet-component/index)
 
 ---
 
@@ -41,7 +41,7 @@ Referência completa da API das classes principais do sistema de fichas de perso
 
 **Responsabilidade:** Armazenar configuração estática editável no editor.
 
-**Documentação:** [CharacterSheetDataAsset](./character-sheet-data-asset/index.md)
+**Documentação:** [CharacterSheetDataAsset](./character-sheet-data-asset/index)
 
 ---
 
@@ -53,7 +53,7 @@ Structs auxiliares usadas no sistema de fichas:
 - **FProficiencyDataRow** - Dados de proficiências D&D 5e (4 testes)
 - **FAbilityScoreEntry** - Entrada de ability score com base/racial/final
 
-**Documentação:** [Estruturas Relacionadas](./estruturas-relacionadas/index.md)
+**Documentação:** [Estruturas Relacionadas](./estruturas-relacionadas/index)
 
 ---
 
@@ -65,7 +65,7 @@ Componentes de interface de usuário:
 - **UHUDWidget** - HUD principal
 - **UMainMenuWidget** - Menu principal
 
-**Documentação:** [UI Components](./ui/index.md)
+**Documentação:** [UI Components](./ui/index)
 
 ---
 
@@ -73,7 +73,7 @@ Componentes de interface de usuário:
 
 Sistema modular com motores desacoplados para cálculo de ability scores finais.
 
-**Documentação:** [Motores de Criação](../../motores/index.md)
+**Documentação:** [Motores de Criação](../../motores/index)
 
 - **FCharacterSheetCore** - Orquestrador genérico
 - **FRaceBonusMotor** - Aplicar bônus raciais
@@ -86,7 +86,7 @@ Sistema modular com motores desacoplados para cálculo de ability scores finais.
 
 Funções helper organizadas em namespaces em `Utils/`:
 
-**Documentação:** [Helpers](../../helpers/index.md)
+**Documentação:** [Helpers](../../helpers/index)
 
 - **ComponentHelpers** - 3 testes
 - **ValidationHelpers** - 35 testes
@@ -104,7 +104,7 @@ Funções helper organizadas em namespaces em `Utils/`:
 
 **FLoggingSystem** - Sistema centralizado de logging com suporte a popups no editor e throttle.
 
-**Documentação:** [Sistema de Logging](../../helpers/logging-system/index.md)
+**Documentação:** [Sistema de Logging](../../helpers/logging-system/index)
 
 ---
 
@@ -113,11 +113,11 @@ Funções helper organizadas em namespaces em `Utils/`:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação do Projeto</b></summary>
 
-> - **[README Principal](../../../README.md)** - Visão geral do projeto
-> - **[ARCHITECTURE.md](../../../ARCHITECTURE.md)** - Resumo da arquitetura
-> - **[CHANGELOG.md](../../../CHANGELOG.md)** - Histórico de mudanças
-> - **[Índice de Documentação](../../index.md)** - Organização completa
-> - **[Índice da API](../index.md)** - Organização da API
+> - **[README Principal](../../../README)** - Visão geral do projeto
+> - **[ARCHITECTURE.md](../../../ARCHITECTURE)** - Resumo da arquitetura
+> - **[CHANGELOG.md](../../../CHANGELOG)** - Histórico de mudanças
+> - **[Índice de Documentação](../../index)** - Organização completa
+> - **[Índice da API](../index)** - Organização da API
 
 </details>
 
@@ -126,9 +126,9 @@ Funções helper organizadas em namespaces em `Utils/`:
 
 > **Regras de Gameplay:**
 >
-> - [Sistemas de Personagem (GDD)](../../../01-GDD/02-mecanicas/sistemas-personagem.md) - Regras D&D 5e de criação de personagem
-> - [Sistema de Combate (GDD)](../../../01-GDD/02-mecanicas/sistema-combate.md) - Regras de combate D&D 5e
-> - [Mecânicas (GDD)](../../../01-GDD/02-mecanicas/index.md) - Visão geral das mecânicas
+> - [Sistemas de Personagem (GDD)](../../../01-GDD/02-mecanicas/sistemas-personagem) - Regras D&D 5e de criação de personagem
+> - [Sistema de Combate (GDD)](../../../01-GDD/02-mecanicas/sistema-combate) - Regras de combate D&D 5e
+> - [Mecânicas (GDD)](../../../01-GDD/02-mecanicas/index) - Visão geral das mecânicas
 
 </details>
 

@@ -13,11 +13,11 @@
 
 ## Navegação
 
-- [1.1. Conceito e Gênero](conceito-genero.md)
-- [1.2. Público-Alvo e Personas](publico-alvo.md)
-- [1.3. Pilares de Design](pilares-design.md)
-- [1.4. Plataforma e Escopo](plataforma-escopo.md)
+- [1.1. Conceito e Gênero](conceito-genero)
+- [1.2. Público-Alvo e Personas](publico-alvo)
+- [1.3. Pilares de Design](pilares-design)
+- [1.4. Plataforma e Escopo](plataforma-escopo)
 
 ---
 
-**Navegação Principal:** [← Voltar ao Dashboard](../dashboard-template.md) | [→ Próxima Seção: Mecânicas](../02-mecanicas/index.md)
+**Navegação Principal:** [← Voltar ao Dashboard](../dashboard-template) | [→ Próxima Seção: Mecânicas](../02-mecanicas/index)

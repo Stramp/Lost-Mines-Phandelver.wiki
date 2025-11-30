@@ -13,10 +13,10 @@
 
 ## Navegação
 
-- [8.1. Lista de Assets](lista-assets.md)
-- [8.2. Música Dinâmica](musica-dinamica.md)
-- [8.3. Prioridades de Áudio](prioridades.md)
+- [8.1. Lista de Assets](lista-assets)
+- [8.2. Música Dinâmica](musica-dinamica)
+- [8.3. Prioridades de Áudio](prioridades)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: UI/UX](../07-ui-ux/index.md) | [→ Próxima Seção: Referências](../09-referencias/index.md)
+**Navegação Principal:** [← Seção Anterior: UI/UX](../07-ui-ux/index) | [→ Próxima Seção: Referências](../09-referencias/index)

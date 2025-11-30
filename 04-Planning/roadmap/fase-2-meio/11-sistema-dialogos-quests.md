@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Diálogos](../../../01-GDD/02-mecanicas/dialogos.md)
-- [Sistema de Quests](../../../01-GDD/02-mecanicas/quests.md)
-- [Narrativa](../../../01-GDD/04-narrativa/index.md)
+- [Sistema de Diálogos](../../../01-GDD/02-mecanicas/dialogos)
+- [Sistema de Quests](../../../01-GDD/02-mecanicas/quests)
+- [Narrativa](../../../01-GDD/04-narrativa/index)
 
 ---
 

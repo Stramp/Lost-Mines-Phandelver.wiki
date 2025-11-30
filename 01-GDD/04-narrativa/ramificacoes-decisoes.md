@@ -331,10 +331,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [→ Próxima: Capítulos e Encontros](capitulos-encontros.md)
-> - [📖 Sinopse e Plot](sinopse-plot.md) - Contexto das decisões
-> - [👤 Personagens](personagens.md) - NPCs afetados pelas decisões
+> - [← Voltar ao Índice](index)
+> - [→ Próxima: Capítulos e Encontros](capitulos-encontros)
+> - [📖 Sinopse e Plot](sinopse-plot) - Contexto das decisões
+> - [👤 Personagens](personagens) - NPCs afetados pelas decisões
 
 </details>
 

@@ -534,7 +534,7 @@
 
     > **Guias e Documentação:**
 
-    > - **[TDD Complete Guide](tdd-complete-guide.md)** - Guia completo de Test-Driven Development
+    > - **[TDD Complete Guide](tdd-complete-guide)** - Guia completo de Test-Driven Development
     > - Ciclo Red-Green-Refactor
     > - Princípios fundamentais
     > - Quando aplicar TDD
@@ -546,7 +546,7 @@
     > - **[Regras de TDD](../../../.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
     > - **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
     > - **[Clean Code](../../../.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
-    > - **[Arquitetura](../architecture.md)** - Arquitetura técnica do projeto
+    > - **[Arquitetura](../architecture)** - Arquitetura técnica do projeto
 
     > **Exemplos:**
 
@@ -646,7 +646,7 @@
     run_tests.bat MyProject2.Integration.CharacterCreation
     ```
 
-    **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README.md)**
+    **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README)**
 
 ---
 

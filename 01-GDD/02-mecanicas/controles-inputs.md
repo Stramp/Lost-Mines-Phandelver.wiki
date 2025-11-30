@@ -535,4 +535,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Mapeamento de controles PC e Mobile com modelo Objeto-Ação-Reação |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [← Anterior: Sistema de Inventário](inventario.md) | [→ Próxima: Física e Interação](fisica-interacao.md)
+**Navegação:** [← Voltar ao Índice](index) | [← Anterior: Sistema de Inventário](inventario) | [→ Próxima: Física e Interação](fisica-interacao)

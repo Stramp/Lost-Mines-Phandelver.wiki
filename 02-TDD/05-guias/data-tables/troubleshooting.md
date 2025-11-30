@@ -36,6 +36,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](index.md) | [← Boas Práticas](boas-praticas.md)
+**Navegação:** [← Índice](index) | [← Boas Práticas](boas-praticas)
 
 **Última atualização:** 2024-12-27

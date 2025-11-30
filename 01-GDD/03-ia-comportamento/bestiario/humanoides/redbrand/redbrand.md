@@ -76,4 +76,4 @@ Redbrands são humanos comuns sem traços especiais.
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

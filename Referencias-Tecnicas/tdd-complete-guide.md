@@ -8,7 +8,7 @@ difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
 
-**Navegação:** [Home](../../../README.md) > [Documentação](index.md) > [Técnico](../technical/index.md) > [Guias](guides/index.md) > TDD Complete Guide
+**Navegação:** [Home](../../../README) > [Documentação](index) > [Técnico](../technical/index) > [Guias](guides/index) > TDD Complete Guide
 
 # 📚 TDD - Conhecimento Completo Consolidado
 
@@ -1065,8 +1065,8 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 ## 🔗 Referências do Projeto
 
 **Documentação Relacionada:**
-- **[Guia de Testes](testing.md)** - Como implementar e executar testes
-- **[Plano de Implementação de Testes](testing-implementation-plan.md)** - Status e próximos passos
+- **[Guia de Testes](testing)** - Como implementar e executar testes
+- **[Plano de Implementação de Testes](testing-implementation-plan)** - Status e próximos passos
 - **[Regras de TDD](../../../.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias do projeto
 - **[Regras de Teste](../../../.cursor/rules/testing.mdc)** - Padrões e estrutura de testes
 - **[Clean Code](../../../.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code

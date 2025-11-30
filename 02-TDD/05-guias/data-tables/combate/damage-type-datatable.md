@@ -38,8 +38,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [🔮 SpellDataTable](./spell-datatable.md) - Magias que causam este tipo de dano
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [🔮 SpellDataTable](./spell-datatable) - Magias que causam este tipo de dano
 
 ---
 

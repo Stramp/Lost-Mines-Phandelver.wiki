@@ -217,4 +217,4 @@ graph TB
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagrama completo de navegação entre telas |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Feedback Visual](feedback-visual.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Feedback Visual](feedback-visual)

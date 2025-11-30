@@ -23,7 +23,7 @@
 > - **RaceBonusMotor:** Sistema Race Bonus
 > - **MulticlassMotor:** Sistema Multiclassing
 >
-> **📖 Para detalhes de implementação, veja:** [API Reference](../../../02-api/componentes/api.md)
+> **📖 Para detalhes de implementação, veja:** [API Reference](../../../02-api/componentes/api)
 
 </details>
 
@@ -31,9 +31,9 @@
 
 ## Referências
 
-- **GDD:** [Dashboard](../../../01-GDD/dashboard-template.md) - Visão geral do projeto
-- **API:** [API Reference](../../../02-api/componentes/api.md) - Documentação completa da API
-- **Arquitetura:** [Architecture](../../../01-arquitetura/principios/architecture.md) - Arquitetura em camadas
+- **GDD:** [Dashboard](../../../01-GDD/dashboard-template) - Visão geral do projeto
+- **API:** [API Reference](../../../02-api/componentes/api) - Documentação completa da API
+- **Arquitetura:** [Architecture](../../../01-arquitetura/principios/architecture) - Arquitetura em camadas
 
 ---
 

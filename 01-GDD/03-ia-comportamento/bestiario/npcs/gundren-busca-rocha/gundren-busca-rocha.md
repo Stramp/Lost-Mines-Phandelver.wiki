@@ -84,4 +84,4 @@ Gundren é um anão mercador que descobriu uma mina perdida nas montanhas próxi
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

@@ -27,16 +27,16 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎯 Principais (Personagem) - Documentação Completa</b></summary>
 
-> - **[RaceDataTable](race-datatable.md)** ✅ - Raças e sub-raças D&D 5e
+> - **[RaceDataTable](race-datatable)** ✅ - Raças e sub-raças D&D 5e
 >
 
-> - **[ClassDataTable](class-datatable.md)** ✅ - Classes D&D 5e com multiclassing
+> - **[ClassDataTable](class-datatable)** ✅ - Classes D&D 5e com multiclassing
 >
-> - **[BackgroundDataTable](background-datatable.md)** ⏳ - Backgrounds D&D 5e
+> - **[BackgroundDataTable](background-datatable)** ⏳ - Backgrounds D&D 5e
 >
-> - **[FeatDataTable](feat-datatable.md)** ⏳ - Feats D&D 5e
+> - **[FeatDataTable](feat-datatable)** ⏳ - Feats D&D 5e
 >
-> - **[FeatureDataTable](feature-datatable.md)** ⏳ - Features de classes/raças
+> - **[FeatureDataTable](feature-datatable)** ⏳ - Features de classes/raças
 >
 </details>
 ---
@@ -44,16 +44,16 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 Suporte (Sistemas) - Sistemas de Suporte</b></summary>
 
-> - **[ProficiencyDataTable](proficiency-datatable.md)** ⏳ - Proficiências (armas, armaduras, ferramentas)
+> - **[ProficiencyDataTable](proficiency-datatable)** ⏳ - Proficiências (armas, armaduras, ferramentas)
 >
 
-> - **[SkillDataTable](skill-datatable.md)** ⏳ - Skills D&D 5e
+> - **[SkillDataTable](skill-datatable)** ⏳ - Skills D&D 5e
 >
-> - **[AbilityScoreDataTable](abilityscore-datatable.md)** ⏳ - Ability Scores (STR, DEX, CON, etc.)
+> - **[AbilityScoreDataTable](abilityscore-datatable)** ⏳ - Ability Scores (STR, DEX, CON, etc.)
 >
-> - **[TraitDataTable](trait-datatable.md)** ⏳ - Traits especiais (Darkvision, Fey Ancestry, etc.)
+> - **[TraitDataTable](trait-datatable)** ⏳ - Traits especiais (Darkvision, Fey Ancestry, etc.)
 >
-> - **[LanguageDataTable](language-datatable.md)** ⏳ - Idiomas D&D 5e
+> - **[LanguageDataTable](language-datatable)** ⏳ - Idiomas D&D 5e
 >
 </details>
 ---
@@ -61,16 +61,16 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚔️ Magia e Combate</b></summary>
 
-> - **[SpellDataTable](spell-datatable.md)** ⏳ - Spells D&D 5e
+> - **[SpellDataTable](spell-datatable)** ⏳ - Spells D&D 5e
 >
 
-> - **[SpellSchoolDataTable](spellschool-datatable.md)** ⏳ - Escolas de magia
+> - **[SpellSchoolDataTable](spellschool-datatable)** ⏳ - Escolas de magia
 >
-> - **[DamageTypeDataTable](damagetype-datatable.md)** ⏳ - Tipos de dano
+> - **[DamageTypeDataTable](damagetype-datatable)** ⏳ - Tipos de dano
 >
-> - **[ConditionDataTable](condition-datatable.md)** ⏳ - Condições (Poisoned, Stunned, etc.)
+> - **[ConditionDataTable](condition-datatable)** ⏳ - Condições (Poisoned, Stunned, etc.)
 >
-> - **[ItemDataTable](item-datatable.md)** ⏳ - Itens (armas, armaduras, consumíveis)
+> - **[ItemDataTable](item-datatable)** ⏳ - Itens (armas, armaduras, consumíveis)
 >
 </details>
 ---
@@ -82,8 +82,8 @@
 
 > | Data Table | Status | Documentação |
 > |------------|--------|--------------|
-> | RaceDataTable | ✅ Completo | [race-datatable.md](race-datatable.md) |
-> | ClassDataTable | ✅ Completo | [class-datatable.md](class-datatable.md) |
+> | RaceDataTable | ✅ Completo | [race-datatable.md](race-datatable) |
+> | ClassDataTable | ✅ Completo | [class-datatable.md](class-datatable) |
 > | BackgroundDataTable | ⏳ Pendente | - |
 > | FeatDataTable | ⏳ Pendente | - |
 > | FeatureDataTable | ⏳ Pendente | - |
@@ -126,12 +126,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Guias Relacionados</b></summary>
 
-> - **[JSON Schema Validation Guide](../guides/json-schema-validation-guide.md)** - Como validar schemas
+> - **[JSON Schema Validation Guide](../guides/json-schema-validation-guide)** - Como validar schemas
 >
 
-> - **[Schema Versioning Guide](../guides/schema-versioning-guide.md)** - Versionamento de schemas
+> - **[Schema Versioning Guide](../guides/schema-versioning-guide)** - Versionamento de schemas
 >
-> - **[Data Architecture](../data-architecture/index.md)** - Arquitetura de dados do projeto
+> - **[Data Architecture](../data-architecture/index)** - Arquitetura de dados do projeto
 >
 </details>
 ---

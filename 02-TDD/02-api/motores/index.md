@@ -256,7 +256,7 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 >     style Validate fill:#fff3e0
 > ```
 >
-> **📖 [Ver documentação completa do Core](../../01-arquitetura/createsheet.md)**
+> **📖 [Ver documentação completa do Core](../../01-arquitetura/createsheet)**
 
 </details>
 
@@ -264,9 +264,9 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 
 ## 📖 Motores Disponíveis
 
-- **[PointBuyMotor](point-buy-motor.md)** - Motor de Point Buy para criação de personagem
-- **[MulticlassMotor](multiclass-motor.md)** - Motor de Multiclasse para validação e aplicação de regras
-- **[RaceBonusMotor](race-bonus-motor.md)** - Motor de Bônus Raciais para aplicação de bônus
+- **[PointBuyMotor](point-buy-motor)** - Motor de Point Buy para criação de personagem
+- **[MulticlassMotor](multiclass-motor)** - Motor de Multiclasse para validação e aplicação de regras
+- **[RaceBonusMotor](race-bonus-motor)** - Motor de Bônus Raciais para aplicação de bônus
 
 ---
 
@@ -275,8 +275,8 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes](../componentes/index.md)** - Componentes que usam os motores
-> - **[Helpers](../helpers/index.md)** - Funções helper usadas pelos motores
-> - **[Índice da API](../index.md)** - Organização da API
+> - **[Componentes](../componentes/index)** - Componentes que usam os motores
+> - **[Helpers](../helpers/index)** - Funções helper usadas pelos motores
+> - **[Índice da API](../index)** - Organização da API
 
 </details>

@@ -399,12 +399,12 @@ graph TB
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: UI Components](../../02-TDD/02-api/componentes/ui/index.md)** - Widgets e componentes de UI
-- **[TDD: Inventory Widget](../../02-TDD/02-api/componentes/ui/inventory-widget.md)** - Widget de inventário
-- **[TDD: HUD Widget](../../02-TDD/02-api/componentes/ui/hud-widget.md)** - Widget de HUD
-- **[TDD: Menu Widget](../../02-TDD/02-api/componentes/ui/menu-widget.md)** - Widgets de menu
+- **[TDD: UI Components](../../02-TDD/02-api/componentes/ui/index)** - Widgets e componentes de UI
+- **[TDD: Inventory Widget](../../02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
+- **[TDD: HUD Widget](../../02-TDD/02-api/componentes/ui/hud-widget)** - Widget de HUD
+- **[TDD: Menu Widget](../../02-TDD/02-api/componentes/ui/menu-widget)** - Widgets de menu
 
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Fluxo de Navegação](fluxo-navegacao.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Fluxo de Navegação](fluxo-navegacao)

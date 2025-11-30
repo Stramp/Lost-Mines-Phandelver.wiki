@@ -229,7 +229,7 @@ if (ArmorRow)
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Data-Driven](../../../01-arquitetura/principios/data-driven.md)** - Princípio Data-Driven
+- **[TDD: Arquitetura - Data-Driven](../../../01-arquitetura/principios/data-driven)** - Princípio Data-Driven
 
 **Separação de Responsabilidades:**
 
@@ -244,14 +244,14 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - DataTableHelpers](data-table-helpers.md)** - Busca de rows de proficiências
-> - **[Guia - Data Tables](../../../05-guias/data-tables/index.md)** - Guia de Data Tables
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Helpers - DataTableHelpers](data-table-helpers)** - Busca de rows de proficiências
+> - **[Guia - Data Tables](../../../05-guias/data-tables/index)** - Guia de Data Tables
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← ChoiceHelpers](choice-helpers.md) | [← Voltar para Helpers](../index.md)
+**Navegação:** [← ChoiceHelpers](choice-helpers) | [← Voltar para Helpers](../index)
 
 **Última atualização:** 2024-12-27

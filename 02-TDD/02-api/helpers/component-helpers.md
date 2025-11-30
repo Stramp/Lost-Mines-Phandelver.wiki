@@ -180,8 +180,8 @@ Esta função segue os princípios de Clean Code:
 
 Esta função helper implementa as seguintes regras de design:
 
-- **[TDD: Arquitetura - Component-Based](../../../01-arquitetura/camadas/index.md)** - Arquitetura baseada em componentes
-- **[TDD: CharacterDataComponent](../componentes/character-data-component/index.md)** - Componente que esta função busca
+- **[TDD: Arquitetura - Component-Based](../../../01-arquitetura/camadas/index)** - Arquitetura baseada em componentes
+- **[TDD: CharacterDataComponent](../componentes/character-data-component/index)** - Componente que esta função busca
 
 **Separação de Responsabilidades:**
 
@@ -195,13 +195,13 @@ Esta função helper implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterDataComponent](../componentes/character-data-component/index.md)** - Componente que esta função busca
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[CharacterDataComponent](../componentes/character-data-component/index)** - Componente que esta função busca
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index.md) | [→ CalculationHelpers](calculation-helpers.md)
+**Navegação:** [← Voltar para Helpers](../index) | [→ CalculationHelpers](calculation-helpers)
 
 **Última atualização:** 2024-12-27

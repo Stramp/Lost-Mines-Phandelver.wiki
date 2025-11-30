@@ -23,16 +23,16 @@
 
 Este documento foi dividido em seções menores para melhor navegação. Consulte a documentação completa em:
 
-**[📁 gas-dnd-adaptation/](gas-dnd-adaptation/index.md)** - Documentação completa dividida em seções:
+**[📁 gas-dnd-adaptation/](gas-dnd-adaptation/index)** - Documentação completa dividida em seções:
 
-1. **[Visão Geral](gas-dnd-adaptation/visao-geral.md)** - RPG de Mesa vs Jogo Digital
-2. **[Conceitos Fundamentais](gas-dnd-adaptation/conceitos-fundamentais.md)** - Os 3 Pilares do GAS
-3. **[Fluxos Práticos](gas-dnd-adaptation/fluxos-praticos.md)** - Exemplos do RPG de Mesa para o Jogo
-4. **[Adaptação de Regras](gas-dnd-adaptation/adaptacao-regras.md)** - Como adaptar regras D&D 5e
-5. **[Action RPG Combate](gas-dnd-adaptation/action-rpg-combate.md)** - Colisão Real e Combate
-6. **[Condições e Efeitos](gas-dnd-adaptation/condicoes-efeitos.md)** - Sistema de Condições D&D 5e
-7. **[Magias e Habilidades](gas-dnd-adaptation/magias-habilidades.md)** - Spellcasting e Habilidades de Classe
-8. **[Multiplayer](gas-dnd-adaptation/multiplayer.md)** - Sincronização e Autoridade
+1. **[Visão Geral](gas-dnd-adaptation/visao-geral)** - RPG de Mesa vs Jogo Digital
+2. **[Conceitos Fundamentais](gas-dnd-adaptation/conceitos-fundamentais)** - Os 3 Pilares do GAS
+3. **[Fluxos Práticos](gas-dnd-adaptation/fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
+4. **[Adaptação de Regras](gas-dnd-adaptation/adaptacao-regras)** - Como adaptar regras D&D 5e
+5. **[Action RPG Combate](gas-dnd-adaptation/action-rpg-combate)** - Colisão Real e Combate
+6. **[Condições e Efeitos](gas-dnd-adaptation/condicoes-efeitos)** - Sistema de Condições D&D 5e
+7. **[Magias e Habilidades](gas-dnd-adaptation/magias-habilidades)** - Spellcasting e Habilidades de Classe
+8. **[Multiplayer](gas-dnd-adaptation/multiplayer)** - Sincronização e Autoridade
 
 ---
 
@@ -77,6 +77,6 @@ Este documento foi dividido em seções menores para melhor navegação. Consult
 
 ---
 
-**Navegação:** [← Voltar para Sistemas](index.md) | [→ Documentação Completa](gas-dnd-adaptation/index.md)
+**Navegação:** [← Voltar para Sistemas](index) | [→ Documentação Completa](gas-dnd-adaptation/index)
 
 **Última atualização:** 2024-12-27

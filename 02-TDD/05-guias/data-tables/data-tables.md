@@ -16,8 +16,8 @@ Guia completo sobre a estrutura, criação e uso dos Data Tables no sistema de f
 > >
 > **📖 Para mais detalhes sobre arquitetura de dados, veja:**
 > >
-> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report.md)
-> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report.md)
+> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report)
+> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report)
 >
 
 </details>

@@ -51,6 +51,6 @@ Source/MyProject2/
 
 ---
 
-**Navegação:** [← Data-Driven](data-driven.md) | [→ Editor-Friendly](editor-friendly.md)
+**Navegação:** [← Data-Driven](data-driven) | [→ Editor-Friendly](editor-friendly)
 
 **Última atualização:** 2024-12-27

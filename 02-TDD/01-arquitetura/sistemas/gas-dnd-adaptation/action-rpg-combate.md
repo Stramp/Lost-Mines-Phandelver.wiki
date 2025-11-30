@@ -92,6 +92,6 @@
 
 ---
 
-**Navegação:** [← Adaptação de Regras](adaptacao-regras.md) | [→ Condições e Efeitos](condicoes-efeitos.md)
+**Navegação:** [← Adaptação de Regras](adaptacao-regras) | [→ Condições e Efeitos](condicoes-efeitos)
 
 **Última atualização:** 2024-12-27

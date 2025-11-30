@@ -20,12 +20,12 @@
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Seções Principais</b></summary>
 
-> - **[1. Arquitetura](01-arquitetura/index.md)** - Princípios, sistemas e camadas
-> - **[2. API](02-api/index.md)** - Referência completa de componentes, motores e helpers
-> - **[3. Dados](03-dados/index.md)** - Arquitetura de dados e Data Tables
-> - **[4. Regras D&D Algorítmicas](04-regras-dnd/index.md)** - Algoritmos técnicos D&D 5e
-> - **[5. Guias](05-guias/index.md)** - Guias práticos de setup, uso e testes
-> - **[8. Pseudocódigo Técnico](08-pseudocodigo/index.md)** - Implementações técnicas
+> - **[1. Arquitetura](01-arquitetura/index)** - Princípios, sistemas e camadas
+> - **[2. API](02-api/index)** - Referência completa de componentes, motores e helpers
+> - **[3. Dados](03-dados/index)** - Arquitetura de dados e Data Tables
+> - **[4. Regras D&D Algorítmicas](04-regras-dnd/index)** - Algoritmos técnicos D&D 5e
+> - **[5. Guias](05-guias/index)** - Guias práticos de setup, uso e testes
+> - **[8. Pseudocódigo Técnico](08-pseudocodigo/index)** - Implementações técnicas
 
 </details>
 
@@ -74,7 +74,7 @@
 >     style FC3 fill:#c8e6c9
 > ```
 >
-> **📖 [Ver documentação completa das camadas](01-arquitetura/camadas/index.md)**
+> **📖 [Ver documentação completa das camadas](01-arquitetura/camadas/index)**
 
 </details>
 
@@ -121,7 +121,7 @@
 >     style Client fill:#e8f5e9
 > ```
 >
-> **📖 [Ver fluxo de dados completo](01-arquitetura/fluxo-dados.md)**
+> **📖 [Ver fluxo de dados completo](01-arquitetura/fluxo-dados)**
 
 </details>
 
@@ -132,9 +132,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Documentação Relacionada</b></summary>
 
-> - **[GDD Dashboard](../01-GDD/dashboard-template.md)** - Game Design Document
-> - **[Planning](../04-Planning.md)** - Planejamento e roadmaps
-> - **[Home](../../README.md)** - Visão geral do projeto
+> - **[GDD Dashboard](../01-GDD/dashboard-template)** - Game Design Document
+> - **[Planning](../04-Planning)** - Planejamento e roadmaps
+> - **[Home](../../README)** - Visão geral do projeto
 
 </details>
 

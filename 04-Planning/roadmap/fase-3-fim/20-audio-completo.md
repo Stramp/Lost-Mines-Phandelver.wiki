@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Áudio](../../../01-GDD/08-audio/index.md)
-- [Lista de Assets](../../../01-GDD/08-audio/lista-assets.md)
-- [Música Dinâmica](../../../01-GDD/08-audio/musica-dinamica.md)
+- [Áudio](../../../01-GDD/08-audio/index)
+- [Lista de Assets](../../../01-GDD/08-audio/lista-assets)
+- [Música Dinâmica](../../../01-GDD/08-audio/musica-dinamica)
 
 ---
 

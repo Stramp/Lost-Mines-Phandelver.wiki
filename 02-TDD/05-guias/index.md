@@ -22,24 +22,24 @@
 
 ## Navegação
 
-- [5.1. Setup](setup/setup.md)
-  - [Getting Started](setup/getting-started.md)
-- [5.2. Uso](uso/workflows.md)
-  - [Troubleshooting](uso/troubleshooting.md)
-- [5.3. Data Tables](data-tables/index.md)
-  - [Visão Geral](data-tables/visao-geral.md)
-  - [Estrutura Comum](data-tables/estrutura-comum.md)
-  - [RaceDataTable](data-tables/personagem/race-datatable.md)
-  - [ClassDataTable](data-tables/personagem/class-datatable.md)
-  - [ProficiencyDataTable](data-tables/suporte/proficiency-datatable.md)
-  - [SpellDataTable](data-tables/combate/spell-datatable.md)
-- [5.4. Testes](testes/testing.md)
-  - [Implementation Plan](testes/testing-implementation-plan.md)
-- [5.5. Referência Rápida](referencia-rapida/index.md)
+- [5.1. Setup](setup/setup)
+  - [Getting Started](setup/getting-started)
+- [5.2. Uso](uso/workflows)
+  - [Troubleshooting](uso/troubleshooting)
+- [5.3. Data Tables](data-tables/index)
+  - [Visão Geral](data-tables/visao-geral)
+  - [Estrutura Comum](data-tables/estrutura-comum)
+  - [RaceDataTable](data-tables/personagem/race-datatable)
+  - [ClassDataTable](data-tables/personagem/class-datatable)
+  - [ProficiencyDataTable](data-tables/suporte/proficiency-datatable)
+  - [SpellDataTable](data-tables/combate/spell-datatable)
+- [5.4. Testes](testes/testing)
+  - [Implementation Plan](testes/testing-implementation-plan)
+- [5.5. Referência Rápida](referencia-rapida/index)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Dados](../03-dados/index.md) | [→ Próxima Seção: Pseudocódigo Técnico](../08-pseudocodigo/index.md)
+**Navegação Principal:** [← Seção Anterior: Dados](../03-dados/index) | [→ Próxima Seção: Pseudocódigo Técnico](../08-pseudocodigo/index)
 
 ---
 

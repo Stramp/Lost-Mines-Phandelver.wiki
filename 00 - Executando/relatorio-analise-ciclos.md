@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27  
 **Autor:** Análise Automatizada  
-**Baseado em:** [Índice de Ciclos](00-indice-ciclos.md), [Plano de Execução Solo](../04-Planning/plano-execucao-solo.md) e [Metodologia Ágil](../Referencias-Tecnicas/MetodologiaAgil.md)
+**Baseado em:** [Índice de Ciclos](00-indice-ciclos), [Plano de Execução Solo](../04-Planning/plano-execucao-solo) e [Metodologia Ágil](../Referencias-Tecnicas/MetodologiaAgil)
 
 ---
 
@@ -26,7 +26,8 @@
 > - **Completos:** ~12 ciclos (30%)
 > - **Em Progresso:** 1 ciclo (2.5%)
 > - **Pendentes:** ~27 ciclos (67.5%)
-
+>
+>___
 </details>
 
 ---
@@ -39,7 +40,8 @@
 > Este relatório foi criado para avaliar a qualidade e consistência da estrutura de ciclos de execução implementada no projeto, seguindo os princípios estabelecidos na metodologia Personal Kanban + Desenvolvimento em Espiral. A análise foca em três dimensões principais: **estrutura organizacional**, **alinhamento metodológico**, e **qualidade de implementação**.
 >
 > A metodologia de desenvolvimento solo para RPGs de alta complexidade requer uma estrutura de execução que permita progresso incremental e validação contínua. Os ciclos de execução servem como unidades atômicas de trabalho que, quando completadas, geram valor verificável e permitem feedback imediato sobre decisões arquiteturais e de design.
-
+>
+>___
 </details>
 
 ---

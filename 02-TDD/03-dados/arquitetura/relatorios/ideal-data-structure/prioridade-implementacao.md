@@ -11,9 +11,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [📖 Benefícios](./beneficios.md)
-- [🎯 Conclusão](./conclusao.md)
+- [📚 Relatório - Índice](./index)
+- [📖 Benefícios](./beneficios)
+- [🎯 Conclusão](./conclusao)
 
 ---
 

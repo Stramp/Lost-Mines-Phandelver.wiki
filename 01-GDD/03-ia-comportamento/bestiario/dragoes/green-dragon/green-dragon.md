@@ -94,4 +94,4 @@ O dragão pode realizar 3 ações lendárias, escolhendo entre as opções abaix
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

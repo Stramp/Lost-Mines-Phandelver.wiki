@@ -36,8 +36,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index.md)
-- [✅ Checklist de Validação](./checklist-validacao.md)
+- [📚 Guia para Designers - Índice](../index)
+- [✅ Checklist de Validação](./checklist-validacao)
 
 ---
 

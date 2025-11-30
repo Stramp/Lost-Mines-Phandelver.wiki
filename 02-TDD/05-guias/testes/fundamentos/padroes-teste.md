@@ -101,10 +101,10 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index.md)
-- [🎯 O Que Testar](./o-que-testar.md)
-- [🏗️ Estrutura de Testes](./estrutura-testes.md)
-- [🎯 Padrão AAA](../padrao-aaa.md)
+- [📚 Guia de Testes - Índice](../index)
+- [🎯 O Que Testar](./o-que-testar)
+- [🏗️ Estrutura de Testes](./estrutura-testes)
+- [🎯 Padrão AAA](../padrao-aaa)
 
 ---
 

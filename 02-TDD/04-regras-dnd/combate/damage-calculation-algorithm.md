@@ -310,14 +310,14 @@ FDamageResult Result = CalculateCompleteDamage(
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](ac-calculation-algorithm.md) - Algoritmo de AC
-> - [Attack Roll Algorithm](attack-roll-algorithm.md) - Algoritmo de ataque
+> - [AC Calculation Algorithm](ac-calculation-algorithm) - Algoritmo de AC
+> - [Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo de ataque
 > - [Pseudocódigo de Combate](../../../08-pseudocodigo/combate/) - Implementação técnica
 
 </details>
 
 ---
 
-**Navegação:** [← AC Calculation](ac-calculation-algorithm.md) | [→ Attack Roll](attack-roll-algorithm.md)
+**Navegação:** [← AC Calculation](ac-calculation-algorithm) | [→ Attack Roll](attack-roll-algorithm)
 
 **Última atualização:** 2024-12-27

@@ -76,12 +76,12 @@
 > ### Novos Documentos
 >
 
-> 1. **[data-architecture-review-improvements.md](data-architecture-review-improvements.md)**
+> 1. **[data-architecture-review-improvements.md](data-architecture-review-improvements)**
 > - Problemas identificados e soluções
 > - Checklist de correções
 > - Comparação antes vs depois
 >
-> 2. **[planos5-improvements-summary.md](planos5-improvements-summary.md)**
+> 2. **[planos5-improvements-summary.md](planos5-improvements-summary)**
 > - Alinhamento com princípios de planos5.md
 > - Comparação com Baldur's Gate 3
 > - Status de implementação
@@ -89,10 +89,10 @@
 </details>
     ### Documentos Atualizados
 
-    1. **[ideal-data-structure-report.md](ideal-data-structure-report.md)**
+    1. **[ideal-data-structure-report.md](ideal-data-structure-report)**
     - Exemplo de MulticlassRequirements corrigido
 
-    2. **[index.md](index.md)**
+    2. **[index.md](index)**
     - Links para novos documentos
     - Status atualizado
 

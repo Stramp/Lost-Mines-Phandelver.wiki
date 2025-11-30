@@ -25,6 +25,6 @@ Antes de criar novo código, verifique:
 
 ---
 
-**Navegação:** [← Regras de Implementação](regras-implementacao.md) | [→ Estrutura de Arquivos](estrutura-arquivos.md)
+**Navegação:** [← Regras de Implementação](regras-implementacao) | [→ Estrutura de Arquivos](estrutura-arquivos)
 
 **Última atualização:** 2024-12-27

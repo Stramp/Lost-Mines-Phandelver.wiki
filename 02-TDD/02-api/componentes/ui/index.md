@@ -23,9 +23,9 @@
 
 ## 📖 Componentes Disponíveis
 
-- **[Inventory Widget](inventory-widget.md)** - Widget de inventário
-- **[HUD Widget](hud-widget.md)** - HUD principal
-- **[Menu Widget](menu-widget.md)** - Menus do jogo
+- **[Inventory Widget](inventory-widget)** - Widget de inventário
+- **[HUD Widget](hud-widget)** - HUD principal
+- **[Menu Widget](menu-widget)** - Menus do jogo
 
 ---
 
@@ -34,14 +34,14 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎮 Design (GDD)</b></summary>
 
-> - [UI/UX (GDD)](../../../01-GDD/07-ui-ux/index.md) - Design de interface
-> - [Wireframes (GDD)](../../../01-GDD/07-ui-ux/wireframes.md) - Esboços de UI
-> - [Fluxo de Navegação (GDD)](../../../01-GDD/07-ui-ux/fluxo-navegacao.md) - Navegação entre telas
+> - [UI/UX (GDD)](../../../01-GDD/07-ui-ux/index) - Design de interface
+> - [Wireframes (GDD)](../../../01-GDD/07-ui-ux/wireframes) - Esboços de UI
+> - [Fluxo de Navegação (GDD)](../../../01-GDD/07-ui-ux/fluxo-navegacao) - Navegação entre telas
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Componentes](../index.md) | [→ Inventory Widget](inventory-widget.md)
+**Navegação:** [← Voltar para Componentes](../index) | [→ Inventory Widget](inventory-widget)
 
 **Última atualização:** 2024-12-27

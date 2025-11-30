@@ -40,9 +40,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [💪 AbilityScoreDataTable](./ability-score-datatable.md) - Ability Scores associados
-- [📋 ProficiencyDataTable](./proficiency-datatable.md) - Proficiências de skills
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [💪 AbilityScoreDataTable](./ability-score-datatable) - Ability Scores associados
+- [📋 ProficiencyDataTable](./proficiency-datatable) - Proficiências de skills
 
 ---
 

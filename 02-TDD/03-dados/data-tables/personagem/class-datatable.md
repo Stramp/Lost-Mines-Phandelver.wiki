@@ -452,11 +452,11 @@ O `FDataTableSchemaValidator` valida:
 
 ## 📚 Referências
 
-- **[Regras D&D 5e - Classes](../../03 - TDD/dnd-rules/character-creation.md)** - Regras de classes no D&D 5e
-- **[Regras D&D 5e - Multiclassing](../../03 - TDD/dnd-rules/multiclassing.md)** - Regras de multiclassing
-- **[Data Architecture](../data-architecture/index.md)** - Arquitetura de dados do projeto
-- **[JSON Schema Validation Guide](../guides/json-schema-validation-guide.md)** - Como validar schemas
-- **[Schema Versioning Guide](../guides/schema-versioning-guide.md)** - Versionamento de schemas
+- **[Regras D&D 5e - Classes](../../03 - TDD/dnd-rules/character-creation)** - Regras de classes no D&D 5e
+- **[Regras D&D 5e - Multiclassing](../../03 - TDD/dnd-rules/multiclassing)** - Regras de multiclassing
+- **[Data Architecture](../data-architecture/index)** - Arquitetura de dados do projeto
+- **[JSON Schema Validation Guide](../guides/json-schema-validation-guide)** - Como validar schemas
+- **[Schema Versioning Guide](../guides/schema-versioning-guide)** - Versionamento de schemas
 
 ---
 

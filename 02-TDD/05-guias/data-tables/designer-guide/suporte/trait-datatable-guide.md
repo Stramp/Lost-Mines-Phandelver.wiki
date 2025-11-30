@@ -31,9 +31,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index.md)
-- [📖 Guia Rápido](../guia-rapido.md)
-- [📊 Documentação Técnica Completa](../../suporte/trait-datatable.md)
+- [📚 Guia para Designers - Índice](../index)
+- [📖 Guia Rápido](../guia-rapido)
+- [📊 Documentação Técnica Completa](../../suporte/trait-datatable)
 
 ---
 

@@ -206,7 +206,7 @@ FPointBuyMotor::ApplyPointBuy(PointBuyAllocation, ...);
 Este motor implementa as seguintes regras de design:
 
 - **[GDD: Sistemas de Personagem - Point Buy](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#point-buy-system)** - Regras de Point Buy D&D 5e
-- **[TDD: Point Buy Algorithm](../../../04-regras-dnd/criacao/point-buy-algorithm.md)** - Algoritmo técnico completo
+- **[TDD: Point Buy Algorithm](../../../04-regras-dnd/criacao/point-buy-algorithm)** - Algoritmo técnico completo
 
 **Separação de Responsabilidades:**
 
@@ -220,15 +220,15 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - ValidationHelpers](../../helpers/validation-helpers.md)** - Validação de Point Buy
-> - **[Helpers - CalculationHelpers](../../helpers/calculation-helpers.md)** - Cálculos de ability scores
+> - **[Helpers - ValidationHelpers](../../helpers/validation-helpers)** - Validação de Point Buy
+> - **[Helpers - CalculationHelpers](../../helpers/calculation-helpers)** - Cálculos de ability scores
 > - **[Helpers - CharacterSheetHelpers](../../helpers/index.md#charactersheethelpers)** - Helpers de Point Buy
-> - **[Índice de Motores](../index.md)** - Lista de todos os motores
+> - **[Índice de Motores](../index)** - Lista de todos os motores
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Motores](../index.md) | [→ MulticlassMotor](multiclass-motor.md)
+**Navegação:** [← Voltar para Motores](../index) | [→ MulticlassMotor](multiclass-motor)
 
 **Última atualização:** 2024-12-27

@@ -109,11 +109,11 @@ Quando o usuário atribui uma Data Table no editor, o sistema valida automaticam
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetComponent](../character-sheet-component/index.md)** - Bridge Component que usa este Data Asset
-> - **[CharacterDataComponent](../character-data-component/index.md)** - Runtime Component que recebe os dados
-> - **[Estruturas Relacionadas](../estruturas-relacionadas/index.md)** - Structs auxiliares
-> - **[Motores](../../motores/index.md)** - Motores de criação de personagem
-> - **[Helpers](../../helpers/index.md)** - Funções helper para trabalhar com este Data Asset
-> - **[Índice de Componentes](../index.md)** - Lista de todos os componentes
+> - **[CharacterSheetComponent](../character-sheet-component/index)** - Bridge Component que usa este Data Asset
+> - **[CharacterDataComponent](../character-data-component/index)** - Runtime Component que recebe os dados
+> - **[Estruturas Relacionadas](../estruturas-relacionadas/index)** - Structs auxiliares
+> - **[Motores](../../motores/index)** - Motores de criação de personagem
+> - **[Helpers](../../helpers/index)** - Funções helper para trabalhar com este Data Asset
+> - **[Índice de Componentes](../index)** - Lista de todos os componentes
 
 </details>

@@ -516,16 +516,16 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Física e Interação](fisica-interacao.md)
-> - [→ Próxima: Sistema de Rest](rest.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Física e Interação](fisica-interacao)
+> - [→ Próxima: Sistema de Rest](rest)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Algoritmo de Spellcasting](../../02-TDD/04-regras-dnd/progressao/spellcasting-algorithm.md)** - Algoritmo técnico completo
-> - **[TDD: Data Tables - Spells](../../02-TDD/05-guias/data-tables/combate/spell-datatable.md)** - SpellDataTable
-> - **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index.md)** - Componentes de spellcasting
+> - **[TDD: Algoritmo de Spellcasting](../../02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)** - Algoritmo técnico completo
+> - **[TDD: Data Tables - Spells](../../02-TDD/05-guias/data-tables/combate/spell-datatable)** - SpellDataTable
+> - **[TDD: API de Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de spellcasting
 >
 
 </details>

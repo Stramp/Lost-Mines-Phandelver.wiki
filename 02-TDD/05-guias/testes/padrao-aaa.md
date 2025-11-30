@@ -33,9 +33,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index.md)
-- [💻 Padrões de Teste](./fundamentos/padroes-teste.md)
-- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios.md)
+- [📚 Guia de Testes - Índice](./index)
+- [💻 Padrões de Teste](./fundamentos/padroes-teste)
+- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios)
 
 ---
 

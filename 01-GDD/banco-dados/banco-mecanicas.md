@@ -39,19 +39,19 @@
 
 > | Mecânica | Status | Prioridade | Data Table | Estimativa | Responsável | Seção GDD |
 > |----------|--------|------------|------------|-------------|-------------|-----------|
-> | Ability Scores (Atributos) | ✅ Implementado | Alta | [AbilityScoreDataTable](../../../../Content/Data/DataTable/AbilityScoreDataTable.json) | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Point Buy System | ✅ Implementado | Alta | - | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Raças e Sub-raças | ✅ Implementado | Alta | [RaceDataTable](../../../../Content/Data/DataTable/RaceDataTable.json) | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Classes e Subclasses | 🔮 Data Table Existe | Alta | [ClassDataTable](../../../../Content/Data/DataTable/ClassDataTable%20copy.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Backgrounds | 🔮 Data Table Existe | Alta | [BackgroundDataTable](../../../../Content/Data/DataTable/BackgroundDataTable%20copy.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Level Up e ASI | 🔮 Planejado | Alta | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Multiclassing | ✅ Implementado | Alta | - | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Proficiencies | 🔮 Data Table Existe | Alta | [ProficiencyDataTable](../../../../Content/Data/DataTable/ProficiencyDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Languages | 🔮 Data Table Existe | Média | [LanguageDataTable](../../../../Content/Data/DataTable/LanguageDataTable.json) | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Features de Classe | 🔮 Data Table Existe | Alta | [FeatureDataTable](../../../../Content/Data/DataTable/FeatureDataTable.json) | 3 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Skills | 🔮 Data Table Existe | Alta | [SkillDataTable](../../../../Content/Data/DataTable/SkillDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Feats | 🔮 Data Table Existe | Média | [FeatDataTable](../../../../Content/Data/DataTable/FeatDataTable.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Traits | 🔮 Data Table Existe | Baixa | [TraitDataTable](../../../../Content/Data/DataTable/TraitDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
+> | Ability Scores (Atributos) | ✅ Implementado | Alta | [AbilityScoreDataTable](../../../../Content/Data/DataTable/AbilityScoreDataTable.json) | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Point Buy System | ✅ Implementado | Alta | - | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Raças e Sub-raças | ✅ Implementado | Alta | [RaceDataTable](../../../../Content/Data/DataTable/RaceDataTable.json) | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Classes e Subclasses | 🔮 Data Table Existe | Alta | [ClassDataTable](../../../../Content/Data/DataTable/ClassDataTable%20copy.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Backgrounds | 🔮 Data Table Existe | Alta | [BackgroundDataTable](../../../../Content/Data/DataTable/BackgroundDataTable%20copy.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Level Up e ASI | 🔮 Planejado | Alta | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Multiclassing | ✅ Implementado | Alta | - | - | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Proficiencies | 🔮 Data Table Existe | Alta | [ProficiencyDataTable](../../../../Content/Data/DataTable/ProficiencyDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Languages | 🔮 Data Table Existe | Média | [LanguageDataTable](../../../../Content/Data/DataTable/LanguageDataTable.json) | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Features de Classe | 🔮 Data Table Existe | Alta | [FeatureDataTable](../../../../Content/Data/DataTable/FeatureDataTable.json) | 3 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Skills | 🔮 Data Table Existe | Alta | [SkillDataTable](../../../../Content/Data/DataTable/SkillDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Feats | 🔮 Data Table Existe | Média | [FeatDataTable](../../../../Content/Data/DataTable/FeatDataTable.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Traits | 🔮 Data Table Existe | Baixa | [TraitDataTable](../../../../Content/Data/DataTable/TraitDataTable.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
 
 </details>
 
@@ -64,15 +64,15 @@
 
 > | Mecânica | Status | Prioridade | Data Table | Estimativa | Responsável | Seção GDD |
 > |----------|--------|------------|------------|-------------|-------------|-----------|
-> | Ataques em Tempo Real | 📝 Conceito | Alta | - | 3 semanas | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Cálculo de Dano | 📝 Conceito | Alta | [DamageTypeDataTable](../../../../Content/Data/DataTable/DamageTypeDataTable.json) | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Armor Class (AC) | 📝 Conceito | Alta | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Saving Throws | 📝 Conceito | Alta | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Condições (Stunned, Paralyzed, etc.) | 🔮 Data Table Existe | Média | [ConditionDataTable](../../../../Content/Data/DataTable/ConditionDataTable.json) | 2 semanas | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Critical Hits | 📝 Conceito | Média | - | 3 dias | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Death Saving Throws | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Short Rest | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
-> | Long Rest | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate.md) |
+> | Ataques em Tempo Real | 📝 Conceito | Alta | - | 3 semanas | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Cálculo de Dano | 📝 Conceito | Alta | [DamageTypeDataTable](../../../../Content/Data/DataTable/DamageTypeDataTable.json) | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Armor Class (AC) | 📝 Conceito | Alta | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Saving Throws | 📝 Conceito | Alta | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Condições (Stunned, Paralyzed, etc.) | 🔮 Data Table Existe | Média | [ConditionDataTable](../../../../Content/Data/DataTable/ConditionDataTable.json) | 2 semanas | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Critical Hits | 📝 Conceito | Média | - | 3 dias | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Death Saving Throws | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Short Rest | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
+> | Long Rest | 📝 Conceito | Média | - | 1 semana | - | [Sistema de Combate](../02-mecanicas/sistema-combate) |
 
 </details>
 
@@ -85,16 +85,16 @@
 
 > | Mecânica | Status | Prioridade | Data Table | Estimativa | Responsável | Seção GDD |
 > |----------|--------|------------|------------|-------------|-------------|-----------|
-> | Spells (Magias) | 🔮 Data Table Existe | Alta | [SpellDataTable](../../../../Content/Data/DataTable/SpellDataTable%20copy.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Schools (Escolas de Magia) | 🔮 Data Table Existe | Alta | [SpellSchoolDataTable](../../../../Content/Data/DataTable/SpellSchoolDataTable%20copy.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Slots | 📝 Conceito | Alta | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Preparation | 📝 Conceito | Alta | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Cantrips | 📝 Conceito | Alta | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Save DC | 📝 Conceito | Alta | - | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Attack Modifier | 📝 Conceito | Alta | - | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Componentes de Magia (V, S, M) | 📝 Conceito | Média | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Ritual Casting | 📝 Conceito | Baixa | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
-> | Spell Concentration | 📝 Conceito | Média | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem.md) |
+> | Spells (Magias) | 🔮 Data Table Existe | Alta | [SpellDataTable](../../../../Content/Data/DataTable/SpellDataTable%20copy.json) | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Schools (Escolas de Magia) | 🔮 Data Table Existe | Alta | [SpellSchoolDataTable](../../../../Content/Data/DataTable/SpellSchoolDataTable%20copy.json) | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Slots | 📝 Conceito | Alta | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Preparation | 📝 Conceito | Alta | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Cantrips | 📝 Conceito | Alta | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Save DC | 📝 Conceito | Alta | - | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Attack Modifier | 📝 Conceito | Alta | - | 3 dias | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Componentes de Magia (V, S, M) | 📝 Conceito | Média | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Ritual Casting | 📝 Conceito | Baixa | - | 1 semana | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
+> | Spell Concentration | 📝 Conceito | Média | - | 2 semanas | - | [Sistemas de Personagem](../02-mecanicas/sistemas-personagem) |
 
 </details>
 
@@ -107,15 +107,15 @@
 
 > | Mecânica | Status | Prioridade | Data Table | Estimativa | Responsável | Seção GDD |
 > |----------|--------|------------|------------|-------------|-------------|-----------|
-> | Itens (Geral) | 🔮 Data Table Existe | Alta | [ItemDataTable](../../../../Content/Data/DataTable/ItemDataTable%20copy.json) | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Sistema de Inventário Básico | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Equipar/Desequipar Itens | 📝 Conceito | Alta | - | 1 semana | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Armas (Melee e Ranged) | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Armaduras (Light, Medium, Heavy) | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Shields | 📝 Conceito | Média | - | 3 dias | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Itens Mágicos | 📝 Conceito | Média | - | 3 semanas | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Consumíveis (Poções, etc.) | 📝 Conceito | Média | - | 1 semana | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
-> | Carrying Capacity | 📝 Conceito | Baixa | - | 3 dias | - | [Equipamentos](../02-mecanicas/equipamentos.md) |
+> | Itens (Geral) | 🔮 Data Table Existe | Alta | [ItemDataTable](../../../../Content/Data/DataTable/ItemDataTable%20copy.json) | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Sistema de Inventário Básico | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Equipar/Desequipar Itens | 📝 Conceito | Alta | - | 1 semana | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Armas (Melee e Ranged) | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Armaduras (Light, Medium, Heavy) | 📝 Conceito | Alta | - | 2 semanas | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Shields | 📝 Conceito | Média | - | 3 dias | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Itens Mágicos | 📝 Conceito | Média | - | 3 semanas | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Consumíveis (Poções, etc.) | 📝 Conceito | Média | - | 1 semana | - | [Equipamentos](../02-mecanicas/equipamentos) |
+> | Carrying Capacity | 📝 Conceito | Baixa | - | 3 dias | - | [Equipamentos](../02-mecanicas/equipamentos) |
 
 </details>
 
@@ -128,14 +128,14 @@
 
 > | Mecânica | Status | Prioridade | Data Table | Estimativa | Responsável | Seção GDD |
 > |----------|--------|------------|------------|-------------|-------------|-----------|
-> | Movimentação de Personagem | 📝 Conceito | Alta | - | 1 semana | - | [Controles e Inputs](../02-mecanicas/controles-inputs.md) |
-> | Câmera Top-Down | 📝 Conceito | Alta | - | 1 semana | - | [Controles e Inputs](../02-mecanicas/controles-inputs.md) |
-> | Sistema de Interação (Portas, Baús, NPCs) | 📝 Conceito | Alta | - | 2 semanas | - | [Física e Interação](../02-mecanicas/fisica-interacao.md) |
-> | Sistema de Diálogo Básico | 📝 Conceito | Alta | - | 2 semanas | - | [Narrativa](../04-narrativa/personagens.md) |
-> | Sistema de Quests | 📝 Conceito | Alta | - | 3 semanas | - | [Narrativa](../04-narrativa/sinopse-plot.md) |
+> | Movimentação de Personagem | 📝 Conceito | Alta | - | 1 semana | - | [Controles e Inputs](../02-mecanicas/controles-inputs) |
+> | Câmera Top-Down | 📝 Conceito | Alta | - | 1 semana | - | [Controles e Inputs](../02-mecanicas/controles-inputs) |
+> | Sistema de Interação (Portas, Baús, NPCs) | 📝 Conceito | Alta | - | 2 semanas | - | [Física e Interação](../02-mecanicas/fisica-interacao) |
+> | Sistema de Diálogo Básico | 📝 Conceito | Alta | - | 2 semanas | - | [Narrativa](../04-narrativa/personagens) |
+> | Sistema de Quests | 📝 Conceito | Alta | - | 3 semanas | - | [Narrativa](../04-narrativa/sinopse-plot) |
 > | Sistema de Save/Load | 📝 Conceito | Alta | - | 2 semanas | - | - |
-> | Feedback Visual (Dano Flutuante, Efeitos) | 📝 Conceito | Média | - | 2 semanas | - | [UI/UX](../07-ui-ux/feedback-visual.md) |
-> | Feedback Sonoro (SFX) | 📝 Conceito | Média | - | 1 semana | - | [Áudio](../08-audio/lista-assets.md) |
+> | Feedback Visual (Dano Flutuante, Efeitos) | 📝 Conceito | Média | - | 2 semanas | - | [UI/UX](../07-ui-ux/feedback-visual) |
+> | Feedback Sonoro (SFX) | 📝 Conceito | Média | - | 1 semana | - | [Áudio](../08-audio/lista-assets) |
 
 </details>
 
@@ -175,10 +175,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [Dashboard GDD](../dashboard-template.md)
-> - [Banco de Assets](banco-assets.md)
-> - [Banco de Lore & Mundo](banco-lore-mundo.md)
+> - [← Voltar ao Índice](index)
+> - [Dashboard GDD](../dashboard-template)
+> - [Banco de Assets](banco-assets)
+> - [Banco de Lore & Mundo](banco-lore-mundo)
 
 </details>
 
@@ -216,7 +216,7 @@
 >
 > **📖 Documentação Técnica:**
 >
-> - [Algoritmos D&D 5e (TDD)](../../../02-TDD/04-regras-dnd/index.md) - Documentação algorítmica
-> - [Arquitetura Técnica](../../../02-TDD/01-arquitetura/principios/architecture.md) - Como os Data Tables são usados
+> - [Algoritmos D&D 5e (TDD)](../../../02-TDD/04-regras-dnd/index) - Documentação algorítmica
+> - [Arquitetura Técnica](../../../02-TDD/01-arquitetura/principios/architecture) - Como os Data Tables são usados
 
 </details>

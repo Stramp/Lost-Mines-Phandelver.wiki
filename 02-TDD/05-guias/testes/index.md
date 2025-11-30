@@ -13,37 +13,37 @@
 
 ### Introdução
 
-- **[📚 Referências Oficiais](referencias.md)** - Documentação Epic Games e links internos
+- **[📚 Referências Oficiais](referencias)** - Documentação Epic Games e links internos
 
 ### Fundamentos
 
-- **[🎯 O Que Testar](fundamentos/o-que-testar.md)** - O que sempre testar e o que não precisa
-- **[🏗️ Estrutura de Testes](fundamentos/estrutura-testes.md)** - Organização de arquivos e diretórios
-- **[💻 Padrões de Teste](fundamentos/padroes-teste.md)** - IMPLEMENT_SIMPLE_AUTOMATION_TEST e BEGIN_DEFINE_SPEC
+- **[🎯 O Que Testar](fundamentos/o-que-testar)** - O que sempre testar e o que não precisa
+- **[🏗️ Estrutura de Testes](fundamentos/estrutura-testes)** - Organização de arquivos e diretórios
+- **[💻 Padrões de Teste](fundamentos/padroes-teste)** - IMPLEMENT_SIMPLE_AUTOMATION_TEST e BEGIN_DEFINE_SPEC
 
 ### Padrões e Execução
 
-- **[🎯 Padrão AAA](padrao-aaa.md)** - Arrange-Act-Assert
-- **[🏃 Executando Testes](executando-testes.md)** - No Editor e CI/CD
-- **[📝 Nomenclatura de Testes](nomenclatura.md)** - Formato e padrões
+- **[🎯 Padrão AAA](padrao-aaa)** - Arrange-Act-Assert
+- **[🏃 Executando Testes](executando-testes)** - No Editor e CI/CD
+- **[📝 Nomenclatura de Testes](nomenclatura)** - Formato e padrões
 
 ### Casos e Regras
 
-- **[✅ Casos de Teste Obrigatórios](casos-obrigatorios.md)** - Para helper functions e funções de cálculo
-- **[🎯 Regras de Teste](regras-teste.md)** - Princípios fundamentais e regra crítica sobre lógica interna
+- **[✅ Casos de Teste Obrigatórios](casos-obrigatorios)** - Para helper functions e funções de cálculo
+- **[🎯 Regras de Teste](regras-teste)** - Princípios fundamentais e regra crítica sobre lógica interna
 
 ### Dicas e Integração
 
-- **[💡 Dicas](dicas.md)** - Boas práticas e checklist de implementação
-- **[🧪 Testes de Integração](integracao/testes-integracao.md)** - Testes End-to-End
-- **[📖 Benefícios](beneficios.md)** - Por que testar?
+- **[💡 Dicas](dicas)** - Boas práticas e checklist de implementação
+- **[🧪 Testes de Integração](integracao/testes-integracao)** - Testes End-to-End
+- **[📖 Benefícios](beneficios)** - Por que testar?
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Guias TDD](../index.md)
-- [📚 Referências Oficiais](referencias.md)
+- [📚 Guias TDD](../index)
+- [📚 Referências Oficiais](referencias)
 
 ---
 

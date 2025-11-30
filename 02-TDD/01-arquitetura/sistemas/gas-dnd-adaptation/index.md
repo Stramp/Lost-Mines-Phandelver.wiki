@@ -33,17 +33,17 @@
 
 ## 📖 Documentação
 
-- **[Visão Geral](visao-geral.md)** - RPG de Mesa vs Jogo Digital
-- **[Conceitos Fundamentais](conceitos-fundamentais.md)** - Os 3 Pilares do GAS
-- **[Fluxos Práticos](fluxos-praticos.md)** - Exemplos do RPG de Mesa para o Jogo
-- **[Adaptação de Regras](adaptacao-regras.md)** - Como adaptar regras D&D 5e
-- **[Action RPG Combate](action-rpg-combate.md)** - Colisão Real e Combate
-- **[Condições e Efeitos](condicoes-efeitos.md)** - Sistema de Condições D&D 5e
-- **[Magias e Habilidades](magias-habilidades.md)** - Spellcasting e Habilidades de Classe
-- **[Multiplayer](multiplayer.md)** - Sincronização e Autoridade
+- **[Visão Geral](visao-geral)** - RPG de Mesa vs Jogo Digital
+- **[Conceitos Fundamentais](conceitos-fundamentais)** - Os 3 Pilares do GAS
+- **[Fluxos Práticos](fluxos-praticos)** - Exemplos do RPG de Mesa para o Jogo
+- **[Adaptação de Regras](adaptacao-regras)** - Como adaptar regras D&D 5e
+- **[Action RPG Combate](action-rpg-combate)** - Colisão Real e Combate
+- **[Condições e Efeitos](condicoes-efeitos)** - Sistema de Condições D&D 5e
+- **[Magias e Habilidades](magias-habilidades)** - Spellcasting e Habilidades de Classe
+- **[Multiplayer](multiplayer)** - Sincronização e Autoridade
 
 ---
 
-**Navegação:** [← Voltar para Sistemas](../index.md) | [→ Visão Geral](visao-geral.md)
+**Navegação:** [← Voltar para Sistemas](../index) | [→ Visão Geral](visao-geral)
 
 **Última atualização:** 2024-12-27

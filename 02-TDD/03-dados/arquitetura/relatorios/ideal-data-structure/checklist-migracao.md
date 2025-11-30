@@ -50,8 +50,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [📊 Comparação: Antes vs Depois](./comparacao-antes-depois.md)
+- [📚 Relatório - Índice](./index)
+- [📊 Comparação: Antes vs Depois](./comparacao-antes-depois)
 
 ---
 

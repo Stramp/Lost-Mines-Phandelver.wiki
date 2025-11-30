@@ -62,6 +62,6 @@ TArray<FName> Inventory;
 
 ---
 
-**Navegação:** [← Unreal Engine Cheatsheet](cheatsheet-unreal.md) | [→ UFUNCTION Cheatsheet](cheatsheet-ufunction.md)
+**Navegação:** [← Unreal Engine Cheatsheet](cheatsheet-unreal) | [→ UFUNCTION Cheatsheet](cheatsheet-ufunction)
 
 **Última atualização:** 2024-12-27

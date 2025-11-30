@@ -99,12 +99,12 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação</b></summary>
 
 > - [D&D 5e Player's Handbook](https://www.dndbeyond.com/sources/phb)
-> - [Algoritmos D&D](../../04-regras-dnd/index.md) - Algoritmos técnicos
+> - [Algoritmos D&D](../../04-regras-dnd/index) - Algoritmos técnicos
 
 </details>
 
 ---
 
-**Navegação:** [← UFUNCTION Cheatsheet](cheatsheet-ufunction.md) | [→ Exemplos Comuns](exemplos-comuns.md)
+**Navegação:** [← UFUNCTION Cheatsheet](cheatsheet-ufunction) | [→ Exemplos Comuns](exemplos-comuns)
 
 **Última atualização:** 2024-12-27

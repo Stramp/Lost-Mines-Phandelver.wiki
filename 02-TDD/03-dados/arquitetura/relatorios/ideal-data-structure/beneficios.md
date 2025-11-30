@@ -12,9 +12,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [📊 Comparação: Antes vs Depois](./comparacao-antes-depois.md)
-- [🎯 Prioridade de Implementação](./prioridade-implementacao.md)
+- [📚 Relatório - Índice](./index)
+- [📊 Comparação: Antes vs Depois](./comparacao-antes-depois)
+- [🎯 Prioridade de Implementação](./prioridade-implementacao)
 
 ---
 

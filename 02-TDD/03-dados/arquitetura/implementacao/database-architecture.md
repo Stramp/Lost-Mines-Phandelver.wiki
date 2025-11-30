@@ -17,9 +17,9 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index.md)** - Regras implementadas no sistema
-> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation.md)** - Como D&D 5e é adaptado para GAS
-> - **[Ideal Data Structure Report](ideal-data-structure-report.md)** - Análise completa e recomendações
+> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
+> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
+> - **[Ideal Data Structure Report](ideal-data-structure-report)** - Análise completa e recomendações
 >
 </details>
 ---
@@ -367,9 +367,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Arquitetura Completa](../architecture.md)** - Arquitetura geral do projeto
-> - **[Estrutura de Dados Ideal](./ideal-data-structure-report.md)** - Relatório completo da estrutura ideal
-> - **[Guia de Data Tables](../guides/data-tables/data-tables.md)** - Como usar Data Tables
+> - **[Arquitetura Completa](../architecture)** - Arquitetura geral do projeto
+> - **[Estrutura de Dados Ideal](./ideal-data-structure-report)** - Relatório completo da estrutura ideal
+> - **[Guia de Data Tables](../guides/data-tables/data-tables)** - Como usar Data Tables
 > - **[Gameplay Tags (Epic Games)](https://docs.unrealengine.com/5.3/en-US/gameplay-tags-in-unreal-engine/)** - Documentação oficial
 > - **[FDataTableRowHandle (Epic Games)](https://docs.unrealengine.com/5.3/en-US/data-table-row-handle-in-unreal-engine/)** - Documentação oficial
 >

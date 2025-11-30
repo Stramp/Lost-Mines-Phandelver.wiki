@@ -36,4 +36,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: Áudio](../08-audio/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Áudio](../08-audio/index)

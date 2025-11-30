@@ -87,4 +87,4 @@ Sildar é um veterano guerreiro da Guilda dos Lordes que acompanha Gundren em su
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

@@ -13,10 +13,10 @@
 
 ## Navegação
 
-- [7.1. Wireframes](wireframes.md)
-- [7.2. Fluxo de Navegação (Screen Flow)](fluxo-navegacao.md)
-- [7.3. Feedback Visual e Sonoro](feedback-visual.md)
+- [7.1. Wireframes](wireframes)
+- [7.2. Fluxo de Navegação (Screen Flow)](fluxo-navegacao)
+- [7.3. Feedback Visual e Sonoro](feedback-visual)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Level Design](../06-level-design/index.md) | [→ Próxima Seção: Áudio](../08-audio/index.md)
+**Navegação Principal:** [← Seção Anterior: Level Design](../06-level-design/index) | [→ Próxima Seção: Áudio](../08-audio/index)

@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27
 
-**Baseado em:** [Plano de Execução Solo](../04-Planning/plano-execucao-solo.md) e [Metodologia Personal Kanban + Espiral](../04-Planning/metodologia/personal-kanban-espiral.md)
+**Baseado em:** [Plano de Execução Solo](../04-Planning/plano-execucao-solo) e [Metodologia Personal Kanban + Espiral](../04-Planning/metodologia/personal-kanban-espiral)
 
 ---
 
@@ -201,10 +201,10 @@ Após MVP funcionar, expandir gradualmente.
 
 ## 📚 Referências
 
-- [Índice de Ciclos](../00-indice-ciclos.md) - Lista completa de todos os ciclos
-- [Estrutura de Organização](ESTRUTURA.md) - Documentação detalhada da estrutura de pastas
-- [Plano de Execução Solo](../04-Planning/plano-execucao-solo.md) - Lista completa de micro-tarefas
-- [Metodologia Personal Kanban + Espiral](../04-Planning/metodologia/personal-kanban-espiral.md) - Metodologia aplicada
+- [Índice de Ciclos](../00-indice-ciclos) - Lista completa de todos os ciclos
+- [Estrutura de Organização](ESTRUTURA) - Documentação detalhada da estrutura de pastas
+- [Plano de Execução Solo](../04-Planning/plano-execucao-solo) - Lista completa de micro-tarefas
+- [Metodologia Personal Kanban + Espiral](../04-Planning/metodologia/personal-kanban-espiral) - Metodologia aplicada
 
 ---
 

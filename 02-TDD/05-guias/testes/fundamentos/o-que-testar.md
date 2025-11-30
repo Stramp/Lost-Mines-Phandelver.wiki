@@ -41,9 +41,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index.md)
-- [🏗️ Estrutura de Testes](./estrutura-testes.md)
-- [💻 Padrões de Teste](./padroes-teste.md)
+- [📚 Guia de Testes - Índice](../index)
+- [🏗️ Estrutura de Testes](./estrutura-testes)
+- [💻 Padrões de Teste](./padroes-teste)
 
 ---
 

@@ -230,7 +230,7 @@
 > **Importante:** Antes de criar personagens, você precisa configurar os Data Tables.
 >
 
-> **📖 Para instruções completas, veja [docs/technical/guides/data-tables-setup.md](data-tables-setup.md)**
+> **📖 Para instruções completas, veja [docs/technical/guides/data-tables-setup.md](data-tables-setup)**
 >
 > **Resumo rápido:**
 >
@@ -289,7 +289,7 @@
     2. Substitua pelos seus caminhos reais
     3. Use variáveis de ambiente se preferir
 
-    **📖 Para mais troubleshooting, veja [docs/technical/guides/workflows/troubleshooting.md](../workflows/troubleshooting.md)**
+    **📖 Para mais troubleshooting, veja [docs/technical/guides/workflows/troubleshooting.md](../workflows/troubleshooting)**
 
 ---
 
@@ -323,11 +323,11 @@
 > Após completar o setup:
 >
 
-> 1. **Leia o [Guia de Início Rápido](getting-started.md)** - Criar primeiro personagem
-> 2. **Configure Data Tables** - [Guia de Data Tables](data-tables-setup.md)
-> 3. **Explore a Arquitetura** - [ARCHITECTURE.md](../../../ARCHITECTURE.md)
-> 4. **Execute Testes** - [Guia de Testes](../testing/testing.md)
+> 1. **Leia o [Guia de Início Rápido](getting-started)** - Criar primeiro personagem
+> 2. **Configure Data Tables** - [Guia de Data Tables](data-tables-setup)
+> 3. **Explore a Arquitetura** - [ARCHITECTURE.md](../../../ARCHITECTURE)
+> 4. **Execute Testes** - [Guia de Testes](../testing/testing)
 >
-> **📖 Para documentação completa, veja [docs/index.md](../../index.md)**
+> **📖 Para documentação completa, veja [docs/index.md](../../index)**
 >
 </details>

@@ -51,6 +51,6 @@ private:
 
 ---
 
-**Navegação:** [← Camada 1](layer-1-data-assets.md) | [→ Camada 3](layer-3-runtime-data.md)
+**Navegação:** [← Camada 1](layer-1-data-assets) | [→ Camada 3](layer-3-runtime-data)
 
 **Última atualização:** 2024-12-27

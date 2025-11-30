@@ -100,4 +100,4 @@ Reidoth é um druida ancião que vive em Thundertree, uma cidade abandonada que 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

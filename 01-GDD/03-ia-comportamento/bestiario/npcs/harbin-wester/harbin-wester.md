@@ -77,4 +77,4 @@ Harbin é o prefeito de Phandalin, mas é completamente ineficiente e covarde. E
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

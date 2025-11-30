@@ -49,6 +49,6 @@ Em uma sessão de RPG de mesa, temos três elementos principais:
 
 ---
 
-**Navegação:** [← Índice](index.md) | [→ Conceitos Fundamentais](conceitos-fundamentais.md)
+**Navegação:** [← Índice](index) | [→ Conceitos Fundamentais](conceitos-fundamentais)
 
 **Última atualização:** 2024-12-27

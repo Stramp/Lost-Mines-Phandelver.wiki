@@ -50,9 +50,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index.md)
-- [🎯 Padrão AAA](./padrao-aaa.md)
-- [🎯 Regras de Teste](./regras-teste.md)
+- [📚 Guia de Testes - Índice](./index)
+- [🎯 Padrão AAA](./padrao-aaa)
+- [🎯 Regras de Teste](./regras-teste)
 
 ---
 

@@ -239,14 +239,14 @@ int32 AC = CalculateAC(CharacterData);
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Damage Calculation Algorithm](damage-calculation-algorithm.md) - Algoritmo de dano
-> - [Attack Roll Algorithm](attack-roll-algorithm.md) - Algoritmo de ataque
+> - [Damage Calculation Algorithm](damage-calculation-algorithm) - Algoritmo de dano
+> - [Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo de ataque
 > - [Pseudocódigo de Combate](../../../08-pseudocodigo/combate/) - Implementação técnica
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index.md) | [→ Damage Calculation](damage-calculation-algorithm.md)
+**Navegação:** [← Voltar](index) | [→ Damage Calculation](damage-calculation-algorithm)
 
 **Última atualização:** 2024-12-27

@@ -81,7 +81,7 @@
     ✅ Todos os dados estão válidos
     ```
 
-    **📖 Para guia passo a passo, veja [getting-started.md](getting-started.md)**
+    **📖 Para guia passo a passo, veja [getting-started.md](getting-started)**
 
 ---
 
@@ -137,7 +137,7 @@
     Total: 27 pontos ✅
     ```
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/point-buy.md](../../../03 - TDD/dnd-rules/point-buy.md)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/point-buy.md](../../../03 - TDD/dnd-rules/point-buy)**
 
 ---
 
@@ -186,7 +186,7 @@
     - Calcula features disponíveis
     - Calcula proficiências combinadas
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/multiclassing.md](../../../03 - TDD/dnd-rules/multiclassing.md)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/multiclassing.md](../../../03 - TDD/dnd-rules/multiclassing)**
 
 ---
 
@@ -231,7 +231,7 @@
     - Feat adicionado às features disponíveis
     - Skill adicionado às proficiências
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/races.md](../../../03 - TDD/dnd-rules/races.md)**
+    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/races.md](../../../03 - TDD/dnd-rules/races)**
 
 ---
 
@@ -305,7 +305,7 @@
 > ```
 >
 
-> **📖 Para diagramas completos, veja [ARCHITECTURE.md](../../../ARCHITECTURE.md)**
+> **📖 Para diagramas completos, veja [ARCHITECTURE.md](../../../ARCHITECTURE)**
 >
 </details>
 ---
@@ -346,7 +346,7 @@
     - Wizard Level 1
     5. Resultado: Total Level 2, features de ambas as classes
 
-    **📖 Para mais exemplos, veja [getting-started.md](getting-started.md)**
+    **📖 Para mais exemplos, veja [getting-started.md](getting-started)**
 
 ---
 
@@ -355,9 +355,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](getting-started.md)** - Criar primeiro personagem
-> - **[Arquitetura](../../architecture.md)** - Como os fluxos se integram
-> - **[API Reference](../../api.md)** - Classes e métodos usados nos fluxos
+> - **[Guia de Início Rápido](getting-started)** - Criar primeiro personagem
+> - **[Arquitetura](../../architecture)** - Como os fluxos se integram
+> - **[API Reference](../../api)** - Classes e métodos usados nos fluxos
 > - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais
 >
 

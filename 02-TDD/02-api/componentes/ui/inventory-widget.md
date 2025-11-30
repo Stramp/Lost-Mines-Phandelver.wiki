@@ -141,9 +141,9 @@ void UInventoryWidget::RefreshInventory()
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Inventário](../../../01-GDD/02-mecanicas/inventario.md)** - Regras de inventário D&D 5e
-> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index.md)** - Design de interface
-> - **[GDD: Wireframes](../../../01-GDD/07-ui-ux/wireframes.md)** - Esboços de UI
+> - **[GDD: Sistema de Inventário](../../../01-GDD/02-mecanicas/inventario)** - Regras de inventário D&D 5e
+> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index)** - Design de interface
+> - **[GDD: Wireframes](../../../01-GDD/07-ui-ux/wireframes)** - Esboços de UI
 >
 > **Separação de Responsabilidades:**
 >
@@ -155,13 +155,13 @@ void UInventoryWidget::RefreshInventory()
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Componentes Relacionados</b></summary>
 
-> - **[CharacterDataComponent](../character-data-component/index.md)** - Componente que armazena dados de inventário
-> - **[Data Tables - Items](../../../05-guias/data-tables/index.md)** - Data Tables de itens
+> - **[CharacterDataComponent](../character-data-component/index)** - Componente que armazena dados de inventário
+> - **[Data Tables - Items](../../../05-guias/data-tables/index)** - Data Tables de itens
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index.md) | [→ HUD Widget](hud-widget.md)
+**Navegação:** [← Voltar](index) | [→ HUD Widget](hud-widget)
 
 **Última atualização:** 2024-12-27

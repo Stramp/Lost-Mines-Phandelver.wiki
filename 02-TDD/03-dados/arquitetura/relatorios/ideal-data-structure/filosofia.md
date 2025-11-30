@@ -36,8 +36,8 @@ Ao invés de um JSON profundo e aninhado (que o importador do Unreal odeia e que
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [📊 Análise dos JSONs Existentes](./analise-jsons-existentes.md)
+- [📚 Relatório - Índice](./index)
+- [📊 Análise dos JSONs Existentes](./analise-jsons-existentes)
 
 ---
 

@@ -33,4 +33,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Música Dinâmica](musica-dinamica.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Música Dinâmica](musica-dinamica)

@@ -151,7 +151,7 @@
 > > - [ ] Sistema de Fichas
 > > - [ ] Sistema de Dados Runtime
 > >
-> > **📖 Especificações Técnicas:** Ver [Components Implementation (TDD)](../../02-TDD/08-pseudocodigo/componentes/components.md)
+> > **📖 Especificações Técnicas:** Ver [Components Implementation (TDD)](../../02-TDD/08-pseudocodigo/componentes/components)
 > > - [ ] Sistema Point Buy
 > > - [ ] Sistema Race Bonus
 > > - [ ] Sistema Multiclassing
@@ -459,59 +459,59 @@
 
 > Este GDD está organizado em módulos. Navegue pelas seções abaixo para acessar cada parte do documento.
 >
-> **1. [Visão Geral e Identidade do Projeto](01-visao-identidade/index.md)**
+> **1. [Visão Geral e Identidade do Projeto](01-visao-identidade/index)**
 >
-> - [1.1. Conceito e Gênero](01-visao-identidade/conceito-genero.md)
-> - [1.2. Público-Alvo e Personas](01-visao-identidade/publico-alvo.md)
-> - [1.3. Pilares de Design](01-visao-identidade/pilares-design.md)
-> - [1.4. Plataforma e Escopo](01-visao-identidade/plataforma-escopo.md)
+> - [1.1. Conceito e Gênero](01-visao-identidade/conceito-genero)
+> - [1.2. Público-Alvo e Personas](01-visao-identidade/publico-alvo)
+> - [1.3. Pilares de Design](01-visao-identidade/pilares-design)
+> - [1.4. Plataforma e Escopo](01-visao-identidade/plataforma-escopo)
 >
-> **2. [Mecânicas de Jogo (Game Mechanics)](02-mecanicas/index.md)**
+> **2. [Mecânicas de Jogo (Game Mechanics)](02-mecanicas/index)**
 >
-> - [2.1. Core Loop (Loop Central)](02-mecanicas/core-loop.md)
-> - [2.2. Sistemas de Personagem](02-mecanicas/sistemas-personagem.md)
-> - [2.3. Sistema de Combate](02-mecanicas/sistema-combate.md)
-> - [2.4. Sistema de Equipamentos](02-mecanicas/equipamentos.md)
-> - [2.5. Controles e Inputs](02-mecanicas/controles-inputs.md)
-> - [2.6. Física e Interação](02-mecanicas/fisica-interacao.md)
+> - [2.1. Core Loop (Loop Central)](02-mecanicas/core-loop)
+> - [2.2. Sistemas de Personagem](02-mecanicas/sistemas-personagem)
+> - [2.3. Sistema de Combate](02-mecanicas/sistema-combate)
+> - [2.4. Sistema de Equipamentos](02-mecanicas/equipamentos)
+> - [2.5. Controles e Inputs](02-mecanicas/controles-inputs)
+> - [2.6. Física e Interação](02-mecanicas/fisica-interacao)
 >
-> **3. [Inteligência Artificial e Comportamento de Entidades](03-ia-comportamento/index.md)**
+> **3. [Inteligência Artificial e Comportamento de Entidades](03-ia-comportamento/index)**
 >
-> - [3.1. Bestiário](03-ia-comportamento/bestiario.md)
-> - [3.2. Máquinas de Estados Finitos (FSM)](03-ia-comportamento/fsm.md)
+> - [3.1. Bestiário](03-ia-comportamento/bestiario)
+> - [3.2. Máquinas de Estados Finitos (FSM)](03-ia-comportamento/fsm)
 >
-> **4. [Narrativa e Worldbuilding](04-narrativa/index.md)**
+> **4. [Narrativa e Worldbuilding](04-narrativa/index)**
 >
-> - [4.1. Sinopse e Plot](04-narrativa/sinopse-plot.md)
-> - [4.2. Personagens](04-narrativa/personagens.md)
-> - [4.3. Ramificações e Decisões](04-narrativa/ramificacoes-decisoes.md)
-> - [4.4. Ambientação (Setting)](04-narrativa/ambientacao.md)
+> - [4.1. Sinopse e Plot](04-narrativa/sinopse-plot)
+> - [4.2. Personagens](04-narrativa/personagens)
+> - [4.3. Ramificações e Decisões](04-narrativa/ramificacoes-decisoes)
+> - [4.4. Ambientação (Setting)](04-narrativa/ambientacao)
 >
-> **5. [Economia do Jogo e Progressão](05-economia/index.md)**
+> **5. [Economia do Jogo e Progressão](05-economia/index)**
 >
-> - [5.1. Fontes e Drenos (Sources and Sinks)](05-economia/fontes-drenos.md)
-> - [5.2. Tabelas de Loot](05-economia/tabelas-loot.md)
-> - [5.3. Monetização](05-economia/monetizacao.md)
+> - [5.1. Fontes e Drenos (Sources and Sinks)](05-economia/fontes-drenos)
+> - [5.2. Tabelas de Loot](05-economia/tabelas-loot)
+> - [5.3. Monetização](05-economia/monetizacao)
 >
-> **6. [Design de Níveis (Level Design)](06-level-design/index.md)**
+> **6. [Design de Níveis (Level Design)](06-level-design/index)**
 >
-> - [6.1. Lista de Níveis](06-level-design/lista-niveis.md)
-> - [6.2. Layouts e Mapas](06-level-design/layouts-mapas.md)
-> - [6.3. Ritmo e Fluxo (Pacing)](06-level-design/ritmo-pacing.md)
+> - [6.1. Lista de Níveis](06-level-design/lista-niveis)
+> - [6.2. Layouts e Mapas](06-level-design/layouts-mapas)
+> - [6.3. Ritmo e Fluxo (Pacing)](06-level-design/ritmo-pacing)
 >
-> **7. [Interface de Usuário (UI/UX)](07-ui-ux/index.md)**
+> **7. [Interface de Usuário (UI/UX)](07-ui-ux/index)**
 >
-> - [7.1. Wireframes](07-ui-ux/wireframes.md)
-> - [7.2. Fluxo de Navegação (Screen Flow)](07-ui-ux/fluxo-navegacao.md)
-> - [7.3. Feedback Visual e Sonoro](07-ui-ux/feedback-visual.md)
+> - [7.1. Wireframes](07-ui-ux/wireframes)
+> - [7.2. Fluxo de Navegação (Screen Flow)](07-ui-ux/fluxo-navegacao)
+> - [7.3. Feedback Visual e Sonoro](07-ui-ux/feedback-visual)
 >
-> **8. [Áudio e Sonoplastia](08-audio/index.md)**
+> **8. [Áudio e Sonoplastia](08-audio/index)**
 >
-> - [8.1. Lista de Assets](08-audio/lista-assets.md)
-> - [8.2. Música Dinâmica](08-audio/musica-dinamica.md)
-> - [8.3. Prioridades de Áudio](08-audio/prioridades.md)
+> - [8.1. Lista de Assets](08-audio/lista-assets)
+> - [8.2. Música Dinâmica](08-audio/musica-dinamica)
+> - [8.3. Prioridades de Áudio](08-audio/prioridades)
 >
-> **9. [Referências e Documentação Relacionada](09-referencias/index.md)**
+> **9. [Referências e Documentação Relacionada](09-referencias/index)**
 
 </details>
 
@@ -524,22 +524,22 @@
 
 > **Documentos Principais:**
 >
-> - [📝 Visão do Projeto](parte1-visao-projeto.md) - High Concept e visão de alto nível
-> - [📊 Dashboard](dashboard-template.md) - Este documento (visão geral e status)
+> - [📝 Visão do Projeto](parte1-visao-projeto) - High Concept e visão de alto nível
+> - [📊 Dashboard](dashboard-template) - Este documento (visão geral e status)
 >
 > **Bancos de Dados Relacionais:**
 >
-> - [🗄️ Bancos de Dados](banco-dados/index.md) - Índice dos bancos relacionais
-> - [🎮 Banco de Mecânicas](banco-dados/banco-mecanicas.md) - Lista de todas as mecânicas planejadas
-> - [🎨 Banco de Assets](banco-dados/banco-assets.md) - Lista de arte, som e scripts necessários
-> - [📚 Banco de Lore & Mundo](banco-dados/banco-lore-mundo.md) - Personagens, locais, eventos da campanha
+> - [🗄️ Bancos de Dados](banco-dados/index) - Índice dos bancos relacionais
+> - [🎮 Banco de Mecânicas](banco-dados/banco-mecanicas) - Lista de todas as mecânicas planejadas
+> - [🎨 Banco de Assets](banco-dados/banco-assets) - Lista de arte, som e scripts necessários
+> - [📚 Banco de Lore & Mundo](banco-dados/banco-lore-mundo) - Personagens, locais, eventos da campanha
 >
 > **Documentação Técnica:**
 >
-> - [📖 Arquitetura Técnica](../../02-TDD/01-arquitetura/principios/architecture.md) - Detalhes técnicos de implementação
-> - [⚔️ Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index.md) - Documentação algorítmica das regras
-> - [📅 Roadmap](../../04-Planning/roadmap/Roadmap.md) - Fases de desenvolvimento
-> - [📖 Compêndio de Arquitetura](../../Estudos/compendio-arquitetura-design-jogos.md)
+> - [📖 Arquitetura Técnica](../../02-TDD/01-arquitetura/principios/architecture) - Detalhes técnicos de implementação
+> - [⚔️ Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index) - Documentação algorítmica das regras
+> - [📅 Roadmap](../../04-Planning/roadmap/Roadmap) - Fases de desenvolvimento
+> - [📖 Compêndio de Arquitetura](../../Estudos/compendio-arquitetura-design-jogos)
 
 </details>
 

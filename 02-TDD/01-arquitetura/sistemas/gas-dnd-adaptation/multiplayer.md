@@ -139,6 +139,6 @@
 
 ---
 
-**Navegação:** [← Magias e Habilidades](magias-habilidades.md) | [→ Voltar para Índice](index.md)
+**Navegação:** [← Magias e Habilidades](magias-habilidades) | [→ Voltar para Índice](index)
 
 **Última atualização:** 2024-12-27

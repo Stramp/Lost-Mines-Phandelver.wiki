@@ -93,6 +93,6 @@
 
 ---
 
-**Navegação:** [← Fluxos Práticos](fluxos-praticos.md) | [→ Action RPG Combate](action-rpg-combate.md)
+**Navegação:** [← Fluxos Práticos](fluxos-praticos) | [→ Action RPG Combate](action-rpg-combate)
 
 **Última atualização:** 2024-12-27

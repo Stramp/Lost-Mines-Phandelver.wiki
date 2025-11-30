@@ -13,11 +13,11 @@
 
 ## Navegação
 
-- [3.1. Arquitetura de Dados](arquitetura/implementacao/index.md)
+- [3.1. Arquitetura de Dados](arquitetura/implementacao/index)
   - [Relatórios](arquitetura/relatorios/)
   - [Implementação](arquitetura/implementacao/)
   - [Revisões](arquitetura/revisoes/)
-- [3.2. Data Tables](data-tables/index.md)
+- [3.2. Data Tables](data-tables/index)
   - [Personagem](data-tables/personagem/)
   - [Combate](data-tables/combate/)
   - [Magia](data-tables/magia/)
@@ -25,7 +25,7 @@
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: API](../02-api/index.md) | [→ Próxima Seção: Guias](../05-guias/index.md)
+**Navegação Principal:** [← Seção Anterior: API](../02-api/index) | [→ Próxima Seção: Guias](../05-guias/index)
 
 ---
 

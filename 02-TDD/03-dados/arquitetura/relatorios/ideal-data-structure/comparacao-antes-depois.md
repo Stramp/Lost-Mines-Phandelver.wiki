@@ -14,9 +14,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [✅ Checklist de Migração](./checklist-migracao.md)
-- [📖 Benefícios](./beneficios.md)
+- [📚 Relatório - Índice](./index)
+- [✅ Checklist de Migração](./checklist-migracao)
+- [📖 Benefícios](./beneficios)
 
 ---
 

@@ -4,21 +4,21 @@ As tabelas principais contêm dados de personagem e gameplay que referenciam as 
 
 ## 📋 Tabelas Principais
 
-1. **[RaceDataTable](race-datatable.md)** - Raças e sub-raças
-2. **[ClassDataTable](class-datatable.md)** - Classes e progressão
-3. **[BackgroundDataTable](background-datatable.md)** - Backgrounds
-4. **[FeatDataTable](feat-datatable.md)** - Feats
-5. **[FeatureDataTable](feature-datatable.md)** - Features
-6. **[ProficiencyDataTable](proficiency-datatable.md)** - Proficiências
-7. **[ItemDataTable](item-datatable.md)** - Itens
+1. **[RaceDataTable](race-datatable)** - Raças e sub-raças
+2. **[ClassDataTable](class-datatable)** - Classes e progressão
+3. **[BackgroundDataTable](background-datatable)** - Backgrounds
+4. **[FeatDataTable](feat-datatable)** - Feats
+5. **[FeatureDataTable](feature-datatable)** - Features
+6. **[ProficiencyDataTable](proficiency-datatable)** - Proficiências
+7. **[ItemDataTable](item-datatable)** - Itens
 
 ---
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](../index.md)
-- [📊 Estrutura Ideal](../estrutura-ideal.md)
-- [📊 Tabelas de Referência](../tabelas-referencia/index.md)
+- [📚 Relatório - Índice](../index)
+- [📊 Estrutura Ideal](../estrutura-ideal)
+- [📊 Tabelas de Referência](../tabelas-referencia/index)
 
 ---
 

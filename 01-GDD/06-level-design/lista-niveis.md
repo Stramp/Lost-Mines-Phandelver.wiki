@@ -28,4 +28,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Layouts e Mapas](layouts-mapas.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Layouts e Mapas](layouts-mapas)

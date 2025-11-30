@@ -32,11 +32,11 @@
 
 > Criaturas humanoides que aparecem na campanha.
 >
-> - [**Goblin**](bestiario/humanoides/goblin/goblin.md) - HP 7, AC 15, Comportamento: Agressivo (Emboscada)
-> - [**Bugbear**](bestiario/humanoides/bugbear/bugbear.md) - HP 27, AC 16, Comportamento: Agressivo (Líder)
-> - [**Orc**](bestiario/humanoides/orc/orc.md) - HP 15, AC 13, Comportamento: Agressivo (Berserker)
-> - [**Doppelganger**](bestiario/humanoides/doppelganger/doppelganger.md) - HP 52, AC 14, Comportamento: Tático (Infiltração)
-> - [**Redbrand (Bandido)**](bestiario/humanoides/redbrand/redbrand.md) - HP 16, AC 14, Comportamento: Agressivo (Gangue)
+> - [**Goblin**](bestiario/humanoides/goblin/goblin) - HP 7, AC 15, Comportamento: Agressivo (Emboscada)
+> - [**Bugbear**](bestiario/humanoides/bugbear/bugbear) - HP 27, AC 16, Comportamento: Agressivo (Líder)
+> - [**Orc**](bestiario/humanoides/orc/orc) - HP 15, AC 13, Comportamento: Agressivo (Berserker)
+> - [**Doppelganger**](bestiario/humanoides/doppelganger/doppelganger) - HP 52, AC 14, Comportamento: Tático (Infiltração)
+> - [**Redbrand (Bandido)**](bestiario/humanoides/redbrand/redbrand) - HP 16, AC 14, Comportamento: Agressivo (Gangue)
 >
 >___
 
@@ -49,10 +49,10 @@
 
 > Criaturas mortas-vivas animadas por magia.
 >
-> - [**Zombie**](bestiario/mortos-vivos/zombie/zombie.md) - HP 22, AC 8, Comportamento: Agressivo (Persistente)
-> - [**Skeleton (Esqueleto)**](bestiario/mortos-vivos/skeleton/skeleton.md) - HP 13, AC 13, Comportamento: Agressivo (Ranged/Melee)
-> - [**Ghoul**](bestiario/mortos-vivos/ghoul/ghoul.md) - HP 22, AC 12, Comportamento: Agressivo (Paralisador)
-> - [**Flameskull (Caveira Flamejante)**](bestiario/mortos-vivos/flameskull/flameskull.md) - HP 40, AC 13, Comportamento: Tático (Mágico)
+> - [**Zombie**](bestiario/mortos-vivos/zombie/zombie) - HP 22, AC 8, Comportamento: Agressivo (Persistente)
+> - [**Skeleton (Esqueleto)**](bestiario/mortos-vivos/skeleton/skeleton) - HP 13, AC 13, Comportamento: Agressivo (Ranged/Melee)
+> - [**Ghoul**](bestiario/mortos-vivos/ghoul/ghoul) - HP 22, AC 12, Comportamento: Agressivo (Paralisador)
+> - [**Flameskull (Caveira Flamejante)**](bestiario/mortos-vivos/flameskull/flameskull) - HP 40, AC 13, Comportamento: Tático (Mágico)
 >
 >___
 
@@ -65,7 +65,7 @@
 
 > Criaturas estranhas e mágicas.
 >
-> - [**Nothic**](bestiario/aberracoes/nothic/nothic.md) - HP 45, AC 15, Comportamento: Tático (Mágico)
+> - [**Nothic**](bestiario/aberracoes/nothic/nothic) - HP 45, AC 15, Comportamento: Tático (Mágico)
 >
 >___
 
@@ -78,7 +78,7 @@
 
 > Dragões poderosos encontrados na campanha.
 >
-> - [**Green Dragon (Venomfang)**](bestiario/dragoes/green-dragon/green-dragon.md) - HP 136, AC 18, Comportamento: Tático (Boss)
+> - [**Green Dragon (Venomfang)**](bestiario/dragoes/green-dragon/green-dragon) - HP 136, AC 18, Comportamento: Tático (Boss)
 >
 >___
 
@@ -91,8 +91,8 @@
 
 > Plantas animadas e hostis.
 >
-> - [**Twig Blight**](bestiario/plantas/twig-blight/twig-blight.md) - HP 4, AC 13, Comportamento: Emboscada (Agressivo)
-> - [**Needle Blight**](bestiario/plantas/needle-blight/needle-blight.md) - HP 11, AC 12, Comportamento: Agressivo (Ranged/Melee)
+> - [**Twig Blight**](bestiario/plantas/twig-blight/twig-blight) - HP 4, AC 13, Comportamento: Emboscada (Agressivo)
+> - [**Needle Blight**](bestiario/plantas/needle-blight/needle-blight) - HP 11, AC 12, Comportamento: Agressivo (Ranged/Melee)
 >
 >___
 
@@ -105,8 +105,8 @@
 
 > Criaturas monstruosas diversas.
 >
-> - [**Stirge**](bestiario/monstruosidades/stirge/stirge.md) - HP 2, AC 14, Comportamento: Agressivo (Parasita)
-> - [**Giant Spider (Aranha Gigante)**](bestiario/monstruosidades/giant-spider/giant-spider.md) - HP 26, AC 14, Comportamento: Emboscada (Agressivo)
+> - [**Stirge**](bestiario/monstruosidades/stirge/stirge) - HP 2, AC 14, Comportamento: Agressivo (Parasita)
+> - [**Giant Spider (Aranha Gigante)**](bestiario/monstruosidades/giant-spider/giant-spider) - HP 26, AC 14, Comportamento: Emboscada (Agressivo)
 >
 >___
 
@@ -119,7 +119,7 @@
 
 > Criaturas gelatinosas e ácidas.
 >
-> - [**Ochre Jelly**](bestiario/oozes/ochre-jelly/ochre-jelly.md) - HP 45, AC 8, Comportamento: Agressivo (Persistente)
+> - [**Ochre Jelly**](bestiario/oozes/ochre-jelly/ochre-jelly) - HP 45, AC 8, Comportamento: Agressivo (Persistente)
 >
 >___
 
@@ -132,15 +132,15 @@
 
 > Personagens não-jogadores importantes da campanha.
 >
-> - [**Gundren Busca-Rocha**](bestiario/npcs/gundren-busca-rocha/gundren-busca-rocha.md) - Anão mercador, contratante inicial
-> - [**Sildar Hallwinter**](bestiario/npcs/sildar-hallwinter/sildar-hallwinter.md) - Guerreiro da Guilda dos Lordes
-> - [**Iarno "Cajavidro" Albrek**](bestiario/npcs/iarno-cajavidro/iarno-cajavidro.md) - Mago, líder dos Redbrands
-> - [**Linene Graywind**](bestiario/npcs/linene-graywind/linene-graywind.md) - Proprietária do Empório Leão
-> - [**Harbin Wester**](bestiario/npcs/harbin-wester/harbin-wester.md) - Prefeito de Phandalin
-> - [**Daran Edermath**](bestiario/npcs/daran-edermath/daran-edermath.md) - Cavaleiro aposentado
-> - [**Sister Garaele**](bestiario/npcs/sister-garaele/sister-garaele.md) - Clériga de Tymora
-> - [**Qelline Alderleaf**](bestiario/npcs/qelline-alderleaf/qelline-alderleaf.md) - Halfling fazendeira
-> - [**Reidoth**](bestiario/npcs/reidoth/reidoth.md) - Druida de Thundertree
+> - [**Gundren Busca-Rocha**](bestiario/npcs/gundren-busca-rocha/gundren-busca-rocha) - Anão mercador, contratante inicial
+> - [**Sildar Hallwinter**](bestiario/npcs/sildar-hallwinter/sildar-hallwinter) - Guerreiro da Guilda dos Lordes
+> - [**Iarno "Cajavidro" Albrek**](bestiario/npcs/iarno-cajavidro/iarno-cajavidro) - Mago, líder dos Redbrands
+> - [**Linene Graywind**](bestiario/npcs/linene-graywind/linene-graywind) - Proprietária do Empório Leão
+> - [**Harbin Wester**](bestiario/npcs/harbin-wester/harbin-wester) - Prefeito de Phandalin
+> - [**Daran Edermath**](bestiario/npcs/daran-edermath/daran-edermath) - Cavaleiro aposentado
+> - [**Sister Garaele**](bestiario/npcs/sister-garaele/sister-garaele) - Clériga de Tymora
+> - [**Qelline Alderleaf**](bestiario/npcs/qelline-alderleaf/qelline-alderleaf) - Halfling fazendeira
+> - [**Reidoth**](bestiario/npcs/reidoth/reidoth) - Druida de Thundertree
 >
 >___
 
@@ -197,8 +197,8 @@
 >
 > > Criaturas de nível boss, encontros épicos.
 > >
-> > - [**Nezznar, o "Black Spider" (Aranha Negra)**](bestiario/humanoides/nezznar-black-spider/nezznar-black-spider.md) - HP 27, AC 12, Comportamento: Tático (Boss Final)
-> > - [**Green Dragon (Venomfang)**](bestiario/dragoes/green-dragon/green-dragon.md) - HP 136, AC 18, Comportamento: Tático (Boss)
+> > - [**Nezznar, o "Black Spider" (Aranha Negra)**](bestiario/humanoides/nezznar-black-spider/nezznar-black-spider) - HP 27, AC 12, Comportamento: Tático (Boss Final)
+> > - [**Green Dragon (Venomfang)**](bestiario/dragoes/green-dragon/green-dragon) - HP 136, AC 18, Comportamento: Tático (Boss)
 >
 > </details>
 >
@@ -244,4 +244,4 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Catálogo completo de inimigos da campanha Minas de Phandelver |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: FSM](fsm.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: FSM](fsm)

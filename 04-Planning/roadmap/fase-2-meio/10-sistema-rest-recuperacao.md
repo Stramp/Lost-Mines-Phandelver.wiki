@@ -22,8 +22,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Rest](../../../01-GDD/02-mecanicas/rest.md)
-- [Rest Algorithm](../../../02-TDD/04-regras-dnd/sistemas/rest-algorithm.md)
+- [Sistema de Rest](../../../01-GDD/02-mecanicas/rest)
+- [Rest Algorithm](../../../02-TDD/04-regras-dnd/sistemas/rest-algorithm)
 
 ---
 

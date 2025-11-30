@@ -26,6 +26,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](index.md) | [→ Visão Geral](visao-geral.md)
+**Navegação:** [← Índice](index) | [→ Visão Geral](visao-geral)
 
 **Última atualização:** 2024-12-27

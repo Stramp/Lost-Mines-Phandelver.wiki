@@ -40,7 +40,7 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture.md#data-driven)
-> - [Arquitetura de Dados](technical/data-architecture/database-architecture.md)
+> - [Arquitetura de Dados](technical/data-architecture/database-architecture)
 >
 > **Relacionado:** Data Tables, UDataAsset, Normalização, FDataTableRowHandle
 >
@@ -63,7 +63,7 @@ last_updated: 2024-12-27
 > **Onde encontrar:**
 >
 > - [Arquitetura Técnica](technical/architecture.md#component-based-architecture)
-> - [API Reference](technical/api.md)
+> - [API Reference](technical/api)
 >
 > **Relacionado:** UActorComponent, Separation of Concerns, Modularity, GAS
 >
@@ -85,7 +85,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/point-buy.md)
+> - [Regras D&D 5e](03 - TDD/dnd-rules/point-buy)
 > - [Workflows](technical/guides/workflows/workflows.md#point-buy-system)
 > - [API Reference](technical/api.md#point-buy-motor)
 >
@@ -109,7 +109,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/multiclassing.md)
+> - [Regras D&D 5e](03 - TDD/dnd-rules/multiclassing)
 > - [Workflows](technical/guides/workflows/workflows.md#multiclassing)
 > - [API Reference](technical/api.md#multiclass-motor)
 >
@@ -139,7 +139,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Adaptação D&D 5e + GAS](design/gas-dnd-adaptation.md)
+> - [Adaptação D&D 5e + GAS](design/gas-dnd-adaptation)
 > - [Arquitetura Técnica](technical/architecture.md#preparation-for-gas)
 >
 > **Relacionado:** UCharacterDataComponent, Feature Components, Attributes, Abilities
@@ -161,7 +161,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report.md)
+> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report)
 > - [Arquitetura Técnica](technical/architecture.md#data-oriented-design)
 >
 > **Relacionado:** ECS (Entity Component System), Performance, Memory Layout
@@ -182,7 +182,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report.md)
+> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report)
 > - [Arquitetura Técnica](technical/architecture.md#entity-component-system)
 >
 > **Relacionado:** Data-Oriented Design, Component-Based Architecture, Performance
@@ -206,8 +206,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture.md)
-> - [Estrutura de Dados Ideal](technical/data-architecture/ideal-data-structure-report.md)
+> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
+> - [Estrutura de Dados Ideal](technical/data-architecture/ideal-data-structure-report)
 >
 > **Relacionado:** FDataTableRowHandle, Gameplay Tags, Master Data, Referências Type-Safe
 >
@@ -230,7 +230,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md)
+> - [Arquitetura Técnica](technical/architecture)
 > - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Factory Pattern, Command Pattern, Template Method Pattern
@@ -252,7 +252,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md)
+> - [Arquitetura Técnica](technical/architecture)
 > - [CharacterSheetDataAssetInitializers](../Source/MyProject2/Characters/Data/Initializers/CharacterSheetDataAssetInitializers.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
@@ -273,7 +273,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md)
+> - [Arquitetura Técnica](technical/architecture)
 > - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Command Pattern
@@ -294,7 +294,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Guia Algorítmico](technical/guides/algorithmic/character-creation.md)
+> - [Guia Algorítmico](technical/guides/algorithmic/character-creation)
 > - [CharacterSheetCore](../Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
@@ -315,7 +315,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md)
+> - [Arquitetura Técnica](technical/architecture)
 > - [CharacterSheetDataAssetHandlers](../Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Factory Pattern
@@ -452,7 +452,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/ability-scores.md)
+> - [Regras D&D 5e](03 - TDD/dnd-rules/ability-scores)
 > - [API Reference](technical/api.md#ability-scores)
 >
 > **Relacionado:** Point Buy System, Modifiers, Saving Throws
@@ -498,7 +498,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/level-up.md)
+> - [Regras D&D 5e](03 - TDD/dnd-rules/level-up)
 > - [API Reference](technical/api.md#features)
 >
 > **Relacionado:** Class Features, Race Features, Feats
@@ -522,7 +522,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture.md)
+> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
 > - [API Reference](technical/api.md#datatablerowhandle)
 >
 > **Relacionado:** Data Tables, Normalização, Referências Type-Safe
@@ -544,7 +544,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture.md)
+> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
 > - [MyProject2Tags.ini](../Content/Data/GameplayTags/MyProject2Tags.ini)
 >
 > **Relacionado:** TypeTags, Categorização, FGameplayTagContainer
@@ -566,7 +566,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture.md)
+> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
 >
 > **Relacionado:** Soft References, Lazy Loading, Performance
 >
@@ -589,8 +589,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [TDD Complete Guide](technical/guides/tdd-complete-guide.md)
-> - [Testing Guide](technical/guides/testing/testing.md)
+> - [TDD Complete Guide](technical/guides/tdd-complete-guide)
+> - [Testing Guide](technical/guides/testing/testing)
 >
 > **Relacionado:** Unit Tests, Integration Tests, Clean Code
 >
@@ -610,7 +610,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Testing Guide](technical/guides/testing/testing.md)
+> - [Testing Guide](technical/guides/testing/testing)
 > - [Source/MyProject2/Utils/Tests/](../Source/MyProject2/Utils/Tests/)
 >
 > **Relacionado:** Integration Tests, TDD, Test Coverage
@@ -631,7 +631,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Testing Guide](technical/guides/testing/testing.md)
+> - [Testing Guide](technical/guides/testing/testing)
 > - [Source/MyProject2/Tests/Integration/](../Source/MyProject2/Tests/Integration/)
 >
 > **Relacionado:** Unit Tests, E2E Tests, Test Coverage
@@ -693,7 +693,7 @@ last_updated: 2024-12-27
 > 1. **Busca Rápida:** Use Ctrl+F para encontrar conceitos
 > 2. **Referências:** Cada entrada tem links para documentação relacionada
 > 3. **Relacionados:** Veja conceitos relacionados no final de cada entrada
-> 4. **Navegação:** Use [NAVIGATION.md](NAVIGATION.md) para encontrar documentos específicos
+> 4. **Navegação:** Use [NAVIGATION.md](NAVIGATION) para encontrar documentos específicos
 >
 
 </details>

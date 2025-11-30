@@ -12,12 +12,12 @@
 
 ## 📚 Documentação do Projeto
 
-- **[README Principal](../../README.md)** - Visão geral do projeto
-- **[ARCHITECTURE.md](../../ARCHITECTURE.md)** - Resumo da arquitetura
-- **[CHANGELOG.md](../../CHANGELOG.md)** - Histórico de mudanças
-- **[Índice de Documentação](../index.md)** - Organização completa da documentação
-- **[API Reference](../../02-api/reference.md)** - Referência completa da API
-- **[Guias Práticos](../../05-guias/index.md)** - Guias passo a passo
+- **[README Principal](../../README)** - Visão geral do projeto
+- **[ARCHITECTURE.md](../../ARCHITECTURE)** - Resumo da arquitetura
+- **[CHANGELOG.md](../../CHANGELOG)** - Histórico de mudanças
+- **[Índice de Documentação](../index)** - Organização completa da documentação
+- **[API Reference](../../02-api/reference)** - Referência completa da API
+- **[Guias Práticos](../../05-guias/index)** - Guias passo a passo
 
 ---
 
@@ -30,6 +30,6 @@
 
 ---
 
-**Navegação:** [← Sistema de Logging](logging.md) | [→ Voltar para Arquitetura](index.md)
+**Navegação:** [← Sistema de Logging](logging) | [→ Voltar para Arquitetura](index)
 
 **Última atualização:** 2024-12-27

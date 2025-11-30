@@ -23,4 +23,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: Level Design](../06-level-design/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Level Design](../06-level-design/index)

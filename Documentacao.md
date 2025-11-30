@@ -28,7 +28,7 @@ title: "Documentation"
 > | **D&D 5e Rules** | Regras algorítmicas do D&D 5ª edição |
 > | **GAS Adaptation** | Como adaptar D&D 5e para Unreal Engine 5 com GAS |
 >
-> → [Ver documentação de design](design/index.md)
+> → [Ver documentação de design](design/index)
 
 </details>
 
@@ -48,7 +48,7 @@ title: "Documentation"
 > | **Data Architecture** | Organização de dados, DOD, ECS |
 > | **Guides** | Setup, workflows, testes, troubleshooting |
 >
-> → [Ver documentação técnica](technical/index.md)
+> → [Ver documentação técnica](technical/index)
 
 </details>
 
@@ -67,7 +67,7 @@ title: "Documentation"
 > | **Revisão Estrutural** | Análise e melhorias identificadas |
 > | **Planos Técnicos** | Implementação detalhada de features |
 >
-> → [Ver planejamento](planning/index.md)
+> → [Ver planejamento](planning/index)
 
 </details>
 
@@ -81,23 +81,23 @@ title: "Documentation"
 > **Documentos Disponíveis:**
 >
 
-> - [**Dashboard GDD**](01-GDD/dashboard-template.md) - Dashboard com visão geral e navegação completa do GDD
+> - [**Dashboard GDD**](01-GDD/dashboard-template) - Dashboard com visão geral e navegação completa do GDD
 >
 > - [**Regras D&D 5e**](03 - TDD/dnd-rules/) - Documentação algorítmica das regras
 >
-> - [**Adaptação GAS**](design/gas-dnd-adaptation.md) - Como adaptar D&D 5e para Unreal Engine 5
+> - [**Adaptação GAS**](design/gas-dnd-adaptation) - Como adaptar D&D 5e para Unreal Engine 5
 >
 > **Regras D&D 5e Implementadas:**
 >
 > | Regra | Status | Documento |
 > |-------|--------|-----------|
-> | Ability Scores | ✅ | [ability-scores.md](03 - TDD/dnd-rules/ability-scores.md) |
-> | Point Buy | ✅ | [point-buy.md](03 - TDD/dnd-rules/point-buy.md) |
-> | Raças | ✅ | [races.md](03 - TDD/dnd-rules/races.md) |
-> | Multiclassing | ✅ | [multiclassing.md](03 - TDD/dnd-rules/multiclassing.md) |
-> | Spellcasting | 🔮 | [spellcasting.md](03 - TDD/dnd-rules/spellcasting.md) |
+> | Ability Scores | ✅ | [ability-scores.md](03 - TDD/dnd-rules/ability-scores) |
+> | Point Buy | ✅ | [point-buy.md](03 - TDD/dnd-rules/point-buy) |
+> | Raças | ✅ | [races.md](03 - TDD/dnd-rules/races) |
+> | Multiclassing | ✅ | [multiclassing.md](03 - TDD/dnd-rules/multiclassing) |
+> | Spellcasting | 🔮 | [spellcasting.md](03 - TDD/dnd-rules/spellcasting) |
 >
-> → [Ver documentação de design](design/index.md)
+> → [Ver documentação de design](design/index)
 >
 </details>
 ---
@@ -110,22 +110,22 @@ title: "Documentation"
 
 > | Categoria | Documentos |
 > |-----------|------------|
-> | **Arquitetura** | [architecture.md](technical/architecture.md) - Arquitetura completa |
-> | **API** | [api.md](technical/api.md) - Referência de API |
+> | **Arquitetura** | [architecture.md](technical/architecture) - Arquitetura completa |
+> | **API** | [api.md](technical/api) - Referência de API |
 > | **Data Architecture** | [data-architecture/](technical/data-architecture/) - Organização de dados |
 > | **Guides** | [guides/](technical/guides/) - Guias práticos |
 >
 > **Guias Disponíveis:**
 >
-> - [Setup](technical/guides/setup/setup.md) - Configurar ambiente
+> - [Setup](technical/guides/setup/setup) - Configurar ambiente
 >
-> - [Getting Started](technical/guides/setup/getting-started.md) - Criar primeiro personagem
+> - [Getting Started](technical/guides/setup/getting-started) - Criar primeiro personagem
 >
-> - [Workflows](technical/guides/workflows/workflows.md) - Fluxos principais
+> - [Workflows](technical/guides/workflows/workflows) - Fluxos principais
 >
-> - [Testes](technical/guides/testing/testing.md) - Testes automatizados
+> - [Testes](technical/guides/testing/testing) - Testes automatizados
 >
-> → [Ver documentação técnica](technical/index.md)
+> → [Ver documentação técnica](technical/index)
 >
 </details>
 ---
@@ -136,11 +136,11 @@ title: "Documentation"
 > **Documentos Disponíveis:**
 >
 
-> - [**Roadmap**](planning/roadmaps/roadmap.md) - Roadmap completo com todas as fases
+> - [**Roadmap**](planning/roadmaps/roadmap) - Roadmap completo com todas as fases
 >
-> - [**Revisão Estrutural**](planning/architecture/revisao-estrutural-integracao.md) - Análise e melhorias
+> - [**Revisão Estrutural**](planning/architecture/revisao-estrutural-integracao) - Análise e melhorias
 >
-> - [**Planos Técnicos**](planning/roadmaps/roadmap-tecnico-itens-iniciais.md) - Implementação detalhada
+> - [**Planos Técnicos**](planning/roadmaps/roadmap-tecnico-itens-iniciais) - Implementação detalhada
 >
 > **Fases do Roadmap:**
 >
@@ -153,7 +153,7 @@ title: "Documentation"
 > | **Fase 4** | 🔮 | Sistema de Magias |
 > | **Fase 5** | 🔮 | Migração para GAS |
 >
-> → [Ver planejamento completo](planning/index.md)
+> → [Ver planejamento completo](planning/index)
 >
 </details>
 ---
@@ -185,10 +185,10 @@ title: "Documentation"
 
 > | Recurso | Descrição |
 > |---------|-----------|
-> | [Mapa de Navegação](NAVIGATION.md) | Mapa completo de toda a documentação |
-> | [Glossário](GLOSSARY.md) | Conceitos e termos técnicos |
-> | [README](../../README.md) | Visão geral do projeto |
-> | [ARCHITECTURE.md](../../ARCHITECTURE.md) | Resumo da arquitetura |
+> | [Mapa de Navegação](NAVIGATION) | Mapa completo de toda a documentação |
+> | [Glossário](GLOSSARY) | Conceitos e termos técnicos |
+> | [README](../../README) | Visão geral do projeto |
+> | [ARCHITECTURE.md](../../ARCHITECTURE) | Resumo da arquitetura |
 
 </details>
 
@@ -214,21 +214,21 @@ title: "Documentation"
 > **Novo no projeto?** Siga estes passos:
 >
 
-> 1. [Leia o README](../../README.md) - Entenda o projeto
+> 1. [Leia o README](../../README) - Entenda o projeto
 >
-> 2. [Configure o ambiente](technical/guides/setup/setup.md) - Instale e configure
+> 2. [Configure o ambiente](technical/guides/setup/setup) - Instale e configure
 >
-> 3. [Crie Data Tables](technical/guides/data-tables-setup.md) - Configure dados
+> 3. [Crie Data Tables](technical/guides/data-tables-setup) - Configure dados
 >
-> 4. [Crie seu primeiro personagem](technical/guides/setup/getting-started.md) - Primeiro uso
+> 4. [Crie seu primeiro personagem](technical/guides/setup/getting-started) - Primeiro uso
 >
 > **Quer entender a arquitetura?**
 >
-> 1. [Veja o resumo](../../ARCHITECTURE.md) - Visão geral
+> 1. [Veja o resumo](../../ARCHITECTURE) - Visão geral
 >
-> 2. [Leia a arquitetura completa](technical/architecture.md) - Detalhes
+> 2. [Leia a arquitetura completa](technical/architecture) - Detalhes
 >
-> 3. [Consulte a API](technical/api.md) - Classes e funções
+> 3. [Consulte a API](technical/api) - Classes e funções
 >
 </details>
 ---

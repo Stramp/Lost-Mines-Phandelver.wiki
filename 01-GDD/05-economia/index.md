@@ -13,10 +13,10 @@
 
 ## Navegação
 
-- [5.1. Fontes e Drenos (Sources and Sinks)](fontes-drenos.md)
-- [5.2. Tabelas de Loot](tabelas-loot.md)
-- [5.3. Monetização](monetizacao.md)
+- [5.1. Fontes e Drenos (Sources and Sinks)](fontes-drenos)
+- [5.2. Tabelas de Loot](tabelas-loot)
+- [5.3. Monetização](monetizacao)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Narrativa](../04-narrativa/index.md) | [→ Próxima Seção: Level Design](../06-level-design/index.md)
+**Navegação Principal:** [← Seção Anterior: Narrativa](../04-narrativa/index) | [→ Próxima Seção: Level Design](../06-level-design/index)

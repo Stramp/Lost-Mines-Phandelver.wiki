@@ -213,4 +213,4 @@ flowchart TD
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Core Loop baseado em D&D 5e (Exploração, Combate, Interação Social) |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Sistemas de Personagem](sistemas-personagem.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Sistemas de Personagem](sistemas-personagem)

@@ -478,8 +478,8 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > Para mais ajuda, consulte:
 >
 
-> - [getting-started.md](getting-started.md) - Guia de início
-> - [API.md](../API.md) - Referência da API
-> - [ARCHITECTURE.md](../../ARCHITECTURE.md) - Arquitetura do projeto
+> - [getting-started.md](getting-started) - Guia de início
+> - [API.md](../API) - Referência da API
+> - [ARCHITECTURE.md](../../ARCHITECTURE) - Arquitetura do projeto
 >
 </details>

@@ -41,6 +41,6 @@ const float DwarfConstitutionBonus = 2.0f;
 
 ---
 
-**Navegação:** [← Voltar para Princípios](index.md) | [→ Modularidade](modularidade.md)
+**Navegação:** [← Voltar para Princípios](index) | [→ Modularidade](modularidade)
 
 **Última atualização:** 2024-12-27

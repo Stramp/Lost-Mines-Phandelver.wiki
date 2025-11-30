@@ -12,11 +12,11 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Rest Algorithm](rest-algorithm.md)** - Algoritmo de descanso técnico
-- **[Conditions Algorithm](conditions-algorithm.md)** - Algoritmo de condições técnicas
+- **[Rest Algorithm](rest-algorithm)** - Algoritmo de descanso técnico
+- **[Conditions Algorithm](conditions-algorithm)** - Algoritmo de condições técnicas
 
 ---
 
-**Navegação:** [← Voltar](../index.md) | [→ Voltar para TDD Index](../../index.md)
+**Navegação:** [← Voltar](../index) | [→ Voltar para TDD Index](../../index)
 
 **Última atualização:** 2024-12-27

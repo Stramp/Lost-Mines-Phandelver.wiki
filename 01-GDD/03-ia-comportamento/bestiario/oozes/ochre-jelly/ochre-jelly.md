@@ -79,4 +79,4 @@ O ochre jelly é cego, mas pode detectar criaturas e objetos a até 9m através 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

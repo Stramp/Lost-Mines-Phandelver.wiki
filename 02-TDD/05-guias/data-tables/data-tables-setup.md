@@ -50,8 +50,8 @@
 >
 > **📖 Para mais detalhes sobre arquitetura de dados, veja:**
 >
-> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report.md)
-> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report.md)
+> - [Estrutura de Dados Ideal](../data-architecture/ideal-data-structure-report)
+> - [Arquiteturas de Alta Performance](../data-architecture/high-performance-architectures-report)
 >
 </details>
 ---
@@ -303,9 +303,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](getting-started.md)** - Usar Data Tables para criar personagem
-> - **[API Reference](../../api.md)** - Estruturas completas dos Data Tables
-> - **[Arquitetura](../../architecture.md)** - Como Data Tables se integram ao sistema
+> - **[Guia de Início Rápido](getting-started)** - Usar Data Tables para criar personagem
+> - **[API Reference](../../api)** - Estruturas completas dos Data Tables
+> - **[Arquitetura](../../architecture)** - Como Data Tables se integram ao sistema
 > - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais para referência
 >
 

@@ -27,14 +27,14 @@
 
 ## 📖 Princípios
 
-- **[1. Data-Driven](data-driven.md)** - Todas as regras vêm de Data Tables/Assets
-- **[2. Modularidade](modularidade.md)** - Código organizado por domínio
-- **[3. Editor-Friendly](editor-friendly.md)** - Sistema funciona no editor
-- **[4. Multiplayer-Ready](multiplayer-ready.md)** - Preparado para multiplayer
-- **[5. Separation of Concerns](separation-of-concerns.md)** - Separação de responsabilidades
+- **[1. Data-Driven](data-driven)** - Todas as regras vêm de Data Tables/Assets
+- **[2. Modularidade](modularidade)** - Código organizado por domínio
+- **[3. Editor-Friendly](editor-friendly)** - Sistema funciona no editor
+- **[4. Multiplayer-Ready](multiplayer-ready)** - Preparado para multiplayer
+- **[5. Separation of Concerns](separation-of-concerns)** - Separação de responsabilidades
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](../index.md) | [→ Camadas](../camadas/index.md)
+**Navegação:** [← Voltar para Arquitetura](../index) | [→ Camadas](../camadas/index)
 
 **Última atualização:** 2024-12-27

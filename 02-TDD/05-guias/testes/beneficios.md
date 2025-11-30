@@ -18,8 +18,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index.md)
-- [🧪 Testes de Integração](./integracao/testes-integracao.md)
+- [📚 Guia de Testes - Índice](./index)
+- [🧪 Testes de Integração](./integracao/testes-integracao)
 
 ---
 

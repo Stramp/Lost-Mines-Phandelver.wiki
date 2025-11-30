@@ -136,9 +136,9 @@ void UHUDWidget::OnTakeDamage(int32 Damage, FVector HitLocation, bool bIsCritica
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index.md)** - Design de interface
-> - **[GDD: Feedback Visual](../../../01-GDD/07-ui-ux/feedback-visual.md)** - Feedback de ações
-> - **[GDD: Sistema de Combate](../../../01-GDD/02-mecanicas/sistema-combate.md)** - Sistema de combate
+> - **[GDD: UI/UX](../../../01-GDD/07-ui-ux/index)** - Design de interface
+> - **[GDD: Feedback Visual](../../../01-GDD/07-ui-ux/feedback-visual)** - Feedback de ações
+> - **[GDD: Sistema de Combate](../../../01-GDD/02-mecanicas/sistema-combate)** - Sistema de combate
 >
 > **Separação de Responsabilidades:**
 >
@@ -150,13 +150,13 @@ void UHUDWidget::OnTakeDamage(int32 Damage, FVector HitLocation, bool bIsCritica
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Componentes Relacionados</b></summary>
 
-> - **[CharacterDataComponent](../character-data-component/index.md)** - Componente que armazena dados de HP/Mana
-> - **[CombatComponent](../../../08-pseudocodigo/combate/combat-system.md)** - Sistema de combate
+> - **[CharacterDataComponent](../character-data-component/index)** - Componente que armazena dados de HP/Mana
+> - **[CombatComponent](../../../08-pseudocodigo/combate/combat-system)** - Sistema de combate
 
 </details>
 
 ---
 
-**Navegação:** [← Inventory Widget](inventory-widget.md) | [→ Menu Widget](menu-widget.md)
+**Navegação:** [← Inventory Widget](inventory-widget) | [→ Menu Widget](menu-widget)
 
 **Última atualização:** 2024-12-27

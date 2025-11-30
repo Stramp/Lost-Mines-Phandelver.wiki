@@ -22,30 +22,30 @@ Este documento fornece uma **visão geral** da arquitetura técnica do projeto, 
 
 ## 📋 Navegação da Documentação de Arquitetura
 
-### 1. [Princípios de Design](../principios/index.md)
+### 1. [Princípios de Design](../principios/index)
 
 Os 5 princípios fundamentais que guiam a arquitetura:
 
-- **[Data-Driven](../principios/data-driven.md)** - Implementação técnica de Data-Driven
-- **[Modularidade](../principios/modularidade.md)** - Implementação técnica de Modularidade
-- **[Editor-Friendly](../principios/editor-friendly.md)** - Implementação técnica de Editor-Friendly
-- **[Multiplayer-Ready](../principios/multiplayer-ready.md)** - Implementação técnica de Multiplayer
-- **[Separation of Concerns](../principios/separation-of-concerns.md)** - Implementação técnica de Separação de Responsabilidades
+- **[Data-Driven](../principios/data-driven)** - Implementação técnica de Data-Driven
+- **[Modularidade](../principios/modularidade)** - Implementação técnica de Modularidade
+- **[Editor-Friendly](../principios/editor-friendly)** - Implementação técnica de Editor-Friendly
+- **[Multiplayer-Ready](../principios/multiplayer-ready)** - Implementação técnica de Multiplayer
+- **[Separation of Concerns](../principios/separation-of-concerns)** - Implementação técnica de Separação de Responsabilidades
 
-### 2. [Arquitetura em Camadas](../camadas/index.md)
+### 2. [Arquitetura em Camadas](../camadas/index)
 
 Arquitetura em 4 camadas distintas:
 
-- **[Camada 1: Data Assets](../camadas/layer-1-data-assets.md)** - Editor/Configuração
-- **[Camada 2: Bridge Components](../camadas/layer-2-bridge-components.md)** - Aplicação de Regras
-- **[Camada 3: Runtime Data Components](../camadas/layer-3-runtime-data.md)** - Dados Replicáveis
-- **[Camada 4: Feature Components](../camadas/layer-4-feature-components.md)** - Lógica Específica
+- **[Camada 1: Data Assets](../camadas/layer-1-data-assets)** - Editor/Configuração
+- **[Camada 2: Bridge Components](../camadas/layer-2-bridge-components)** - Aplicação de Regras
+- **[Camada 3: Runtime Data Components](../camadas/layer-3-runtime-data)** - Dados Replicáveis
+- **[Camada 4: Feature Components](../camadas/layer-4-feature-components)** - Lógica Específica
 
-### 3. [Fluxo de Dados](../fluxo-dados.md)
+### 3. [Fluxo de Dados](../fluxo-dados)
 
 Diagrama de fluxo de dados entre Editor, Servidor e Cliente.
 
-### 4. [Arquitetura CreateSheet/](../createsheet.md)
+### 4. [Arquitetura CreateSheet/](../createsheet)
 
 Motores desacoplados para criação de personagem:
 
@@ -55,7 +55,7 @@ Motores desacoplados para criação de personagem:
 - **FMulticlassMotor** - Motor de Multiclassing
 - **FCharacterSheetData** - Estrutura Genérica
 
-**📖 Para mais detalhes, veja [Arquitetura CreateSheet/](../createsheet.md)**
+**📖 Para mais detalhes, veja [Arquitetura CreateSheet/](../createsheet)**
 
 ### 5. Data-Oriented Design e ECS
 
@@ -80,44 +80,44 @@ Motores desacoplados para criação de personagem:
 >
 > **📖 Para detalhes completos sobre DOD, ECS e arquiteturas de alta performance, veja:**
 >
-> - [Relatório de Arquiteturas de Alta Performance](../../03-dados/arquitetura/relatorios/high-performance-architectures-report.md)
-> - [Relatório de Estrutura de Dados Ideal](../../03-dados/arquitetura/relatorios/ideal-data-structure-report.md)
-> - [Arquitetura de Carregamento Centralizado (Data Registry)](../../03-dados/arquitetura/implementacao/data-registry-architecture.md) - Carregamento único e acesso O(1)
+> - [Relatório de Arquiteturas de Alta Performance](../../03-dados/arquitetura/relatorios/high-performance-architectures-report)
+> - [Relatório de Estrutura de Dados Ideal](../../03-dados/arquitetura/relatorios/ideal-data-structure-report)
+> - [Arquitetura de Carregamento Centralizado (Data Registry)](../../03-dados/arquitetura/implementacao/data-registry-architecture) - Carregamento único e acesso O(1)
 
 </details>
 
-### 6. [Preparação para GAS](../sistemas/gas-dnd-adaptation/index.md)
+### 6. [Preparação para GAS](../sistemas/gas-dnd-adaptation/index)
 
 Arquitetura GAS - Preparação e Padrões:
 
-- **[Visão Geral](../sistemas/gas-dnd-adaptation/index.md)** - Overview da preparação
-- **[Localização do ASC](../sistemas/gas-dnd-adaptation/asc-location.md)** - Onde criar o ASC
-- **[AttributeSet](../sistemas/gas-dnd-adaptation/attribute-set.md)** - Atributos em C++
-- **[Gameplay Abilities](../sistemas/gas-dnd-adaptation/gameplay-abilities.md)** - Habilidades em Blueprint
-- **[UI Reativa](../sistemas/gas-dnd-adaptation/ui-reativa.md)** - Event-Driven UI
-- **[Gerenciamento de Habilidades](../sistemas/gas-dnd-adaptation/gerenciamento-habilidades.md)** - Handles
-- **[Data Assets Concedendo Habilidades](../sistemas/gas-dnd-adaptation/data-assets-habilidades.md)** - Data-Driven
-- **[Replication Modes](../sistemas/gas-dnd-adaptation/multiplayer.md)** - Multiplayer
-- **[Migração do Projeto](../sistemas/gas-dnd-adaptation/migracao-projeto.md)** - Plano de migração
-- **[Checklist de Implementação](../sistemas/gas-dnd-adaptation/checklist-implementacao.md)** - Checklist
+- **[Visão Geral](../sistemas/gas-dnd-adaptation/index)** - Overview da preparação
+- **[Localização do ASC](../sistemas/gas-dnd-adaptation/asc-location)** - Onde criar o ASC
+- **[AttributeSet](../sistemas/gas-dnd-adaptation/attribute-set)** - Atributos em C++
+- **[Gameplay Abilities](../sistemas/gas-dnd-adaptation/gameplay-abilities)** - Habilidades em Blueprint
+- **[UI Reativa](../sistemas/gas-dnd-adaptation/ui-reativa)** - Event-Driven UI
+- **[Gerenciamento de Habilidades](../sistemas/gas-dnd-adaptation/gerenciamento-habilidades)** - Handles
+- **[Data Assets Concedendo Habilidades](../sistemas/gas-dnd-adaptation/data-assets-habilidades)** - Data-Driven
+- **[Replication Modes](../sistemas/gas-dnd-adaptation/multiplayer)** - Multiplayer
+- **[Migração do Projeto](../sistemas/gas-dnd-adaptation/migracao-projeto)** - Plano de migração
+- **[Checklist de Implementação](../sistemas/gas-dnd-adaptation/checklist-implementacao)** - Checklist
 
-### 7. [Regras de Implementação](../regras-implementacao.md)
+### 7. [Regras de Implementação](../regras-implementacao)
 
 Guia de regras e padrões técnicos para implementação.
 
-### 8. [Checklist de Arquitetura](../checklist.md)
+### 8. [Checklist de Arquitetura](../checklist)
 
 Checklist antes de criar novo código.
 
-### 9. [Estrutura de Arquivos Recomendada](../estrutura-arquivos.md)
+### 9. [Estrutura de Arquivos Recomendada](../estrutura-arquivos)
 
 Organização de diretórios e arquivos, incluindo organização modular do CharacterSheetDataAsset.
 
-### 10. [Sistema de Logging](../logging.md)
+### 10. [Sistema de Logging](../logging)
 
 Sistema centralizado de logging com suporte a popups no editor e throttle.
 
-### 11. [Referências](../referencias.md)
+### 11. [Referências](../referencias)
 
 Documentação do projeto e links externos.
 
@@ -127,14 +127,14 @@ Documentação do projeto e links externos.
 
 Para entender **O QUÊ** e **PORQUÊ** (design), consulte:
 
-- **[Pilares de Design](../../../01 - GDD/01-visao-geral/pilares-design.md)** - Porquê usar Data-Driven, Modularidade, etc.
-- **[Sistemas de Personagem](../../../01 - GDD/02-mecanicas/sistemas-personagem.md)** - Design de sistemas de personagem
-- **[Estrutura do Projeto](../../../01 - GDD/01-visao-geral/estrutura-projeto.md)** - Visão geral do projeto
+- **[Pilares de Design](../../../01 - GDD/01-visao-geral/pilares-design)** - Porquê usar Data-Driven, Modularidade, etc.
+- **[Sistemas de Personagem](../../../01 - GDD/02-mecanicas/sistemas-personagem)** - Design de sistemas de personagem
+- **[Estrutura do Projeto](../../../01 - GDD/01-visao-geral/estrutura-projeto)** - Visão geral do projeto
 
 **💡 Lembre-se:** Este documento (TDD) explica **COMO** implementar tecnicamente. O GDD explica **O QUÊ** e **PORQUÊ**.
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](../index.md)
+**Navegação:** [← Voltar para Arquitetura](../index)
 
 **Última atualização:** 2024-12-27

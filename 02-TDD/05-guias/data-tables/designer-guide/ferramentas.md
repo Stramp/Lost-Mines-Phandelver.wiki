@@ -28,9 +28,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](./index.md)
-- [📋 Introdução](./introducao.md)
-- [📖 Guia Rápido por Data Table](./guia-rapido.md)
+- [📚 Guia para Designers - Índice](./index)
+- [📋 Introdução](./introducao)
+- [📖 Guia Rápido por Data Table](./guia-rapido)
 
 ---
 

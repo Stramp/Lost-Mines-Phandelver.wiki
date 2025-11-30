@@ -210,14 +210,14 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Rest Algorithm](rest-algorithm.md) - Algoritmo de descanso
-> - [API - Componentes](../../../02-api/componentes/index.md) - Componentes de combate
+> - [Rest Algorithm](rest-algorithm) - Algoritmo de descanso
+> - [API - Componentes](../../../02-api/componentes/index) - Componentes de combate
 
 </details>
 
 ---
 
-**Navegação:** [← Rest Algorithm](rest-algorithm.md) | [→ Voltar para Index](../index.md)
+**Navegação:** [← Rest Algorithm](rest-algorithm) | [→ Voltar para Index](../index)
 
 ---
 

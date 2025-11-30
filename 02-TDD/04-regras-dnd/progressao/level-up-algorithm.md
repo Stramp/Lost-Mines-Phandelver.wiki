@@ -334,13 +334,13 @@ FLevelUpResult Result = PerformLevelUp(
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Spellcasting Algorithm](spellcasting-algorithm.md) - Algoritmo de spellcasting
-> - [API - Componentes](../../../02-api/componentes/index.md) - Componentes de personagem
+> - [Spellcasting Algorithm](spellcasting-algorithm) - Algoritmo de spellcasting
+> - [API - Componentes](../../../02-api/componentes/index) - Componentes de personagem
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar](index.md) | [→ Spellcasting Algorithm](spellcasting-algorithm.md)
+**Navegação:** [← Voltar](index) | [→ Spellcasting Algorithm](spellcasting-algorithm)
 
 **Última atualização:** 2024-12-27

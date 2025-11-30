@@ -48,6 +48,6 @@ public:
 
 ---
 
-**Navegação:** [← Voltar para Camadas](index.md) | [→ Camada 2](layer-2-bridge-components.md)
+**Navegação:** [← Voltar para Camadas](index) | [→ Camada 2](layer-2-bridge-components)
 
 **Última atualização:** 2024-12-27

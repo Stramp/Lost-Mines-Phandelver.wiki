@@ -38,9 +38,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [🔮 SpellDataTable](./spell-datatable.md) - Magias que causam condições
-- [📋 TDD - Condições](../../04-regras-dnd/sistemas/conditions-algorithm.md)
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [🔮 SpellDataTable](./spell-datatable) - Magias que causam condições
+- [📋 TDD - Condições](../../04-regras-dnd/sistemas/conditions-algorithm)
 
 ---
 

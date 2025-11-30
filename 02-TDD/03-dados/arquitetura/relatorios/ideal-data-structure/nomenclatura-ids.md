@@ -29,8 +29,8 @@ ITM_<Category>_<Name> → ITM_ARM_ChainMail
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [✅ Checklist de Migração](./checklist-migracao.md)
+- [📚 Relatório - Índice](./index)
+- [✅ Checklist de Migração](./checklist-migracao)
 
 ---
 

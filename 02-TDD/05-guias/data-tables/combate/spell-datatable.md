@@ -249,6 +249,6 @@
 
 ---
 
-**Navegação:** [← ProficiencyDataTable](../suporte/proficiency-datatable.md) | [→ Voltar para Índice](../index.md)
+**Navegação:** [← ProficiencyDataTable](../suporte/proficiency-datatable) | [→ Voltar para Índice](../index)
 
 **Última atualização:** 2024-12-27

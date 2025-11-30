@@ -57,10 +57,10 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](../../data-tables/index.md)
-- [👤 RaceDataTable](../personagem/race-datatable.md) - Proficiências raciais
-- [🎓 ClassDataTable](../personagem/class-datatable.md) - Proficiências de classe
-- [📜 BackgroundDataTable](../personagem/background-datatable.md) - Proficiências de background
+- [📚 Data Tables - Índice](../../data-tables/index)
+- [👤 RaceDataTable](../personagem/race-datatable) - Proficiências raciais
+- [🎓 ClassDataTable](../personagem/class-datatable) - Proficiências de classe
+- [📜 BackgroundDataTable](../personagem/background-datatable) - Proficiências de background
 
 ---
 

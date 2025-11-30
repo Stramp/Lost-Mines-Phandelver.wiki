@@ -88,13 +88,13 @@ TargetHP = FMath::Max(0, TargetHP - FinalDamage);
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Algoritmos D&D](../../04-regras-dnd/index.md) - Algoritmos técnicos completos
-> - [Calculation Helpers](../../02-api/helpers/index.md) - Helpers de cálculo
+> - [Algoritmos D&D](../../04-regras-dnd/index) - Algoritmos técnicos completos
+> - [Calculation Helpers](../../02-api/helpers/index) - Helpers de cálculo
 
 </details>
 
 ---
 
-**Navegação:** [← Tabelas de Referência](tabelas-referencia.md) | [→ Voltar para Index](index.md)
+**Navegação:** [← Tabelas de Referência](tabelas-referencia) | [→ Voltar para Index](index)
 
 **Última atualização:** 2024-12-27

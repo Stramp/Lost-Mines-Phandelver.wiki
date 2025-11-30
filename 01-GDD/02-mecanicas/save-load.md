@@ -147,10 +147,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistema de Quests](quests.md)
-> - [→ Próxima: Controles e Inputs](controles-inputs.md) | [→ Próxima: Sistema de Equipamentos](equipamentos.md)
-> - [📊 Dashboard GDD](../dashboard-template.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistema de Quests](quests)
+> - [→ Próxima: Controles e Inputs](controles-inputs) | [→ Próxima: Sistema de Equipamentos](equipamentos)
+> - [📊 Dashboard GDD](../dashboard-template)
 
 </details>
 

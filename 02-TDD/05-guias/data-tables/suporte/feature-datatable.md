@@ -103,6 +103,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index.md) | [← FeatDataTable](feat-datatable.md)
+**Navegação:** [← Índice](../index) | [← FeatDataTable](feat-datatable)
 
 **Última atualização:** 2024-12-27

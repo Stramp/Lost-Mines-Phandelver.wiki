@@ -182,14 +182,14 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Attack Roll Algorithm](../../04-regras-dnd/combate/attack-roll-algorithm.md) - Algoritmo técnico
-> - [Combat System](combat-system.md) - Sistema completo
+> - [Attack Roll Algorithm](../../04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo técnico
+> - [Combat System](combat-system) - Sistema completo
 
 </details>
 
 ---
 
-**Navegação:** [← Damage Calculation](damage-calculation.md) | [→ Voltar para Index](index.md)
+**Navegação:** [← Damage Calculation](damage-calculation) | [→ Voltar para Index](index)
 
 ---
 

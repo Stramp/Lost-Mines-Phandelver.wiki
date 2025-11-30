@@ -72,4 +72,4 @@ O goblin pode usar a ação de Desengajar ou Esconder como ação bônus em cada
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

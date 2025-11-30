@@ -285,7 +285,7 @@ Estas funções são usadas pelos motores:
 Estas funções helper implementam as seguintes regras de design:
 
 - **[GDD: Sistemas de Personagem - Point Buy](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#point-buy-system)** - Regras de Point Buy D&D 5e
-- **[TDD: Point Buy Algorithm](../../../04-regras-dnd/criacao/point-buy-algorithm.md)** - Algoritmo técnico de validação
+- **[TDD: Point Buy Algorithm](../../../04-regras-dnd/criacao/point-buy-algorithm)** - Algoritmo técnico de validação
 
 **Separação de Responsabilidades:**
 
@@ -299,14 +299,14 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Motores - PointBuyMotor](../motores/point-buy-motor.md)** - Motor que usa estas funções
-> - **[Helpers - CalculationHelpers](calculation-helpers.md)** - Cálculos relacionados
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Motores - PointBuyMotor](../motores/point-buy-motor)** - Motor que usa estas funções
+> - **[Helpers - CalculationHelpers](calculation-helpers)** - Cálculos relacionados
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← CalculationHelpers](calculation-helpers.md) | [→ DataTableHelpers](data-table-helpers.md) | [← Voltar para Helpers](../index.md)
+**Navegação:** [← CalculationHelpers](calculation-helpers) | [→ DataTableHelpers](data-table-helpers) | [← Voltar para Helpers](../index)
 
 **Última atualização:** 2024-12-27

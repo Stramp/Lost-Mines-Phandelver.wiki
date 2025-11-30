@@ -92,4 +92,4 @@ Qelline é uma halfling fazendeira que vive em Phandalin com seu filho Carp. Ela
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

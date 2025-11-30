@@ -2,7 +2,7 @@
 
 **Data:** 2024-12-27
 
-**Baseado em:** [Plano de Projeto](../00%20-%20Executando/plano-projeto-comeco-meio-fim.md)
+**Baseado em:** [Plano de Projeto](00%20-%20Executando/plano-projeto-comeco-meio-fim)
 
 ---
 

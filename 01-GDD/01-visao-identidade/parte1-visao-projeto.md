@@ -384,9 +384,9 @@
 
 > **Documentos Relacionados:**
 >
-> - [Dashboard GDD](../dashboard-template.md) - Visão geral do projeto
-> - [📝 Versão Questionário (para preencher)](parte1-questionario-fundacao.md)
-> - [✅ Versão Completa (questionário preenchido)](parte1-questionario-fundacao-completo.md)
+> - [Dashboard GDD](../dashboard-template) - Visão geral do projeto
+> - [📝 Versão Questionário (para preencher)](parte1-questionario-fundacao)
+> - [✅ Versão Completa (questionário preenchido)](parte1-questionario-fundacao-completo)
 
 </details>
 

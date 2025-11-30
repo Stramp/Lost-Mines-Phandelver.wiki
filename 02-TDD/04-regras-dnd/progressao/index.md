@@ -12,11 +12,11 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Level Up Algorithm](level-up-algorithm.md)** - Algoritmo de level up técnico
-- **[Spellcasting Algorithm](spellcasting-algorithm.md)** - Algoritmo de spellcasting técnico
+- **[Level Up Algorithm](level-up-algorithm)** - Algoritmo de level up técnico
+- **[Spellcasting Algorithm](spellcasting-algorithm)** - Algoritmo de spellcasting técnico
 
 ---
 
-**Navegação:** [← Voltar](../index.md) | [→ Próxima Seção: Sistemas](../sistemas/index.md)
+**Navegação:** [← Voltar](../index) | [→ Próxima Seção: Sistemas](../sistemas/index)
 
 **Última atualização:** 2024-12-27

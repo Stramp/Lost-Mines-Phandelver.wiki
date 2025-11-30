@@ -222,15 +222,15 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistema de Equipamentos](equipamentos.md)
-> - [→ Próxima: Sistema de Equipamentos](equipamentos.md) | [→ Próxima: Controles e Inputs](controles-inputs.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistema de Equipamentos](equipamentos)
+> - [→ Próxima: Sistema de Equipamentos](equipamentos) | [→ Próxima: Controles e Inputs](controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: UI Components - Inventory Widget](../../02-TDD/02-api/componentes/ui/inventory-widget.md)** - Widget de inventário
-> - **[TDD: Data Tables](../../02-TDD/05-guias/data-tables/index.md)** - Data Tables de itens
+> - **[TDD: UI Components - Inventory Widget](../../02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
+> - **[TDD: Data Tables](../../02-TDD/05-guias/data-tables/index)** - Data Tables de itens
 >
 
 </details>

@@ -28,10 +28,10 @@
 3. **Camada 3: Runtime Data Components** (Dados Replicáveis) - Armazena dados em runtime
 4. **Camada 4: Feature Components** (Lógica Específica) - Gerencia features específicas
 
-**📖 Para detalhes completos sobre as camadas, veja [Arquitetura em Camadas](../camadas/index.md)**
+**📖 Para detalhes completos sobre as camadas, veja [Arquitetura em Camadas](../camadas/index)**
 
 ---
 
-**Navegação:** [← Multiplayer-Ready](multiplayer-ready.md) | [→ Voltar para Princípios](index.md)
+**Navegação:** [← Multiplayer-Ready](multiplayer-ready) | [→ Voltar para Princípios](index)
 
 **Última atualização:** 2024-12-27

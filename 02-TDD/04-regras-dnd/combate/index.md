@@ -35,7 +35,7 @@
 >     style D fill:#ffcdd2
 > ```
 >
-> **📖 [Ver pseudocódigo técnico completo](../../08-pseudocodigo/combate/combat-system.md)**
+> **📖 [Ver pseudocódigo técnico completo](../../08-pseudocodigo/combate/combat-system)**
 
 </details>
 
@@ -43,12 +43,12 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[AC Calculation Algorithm](ac-calculation-algorithm.md)** - Como calcular AC tecnicamente
-- **[Damage Calculation Algorithm](damage-calculation-algorithm.md)** - Como calcular dano tecnicamente
-- **[Attack Roll Algorithm](attack-roll-algorithm.md)** - Como verificar acerto tecnicamente
+- **[AC Calculation Algorithm](ac-calculation-algorithm)** - Como calcular AC tecnicamente
+- **[Damage Calculation Algorithm](damage-calculation-algorithm)** - Como calcular dano tecnicamente
+- **[Attack Roll Algorithm](attack-roll-algorithm)** - Como verificar acerto tecnicamente
 
 ---
 
-**Navegação:** [← Voltar](../index.md) | [→ Próxima Seção: Progressão](../progressao/index.md)
+**Navegação:** [← Voltar](../index) | [→ Próxima Seção: Progressão](../progressao/index)
 
 **Última atualização:** 2024-12-27

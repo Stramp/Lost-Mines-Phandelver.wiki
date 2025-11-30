@@ -77,4 +77,4 @@ A aranha lança teia (atacada como uma arma de alcance) em uma criatura a até 9
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

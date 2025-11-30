@@ -92,4 +92,4 @@ Daran é um cavaleiro aposentado que serviu na Ordem dos Cavaleiros de Argênteo
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

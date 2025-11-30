@@ -39,7 +39,7 @@
 > run_tests.bat MyProject2.Integration.CharacterCreation
 > ```
 >
-> **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README.md)**
+> **📖 Para mais detalhes, veja [Tests/Integration/README.md](../../../Source/MyProject2/Tests/Integration/README)**
 
 </details>
 
@@ -47,9 +47,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](../index.md)
-- [💡 Dicas](../dicas.md)
-- [📖 Benefícios](../beneficios.md)
+- [📚 Guia de Testes - Índice](../index)
+- [💡 Dicas](../dicas)
+- [📖 Benefícios](../beneficios)
 
 ---
 

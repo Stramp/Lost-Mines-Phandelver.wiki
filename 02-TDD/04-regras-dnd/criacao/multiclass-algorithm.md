@@ -357,14 +357,14 @@ RecalculateDerivedStats(CharacterData);
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](character-creation-algorithm.md) - Algoritmo completo
-> - [API - MulticlassMotor](../../../02-api/motores/index.md) - Motor de Multiclassing
-> - [API - ValidationHelpers](../../../02-api/helpers/index.md) - Helpers de validação
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo completo
+> - [API - MulticlassMotor](../../../02-api/motores/index) - Motor de Multiclassing
+> - [API - ValidationHelpers](../../../02-api/helpers/index) - Helpers de validação
 
 </details>
 
 ---
 
-**Navegação:** [← Point Buy Algorithm](point-buy-algorithm.md) | [→ Combate Algorithms](../combate/index.md)
+**Navegação:** [← Point Buy Algorithm](point-buy-algorithm) | [→ Combate Algorithms](../combate/index)
 
 **Última atualização:** 2024-12-27

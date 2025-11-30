@@ -30,4 +30,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Prioridades](prioridades.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Prioridades](prioridades)

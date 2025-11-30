@@ -683,7 +683,7 @@ void CleanAllFeatureChoices(UCharacterSheetDataAsset* Asset)
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code.md)** - Princípios de Clean Code (DRY, Single Responsibility, Testability)
+- **[TDD: Arquitetura - Clean Code](../../../01-arquitetura/principios/clean-code)** - Princípios de Clean Code (DRY, Single Responsibility, Testability)
 
 **Separação de Responsabilidades:**
 
@@ -697,15 +697,15 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes - CharacterSheetDataAsset](../componentes/character-sheet-component/index.md)** - Componente que usa estes helpers
-> - **[Helpers - CharacterSheetHelpers](character-sheet-helpers.md)** - Helpers relacionados
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Componentes - CharacterSheetDataAsset](../componentes/character-sheet-component/index)** - Componente que usa estes helpers
+> - **[Helpers - CharacterSheetHelpers](character-sheet-helpers)** - Helpers relacionados
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index.md)
+**Navegação:** [← Voltar para Helpers](../index)
 
 ---
 

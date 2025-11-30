@@ -21,6 +21,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](index.md) | [→ Troubleshooting](troubleshooting.md)
+**Navegação:** [← Índice](index) | [→ Troubleshooting](troubleshooting)
 
 **Última atualização:** 2024-12-27

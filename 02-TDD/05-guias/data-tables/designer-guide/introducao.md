@@ -90,9 +90,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](./index.md)
-- [🛠️ Ferramentas Recomendadas](./ferramentas.md)
-- [📖 Guia Rápido por Data Table](./guia-rapido.md)
+- [📚 Guia para Designers - Índice](./index)
+- [🛠️ Ferramentas Recomendadas](./ferramentas)
+- [📖 Guia Rápido por Data Table](./guia-rapido)
 
 ---
 

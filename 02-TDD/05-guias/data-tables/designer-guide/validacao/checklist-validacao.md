@@ -24,8 +24,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](../index.md)
-- [🐛 Problemas Comuns](./problemas-comuns.md)
+- [📚 Guia para Designers - Índice](../index)
+- [🐛 Problemas Comuns](./problemas-comuns)
 
 ---
 

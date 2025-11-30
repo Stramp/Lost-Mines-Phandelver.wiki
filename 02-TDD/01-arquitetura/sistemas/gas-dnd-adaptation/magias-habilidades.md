@@ -127,6 +127,6 @@
 
 ---
 
-**Navegação:** [← Condições e Efeitos](condicoes-efeitos.md) | [→ Multiplayer](multiplayer.md)
+**Navegação:** [← Condições e Efeitos](condicoes-efeitos) | [→ Multiplayer](multiplayer)
 
 **Última atualização:** 2024-12-27

@@ -90,6 +90,6 @@ bool bHasKey = Attributes.Contains(TEXT("Strength"));
 
 ---
 
-**Navegação:** [← Index](index.md) | [→ Unreal Engine Cheatsheet](cheatsheet-unreal.md)
+**Navegação:** [← Index](index) | [→ Unreal Engine Cheatsheet](cheatsheet-unreal)
 
 **Última atualização:** 2024-12-27

@@ -13,9 +13,9 @@
 
 ## Navegação
 
-- [3.1. Bestiário](bestiario.md)
-- [3.2. Máquinas de Estados Finitos (FSM)](fsm.md)
+- [3.1. Bestiário](bestiario)
+- [3.2. Máquinas de Estados Finitos (FSM)](fsm)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Mecânicas](../02-mecanicas/index.md) | [→ Próxima Seção: Narrativa](../04-narrativa/index.md)
+**Navegação Principal:** [← Seção Anterior: Mecânicas](../02-mecanicas/index) | [→ Próxima Seção: Narrativa](../04-narrativa/index)

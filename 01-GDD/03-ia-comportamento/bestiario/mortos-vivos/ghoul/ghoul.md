@@ -76,4 +76,4 @@ Uma criatura que falhar em um teste de resistência de Constituição CD 10 cont
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

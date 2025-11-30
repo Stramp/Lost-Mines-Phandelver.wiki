@@ -48,6 +48,6 @@ public:
 
 ---
 
-**Navegação:** [← Camada 3](layer-3-runtime-data.md) | [→ Voltar para Camadas](index.md)
+**Navegação:** [← Camada 3](layer-3-runtime-data) | [→ Voltar para Camadas](index)
 
 **Última atualização:** 2024-12-27

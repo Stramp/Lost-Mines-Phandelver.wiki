@@ -60,7 +60,7 @@
 >     style Helpers fill:#f3e5f5
 > ```
 >
-> **📖 [Ver documentação completa da API](componentes/index.md)**
+> **📖 [Ver documentação completa da API](componentes/index)**
 
 </details>
 
@@ -68,14 +68,14 @@
 
 ## Navegação
 
-- [2.1. Componentes](componentes/index.md) - Componentes principais e UI
-- [2.2. Motores](motores/index.md) - Motores de criação de personagem
-- [2.3. Helpers](helpers/index.md) - Funções utilitárias reutilizáveis
+- [2.1. Componentes](componentes/index) - Componentes principais e UI
+- [2.2. Motores](motores/index) - Motores de criação de personagem
+- [2.3. Helpers](helpers/index) - Funções utilitárias reutilizáveis
 - [2.4. Interfaces](interfaces/) (a ser documentado)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Arquitetura](../01-arquitetura/index.md) | [→ Próxima Seção: Dados](../03-dados/index.md)
+**Navegação Principal:** [← Seção Anterior: Arquitetura](../01-arquitetura/index) | [→ Próxima Seção: Dados](../03-dados/index)
 
 ---
 

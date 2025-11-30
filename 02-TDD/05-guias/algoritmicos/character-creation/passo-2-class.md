@@ -77,14 +77,14 @@ FCharacterBuilder& FCharacterBuilder::SetClass(FName ClassName)
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](../../../../04-regras-dnd/criacao/character-creation-algorithm.md) - Algoritmo técnico
-> - [Multiclass Motor](../../../../02-api/motores/index.md) - Motor de multiclassing
-> - [Design Patterns](design-patterns.md) - Padrões utilizados
+> - [Character Creation Algorithm](../../../../04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
+> - [Multiclass Motor](../../../../02-api/motores/index) - Motor de multiclassing
+> - [Design Patterns](design-patterns) - Padrões utilizados
 
 </details>
 
 ---
 
-**Navegação:** [← Passo 1: Race](passo-1-race.md) | [→ Passo 3: Ability Scores](passo-3-ability-scores.md)
+**Navegação:** [← Passo 1: Race](passo-1-race) | [→ Passo 3: Ability Scores](passo-3-ability-scores)
 
 **Última atualização:** 2024-12-27

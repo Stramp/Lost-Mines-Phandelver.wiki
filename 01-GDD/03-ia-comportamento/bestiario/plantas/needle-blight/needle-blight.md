@@ -75,4 +75,4 @@ Needle blights não possuem traços especiais além de suas imunidades.
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

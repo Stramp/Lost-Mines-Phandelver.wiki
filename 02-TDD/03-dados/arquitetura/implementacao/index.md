@@ -21,11 +21,11 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index.md)** - Regras implementadas no sistema
+> - **[Regras D&D 5e](../../03 - TDD/dnd-rules/index)** - Regras implementadas no sistema
 >
-> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation.md)** - Como D&D 5e é adaptado para GAS
+> - **[GAS + D&D Adaptation](../../design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
 >
-> - **[Arquitetura Técnica](../architecture.md)** - Arquitetura completa do projeto
+> - **[Arquitetura Técnica](../architecture)** - Arquitetura completa do projeto
 >
 </details>
 ---
@@ -36,7 +36,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔬 Relatórios de Pesquisa</b></summary>
 
-> **[high-performance-architectures-report.md](high-performance-architectures-report.md)** - Relatório completo sobre arquiteturas de alta performance:
+> **[high-performance-architectures-report.md](high-performance-architectures-report)** - Relatório completo sobre arquiteturas de alta performance:
 >
 > - Data-Oriented Design (DOD) vs OOP
 >
@@ -54,7 +54,7 @@
 >
 > - Governança, analytics e evolução de schema
 >
-> [Ver relatório completo](high-performance-architectures-report.md)
+> [Ver relatório completo](high-performance-architectures-report)
 >
 
 </details>
@@ -62,7 +62,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Estrutura de Dados Ideal</b></summary>
 
-> **[ideal-data-structure-report.md](ideal-data-structure-report.md)** - Relatório completo sobre estrutura de dados ideal:
+> **[ideal-data-structure-report.md](ideal-data-structure-report)** - Relatório completo sobre estrutura de dados ideal:
 >
 > - Análise completa dos JSONs existentes
 >
@@ -82,7 +82,7 @@
 >
 > - Benefícios e prioridades de implementação
 >
-> [Ver relatório completo](ideal-data-structure-report.md)
+> [Ver relatório completo](ideal-data-structure-report)
 >
 
 </details>
@@ -90,7 +90,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🗄️ Arquitetura de Banco de Dados</b></summary>
 
-> **[database-architecture.md](database-architecture.md)** - Documentação completa da arquitetura de banco de dados implementada:
+> **[database-architecture.md](database-architecture)** - Documentação completa da arquitetura de banco de dados implementada:
 >
 > - Padrão "ID + Tags + Payload"
 >
@@ -108,7 +108,7 @@
 >
 > - Checklist de implementação
 >
-> [Ver arquitetura completa](database-architecture.md)
+> [Ver arquitetura completa](database-architecture)
 >
 
 </details>
@@ -116,7 +116,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚡ Carregamento Centralizado (Data Registry)</b></summary>
 
-> **[data-registry-architecture.md](data-registry-architecture.md)** - Arquitetura de alto desempenho para carregamento centralizado:
+> **[data-registry-architecture.md](data-registry-architecture)** - Arquitetura de alto desempenho para carregamento centralizado:
 >
 > - UDataRegistrySubsystem: Solução nativa da Epic Games
 >
@@ -136,7 +136,7 @@
 >
 > - Guia completo de implementação C++
 >
-> [Ver arquitetura completa](data-registry-architecture.md)
+> [Ver arquitetura completa](data-registry-architecture)
 >
 
 </details>
@@ -144,7 +144,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔍 Revisão Estrutural</b></summary>
 
-> **[structural-review-report.md](../reviews/structural-review-report.md)** - Relatório completo de revisão estrutural:
+> **[structural-review-report.md](../reviews/structural-review-report)** - Relatório completo de revisão estrutural:
 >
 > - Análise da estrutura atual (JSON, Data Tables, Documentação)
 >
@@ -158,7 +158,7 @@
 >
 > - Comparação com padrões da indústria
 >
-> [Ver revisão estrutural](../reviews/structural-review-report.md)
+> [Ver revisão estrutural](../reviews/structural-review-report)
 >
 
 </details>
@@ -172,23 +172,23 @@
 > **Documentação Principal:**
 >
 
-> - [Relatório de Arquiteturas de Alta Performance](high-performance-architectures-report.md) - Pesquisa completa sobre sistemas de dados complexos
+> - [Relatório de Arquiteturas de Alta Performance](high-performance-architectures-report) - Pesquisa completa sobre sistemas de dados complexos
 >
-> - [Estrutura de Dados Ideal](ideal-data-structure-report.md) - Análise e recomendações para o projeto
+> - [Estrutura de Dados Ideal](ideal-data-structure-report) - Análise e recomendações para o projeto
 >
-> - [Revisão Estrutural Completa](../reviews/structural-review-report.md) - Análise e melhorias sugeridas
+> - [Revisão Estrutural Completa](../reviews/structural-review-report) - Análise e melhorias sugeridas
 >
-> - [Arquitetura de Banco de Dados](database-architecture.md) - Padrão "ID + Tags + Payload"
+> - [Arquitetura de Banco de Dados](database-architecture) - Padrão "ID + Tags + Payload"
 >
-> - [Carregamento Centralizado (Data Registry)](data-registry-architecture.md) - Arquitetura de alto desempenho
+> - [Carregamento Centralizado (Data Registry)](data-registry-architecture) - Arquitetura de alto desempenho
 >
-> - [JSON Schema](json-schema.md) - Validação e versionamento
+> - [JSON Schema](json-schema) - Validação e versionamento
 >
 > **Outras Seções:**
 >
-> - [Arquitetura Técnica](../architecture.md) - Arquitetura completa do projeto
+> - [Arquitetura Técnica](../architecture) - Arquitetura completa do projeto
 >
-> - [API Reference](../api.md) - Referência de classes
+> - [API Reference](../api) - Referência de classes
 >
 > - [Guias Práticos](../guides/) - Guias passo a passo
 >

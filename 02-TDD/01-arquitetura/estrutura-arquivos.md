@@ -152,6 +152,6 @@ T --> |Type Definitions| CSDA
 
 ---
 
-**Navegação:** [← Checklist](checklist.md) | [→ Sistema de Logging](logging.md)
+**Navegação:** [← Checklist](checklist) | [→ Sistema de Logging](logging)
 
 **Última atualização:** 2024-12-27

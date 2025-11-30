@@ -44,6 +44,6 @@
 
 ---
 
-**Navegação:** [← GAS Preparation](gas-preparation.md) | [→ Checklist](checklist.md)
+**Navegação:** [← GAS Preparation](gas-preparation) | [→ Checklist](checklist)
 
 **Última atualização:** 2024-12-27

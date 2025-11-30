@@ -239,10 +239,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [→ Próxima: Ramificações e Decisões](ramificacoes-decisoes.md)
-> - [👤 Personagens](personagens.md) - NPCs relacionados aos locais
-> - [📖 Capítulos e Encontros](capitulos-encontros.md) - Encontros em cada local
+> - [← Voltar ao Índice](index)
+> - [→ Próxima: Ramificações e Decisões](ramificacoes-decisoes)
+> - [👤 Personagens](personagens) - NPCs relacionados aos locais
+> - [📖 Capítulos e Encontros](capitulos-encontros) - Encontros em cada local
 
 </details>
 

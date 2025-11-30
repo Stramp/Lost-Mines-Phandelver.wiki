@@ -182,14 +182,14 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistema de Spellcasting](spellcasting.md)
-> - [→ Próxima: Sistema de Diálogos](dialogos.md) | [→ Próxima: Sistema de Equipamentos](equipamentos.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistema de Spellcasting](spellcasting)
+> - [→ Próxima: Sistema de Diálogos](dialogos) | [→ Próxima: Sistema de Equipamentos](equipamentos)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Rest Algorithm](../../02-TDD/04-regras-dnd/sistemas/rest-algorithm.md)** - Algoritmo técnico completo
+> - **[TDD: Rest Algorithm](../../02-TDD/04-regras-dnd/sistemas/rest-algorithm)** - Algoritmo técnico completo
 >
 
 </details>

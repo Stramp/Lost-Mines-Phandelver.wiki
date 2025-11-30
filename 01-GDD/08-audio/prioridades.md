@@ -27,4 +27,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: Referências](../09-referencias/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Referências](../09-referencias/index)

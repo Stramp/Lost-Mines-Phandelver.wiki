@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Arquitetura do Projeto](../../../02-TDD/01-arquitetura/index.md)
-- [Sistema de Logging](../../../02-TDD/01-arquitetura/logging.md)
-- [Data Tables](../../../02-TDD/03-dados/data-tables/index.md)
+- [Arquitetura do Projeto](../../../02-TDD/01-arquitetura/index)
+- [Sistema de Logging](../../../02-TDD/01-arquitetura/logging)
+- [Data Tables](../../../02-TDD/03-dados/data-tables/index)
 
 ---
 

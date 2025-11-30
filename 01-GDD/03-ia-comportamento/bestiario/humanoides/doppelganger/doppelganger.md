@@ -78,4 +78,4 @@ Se o doppelganger surpreender uma criatura e acertar durante o primeiro turno do
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

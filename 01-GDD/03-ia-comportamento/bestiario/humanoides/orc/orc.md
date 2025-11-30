@@ -73,4 +73,4 @@ Como ação bônus em seu turno, o orc pode se mover até sua velocidade em dire
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

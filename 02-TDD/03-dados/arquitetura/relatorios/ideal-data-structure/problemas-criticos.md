@@ -42,9 +42,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](./index.md)
-- [📊 Análise dos JSONs Existentes](./analise-jsons-existentes.md)
-- [✅ Estrutura Ideal](./estrutura-ideal.md)
+- [📚 Relatório - Índice](./index)
+- [📊 Análise dos JSONs Existentes](./analise-jsons-existentes)
+- [✅ Estrutura Ideal](./estrutura-ideal)
 
 ---
 

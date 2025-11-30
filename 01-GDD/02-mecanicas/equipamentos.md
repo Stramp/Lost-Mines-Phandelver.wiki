@@ -227,15 +227,15 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [← Anterior: Sistema de Combate](sistema-combate.md)
-> - [→ Próxima: Sistema de Inventário](inventario.md) | [→ Próxima: Controles e Inputs](controles-inputs.md)
+> - [← Voltar ao Índice](index)
+> - [← Anterior: Sistema de Combate](sistema-combate)
+> - [→ Próxima: Sistema de Inventário](inventario) | [→ Próxima: Controles e Inputs](controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: Data Tables - Equipment](../../02-TDD/05-guias/data-tables/index.md)** - EquipmentDataTable
-> - **[TDD: API - Componentes](../../02-TDD/02-api/componentes/index.md)** - Componentes de equipamento
+> - **[TDD: Data Tables - Equipment](../../02-TDD/05-guias/data-tables/index)** - EquipmentDataTable
+> - **[TDD: API - Componentes](../../02-TDD/02-api/componentes/index)** - Componentes de equipamento
 >
 
 </details>

@@ -349,7 +349,7 @@ stateDiagram-v2
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: FSM Implementation](../../02-TDD/08-pseudocodigo/ia/fsm-implementation.md)** - Implementação técnica completa
+- **[TDD: FSM Implementation](../../02-TDD/08-pseudocodigo/ia/fsm-implementation)** - Implementação técnica completa
 
 
 ---
@@ -360,4 +360,4 @@ Para detalhes de implementação técnica, consulte:
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Diagramas FSM completos com gatilhos de transição |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima Seção: Narrativa](../04-narrativa/index.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima Seção: Narrativa](../04-narrativa/index)

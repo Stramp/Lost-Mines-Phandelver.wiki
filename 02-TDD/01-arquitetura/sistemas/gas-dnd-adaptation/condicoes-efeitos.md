@@ -96,6 +96,6 @@
 
 ---
 
-**Navegação:** [← Action RPG Combate](action-rpg-combate.md) | [→ Magias e Habilidades](magias-habilidades.md)
+**Navegação:** [← Action RPG Combate](action-rpg-combate) | [→ Magias e Habilidades](magias-habilidades)
 
 **Última atualização:** 2024-12-27

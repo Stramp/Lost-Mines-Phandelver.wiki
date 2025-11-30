@@ -68,4 +68,4 @@ O stirge pode se desprender gastando 1.5m de movimento. Ele faz isso após sugar
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

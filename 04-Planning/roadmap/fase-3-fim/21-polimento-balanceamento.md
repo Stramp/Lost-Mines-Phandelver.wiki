@@ -24,8 +24,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Economia](../../../01-GDD/05-economia/index.md)
-- [Feedback Visual](../../../01-GDD/07-ui-ux/feedback-visual.md)
+- [Economia](../../../01-GDD/05-economia/index)
+- [Feedback Visual](../../../01-GDD/07-ui-ux/feedback-visual)
 
 ---
 

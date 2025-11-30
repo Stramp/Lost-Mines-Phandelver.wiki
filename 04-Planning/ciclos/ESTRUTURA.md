@@ -158,7 +158,7 @@ Onde:
 
 ### Por Índice
 
-Use o [Índice de Ciclos](../00-indice-ciclos.md) que contém links para todos os ciclos organizados por fase e categoria.
+Use o [Índice de Ciclos](../00-indice-ciclos) que contém links para todos os ciclos organizados por fase e categoria.
 
 ### Por Estrutura de Pastas
 

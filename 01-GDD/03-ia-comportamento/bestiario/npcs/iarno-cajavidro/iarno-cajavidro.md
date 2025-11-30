@@ -95,4 +95,4 @@ Iarno era um membro promissor da Guilda dos Lordes enviado para investigar probl
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

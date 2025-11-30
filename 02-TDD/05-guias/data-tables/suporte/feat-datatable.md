@@ -76,6 +76,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](../index.md) | [→ FeatureDataTable](feature-datatable.md)
+**Navegação:** [← Índice](../index) | [→ FeatureDataTable](feature-datatable)
 
 **Última atualização:** 2024-12-27

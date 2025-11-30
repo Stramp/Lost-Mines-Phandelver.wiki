@@ -412,11 +412,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [→ Voltar à Narrativa](../index.md)
-> - [📖 Sinopse e Plot](sinopse-plot.md) - Contexto dos capítulos
-> - [🌳 Ramificações e Decisões](ramificacoes-decisoes.md) - Decisões em cada encontro
-> - [👹 Bestiário](../../03-ia-comportamento/bestiario.md) - Inimigos de cada encontro
+> - [← Voltar ao Índice](index)
+> - [→ Voltar à Narrativa](../index)
+> - [📖 Sinopse e Plot](sinopse-plot) - Contexto dos capítulos
+> - [🌳 Ramificações e Decisões](ramificacoes-decisoes) - Decisões em cada encontro
+> - [👹 Bestiário](../../03-ia-comportamento/bestiario) - Inimigos de cada encontro
 
 </details>
 

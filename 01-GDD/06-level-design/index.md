@@ -13,10 +13,10 @@
 
 ## Navegação
 
-- [6.1. Lista de Níveis](lista-niveis.md)
-- [6.2. Layouts e Mapas](layouts-mapas.md)
-- [6.3. Ritmo e Fluxo (Pacing)](ritmo-pacing.md)
+- [6.1. Lista de Níveis](lista-niveis)
+- [6.2. Layouts e Mapas](layouts-mapas)
+- [6.3. Ritmo e Fluxo (Pacing)](ritmo-pacing)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Economia](../05-economia/index.md) | [→ Próxima Seção: UI/UX](../07-ui-ux/index.md)
+**Navegação Principal:** [← Seção Anterior: Economia](../05-economia/index) | [→ Próxima Seção: UI/UX](../07-ui-ux/index)

@@ -343,8 +343,8 @@ if (FeatRow)
 
 Estas funções helper implementam as seguintes regras de design:
 
-- **[TDD: Arquitetura - Data-Driven](../../../01-arquitetura/principios/data-driven.md)** - Princípio Data-Driven
-- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem.md)** - Regras de criação de personagem
+- **[TDD: Arquitetura - Data-Driven](../../../01-arquitetura/principios/data-driven)** - Princípio Data-Driven
+- **[GDD: Sistemas de Personagem](../../../../01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem
 
 **Separação de Responsabilidades:**
 
@@ -359,15 +359,15 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - DataTableHelpers](data-table-helpers.md)** - Busca de rows em Data Tables
-> - **[Motores - PointBuyMotor](../motores/point-buy-motor.md)** - Motor que usa estas funções
-> - **[Guia - Data Tables](../../../05-guias/data-tables/index.md)** - Guia completo de Data Tables
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Helpers - DataTableHelpers](data-table-helpers)** - Busca de rows em Data Tables
+> - **[Motores - PointBuyMotor](../motores/point-buy-motor)** - Motor que usa estas funções
+> - **[Guia - Data Tables](../../../05-guias/data-tables/index)** - Guia completo de Data Tables
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](../index.md)
+**Navegação:** [← Voltar para Helpers](../index)
 
 **Última atualização:** 2024-12-27

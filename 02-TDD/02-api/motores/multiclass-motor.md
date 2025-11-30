@@ -289,7 +289,7 @@ FMulticlassMotor::LoadClassProgression(
 Este motor implementa as seguintes regras de design:
 
 - **[GDD: Multiclassing](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#multiclassing)** - Regras D&D 5e de multiclassing
-- **[TDD: Multiclass Algorithm](../../../04-regras-dnd/criacao/multiclass-algorithm.md)** - Algoritmo técnico completo
+- **[TDD: Multiclass Algorithm](../../../04-regras-dnd/criacao/multiclass-algorithm)** - Algoritmo técnico completo
 
 **Separação de Responsabilidades:**
 
@@ -303,14 +303,14 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - ValidationHelpers](../../helpers/validation-helpers.md)** - Validação de multiclasse
-> - **[Helpers - DataTableHelpers](../../helpers/data-table-helpers.md)** - Busca de rows em Data Tables
-> - **[Índice de Motores](../index.md)** - Lista de todos os motores
+> - **[Helpers - ValidationHelpers](../../helpers/validation-helpers)** - Validação de multiclasse
+> - **[Helpers - DataTableHelpers](../../helpers/data-table-helpers)** - Busca de rows em Data Tables
+> - **[Índice de Motores](../index)** - Lista de todos os motores
 
 </details>
 
 ---
 
-**Navegação:** [← PointBuyMotor](point-buy-motor.md) | [→ RaceBonusMotor](race-bonus-motor.md) | [← Voltar para Motores](../index.md)
+**Navegação:** [← PointBuyMotor](point-buy-motor) | [→ RaceBonusMotor](race-bonus-motor) | [← Voltar para Motores](../index)
 
 **Última atualização:** 2024-12-27

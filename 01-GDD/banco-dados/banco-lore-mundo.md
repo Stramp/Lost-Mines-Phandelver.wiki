@@ -188,13 +188,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](index.md)
-> - [Dashboard GDD](../dashboard-template.md)
-> - [Banco de Mecânicas](banco-mecanicas.md)
-> - [Banco de Assets](banco-assets.md)
-> - [Narrativa - Sinopse](../04-narrativa/sinopse-plot.md)
-> - [Narrativa - Personagens](../04-narrativa/personagens.md)
-> - [Bestiário](../03-ia-comportamento/bestiario.md)
+> - [← Voltar ao Índice](index)
+> - [Dashboard GDD](../dashboard-template)
+> - [Banco de Mecânicas](banco-mecanicas)
+> - [Banco de Assets](banco-assets)
+> - [Narrativa - Sinopse](../04-narrativa/sinopse-plot)
+> - [Narrativa - Personagens](../04-narrativa/personagens)
+> - [Bestiário](../03-ia-comportamento/bestiario)
 
 </details>
 

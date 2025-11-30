@@ -97,6 +97,6 @@
 
 ---
 
-**Navegação:** [← Conceitos Fundamentais](conceitos-fundamentais.md) | [→ Adaptação de Regras](adaptacao-regras.md)
+**Navegação:** [← Conceitos Fundamentais](conceitos-fundamentais) | [→ Adaptação de Regras](adaptacao-regras)
 
 **Última atualização:** 2024-12-27

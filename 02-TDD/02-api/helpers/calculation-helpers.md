@@ -334,7 +334,7 @@ Estas funções são usadas pelos motores:
 Estas funções helper implementam as seguintes regras de design:
 
 - **[GDD: Sistemas de Personagem - Ability Scores](../../../../01-GDD/02-mecanicas/sistemas-personagem.md#-atributos-ability-scores)** - Regras de ability scores D&D 5e
-- **[TDD: Algoritmos de Criação](../../../04-regras-dnd/criacao/index.md)** - Algoritmos técnicos de criação
+- **[TDD: Algoritmos de Criação](../../../04-regras-dnd/criacao/index)** - Algoritmos técnicos de criação
 
 **Separação de Responsabilidades:**
 
@@ -348,14 +348,14 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Motores - PointBuyMotor](../motores/point-buy-motor.md)** - Motor que usa estas funções
-> - **[Helpers - ValidationHelpers](validation-helpers.md)** - Validação de ability scores
-> - **[Índice de Helpers](../index.md)** - Lista de todos os helpers
+> - **[Motores - PointBuyMotor](../motores/point-buy-motor)** - Motor que usa estas funções
+> - **[Helpers - ValidationHelpers](validation-helpers)** - Validação de ability scores
+> - **[Índice de Helpers](../index)** - Lista de todos os helpers
 
 </details>
 
 ---
 
-**Navegação:** [← ComponentHelpers](component-helpers.md) | [→ ValidationHelpers](validation-helpers.md) | [← Voltar para Helpers](../index.md)
+**Navegação:** [← ComponentHelpers](component-helpers) | [→ ValidationHelpers](validation-helpers) | [← Voltar para Helpers](../index)
 
 **Última atualização:** 2024-12-27

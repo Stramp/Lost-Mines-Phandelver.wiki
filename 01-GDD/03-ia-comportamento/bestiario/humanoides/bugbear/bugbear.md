@@ -82,4 +82,4 @@ Se o bugbear surpreender uma criatura e acertar durante o primeiro turno do comb
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

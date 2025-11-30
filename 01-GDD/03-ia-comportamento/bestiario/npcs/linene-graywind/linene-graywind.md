@@ -77,4 +77,4 @@ Linene é uma comerciante experiente que gerencia o Empório Leão, a principal 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../bestiario)

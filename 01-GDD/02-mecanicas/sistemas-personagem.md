@@ -21,9 +21,9 @@
 > - ✅ Multiclassing completo com validação de pré-requisitos
 > - ✅ Features de classes (estrutura pronta)
 > - ✅ Skills e Proficiencies (estrutura pronta)
-> - ✅ Spellcasting (detalhado - ver [Sistema de Spellcasting](spellcasting.md))
+> - ✅ Spellcasting (detalhado - ver [Sistema de Spellcasting](spellcasting))
 >
-> **📖 Documentação Técnica:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index.md)
+> **📖 Documentação Técnica:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index)
 
 </details>
 
@@ -108,7 +108,7 @@
 > - STR 15 → Modifier = +2
 > - STR 18 → Modifier = +4
 >
-> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index.md)
+> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index)
 
 </details>
 
@@ -146,9 +146,9 @@
 > - **Final Strength:** 8 + 0 (racial) + 7 (point buy) = 15
 > - **Final Constitution:** 8 + 2 (racial) + 0 (point buy) = 10
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Criação de Personagem](../../02-TDD/04-regras-dnd/criacao/character-creation-algorithm.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Criação de Personagem](../../02-TDD/04-regras-dnd/criacao/character-creation-algorithm)
 >
-> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index.md) | [Point Buy Algorithm (TDD)](../../02-TDD/04-regras-dnd/criacao/point-buy-algorithm.md)
+> **📖 Ver também:** [Algoritmos D&D 5e (TDD)](../../02-TDD/04-regras-dnd/index) | [Point Buy Algorithm (TDD)](../../02-TDD/04-regras-dnd/criacao/point-buy-algorithm)
 
 </details>
 
@@ -180,7 +180,7 @@
 > - Opção 1: STR +2 (de 16 para 18)
 > - Opção 2: STR +1 e DEX +1 (de 16 para 17 e de 14 para 15)
 >
-> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm.md)
+> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm)
 
 </details>
 
@@ -421,7 +421,7 @@
 > - XP é ganho após combates, quests e desafios
 > - Seguindo tabelas oficiais da campanha Phandelver
 >
-> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm.md)
+> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm)
 
 </details>
 
@@ -446,9 +446,9 @@
 > - Features são desbloqueadas conforme o nível da classe
 > - Em multiclassing, features são calculadas por classe individual
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Level Up](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm.md)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Algoritmo de Level Up](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm)
 >
-> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm.md) | [FeatureDataTable](../../../../Content/Data/DataTable/FeatureDataTable.json)
+> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm) | [FeatureDataTable](../../../../Content/Data/DataTable/FeatureDataTable.json)
 
 </details>
 
@@ -517,7 +517,7 @@
 > - Recupera HP = rolagem de Hit Die + CON modifier
 > - Recupera todos os Hit Dice em Long Rest
 >
-> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm.md)
+> **📖 Ver também:** [Algoritmo de Level Up (TDD)](../../02-TDD/04-regras-dnd/progressao/level-up-algorithm)
 
 </details>
 
@@ -569,7 +569,7 @@
 > - Warlock: separado (Pact Magic, não combina)
 > - Fórmula: `CasterLevel = FullCasterLevels + floor(HalfCasterLevels / 2)`
 >
-> **📖 Ver também:** [Algoritmo de Multiclassing (TDD)](../../02-TDD/04-regras-dnd/criacao/multiclass-algorithm.md)
+> **📖 Ver também:** [Algoritmo de Multiclassing (TDD)](../../02-TDD/04-regras-dnd/criacao/multiclass-algorithm)
 
 </details>
 
@@ -615,7 +615,7 @@
 > - **Prepared (Cleric, Druid, Paladin, Wizard):** Prepara spells da lista de classe após Long Rest
 > - Número preparado = SpellcastingAbilityModifier + ClassLevel (mínimo 1)
 >
-> **📖 Ver também:** [Sistema de Spellcasting](spellcasting.md) - Documentação completa do GDD | [Algoritmo de Spellcasting (TDD)](../../02-TDD/04-regras-dnd/progressao/spellcasting-algorithm.md) - Documentação técnica
+> **📖 Ver também:** [Sistema de Spellcasting](spellcasting) - Documentação completa do GDD | [Algoritmo de Spellcasting (TDD)](../../02-TDD/04-regras-dnd/progressao/spellcasting-algorithm) - Documentação técnica
 
 </details>
 
@@ -697,7 +697,7 @@
 > 6. **Come Together** → Revisão final
 > 7. **Beyond 1st Level** → Leveling up e progressão
 >
-> **📖 Ver também:** [Algoritmo de Criação de Personagem (TDD)](../../02-TDD/04-regras-dnd/criacao/character-creation-algorithm.md) - Ordem técnica e oficial
+> **📖 Ver também:** [Algoritmo de Criação de Personagem (TDD)](../../02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Ordem técnica e oficial
 
 </details>
 
@@ -712,11 +712,11 @@
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: API de Componentes](../../02-TDD/02-api/componentes/character-sheet-component/index.md)** - CharacterSheetComponent e CharacterDataComponent
-> - **[TDD: Algoritmos de Criação](../../02-TDD/04-regras-dnd/criacao/index.md)** - Algoritmos técnicos (Character Creation, Point Buy, Multiclass)
-> - **[TDD: Data Tables - Personagem](../../02-TDD/05-guias/data-tables/personagem/race-datatable.md)** - RaceDataTable e ClassDataTable
-> - **[TDD: Motores](../../02-TDD/02-api/motores/index.md)** - PointBuyMotor, RaceBonusMotor, MulticlassMotor
-> - **[TDD: Arquitetura em Camadas](../../02-TDD/01-arquitetura/camadas/index.md)** - Estrutura de componentes
+> - **[TDD: API de Componentes](../../02-TDD/02-api/componentes/character-sheet-component/index)** - CharacterSheetComponent e CharacterDataComponent
+> - **[TDD: Algoritmos de Criação](../../02-TDD/04-regras-dnd/criacao/index)** - Algoritmos técnicos (Character Creation, Point Buy, Multiclass)
+> - **[TDD: Data Tables - Personagem](../../02-TDD/05-guias/data-tables/personagem/race-datatable)** - RaceDataTable e ClassDataTable
+> - **[TDD: Motores](../../02-TDD/02-api/motores/index)** - PointBuyMotor, RaceBonusMotor, MulticlassMotor
+> - **[TDD: Arquitetura em Camadas](../../02-TDD/01-arquitetura/camadas/index)** - Estrutura de componentes
 >
 >
 > **Data Tables:**
@@ -733,7 +733,7 @@
 >
 > **Banco de Dados:**
 >
-> - [Banco de Mecânicas](../banco-dados/banco-mecanicas.md) - Status de implementação
+> - [Banco de Mecânicas](../banco-dados/banco-mecanicas) - Status de implementação
 
 </details>
 
@@ -746,4 +746,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Sistemas de personagem baseados em D&D 5e |
 | v1.1 | 2024-12-27 | Adicionadas referências para documentação técnica (TDD) |
 
-**Navegação:** [← Voltar ao Índice](index.md) | [→ Próxima: Sistema de Combate](sistema-combate.md)
+**Navegação:** [← Voltar ao Índice](index) | [→ Próxima: Sistema de Combate](sistema-combate)

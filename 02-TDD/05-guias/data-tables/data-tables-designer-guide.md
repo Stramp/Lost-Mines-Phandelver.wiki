@@ -720,9 +720,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Documentação Completa de Data Tables](data-tables.md)** - Referência completa de todas as Data Tables
-> - **[Guia de Setup](data-tables-setup.md)** - Como criar e configurar Data Tables no editor
-> - **[JSON Schema Validation](../data-architecture/json-schema.md)** - Validação automática de schemas
+> - **[Documentação Completa de Data Tables](data-tables)** - Referência completa de todas as Data Tables
+> - **[Guia de Setup](data-tables-setup)** - Como criar e configurar Data Tables no editor
+> - **[JSON Schema Validation](../data-architecture/json-schema)** - Validação automática de schemas
 > - **[Regras D&D 5e](../../../03 - TDD/dnd-rules/)** - Regras oficiais para referência
 >
 

@@ -20,8 +20,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Capítulos e Encontros](../../../01-GDD/04-narrativa/capitulos-encontros.md)
-- [Narrativa](../../../01-GDD/04-narrativa/index.md)
+- [Capítulos e Encontros](../../../01-GDD/04-narrativa/capitulos-encontros)
+- [Narrativa](../../../01-GDD/04-narrativa/index)
 
 ---
 

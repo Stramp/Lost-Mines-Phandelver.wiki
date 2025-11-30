@@ -94,6 +94,6 @@
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](index.md) | [→ CreateSheet](createsheet.md)
+**Navegação:** [← Voltar para Arquitetura](index) | [→ CreateSheet](createsheet)
 
 **Última atualização:** 2024-12-27

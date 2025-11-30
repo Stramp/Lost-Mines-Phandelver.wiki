@@ -119,4 +119,4 @@ Nezznar, conhecido como "Black Spider" (Aranha Negra), é um drow que busca cont
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](../../../bestiario.md)
+**Navegação:** [← Voltar ao Bestiário](../../../bestiario)

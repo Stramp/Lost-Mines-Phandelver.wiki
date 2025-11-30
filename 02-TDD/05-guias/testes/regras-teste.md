@@ -148,9 +148,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](./index.md)
-- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios.md)
-- [💡 Dicas](./dicas.md)
+- [📚 Guia de Testes - Índice](./index)
+- [✅ Casos de Teste Obrigatórios](./casos-obrigatorios)
+- [💡 Dicas](./dicas)
 
 ---
 
