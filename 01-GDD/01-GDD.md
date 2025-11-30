@@ -1,6 +1,15 @@
 # Game Design Document (GDD)
 
+**Versão:** 1.0  
+**Data:** 2024-12-27  
+**Última Atualização:** 2024-12-27  
+**Owner:** Desenvolvedor Solo  
+**Próxima Revisão:** 2025-01-15
+
 **Índice da documentação de design do jogo**
+
+**Histórico de Mudanças:**
+- v1.0 (2024-12-27): Versão inicial do índice GDD
 
 ---
 

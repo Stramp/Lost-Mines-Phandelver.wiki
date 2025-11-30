@@ -257,7 +257,7 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 >     style Validate fill:#fff3e0
 > ```
 >
-> **📖 [Ver documentação completa do Core](02-TDD/02-api/motores/02-TDD/01-arquitetura/createsheet)**
+> **📖 [Ver documentação completa do Core](02-TDD/01-arquitetura/createsheet)**
 
 >___
 </details>
@@ -266,9 +266,9 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 
 ## 📖 Motores Disponíveis
 
-- **[PointBuyMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/point-buy-motor)** - Motor de Point Buy para criação de personagem
-- **[MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor)** - Motor de Multiclasse para validação e aplicação de regras
-- **[RaceBonusMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/race-bonus-motor)** - Motor de Bônus Raciais para aplicação de bônus
+- **[PointBuyMotor](02-TDD/02-api/motores/point-buy-motor)** - Motor de Point Buy para criação de personagem
+- **[MulticlassMotor](02-TDD/02-api/motores/multiclass-motor)** - Motor de Multiclasse para validação e aplicação de regras
+- **[RaceBonusMotor](02-TDD/02-api/motores/race-bonus-motor)** - Motor de Bônus Raciais para aplicação de bônus
 
 ---
 
@@ -277,9 +277,9 @@ static void AdjustProgressionArraySize(TArray<FClassLevelEntry> &Progression, in
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes](02-TDD/02-api/motores/02-TDD/02-api/componentes)** - Componentes que usam os motores
-> - **[Helpers](02-TDD/02-api/motores/02-TDD/02-api/helpers)** - Funções helper usadas pelos motores
-> - **[Índice da API](02-TDD/02-api/motores/02-TDD/02-api)** - Organização da API
+> - **[Componentes](02-TDD/02-api/componentes/componentes)** - Componentes que usam os motores
+> - **[Helpers](02-TDD/02-api/helpers/helpers)** - Funções helper usadas pelos motores
+> - **[Índice da API](02-TDD/02-api/02-api)** - Organização da API
 
 >___
 </details>

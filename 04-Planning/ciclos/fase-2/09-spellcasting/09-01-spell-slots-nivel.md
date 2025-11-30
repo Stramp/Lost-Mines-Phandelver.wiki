@@ -55,6 +55,78 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de spell slots funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Spellcasting](01-GDD/02-mecanicas/spellcasting) - Sistema de magia
+- [TDD: Spell Slots System](02-TDD/04-regras-dnd/spellcasting/spell-slots) - Sistema técnico de spell slots
+- [TDD: Spell Slots Table](02-TDD/03-dados/data-tables/personagem/spell-slots-table) - Tabela de spell slots
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Sistema de Spell Slots:**
+
+```
+FUNCTION GetSpellSlotsForLevel(Class: ClassType, Level: INTEGER) RETURNS MAP<INTEGER, INTEGER>
+    // Retorna mapa: Nível do Slot -> Quantidade de Slots
+    // Exemplo: {1: 2, 2: 0} = 2 slots de nível 1, 0 slots de nível 2
+    
+    // Consultar tabela D&D 5e baseada na classe
+    SWITCH Class
+        CASE WIZARD, SORCERER:
+            RETURN GetFullCasterSlots(Level)
+        CASE CLERIC, DRUID:
+            RETURN GetFullCasterSlots(Level)
+        CASE PALADIN, RANGER:
+            RETURN GetHalfCasterSlots(Level)
+        CASE WARLOCK:
+            RETURN GetWarlockSlots(Level)  // Warlock tem sistema diferente
+        DEFAULT:
+            RETURN EMPTY_MAP
+    END SWITCH
+END FUNCTION
+
+FUNCTION RecoverSpellSlots(Character: Character, RestType: RestType)
+    SWITCH RestType
+        CASE SHORT_REST:
+            // Apenas Warlock recupera slots em short rest
+            IF Character.Class == WARLOCK THEN
+                Character.SpellSlots = GetSpellSlotsForLevel(Character.Class, Character.Level)
+            END IF
+            
+        CASE LONG_REST:
+            // Todas as classes recuperam slots em long rest
+            Character.SpellSlots = GetSpellSlotsForLevel(Character.Class, Character.Level)
+    END SWITCH
+END FUNCTION
+```
+
+**Tabela de Spell Slots - Full Caster (Wizard, Sorcerer, Cleric, Druid):**
+
+| Nível | 1º | 2º | 3º | 4º | 5º | 6º | 7º | 8º | 9º |
+|-------|----|----|----|----|----|----|----|----|----|
+| 1     | 2  | -  | -  | -  | -  | -  | -  | -  | -  |
+| 2     | 3  | -  | -  | -  | -  | -  | -  | -  | -  |
+| 3     | 4  | 2  | -  | -  | -  | -  | -  | -  | -  |
+| 4     | 4  | 3  | -  | -  | -  | -  | -  | -  | -  |
+| 5     | 4  | 3  | 2  | -  | -  | -  | -  | -  | -  |
+| ...   | ...| ...| ...| ...| ...| ...| ...| ...| ...|
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

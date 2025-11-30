@@ -56,6 +56,27 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Data Table criada e preenchida
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Class Data Table](02-TDD/03-dados/data-tables/personagem/class-datatable) - Estrutura e dados da Data Table
+- [TDD: Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Guia de setup
+- [TDD: Designer Guide - Class](02-TDD/05-guias/data-tables/designer-guide/personagem/class-datatable-guide) - Guia para designers
+- [GDD: Classes](01-GDD/02-mecanicas/sistemas-personagem) - Design de classes (se aplicável)
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

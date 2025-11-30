@@ -63,6 +63,26 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de save/load base funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Save System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de salvamento
+- [TDD: SaveGame](02-TDD/02-api/components) - Classe SaveGame base
+- [GDD: Save/Load](01-GDD/02-mecanicas/save-load) - Sistema de salvamento (se aplicável)
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

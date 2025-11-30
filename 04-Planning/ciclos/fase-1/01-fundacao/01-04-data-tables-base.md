@@ -51,6 +51,26 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de Data Tables base funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Arquitetura de Dados](02-TDD/03-dados/arquitetura) - Arquitetura de Data Tables
+- [TDD: Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Guia de setup
+- [TDD: Database Architecture](02-TDD/03-dados/arquitetura/implementacao/database-architecture) - Arquitetura de banco de dados
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

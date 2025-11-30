@@ -68,6 +68,45 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Fluxo completo de criação funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema completo de criação
+- [GDD: UI/UX - Fluxo de Navegação](01-GDD/07-ui-ux/fluxo-navegacao) - Fluxo de telas de criação
+- [TDD: Character Creation](02-TDD/01-arquitetura/sistemas) - Sistema técnico de criação
+- [TDD: Workflows](02-TDD/05-guias/uso/workflows) - Workflow de criação
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📊 Fluxograma de Criação de Personagem (Alinhado com Compêndio)
+
+```mermaid
+graph TD
+    A[Iniciar Criação] --> B[Selecionar Raça]
+    B --> C[Selecionar Classe]
+    C --> D[Selecionar Background]
+    D --> E[Point Buy - Ability Scores]
+    E --> F{Validar Point Buy?}
+    F -->|Não| E
+    F -->|Sim| G[Revisar Personagem]
+    G --> H{Confirmar?}
+    H -->|Não| B
+    H -->|Sim| I[Criar Personagem]
+    I --> J[Iniciar Jogo]
+```
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

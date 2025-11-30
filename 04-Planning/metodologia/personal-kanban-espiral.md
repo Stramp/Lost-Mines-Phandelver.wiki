@@ -1,8 +1,16 @@
 # Metodologia de Desenvolvimento: Personal Kanban + Espiral
 
-**Metodologia:** Personal Kanban + Desenvolvimento em Espiral
-**Data:** 2024-12-27
+**Versão:** 1.0  
+**Data:** 2024-12-27  
+**Última Atualização:** 2024-12-27  
+**Owner:** Desenvolvedor Solo  
+**Próxima Revisão:** 2025-01-15
+
+**Metodologia:** Personal Kanban + Desenvolvimento em Espiral  
 **Baseado em:** [Roadmap](04-Planning/roadmap/Roadmap) e [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil)
+
+**Histórico de Mudanças:**
+- v1.0 (2024-12-27): Versão inicial da metodologia Personal Kanban + Espiral
 
 ---
 

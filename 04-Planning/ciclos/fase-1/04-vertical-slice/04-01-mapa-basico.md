@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, mapa, level-design, prioridade-alta
 
 ---
 
@@ -66,6 +66,25 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Nível funcional no editor
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Level Design](01-GDD/06-level-design/layouts-mapas) - Layouts e mapas
+- [TDD: Level Setup](02-TDD/05-guias/setup) - Setup de níveis
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
@@ -75,6 +94,7 @@
 - [ ] Colisões funcionam
 - [ ] Iluminação básica funciona
 - [ ] Navegação testada e funcional
+- [ ] Documentação atualizada (Definition of Done)
 
 **Validação:** Personagem deve conseguir se mover dentro da sala sem atravessar paredes, com iluminação adequada.
 

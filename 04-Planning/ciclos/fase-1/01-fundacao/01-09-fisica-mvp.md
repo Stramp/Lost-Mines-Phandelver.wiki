@@ -56,6 +56,44 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de física funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Física e Interação](01-GDD/02-mecanicas/fisica-interacao) - Regras de física
+- [TDD: Physics System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de física
+- [TDD: CharacterMovementComponent](02-TDD/02-api/components) - Componente de movimento
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**CharacterMovementComponent - Descrição Técnica:**
+
+- **Objeto:** CharacterMovementComponent no Character
+- **Estado Inicial:** Componente configurado, movimento desabilitado
+- **Ação do Sistema:** Aplicar input de movimento
+- **Reação do Sistema:**
+  1. Ler input: `InputVector = GetInputVector()`
+  2. Calcular velocidade: `Velocity = InputVector * MaxSpeed`
+  3. Aplicar aceleração: `Velocity = Lerp(CurrentVelocity, TargetVelocity, Acceleration)`
+  4. Aplicar movimento: `AddMovementInput(Velocity * DeltaTime)`
+  5. Verificar colisões e ajustar posição
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

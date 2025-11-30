@@ -62,6 +62,82 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de level up funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Progressão de Personagem](01-GDD/02-mecanicas/sistemas-personagem/progressao) - Sistema de level up
+- [GDD: Economia - XP](01-GDD/05-economia/xp) - Sistema de experiência
+- [TDD: Level Up System](02-TDD/04-regras-dnd/personagem/level-up) - Sistema técnico de level up
+- [TDD: XP Table](02-TDD/03-dados/data-tables/personagem/xp-table) - Tabela de XP
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Sistema de Level Up:**
+
+```
+FUNCTION CheckLevelUp(Character: Character) RETURNS BOOLEAN
+    CurrentLevel = Character.Level
+    CurrentXP = Character.ExperiencePoints
+    
+    // Consultar tabela de XP D&D 5e
+    RequiredXP = GetXPForLevel(CurrentLevel + 1)
+    
+    IF CurrentXP >= RequiredXP THEN
+        // Trigger level up
+        Character.Level = CurrentLevel + 1
+        
+        // Calcular novo HP (Hit Die + CON modifier)
+        HitDie = Character.Class.HitDie
+        ConstitutionMod = Character.GetAbilityModifier(CONSTITUTION)
+        HPIncrease = RollDie(HitDie) + ConstitutionMod
+        
+        Character.MaxHP = Character.MaxHP + HPIncrease
+        Character.CurrentHP = Character.CurrentHP + HPIncrease
+        
+        // Atualizar Proficiency Bonus
+        Character.ProficiencyBonus = CalculateProficiencyBonus(Character.Level)
+        
+        // Notificar level up
+        ShowNotification("Level Up! Você alcançou nível " + Character.Level)
+        PlayEffect("LevelUp")
+        
+        RETURN TRUE
+    END IF
+    
+    RETURN FALSE
+END FUNCTION
+```
+
+**Tabela de XP D&D 5e (Referência):**
+
+| Nível | XP Necessário | Nível | XP Necessário |
+|-------|---------------|-------|---------------|
+| 1     | 0             | 11    | 85,000         |
+| 2     | 300           | 12    | 100,000        |
+| 3     | 900           | 13    | 120,000        |
+| 4     | 2,700         | 14    | 140,000        |
+| 5     | 6,500         | 15    | 165,000        |
+| 6     | 14,000        | 16    | 195,000        |
+| 7     | 23,000        | 17    | 225,000        |
+| 8     | 34,000        | 18    | 265,000        |
+| 9     | 48,000        | 19    | 305,000        |
+| 10    | 64,000        | 20    | 355,000        |
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

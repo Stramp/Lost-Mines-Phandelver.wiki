@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, combate, prioridade-alta
 
 ---
 
@@ -65,6 +65,101 @@
   - Testar sistema de HP
   - Testar feedback visual
   - Verificar que tudo funciona
+
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de combate funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Sistema de Combate](01-GDD/02-mecanicas/sistema-combate) - Mecânicas de combate básico
+- [TDD: Combate - Attack Roll](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de ataque
+- [TDD: Pseudocódigo - Combate](02-TDD/08-pseudocodigo/combate/combate) - Lógica de combate
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**Ataque Melee - Descrição Técnica:**
+
+- **Objeto:** Personagem (PlayerCharacter) com arma equipada
+- **Estado Inicial:** Personagem em estado Idle, arma desembainhada
+- **Ação do Jogador:** Pressionar botão de ataque (ex: Botão Esquerdo do Mouse) dentro do range de ataque (1.5m)
+- **Reação do Sistema:**
+  1. Verificar se há alvo válido no range
+  2. Executar animação de ataque
+  3. Calcular dano: `Damage = RollDie(WeaponDamageDie) + StrengthModifier`
+  4. Aplicar dano ao alvo: `Target.TakeDamage(Damage)`
+  5. Atualizar HP bar do alvo
+  6. Verificar se alvo morreu: `IF Target.HP <= 0 THEN Target.Die()`
+
+---
+
+## 📊 Fluxograma do Core Loop de Combate (Alinhado com Compêndio)
+
+```mermaid
+graph TD
+    A[Jogador Pressiona Botão de Ataque] --> B{Alvo no Range?}
+    B -->|Não| C[Mostrar Feedback: 'Muito Longe']
+    B -->|Sim| D[Executar Animação de Ataque]
+    D --> E[Calcular Dano: RollDie + Modifier]
+    E --> F[Aplicar Dano ao Alvo]
+    F --> G[Atualizar HP Bar]
+    G --> H{HP <= 0?}
+    H -->|Sim| I[Alvo Morre]
+    H -->|Não| J[Continuar Combate]
+    I --> K[Fim do Combate]
+    J --> A
+```
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Sistema de Ataque Melee:**
+
+```
+FUNCTION AttackMelee(Attacker: Character, Target: Character) RETURNS BOOLEAN
+    // Verificar range
+    Distance = CalculateDistance(Attacker.Position, Target.Position)
+    IF Distance > MELEE_RANGE THEN
+        ShowFeedback("Target too far")
+        RETURN FALSE
+    END IF
+    
+    // Executar animação
+    Attacker.PlayAnimation("MeleeAttack")
+    
+    // Calcular dano
+    WeaponDamage = RollDie(Attacker.Weapon.DamageDie)
+    StrengthMod = Attacker.GetAbilityModifier(STRENGTH)
+    TotalDamage = WeaponDamage + StrengthMod
+    
+    // Aplicar dano
+    Target.TakeDamage(TotalDamage)
+    
+    // Atualizar UI
+    UpdateHPBar(Target)
+    
+    // Verificar morte
+    IF Target.HP <= 0 THEN
+        Target.Die()
+        RETURN TRUE  // Alvo morto
+    END IF
+    
+    RETURN TRUE  // Ataque bem-sucedido
+END FUNCTION
+```
 
 ---
 

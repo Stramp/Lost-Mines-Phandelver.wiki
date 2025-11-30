@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, mapa, prioridade-alta
 
 ---
 
@@ -75,6 +75,56 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Vertical Slice completo e funcional
+- [ ] Todos os sistemas integrados validados
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Core Loop](01-GDD/02-mecanicas/core-loop) - Loop central de gameplay
+- [GDD: Vertical Slice](01-GDD/01-visao-identidade) - Prova de conceito
+- [TDD: Integração](02-TDD/01-arquitetura) - Integração de sistemas
+- [Roadmap](04-Planning/roadmap/Roadmap) - Status da Fase 1
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📊 Core Loop do Vertical Slice (Alinhado com Compêndio)
+
+```mermaid
+graph LR
+    A[Explorar Mapa] --> B[Encontrar Inimigo]
+    B --> C[Combate]
+    C --> D[Derrotar Inimigo]
+    D --> E[Coletar Loot]
+    E --> F[Melhorar Equipamento]
+    F --> G[Falar com NPC]
+    G --> H[Receber Quest]
+    H --> A
+    
+    style A fill:#e1f5ff
+    style C fill:#fff4e1
+    style E fill:#e8f5e9
+    style F fill:#f3e5f5
+```
+
+**Descrição do Loop:**
+1. **Explorar:** Jogador navega pelo mapa básico
+2. **Combate:** Encontra e derrota Goblin
+3. **Loot:** Coleta itens do inimigo
+4. **Progressão:** Equipa itens melhores
+5. **Narrativa:** Interage com NPC e recebe quest
+6. **Repetir:** Volta ao início com personagem mais forte
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

@@ -48,6 +48,28 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Data Assets base funcionais
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Arquitetura - Data Assets](02-TDD/01-arquitetura) - Camada 1: Data Assets
+- [TDD: Implementação](02-TDD/03-dados/arquitetura/implementacao/implementacao) - Implementação de Data Assets
+- [TDD: CharacterSheetDataAsset](02-TDD/02-api/components/character-sheet-component) - Componente de Data Asset
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

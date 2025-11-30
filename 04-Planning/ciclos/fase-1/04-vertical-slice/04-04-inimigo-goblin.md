@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, combate, prioridade-alta
 
 ---
 
@@ -68,6 +68,93 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Inimigo Goblin funcional com FSM
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Bestiário - Goblin](01-GDD/03-ia-comportamento/bestiario/humanoides/goblin) - Design do Goblin
+- [GDD: FSM](01-GDD/03-ia-comportamento/fsm) - Máquinas de Estado Finitas
+- [TDD: FSM Implementation](02-TDD/08-pseudocodigo/ia/fsm-implementation) - Implementação de FSM
+- [TDD: IA - Comportamento](02-TDD/01-arquitetura/sistemas) - Sistema de IA
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📊 Fluxograma FSM do Goblin (Alinhado com Compêndio)
+
+```mermaid
+stateDiagram-v2
+    [*] --> Ocioso: Spawn
+    Ocioso --> Alerta: Jogador detectado (raio 10m)
+    Alerta --> Investigacao: Jogador saiu do raio
+    Alerta --> Combate: Jogador no raio de ataque (1.5m)
+    Investigacao --> Ocioso: Tempo limite (5s)
+    Investigacao --> Combate: Jogador encontrado
+    Combate --> Fuga: HP < 30%
+    Combate --> [*]: HP <= 0 (Morte)
+    Fuga --> Ocioso: Distância segura (20m)
+    Fuga --> Combate: Jogador persegue (raio 5m)
+```
+
+**Gatilhos (Triggers):**
+- **Ocioso → Alerta:** `IF DistanceToPlayer < 10m THEN State = ALERT`
+- **Alerta → Combate:** `IF DistanceToPlayer < 1.5m THEN State = COMBAT`
+- **Combate → Fuga:** `IF HP < 30% THEN State = FLEE`
+
+---
+
+## 📝 Pseudocódigo FSM (Alinhado com Compêndio)
+
+```
+CLASS GoblinAI
+    State CurrentState = IDLE
+    
+    FUNCTION Update()
+        SWITCH CurrentState
+            CASE IDLE:
+                IF DetectPlayer(10.0) THEN
+                    CurrentState = ALERT
+                    PlaySound("Alert")
+                END IF
+                
+            CASE ALERT:
+                IF DistanceToPlayer < 1.5 THEN
+                    CurrentState = COMBAT
+                    StartCombat()
+                ELSE IF DistanceToPlayer > 10.0 THEN
+                    CurrentState = INVESTIGATE
+                    StartInvestigation()
+                END IF
+                
+            CASE COMBAT:
+                AttackPlayer()
+                IF HP < (MaxHP * 0.3) THEN
+                    CurrentState = FLEE
+                    StartFleeing()
+                ELSE IF HP <= 0 THEN
+                    Die()
+                END IF
+                
+            CASE FLEE:
+                MoveAwayFromPlayer()
+                IF DistanceToPlayer > 20.0 THEN
+                    CurrentState = IDLE
+                END IF
+        END SWITCH
+    END FUNCTION
+END CLASS
+```
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

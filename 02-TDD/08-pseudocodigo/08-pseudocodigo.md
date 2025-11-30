@@ -27,7 +27,7 @@
 <details>
 <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">🔧 04-regras-dnd/ - Algoritmos de Regras D&D</summary>
 
-> **Localização:** `docs/02 - TDD/04-regras-dnd/`
+> **Localização:** `02-TDD/04-regras-dnd/`
 >
 > Contém **algoritmos técnicos** de regras D&D 5e:
 >
@@ -46,7 +46,7 @@
 <details>
 <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">💻 08-pseudocodigo/ - Especificação de Implementação</summary>
 
-> **Localização:** `docs/02 - TDD/08-pseudocodigo/`
+> **Localização:** `02-TDD/08-pseudocodigo/`
 >
 > Contém **especificações técnicas** de implementação C++:
 >
@@ -65,7 +65,7 @@
 <details>
 <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">📚 05-guias/algoritmicos/ - Guias Passo a Passo</summary>
 
-> **Localização:** `docs/02 - TDD/05-guias/algoritmicos/`
+> **Localização:** `02-TDD/05-guias/algoritmicos/`
 >
 > Contém **guias passo a passo** com Design Patterns:
 >

@@ -186,5 +186,24 @@ Use a busca do editor para encontrar ciclos por:
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (se aplicável)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Estrutura de Ciclos](02-TDD/05-guias/uso/workflows) - Estrutura e organização
+- [GDD: N/A](01-GDD/...) - Não aplicável diretamente ao GDD
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 **Última atualização:** 2024-12-27
 

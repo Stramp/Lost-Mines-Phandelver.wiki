@@ -48,6 +48,61 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Arquitetura documentada
+- [ ] Estrutura de pastas criada
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Arquitetura Completa](02-TDD/01-arquitetura) - Arquitetura em 4 camadas
+- [TDD: Princípios de Design](02-TDD/01-arquitetura/principios) - Princípios fundamentais
+- [ARCHITECTURE.md](../../../../ARCHITECTURE) - Resumo executivo da arquitetura
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📊 Diagrama de Arquitetura (Alinhado com Compêndio)
+
+**Arquitetura em 4 Camadas:**
+
+```mermaid
+graph TB
+    subgraph Layer1["📝 Camada 1: Data Assets (Editor)"]
+        DA[UCharacterSheetDataAsset<br/>⚙️ Configuração Estática<br/>📋 EditDefaultsOnly]
+    end
+    
+    subgraph Layer2["🌉 Camada 2: Bridge Components (Server)"]
+        BC[UCharacterSheetComponent<br/>🔗 Ponte Data → Runtime<br/>📋 Aplica Regras]
+    end
+    
+    subgraph Layer3["💾 Camada 3: Runtime Data (Replicável)"]
+        RD[UCharacterDataComponent<br/>📊 Dados Replicáveis<br/>🔄 DOREPLIFETIME]
+    end
+    
+    subgraph Layer4["⚡ Camada 4: Feature Components (Específicos)"]
+        FC1[USpellcastingComponent]
+        FC2[USecondWindComponent]
+        FC3[UActionSurgeComponent]
+    end
+    
+    DA -->|InitializeFromDataAsset| BC
+    BC -->|SetData| RD
+    RD -->|Usa dados| FC1
+    RD -->|Usa dados| FC2
+    RD -->|Usa dados| FC3
+```
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

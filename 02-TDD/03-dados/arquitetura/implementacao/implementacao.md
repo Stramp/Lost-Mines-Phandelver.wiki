@@ -21,11 +21,11 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/03 - TDD/dnd-rules)** - Regras implementadas no sistema
+> - **[Regras D&D 5e](02-TDD/04-regras-dnd)** - Regras implementadas no sistema
 >
-> - **[GAS + D&D Adaptation](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/design/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
+> - **[GAS + D&D Adaptation](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
 >
-> - **[Arquitetura Técnica](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/architecture)** - Arquitetura completa do projeto
+> - **[Arquitetura Técnica](02-TDD/01-arquitetura)** - Arquitetura completa do projeto
 >
 >___</details>
 ---

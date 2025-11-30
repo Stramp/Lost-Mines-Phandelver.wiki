@@ -20,7 +20,7 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🗺️ Roadmap</b></summary>
 
 > - **[Roadmap Completo](04-Planning/roadmap/Roadmap)** - Roadmap detalhado do projeto
-> - **[Roadmap Resumido](Roadmap)** - Visão geral do roadmap
+> - **[Roadmap Completo](04-Planning/roadmap/Roadmap)** - Roadmap detalhado do projeto
 
 >___
 </details>

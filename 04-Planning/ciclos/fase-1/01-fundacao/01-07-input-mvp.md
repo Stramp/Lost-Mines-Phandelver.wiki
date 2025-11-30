@@ -64,6 +64,42 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de input funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Controles e Inputs](01-GDD/02-mecanicas/controles-inputs) - Mapeamento de controles
+- [TDD: Input System](02-TDD/05-guias/setup) - Sistema de input
+- [TDD: Input Actions](02-TDD/02-api/components) - Input Actions configuradas
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**Input Action "Move" - Descrição Técnica:**
+
+- **Objeto:** InputAction "Move" configurado no Input Mapping Context
+- **Estado Inicial:** InputAction não vinculado, sem callbacks
+- **Ação do Jogador:** Pressionar tecla W/A/S/D (ou setas direcionais)
+- **Reação do Sistema:**
+  1. Ler valor do InputAction: `InputValue = GetInputActionValue("Move")`
+  2. Converter para direção: `Direction = ConvertInputToDirection(InputValue)`
+  3. Aplicar ao CharacterMovementComponent: `CharacterMovement->AddInputVector(Direction)`
+  4. Atualizar animação baseado em velocidade
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

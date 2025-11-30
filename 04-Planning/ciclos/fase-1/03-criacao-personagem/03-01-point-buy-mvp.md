@@ -81,6 +81,26 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (Red → Green → Refactor)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/point-buy-algorithm) - Algoritmo de Point Buy
+- [TDD: API - PointBuyMotor](02-TDD/02-api/motores/point-buy-motor) - Motor de Point Buy
+- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema de criação
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
@@ -92,6 +112,7 @@
 - [ ] Validação implementada
 - [ ] Tabela de custos D&D 5e completa
 - [ ] Todos os testes passam
+- [ ] Documentação atualizada (Definition of Done)
 
 **Validação:** 
 - CalculatePointBuyCost(15) deve retornar 9

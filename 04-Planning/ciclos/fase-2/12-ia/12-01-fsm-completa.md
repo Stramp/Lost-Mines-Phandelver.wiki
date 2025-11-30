@@ -74,6 +74,128 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] FSM completa funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: FSM - Máquinas de Estado](01-GDD/03-ia-comportamento/fsm) - Design de FSM
+- [GDD: Bestiário](01-GDD/03-ia-comportamento/bestiario) - Comportamento de inimigos
+- [TDD: FSM Implementation](02-TDD/08-pseudocodigo/ia/fsm-implementation) - Implementação técnica
+- [TDD: IA System](02-TDD/01-arquitetura/sistemas/ia) - Sistema de IA
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📊 Fluxograma FSM Completa (Alinhado com Compêndio)
+
+```mermaid
+stateDiagram-v2
+    [*] --> Ocioso: Spawn
+    Ocioso --> Alerta: Jogador detectado (raio de detecção)
+    Alerta --> Investigacao: Jogador saiu do raio
+    Alerta --> Combate: Jogador no raio de ataque
+    Investigacao --> Ocioso: Tempo limite ou não encontrado
+    Investigacao --> Combate: Jogador encontrado
+    Combate --> Fuga: HP < threshold (ex: 30%)
+    Combate --> [*]: HP <= 0 (Morte)
+    Fuga --> Ocioso: Distância segura alcançada
+    Fuga --> Combate: Jogador persegue (raio menor)
+    
+    note right of Alerta
+        Gatilho: DistanceToPlayer < DetectionRadius
+    end note
+    
+    note right of Combate
+        Gatilho: DistanceToPlayer < AttackRange
+    end note
+    
+    note right of Fuga
+        Gatilho: HP < (MaxHP * 0.3)
+    end note
+```
+
+---
+
+## 📝 Pseudocódigo FSM Completa (Alinhado com Compêndio)
+
+```
+CLASS AIStateMachine
+    State CurrentState = IDLE
+    Character Owner
+    Character PlayerTarget
+    
+    FUNCTION Update()
+        SWITCH CurrentState
+            CASE IDLE:
+                IF DetectPlayer(DetectionRadius) THEN
+                    CurrentState = ALERT
+                    PlaySound("Alert")
+                    StartInvestigation()
+                END IF
+                
+            CASE ALERT:
+                Distance = CalculateDistance(Owner.Position, PlayerTarget.Position)
+                
+                IF Distance < AttackRange THEN
+                    CurrentState = COMBAT
+                    StartCombat()
+                ELSE IF Distance > DetectionRadius THEN
+                    CurrentState = INVESTIGATE
+                    StartInvestigation()
+                ELSE
+                    // Manter alerta, seguir jogador
+                    MoveTowards(PlayerTarget.Position)
+                END IF
+                
+            CASE INVESTIGATE:
+                IF TimeSinceAlert > InvestigationTimeout THEN
+                    CurrentState = IDLE
+                ELSE IF DetectPlayer(DetectionRadius) THEN
+                    CurrentState = COMBAT
+                    StartCombat()
+                ELSE
+                    // Continuar investigando última posição conhecida
+                    MoveTowards(LastKnownPlayerPosition)
+                END IF
+                
+            CASE COMBAT:
+                AttackPlayer()
+                
+                IF Owner.HP < (Owner.MaxHP * FleeThreshold) THEN
+                    CurrentState = FLEE
+                    StartFleeing()
+                ELSE IF Owner.HP <= 0 THEN
+                    Die()
+                END IF
+                
+            CASE FLEE:
+                Distance = CalculateDistance(Owner.Position, PlayerTarget.Position)
+                
+                IF Distance > SafeDistance THEN
+                    CurrentState = IDLE
+                ELSE IF Distance < ChaseDistance THEN
+                    // Jogador persegue, voltar ao combate
+                    CurrentState = COMBAT
+                    StartCombat()
+                ELSE
+                    // Continuar fugindo
+                    MoveAwayFrom(PlayerTarget.Position)
+                END IF
+        END SWITCH
+    END FUNCTION
+END CLASS
+```
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

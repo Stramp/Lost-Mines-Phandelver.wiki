@@ -231,7 +231,7 @@
 > **Importante:** Antes de criar personagens, você precisa configurar os Data Tables.
 >
 
-> **📖 Para instruções completas, veja [docs/technical/guides/data-tables-setup.md](02-TDD/05-guias/setup/02-TDD/05-guias/setup/data-tables-setup)**
+> **📖 Para instruções completas, veja [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup)**
 >
 > **Resumo rápido:**
 >
@@ -290,7 +290,7 @@
     2. Substitua pelos seus caminhos reais
     3. Use variáveis de ambiente se preferir
 
-    **📖 Para mais troubleshooting, veja [docs/technical/guides/workflows/troubleshooting.md](02-TDD/05-guias/setup/02-TDD/05-guias/workflows/troubleshooting)**
+    **📖 Para mais troubleshooting, veja [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)**
 
 ---
 
@@ -329,6 +329,6 @@
 > 3. **Explore a Arquitetura** - [ARCHITECTURE.md](02-TDD/05-guias/setup/ARCHITECTURE)
 > 4. **Execute Testes** - [Guia de Testes](02-TDD/05-guias/setup/02-TDD/05-guias/testing/testing)
 >
-> **📖 Para documentação completa, veja [docs/index.md](02-TDD/05-guias/setup/02-TDD/02-TDD)**
+> **📖 Para documentação completa, veja [Home](Home)**
 >
 >___</details>

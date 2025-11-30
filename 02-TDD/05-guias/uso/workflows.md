@@ -138,7 +138,7 @@
     Total: 27 pontos ✅
     ```
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/point-buy.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/point-buy)**
+    **📖 Para regras completas, veja [Point Buy](02-TDD/04-regras-dnd/criacao/point-buy)**
 
 ---
 
@@ -187,7 +187,7 @@
     - Calcula features disponíveis
     - Calcula proficiências combinadas
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/multiclassing.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/multiclassing)**
+    **📖 Para regras completas, veja [Multiclassing](02-TDD/04-regras-dnd/criacao/multiclassing)**
 
 ---
 
@@ -232,7 +232,7 @@
     - Feat adicionado às features disponíveis
     - Skill adicionado às proficiências
 
-    **📖 Para regras completas, veja [docs/03 - TDD/dnd-rules/races.md](02-TDD/05-guias/uso/03 - TDD/dnd-rules/races)**
+    **📖 Para regras completas, veja [Raças](02-TDD/04-regras-dnd/criacao/races)**
 
 ---
 
@@ -356,10 +356,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)** - Criar primeiro personagem
-> - **[Arquitetura](02-TDD/05-guias/uso/02-TDD/architecture)** - Como os fluxos se integram
-> - **[API Reference](02-TDD/05-guias/uso/02-TDD/api)** - Classes e métodos usados nos fluxos
-> - **[Regras D&D 5e](02-TDD/05-guias/uso/03 - TDD/dnd-rules/)** - Regras oficiais
+> - **[Guia de Início Rápido](02-TDD/05-guias/setup/getting-started)** - Criar primeiro personagem
+> - **[Arquitetura](02-TDD/01-arquitetura)** - Como os fluxos se integram
+> - **[API Reference](02-TDD/02-api)** - Classes e métodos usados nos fluxos
+> - **[Regras D&D 5e](02-TDD/04-regras-dnd)** - Regras oficiais
 >
 
 >___

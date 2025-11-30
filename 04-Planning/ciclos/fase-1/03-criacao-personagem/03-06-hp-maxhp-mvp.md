@@ -65,6 +65,25 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (Red → Green → Refactor)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Cálculo de HP](02-TDD/04-regras-dnd/personagem/hp-calculation) - Regras de cálculo de HP
+- [API: CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
@@ -73,6 +92,7 @@
 - [ ] Cálculo de HP implementado (Green)
 - [ ] Função refatorada (Refactor)
 - [ ] Diferentes classes e níveis testados
+- [ ] Documentação atualizada (Definition of Done)
 
 **Validação:** 
 - HP nível 1 deve ser HitDie + CON modifier

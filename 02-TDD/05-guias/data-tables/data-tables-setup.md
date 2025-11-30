@@ -304,10 +304,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/getting-started)** - Usar Data Tables para criar personagem
-> - **[API Reference](02-TDD/05-guias/data-tables/02-TDD/api)** - Estruturas completas dos Data Tables
-> - **[Arquitetura](02-TDD/05-guias/data-tables/02-TDD/architecture)** - Como Data Tables se integram ao sistema
-> - **[Regras D&D 5e](02-TDD/05-guias/data-tables/03 - TDD/dnd-rules/)** - Regras oficiais para referência
+> - **[Guia de Início Rápido](02-TDD/05-guias/setup/getting-started)** - Usar Data Tables para criar personagem
+> - **[API Reference](02-TDD/02-api)** - Estruturas completas dos Data Tables
+> - **[Arquitetura](02-TDD/01-arquitetura)** - Como Data Tables se integram ao sistema
+> - **[Regras D&D 5e](02-TDD/04-regras-dnd)** - Regras oficiais para referência
 >
 
 >___

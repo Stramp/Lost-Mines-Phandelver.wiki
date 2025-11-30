@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, dialogos, prioridade-alta
 
 ---
 
@@ -64,6 +64,67 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de diálogo funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Diálogos](01-GDD/02-mecanicas/dialogos) - Sistema de diálogos
+- [GDD: Narrativa](01-GDD/04-narrativa) - Integração com narrativa
+- [TDD: Diálogos](02-TDD/01-arquitetura/sistemas) - Sistema técnico de diálogos
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**Interação com NPC - Descrição Técnica:**
+
+- **Objeto:** NPC (NPCActor) com componente DialogueComponent
+- **Estado Inicial:** NPC em estado Idle, diálogo não iniciado
+- **Ação do Jogador:** Pressionar tecla 'E' próximo ao NPC (raio 2m)
+- **Reação do Sistema:**
+  1. Verificar range: `IF Distance < 2.0m THEN`
+  2. Ativar highlight: `NPC.SetHighlight(true)`
+  3. Mostrar prompt: `ShowPrompt("Pressione E para falar")`
+  4. Se tecla 'E' pressionada:
+     - Abrir Widget de Diálogo: `OpenDialogueWidget(NPC.DialogueData)`
+     - Exibir primeira linha: `DisplayDialogueLine(NPC.DialogueData.StartNode)`
+     - Mostrar opções: `DisplayChoices(NPC.DialogueData.Choices)`
+     - Pausar gameplay: `SetGamePaused(true)`
+
+---
+
+## 📊 Fluxograma de Diálogo (Alinhado com Compêndio)
+
+```mermaid
+graph TD
+    A[Jogador Próximo ao NPC] --> B[Ativar Highlight]
+    B --> C[Mostrar Prompt 'E']
+    C --> D{Jogador Pressiona 'E'?}
+    D -->|Não| E[Manter Highlight]
+    D -->|Sim| F[Abrir Widget de Diálogo]
+    F --> G[Exibir Linha de Diálogo]
+    G --> H[Mostrar Opções]
+    H --> I{Jogador Escolhe Opção?}
+    I -->|Opção 1| J[Carregar Próximo Nó]
+    I -->|Opção 2| K[Carregar Próximo Nó]
+    I -->|Fechar| L[Fechar Widget]
+    J --> G
+    K --> G
+    L --> M[Retomar Gameplay]
+    E --> D
+```
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

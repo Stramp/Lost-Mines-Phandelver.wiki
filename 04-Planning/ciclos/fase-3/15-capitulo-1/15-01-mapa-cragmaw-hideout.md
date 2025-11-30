@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 3: Fim
-**Label:** conteudo, capitulo-1, prioridade-baixa
+**Label:** conteudo, capitulo-1, mapa, level-design, prioridade-baixa
 
 ---
 
@@ -63,6 +63,27 @@
 - [ ] **15.1.6** Testar navegação completa (1h)
   - Testar navegação em todas as áreas
   - Verificar que tudo funciona
+
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Mapa Cragmaw Hideout completo e navegável
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Level Design - Cragmaw Hideout](01-GDD/06-level-design/cragmaw-hideout) - Design do nível
+- [GDD: Level Design - Layouts](01-GDD/06-level-design/layouts) - Layouts e mapas
+- [TDD: Level Design](02-TDD/06-level-design) - Detalhes técnicos do level design
+- [GDD: Narrativa - Capítulo 1](01-GDD/04-narrativa/capitulo-1) - Contexto narrativo
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
 
 ---
 

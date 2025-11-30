@@ -1,13 +1,20 @@
 # TDD Dashboard - MyProject2
 
+**Versão:** 1.0  
+**Data:** 2024-12-27  
+**Última Atualização:** 2024-12-27  
+**Owner:** Desenvolvedor Solo  
+**Próxima Revisão:** 2025-01-15
+
+**Histórico de Mudanças:**
+- v1.0 (2024-12-27): Versão inicial do dashboard TDD
+
 ---
 
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📊 Visão Geral Técnica</b></summary>
 
 > **Projeto:** Documentação técnica completa da implementação do MyProject2.
->
-> **Última Atualização:** 2024-12-27
 >
 > **Status:** ✅ **98% Completo** - 6/7 fases concluídas
 

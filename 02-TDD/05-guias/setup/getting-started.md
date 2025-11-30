@@ -30,6 +30,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > 3. Selecione **Character Sheet Data Asset**
     > 4. Nomeie o asset (ex: `DA_CharacterSheet_Elias`)
 
+>___
     </details>
 
     </details>
@@ -44,6 +45,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     >
     > **Importante:** Após atribuir todos os Data Tables, todas as categorias da ficha ficarão visíveis automaticamente.
 
+>___
     </details>
 
     </details>
@@ -61,6 +63,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > - **Character Name:** Nome do personagem (ex: "Elias")
     > - **Character Description:** Descrição do personagem (ex: "Severino")
 
+>___
     </details>
 
     </details>
@@ -74,6 +77,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     >
     > **Nota:** Os dropdowns são populados automaticamente pelos Data Tables.
 
+>___
     </details>
 
     </details>
@@ -99,6 +103,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > - Charisma: 11
     > - **Points Remaining:** 0 (todos os 27 pontos usados)
 
+>___
     </details>
 
     </details>
@@ -115,6 +120,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > - Feat está disponível (sem pré-requisitos de nível)
     > - Skill é válida
 
+>___
     </details>
 
     </details>
@@ -130,6 +136,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     >
     > **Multi-classing:** Você pode adicionar múltiplas classes. O sistema valida que o nível total não exceda 20.
 
+>___
     </details>
 
     </details>
@@ -145,6 +152,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 </details>
     > 2. Selecione o Actor
 
+>___
     </details>
 
     </details>
@@ -156,6 +164,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > 2. Adicione **Character Data Component**
     > 3. Adicione **Character Sheet Component**
 
+>___
     </details>
 
     </details>
@@ -167,6 +176,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     >
     > **Importante:** O sistema inicializará automaticamente no `BeginPlay()`.
 
+>___
     </details>
 
     </details>
@@ -184,6 +194,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     >    - `CharacterSheetComponent::BeginPlay()` inicializa dados
     >    - `CharacterDataComponent::BeginPlay()` valida e faz log
 
+>___
     </details>
 
     </details>
@@ -215,6 +226,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > ======================
     > ```
 
+>___
     </details>
 
     </details>
@@ -225,6 +237,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > - ✅ **Verde:** Todos os dados válidos
     > - ❌ **Vermelho:** Dados inválidos ou incompletos (verifique erros acima)
 
+>___
     </details>
 
     </details>
@@ -252,6 +265,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -275,6 +289,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -312,6 +327,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -355,6 +371,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -380,6 +397,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > 3. Verifique se nível total está entre 1 e 20
     > 4. Veja o log para mensagens de erro específicas
 
+>___
     </details>
 
     </details>
@@ -390,6 +408,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > 2. Verifique se todas as propriedades têm `DOREPLIFETIME`
     > 3. Verifique se está executando no servidor (lógica autoritária)
 
+>___
     </details>
 
     </details>
@@ -400,6 +419,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
     > 2. Verifique se o Data Table de raças está configurado
     > 3. O sistema atualiza automaticamente quando raça/sub-raça muda
 
+>___
     </details>
 
     </details>

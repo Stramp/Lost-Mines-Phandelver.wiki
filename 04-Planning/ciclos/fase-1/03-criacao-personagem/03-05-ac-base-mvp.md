@@ -66,6 +66,25 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (Red → Green → Refactor)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Cálculo de AC](02-TDD/04-regras-dnd/combate/ac-calculation) - Regras de cálculo de AC
+- [API: CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
@@ -74,6 +93,7 @@
 - [ ] Cálculo de AC implementado (Green)
 - [ ] Função refatorada (Refactor)
 - [ ] Diferentes armaduras testadas
+- [ ] Documentação atualizada (Definition of Done)
 
 **Validação:** 
 - AC base deve ser 10 + DEX modifier

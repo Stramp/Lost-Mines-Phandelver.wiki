@@ -62,6 +62,54 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (Red → Green → Refactor)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Proficiency Bonus](02-TDD/04-regras-dnd/personagem/proficiency) - Cálculo de bônus de proficiência
+- [TDD: API - CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+- [GDD: Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema de progressão
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Fórmula D&D 5e para Proficiency Bonus:**
+
+```
+FUNCTION CalculateProficiencyBonus(CharacterLevel: INTEGER) RETURNS INTEGER
+    IF CharacterLevel < 1 OR CharacterLevel > 20 THEN
+        RETURN 0  // Níveis fora do range padrão
+    END IF
+    
+    // Fórmula D&D 5e: +2 a cada 4 níveis (arredondado para cima)
+    // Nível 1-4: +2, 5-8: +3, 9-12: +4, 13-16: +5, 17-20: +6
+    Bonus = 2 + ((CharacterLevel - 1) / 4)
+    
+    RETURN Bonus
+END FUNCTION
+```
+
+**Tabela de Referência D&D 5e:**
+
+| Nível | Bônus | Nível | Bônus |
+|-------|-------|-------|-------|
+| 1-4   | +2    | 13-16 | +5    |
+| 5-8   | +3    | 17-20 | +6    |
+| 9-12  | +4    |       |       |
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

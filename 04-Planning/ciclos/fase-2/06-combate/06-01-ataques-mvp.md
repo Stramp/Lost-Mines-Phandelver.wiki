@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 2: Meio
-**Label:** combate, gameplay, prioridade-media
+**Label:** combate, prioridade-media
 
 ---
 
@@ -59,6 +59,66 @@
   - Testar ataques ranged
   - Testar cooldowns
   - Verificar que tudo funciona
+
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de ataques funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Sistema de Combate - Ataques](01-GDD/02-mecanicas/sistema-combate/ataques) - Mecânicas de ataques
+- [TDD: Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de to-hit
+- [TDD: Pseudocódigo - Combate](02-TDD/08-pseudocodigo/combate/ataques) - Lógica de ataques
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Sistema de Ataque com To-Hit:**
+
+```
+FUNCTION PerformAttack(Attacker: Character, Target: Character, AttackType: AttackType) RETURNS AttackResult
+    // 1. Calcular to-hit (d20 + modifiers)
+    RollResult = RollDie(20)
+    StrengthMod = Attacker.GetAbilityModifier(STRENGTH)
+    ProficiencyBonus = Attacker.GetProficiencyBonus()
+    ToHitBonus = StrengthMod + ProficiencyBonus
+    
+    TotalToHit = RollResult + ToHitBonus
+    
+    // 2. Verificar se acertou (TotalToHit >= Target.AC)
+    IF TotalToHit >= Target.AC THEN
+        // 3. Calcular dano
+        WeaponDamage = RollDie(Attacker.Weapon.DamageDie)
+        DamageModifier = Attacker.GetAbilityModifier(STRENGTH)
+        TotalDamage = WeaponDamage + DamageModifier
+        
+        // 4. Verificar crítico (natural 20)
+        IF RollResult == 20 THEN
+            TotalDamage = TotalDamage * 2  // Crítico dobra o dano
+            PlayEffect("CriticalHit")
+        END IF
+        
+        // 5. Aplicar dano
+        Target.TakeDamage(TotalDamage)
+        RETURN AttackResult(SUCCESS, TotalDamage)
+    ELSE
+        // Errou o ataque
+        PlayEffect("Miss")
+        RETURN AttackResult(MISS, 0)
+    END IF
+END FUNCTION
+```
 
 ---
 

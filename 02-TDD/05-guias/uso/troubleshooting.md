@@ -25,6 +25,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     >
     > **Status:** ✅ Resolvido
 
+>___
     </details>
 
     </details>
@@ -49,6 +50,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > **Prevenção:**
     > - Sempre atribua todos os Data Tables antes de preencher a ficha
 
+>___
     </details>
 
     </details>
@@ -69,6 +71,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     >
     > **Status:** ✅ Resolvido
 
+>___
     </details>
 
     </details>
@@ -92,6 +95,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     >    - Importe JSON válido
     >    - Ou adicione linhas manualmente
 
+>___
     </details>
 
     </details>
@@ -181,6 +185,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     >
     > </details>
 
+>___
     </details>
 
     </details>
@@ -201,6 +206,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > 2. Ajuste scores para usar exatamente 27 pontos
     > 3. Sistema valida automaticamente, mas pode ser necessário resetar
 
+>___
     </details>
 
     </details>
@@ -240,6 +246,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     >
     > </details>
 
+>___
     </details>
 
     </details>
@@ -287,6 +294,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -318,6 +326,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > }
     > ```
 
+>___
     </details>
 
     </details>
@@ -354,6 +363,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > FString OwnerName = Owner->GetName();
     > ```
 
+>___
     </details>
 
     </details>
@@ -381,6 +391,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > #endif
     > ```
 
+>___
     </details>
 
     </details>
@@ -401,6 +412,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > #include "CharacterSheetDataAsset.generated.h"
     > ```
 
+>___
     </details>
 
     </details>
@@ -425,6 +437,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
     > - Sistema já implementa `bIsValidatingProperties` para evitar recursão
     > - Se problema persistir, verifique se handlers não estão fazendo operações pesadas
 
+>___
     </details>
 
     </details>

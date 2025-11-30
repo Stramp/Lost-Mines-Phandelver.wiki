@@ -59,6 +59,25 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Projeto compila sem erros
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Setup](02-TDD/05-guias/setup/setup) - Guia de setup do projeto
+- [TDD: Arquitetura Base](02-TDD/01-arquitetura) - Estrutura de pastas e módulos
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
@@ -68,6 +87,7 @@
 - [x] Arquivo `.Build.cs` configurado
 - [x] Projeto compila sem erros
 - [x] Projeto abre no editor Unreal Engine 5.7
+- [ ] Documentação atualizada (Definition of Done)
 
 **Validação:** Projeto deve abrir no editor e compilar sem erros ou warnings críticos.
 

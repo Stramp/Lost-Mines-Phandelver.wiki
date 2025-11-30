@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, inventario, prioridade-alta
 
 ---
 
@@ -70,6 +70,54 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de inventário funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Inventário](01-GDD/02-mecanicas/inventario) - Sistema de inventário
+- [GDD: Equipamentos](01-GDD/02-mecanicas/equipamentos) - Sistema de equipamentos
+- [GDD: UI/UX - Inventário](01-GDD/07-ui-ux) - Interface de inventário
+- [TDD: Inventário](02-TDD/01-arquitetura/sistemas) - Sistema técnico de inventário
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**Coleta de Item - Descrição Técnica:**
+
+- **Objeto:** Item (ItemActor) no chão com ItemData
+- **Estado Inicial:** Item visível no chão, highlight desativado
+- **Ação do Jogador:** Pressionar tecla 'E' próximo ao item (raio 2m)
+- **Reação do Sistema:**
+  1. Verificar range e se inventário tem espaço
+  2. Adicionar item ao inventário: `Inventory.AddItem(ItemData)`
+  3. Remover item do mundo: `ItemActor.Destroy()`
+  4. Tocar som: `PlaySound("ItemPickup.wav")`
+  5. Mostrar notificação: `ShowNotification("Item coletado: " + ItemData.Name)`
+
+**Equipar Item - Descrição Técnica:**
+
+- **Objeto:** Item no inventário com tipo Equipável
+- **Estado Inicial:** Item no inventário, não equipado
+- **Ação do Jogador:** Clicar duas vezes no item (ou arrastar para slot de equipamento)
+- **Reação do Sistema:**
+  1. Verificar se item é equipável: `IF Item.Type == EQUIPABLE THEN`
+  2. Verificar slot disponível: `IF EquipmentSlot[Item.Slot] == NULL THEN`
+  3. Equipar item: `Character.EquipItem(Item, Item.Slot)`
+  4. Aplicar stats: `Character.ApplyItemStats(Item.Stats)`
+  5. Atualizar UI: `UpdateEquipmentUI()`
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

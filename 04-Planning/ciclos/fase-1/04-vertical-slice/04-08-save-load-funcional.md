@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, prioridade-alta
+**Label:** vertical-slice, gameplay, save, load, prioridade-alta
 
 ---
 
@@ -71,6 +71,85 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Sistema de save/load funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Save/Load](01-GDD/02-mecanicas/save-load) - Sistema de salvamento
+- [TDD: Save System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de salvamento
+- [TDD: SaveGame](02-TDD/02-api/components) - Classe SaveGame
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo Save/Load (Alinhado com Compêndio)
+
+**Sistema de Salvamento:**
+
+```
+CLASS SaveGameSystem
+    FUNCTION SaveGame(SlotName: STRING) RETURNS BOOLEAN
+        SaveData = New SaveGameData()
+        
+        // Salvar posição
+        SaveData.PlayerPosition = PlayerCharacter.GetActorLocation()
+        SaveData.PlayerRotation = PlayerCharacter.GetActorRotation()
+        
+        // Salvar inventário
+        FOR EACH Item IN Inventory.Items DO
+            SaveData.InventoryItems.Add(Item.Serialize())
+        END FOR
+        
+        // Salvar quests
+        FOR EACH Quest IN QuestSystem.ActiveQuests DO
+            SaveData.Quests.Add(Quest.Serialize())
+        END FOR
+        
+        // Salvar em arquivo
+        IF USaveGame::SaveGameToSlot(SaveData, SlotName) THEN
+            ShowNotification("Jogo salvo")
+            RETURN TRUE
+        ELSE
+            ShowError("Erro ao salvar")
+            RETURN FALSE
+        END IF
+    END FUNCTION
+    
+    FUNCTION LoadGame(SlotName: STRING) RETURNS BOOLEAN
+        SaveData = USaveGame::LoadGameFromSlot(SlotName)
+        IF SaveData == NULL THEN
+            RETURN FALSE
+        END IF
+        
+        // Carregar posição
+        PlayerCharacter.SetActorLocation(SaveData.PlayerPosition)
+        PlayerCharacter.SetActorRotation(SaveData.PlayerRotation)
+        
+        // Carregar inventário
+        FOR EACH ItemData IN SaveData.InventoryItems DO
+            Inventory.AddItem(ItemData.Deserialize())
+        END FOR
+        
+        // Carregar quests
+        FOR EACH QuestData IN SaveData.Quests DO
+            QuestSystem.RestoreQuest(QuestData)
+        END FOR
+        
+        RETURN TRUE
+    END FUNCTION
+END CLASS
+```
+
+---
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

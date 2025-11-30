@@ -55,6 +55,26 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes de integração passando
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Testes de Integração](02-TDD/05-guias/testes/integracao/testes-integracao) - Guia de testes E2E
+- [TDD: Workflows](02-TDD/05-guias/uso/workflows) - Workflow de criação validado
+- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema validado
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

@@ -221,16 +221,16 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - ValidationHelpers](02-TDD/02-api/motores/02-TDD/helpers/validation-helpers)** - Validação de Point Buy
-> - **[Helpers - CalculationHelpers](02-TDD/02-api/motores/02-TDD/helpers/calculation-helpers)** - Cálculos de ability scores
-> - **[Helpers - CharacterSheetHelpers](02-TDD/02-api/motores/02-TDD/helpers/index.md#charactersheethelpers)** - Helpers de Point Buy
-> - **[Índice de Motores](02-TDD/02-api/motores/02-TDD/02-api)** - Lista de todos os motores
+> - **[Helpers - ValidationHelpers](02-TDD/02-api/helpers/validation-helpers)** - Validação de Point Buy
+> - **[Helpers - CalculationHelpers](02-TDD/02-api/helpers/calculation-helpers)** - Cálculos de ability scores
+> - **[Helpers - CharacterSheetHelpers](02-TDD/02-api/helpers/helpers#charactersheethelpers)** - Helpers de Point Buy
+> - **[Índice de Motores](02-TDD/02-api/motores/motores)** - Lista de todos os motores
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Motores](02-TDD/02-api/motores/02-TDD/02-api) | [→ MulticlassMotor](02-TDD/02-api/motores/02-TDD/02-api/motores/multiclass-motor)
+**Navegação:** [← Voltar para Motores](02-TDD/02-api/motores/motores) | [→ MulticlassMotor](02-TDD/02-api/motores/multiclass-motor)
 
 **Última atualização:** 2024-12-27

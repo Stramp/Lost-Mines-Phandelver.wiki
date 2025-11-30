@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 3: Fim
-**Label:** conteudo, capitulo-3, prioridade-baixa
+**Label:** conteudo, capitulo-3, combate, prioridade-baixa
 
 ---
 
@@ -39,6 +39,24 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (se aplicável)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Documentação Relacionada](02-TDD/...) - Descrição
+- [GDD: Documentação Relacionada](01-GDD/...) - Descrição (se aplicável)
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
 ## ✅ Critério de Sucesso
 
 - [ ] Todos os encontros posicionados

@@ -63,6 +63,43 @@
 
 ---
 
+---
+
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Câmera top-down funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: Câmera](01-GDD/02-mecanicas/camera) - Design de câmera
+- [GDD: Level Design](01-GDD/06-level-design) - Perspectiva top-down
+- [TDD: Camera System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de câmera
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Modelo Objeto-Ação-Reação (Alinhado com Compêndio)
+
+**Câmera Top-Down - Descrição Técnica:**
+
+- **Objeto:** CameraComponent com projeção ortográfica
+- **Estado Inicial:** Câmera fixa acima do personagem
+- **Ação do Sistema:** Personagem se move
+- **Reação do Sistema:**
+  1. Calcular nova posição: `CameraPosition = PlayerPosition + Offset(0, 0, Height)`
+  2. Aplicar suavização: `CameraPosition = Lerp(CurrentPosition, TargetPosition, SmoothSpeed)`
+  3. Verificar limites: `IF CameraPosition.X < MinX THEN CameraPosition.X = MinX`
+  4. Atualizar posição da câmera: `SetActorLocation(CameraPosition)`
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

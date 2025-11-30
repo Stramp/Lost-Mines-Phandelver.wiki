@@ -7,6 +7,15 @@ last_updated: 2024-12-27
 
 # Glossário de Conceitos
 
+**Versão:** 1.0  
+**Data:** 2024-12-27  
+**Última Atualização:** 2024-12-27  
+**Owner:** Desenvolvedor Solo  
+**Próxima Revisão:** 2025-01-15
+
+**Histórico de Mudanças:**
+- v1.0 (2024-12-27): Versão inicial do glossário completo
+
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Sobre este Glossário</b></summary>
 
@@ -39,8 +48,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md#data-driven)
-> - [Arquitetura de Dados](technical/data-architecture/database-architecture)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#data-driven)
+> - [Arquitetura de Dados](02-TDD/03-dados/arquitetura/database-architecture)
 >
 > **Relacionado:** Data Tables, UDataAsset, Normalização, FDataTableRowHandle
 >
@@ -62,8 +71,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture.md#component-based-architecture)
-> - [API Reference](technical/api)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#component-based-architecture)
+> - [API Reference](02-TDD/02-api)
 >
 > **Relacionado:** UActorComponent, Separation of Concerns, Modularity, GAS
 >
@@ -85,9 +94,9 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/point-buy)
-> - [Workflows](technical/guides/workflows/workflows.md#point-buy-system)
-> - [API Reference](technical/api.md#point-buy-motor)
+> - [Regras D&D 5e](02-TDD/04-regras-dnd/criacao/point-buy)
+> - [Workflows](02-TDD/05-guias/uso/workflows#point-buy-system)
+> - [API Reference](02-TDD/02-api#point-buy-motor)
 >
 > **Relacionado:** Ability Scores, FPointBuyMotor, FPointBuyValidator, PointBuyHelpers
 >
@@ -109,9 +118,9 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/multiclassing)
-> - [Workflows](technical/guides/workflows/workflows.md#multiclassing)
-> - [API Reference](technical/api.md#multiclass-motor)
+> - [Regras D&D 5e](02-TDD/04-regras-dnd/criacao/multiclassing)
+> - [Workflows](02-TDD/05-guias/uso/workflows#multiclassing)
+> - [API Reference](02-TDD/02-api#multiclass-motor)
 >
 > **Relacionado:** FMulticlassMotor, FMulticlassClassFeature, Class Features, Character Level
 >
@@ -139,8 +148,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Adaptação D&D 5e + GAS](design/gas-dnd-adaptation)
-> - [Arquitetura Técnica](technical/architecture.md#preparation-for-gas)
+> - [Adaptação D&D 5e + GAS](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#preparation-for-gas)
 >
 > **Relacionado:** UCharacterDataComponent, Feature Components, Attributes, Abilities
 >
@@ -161,8 +170,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report)
-> - [Arquitetura Técnica](technical/architecture.md#data-oriented-design)
+> - [Arquiteturas de Alta Performance](02-TDD/03-dados/arquitetura/high-performance-architectures-report)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#data-oriented-design)
 >
 > **Relacionado:** ECS (Entity Component System), Performance, Memory Layout
 >
@@ -182,8 +191,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquiteturas de Alta Performance](technical/RelatoriosEstudosReferencia/high-performance-architectures-report)
-> - [Arquitetura Técnica](technical/architecture.md#entity-component-system)
+> - [Arquiteturas de Alta Performance](02-TDD/03-dados/arquitetura/high-performance-architectures-report)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#entity-component-system)
 >
 > **Relacionado:** Data-Oriented Design, Component-Based Architecture, Performance
 >
@@ -206,8 +215,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
-> - [Estrutura de Dados Ideal](technical/data-architecture/ideal-data-structure-report)
+> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/database-architecture)
+> - [Estrutura de Dados Ideal](02-TDD/03-dados/arquitetura/ideal-data-structure-report)
 >
 > **Relacionado:** FDataTableRowHandle, Gameplay Tags, Master Data, Referências Type-Safe
 >
@@ -230,7 +239,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura)
 > - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Factory Pattern, Command Pattern, Template Method Pattern
@@ -252,7 +261,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura)
 > - [CharacterSheetDataAssetInitializers](Source/MyProject2/Characters/Data/Initializers/CharacterSheetDataAssetInitializers.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
@@ -273,7 +282,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura)
 > - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Command Pattern
@@ -290,11 +299,11 @@ last_updated: 2024-12-27
 > **Uso no Projeto:**
 >
 > - Processo de criação de personagem (CharacterSheetCore)
-> - Algoritmo de criação de ficha (algorithmic/character-creation.md)
+> - Algoritmo de criação de ficha (algorithmic/character-creation)
 >
 > **Onde encontrar:**
 >
-> - [Guia Algorítmico](technical/guides/algorithmic/character-creation)
+> - [Guia Algorítmico](02-TDD/05-guias/algorithmic/character-creation)
 > - [CharacterSheetCore](Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
@@ -315,7 +324,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura Técnica](technical/architecture)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura)
 > - [CharacterSheetDataAssetHandlers](Source/MyProject2/Characters/Data/Handlers/CharacterSheetDataAssetHandlers.h)
 >
 > **Relacionado:** Strategy Pattern, Factory Pattern
@@ -360,8 +369,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [API Reference](technical/api.md#charactersheetdataasset)
-> - [Arquitetura Técnica](technical/architecture.md#camada-1-data-assets)
+> - [API Reference](02-TDD/02-api#charactersheetdataasset)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#camada-1-data-assets)
 >
 > **Relacionado:** UCharacterSheetComponent, UCharacterDataComponent, Data-Driven Design
 >
@@ -383,8 +392,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [API Reference](technical/api.md#charactersheetcomponent)
-> - [Arquitetura Técnica](technical/architecture.md#camada-2-bridge-components)
+> - [API Reference](02-TDD/02-api#charactersheetcomponent)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#camada-2-bridge-components)
 >
 > **Relacionado:** UCharacterSheetDataAsset, UCharacterDataComponent, FCharacterSheetCore
 >
@@ -406,8 +415,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [API Reference](technical/api.md#characterdatacomponent)
-> - [Arquitetura Técnica](technical/architecture.md#camada-3-runtime-data-components)
+> - [API Reference](02-TDD/02-api#characterdatacomponent)
+> - [Arquitetura Técnica](02-TDD/01-arquitetura#camada-3-runtime-data-components)
 >
 > **Relacionado:** UCharacterSheetComponent, GAS Attributes, Replication
 >
@@ -428,7 +437,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [API Reference](technical/api.md#charactersheetcore)
+> - [API Reference](02-TDD/02-api#charactersheetcore)
 > - [CharacterSheetCore](Source/MyProject2/CreateSheet/Core/CharacterSheetCore.h)
 >
 > **Relacionado:** FPointBuyMotor, FMulticlassMotor, FRaceBonusMotor
@@ -452,8 +461,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/ability-scores)
-> - [API Reference](technical/api.md#ability-scores)
+> - [Regras D&D 5e](02-TDD/04-regras-dnd/sistemas/ability-scores)
+> - [API Reference](02-TDD/02-api#ability-scores)
 >
 > **Relacionado:** Point Buy System, Modifiers, Saving Throws
 >
@@ -476,8 +485,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/)
-> - [API Reference](technical/api.md#proficiencies)
+> - [Regras D&D 5e](02-TDD/04-regras-dnd)
+> - [API Reference](02-TDD/02-api#proficiencies)
 >
 > **Relacionado:** Skills, Saving Throws, Weapon Proficiencies
 >
@@ -498,8 +507,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Regras D&D 5e](03 - TDD/dnd-rules/level-up)
-> - [API Reference](technical/api.md#features)
+> - [Regras D&D 5e](02-TDD/04-regras-dnd/progressao/level-up)
+> - [API Reference](02-TDD/02-api#features)
 >
 > **Relacionado:** Class Features, Race Features, Feats
 >
@@ -522,8 +531,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
-> - [API Reference](technical/api.md#datatablerowhandle)
+> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/database-architecture)
+> - [API Reference](02-TDD/02-api#datatablerowhandle)
 >
 > **Relacionado:** Data Tables, Normalização, Referências Type-Safe
 >
@@ -544,7 +553,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
+> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/database-architecture)
 > - [MyProject2Tags.ini](Content/Data/GameplayTags/MyProject2Tags.ini)
 >
 > **Relacionado:** TypeTags, Categorização, FGameplayTagContainer
@@ -566,7 +575,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Arquitetura de Banco de Dados](technical/data-architecture/database-architecture)
+> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/database-architecture)
 >
 > **Relacionado:** Soft References, Lazy Loading, Performance
 >
@@ -589,8 +598,8 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [TDD Complete Guide](technical/guides/tdd-complete-guide)
-> - [Testing Guide](technical/guides/testing/testing)
+> - [TDD Complete Guide](02-TDD/05-guias/tdd-complete-guide)
+> - [Testing Guide](02-TDD/05-guias/testing/testing)
 >
 > **Relacionado:** Unit Tests, Integration Tests, Clean Code
 >
@@ -610,7 +619,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Testing Guide](technical/guides/testing/testing)
+> - [Testing Guide](02-TDD/05-guias/testing/testing)
 > - [Source/MyProject2/Utils/Tests/](Source/MyProject2/Utils/Tests/)
 >
 > **Relacionado:** Integration Tests, TDD, Test Coverage
@@ -631,7 +640,7 @@ last_updated: 2024-12-27
 >
 > **Onde encontrar:**
 >
-> - [Testing Guide](technical/guides/testing/testing)
+> - [Testing Guide](02-TDD/05-guias/testing/testing)
 > - [Source/MyProject2/Tests/Integration/](Source/MyProject2/Tests/Integration/)
 >
 > **Relacionado:** Unit Tests, E2E Tests, Test Coverage

@@ -62,6 +62,27 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] UI de seleção de background funcional
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [GDD: UI/UX - Criação de Personagem](01-GDD/07-ui-ux) - Interface de criação
+- [GDD: UI/UX - Wireframes](01-GDD/07-ui-ux/wireframes) - Wireframes da tela de seleção
+- [GDD: Backgrounds](01-GDD/02-mecanicas/sistemas-personagem) - Design de backgrounds
+- [TDD: UI System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de UI
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**

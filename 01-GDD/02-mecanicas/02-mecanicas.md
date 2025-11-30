@@ -1,5 +1,14 @@
 # 2. Mecânicas de Jogo (Game Mechanics)
 
+**Versão:** 1.0  
+**Data:** 2024-12-27  
+**Última Atualização:** 2024-12-27  
+**Owner:** Desenvolvedor Solo  
+**Próxima Revisão:** 2025-01-15
+
+**Histórico de Mudanças:**
+- v1.0 (2024-12-27): Versão inicial da seção de mecânicas
+
 ---
 
 <details open>

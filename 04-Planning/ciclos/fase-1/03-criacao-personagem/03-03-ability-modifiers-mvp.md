@@ -64,6 +64,50 @@
 
 ---
 
+## ✅ Definition of Done
+
+**Ciclo não está "pronto" até que:**
+
+- [ ] Código implementado e testado
+- [ ] Testes passando (Red → Green → Refactor)
+- [ ] Documentação GDD/TDD atualizada (se aplicável)
+- [ ] CHANGELOG.md atualizado (se mudança significativa)
+
+**Documentação Correspondente:**
+
+Este ciclo atualiza:
+- [TDD: Ability Modifiers](02-TDD/04-regras-dnd/personagem/ability-scores) - Cálculo de modificadores
+- [TDD: API - CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+- [GDD: Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema de atributos
+
+**Ação:** Atualizar documentos acima ao completar este ciclo.
+
+---
+
+## 📝 Pseudocódigo (Alinhado com Compêndio)
+
+**Fórmula D&D 5e para Ability Modifier:**
+
+```
+FUNCTION CalculateAbilityModifier(AbilityScore: INTEGER) RETURNS INTEGER
+    IF AbilityScore < 1 OR AbilityScore > 30 THEN
+        RETURN 0  // Valores fora do range padrão
+    END IF
+    
+    // Fórmula D&D 5e: (Score - 10) / 2, arredondado para baixo
+    Modifier = (AbilityScore - 10) / 2
+    
+    RETURN Modifier
+END FUNCTION
+```
+
+**Exemplos:**
+- Score 10 → Modifier = (10 - 10) / 2 = 0
+- Score 15 → Modifier = (15 - 10) / 2 = 2
+- Score 8 → Modifier = (8 - 10) / 2 = -1
+
+---
+
 ## ✅ Critério de Sucesso
 
 **Ciclo completo quando:**
