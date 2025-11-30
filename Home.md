@@ -21,7 +21,7 @@
 
 > Links rápidos para desenvolvedores:
 >
-> 1. **[TDD - Índice](02-TDD)** - Documentação técnica completa
+> 1. **[TDD - Índice](02-TDD/index)** - Documentação técnica completa
 > 2. **[Arquitetura Técnica](02-TDD/01-arquitetura/index)** - Entenda a estrutura do projeto
 > 3. **[Guia de Setup](02-TDD/05-guias/setup/index)** - Configure o ambiente de desenvolvimento
 > 4. **[API Reference](02-TDD/02-api/index)** - Referência completa de classes e funções
@@ -36,7 +36,7 @@
 
 > Links rápidos para designers:
 >
-> 1. **[GDD - Índice](01-GDD)** - Documentação de design completa
+> 1. **[GDD - Índice](01-GDD/index)** - Documentação de design completa
 > 2. **[Game Design Document](01-GDD/01-visao-identidade/index)** - Visão completa do jogo
 > 3. **[Mecânicas](01-GDD/02-mecanicas/index)** - Sistemas de gameplay
 > 4. **[Narrativa](01-GDD/04-narrativa/index)** - História e mundo do jogo
@@ -53,7 +53,7 @@
 
 > Documentação de design focada em **"o quê"** e **"por quê"**:
 >
-> - **[GDD - Índice Completo](01-GDD)** - Acesse todas as seções do GDD
+> - **[GDD - Índice Completo](01-GDD/index)** - Acesse todas as seções do GDD
 > - **Visão e Identidade** - Conceito, gênero, público-alvo
 > - **Mecânicas** - Combate, personagem, inventário, magias
 > - **IA e Comportamento** - Bestiário, FSM, comportamentos
@@ -74,7 +74,7 @@
 
 > Documentação técnica focada em **"como"** implementar:
 >
-> - **[TDD - Índice Completo](02-TDD)** - Acesse todas as seções do TDD
+> - **[TDD - Índice Completo](02-TDD/index)** - Acesse todas as seções do TDD
 > - **Arquitetura** - Princípios, camadas, sistemas
 > - **API** - Componentes, helpers, motores
 > - **Dados** - Data Tables, estruturas, arquitetura
@@ -92,7 +92,7 @@
 
 > Documentação de planejamento e roadmap:
 >
-> - **[Planning - Índice Completo](04-Planning)** - Acesse roadmap e metodologia
+> - **[Planning - Índice Completo](04-Planning/index)** - Acesse roadmap e metodologia
 > - **Roadmap** - Fases e itens de desenvolvimento
 > - **Metodologia** - Personal Kanban + Desenvolvimento em Espiral
 
@@ -106,7 +106,7 @@
 
 > Documentação de referência e recursos:
 >
-> - **[Referências Técnicas](Referencias-Tecnicas)** - Compêndios, guias, estudos
+> - **[Referências Técnicas](Referencias-Tecnicas/index)** - Compêndios, guias, estudos
 > - **[Navegação](NAVIGATION)** - Mapa completo da documentação
 > - **[Glossário](GLOSSARY)** - Termos e conceitos
 
@@ -125,7 +125,7 @@
 > - **Quero começar do zero** → [Setup](02-TDD/05-guias/setup/index)
 > - **Quero criar um personagem** → [Criação de Personagem](02-TDD/04-regras-dnd/criacao/index)
 > - **Quero entender a arquitetura** → [Arquitetura](02-TDD/01-arquitetura/index)
-> - **Quero implementar uma feature** → [Planning](04-Planning) → [Roadmap](Roadmap)
+> - **Quero implementar uma feature** → [Planning](04-Planning/index) → [Roadmap](Roadmap)
 > - **Tenho um problema** → [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
 > - **Quero escrever testes** → [Guia de Testes](02-TDD/05-guias/testes/index)
 
@@ -159,7 +159,7 @@
 >
 > - **[Navegação Completa](NAVIGATION)** - Mapa detalhado de toda documentação
 > - **[Glossário](GLOSSARY)** - Termos e conceitos explicados
-> - **[Planning](04-Planning)** - Planejamento completo
+> - **[Planning](04-Planning/index)** - Planejamento completo
 > - **[Roadmap](Roadmap)** - Planejamento de desenvolvimento
 > - **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
 

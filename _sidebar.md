@@ -2,7 +2,7 @@
 
 ## 🎮 Game Design Document (GDD)
 - [Home](Home)
-- [GDD - Índice](01-GDD)
+- [GDD - Índice](01-GDD/index)
 - [Visão e Identidade](01-GDD/01-visao-identidade/index)
 - [Mecânicas](01-GDD/02-mecanicas/index)
 - [IA e Comportamento](01-GDD/03-ia-comportamento/index)
@@ -14,7 +14,7 @@
 - [Banco de Dados](01-GDD/banco-dados/index)
 
 ## 🔧 Technical Design Document (TDD)
-- [TDD - Índice](02-TDD)
+- [TDD - Índice](02-TDD/index)
 - [Arquitetura](02-TDD/01-arquitetura/index)
 - [API](02-TDD/02-api/index)
 - [Dados](02-TDD/03-dados/index)
@@ -23,12 +23,12 @@
 - [Pseudocódigo](02-TDD/08-pseudocodigo/index)
 
 ## 📋 Planejamento
-- [Planning - Índice](04-Planning)
+- [Planning - Índice](04-Planning/index)
 - [Roadmap](Roadmap)
 - [Metodologia](04-Planning/metodologia/personal-kanban-espiral)
 
 ## 📚 Referências
-- [Referências Técnicas](Referencias-Tecnicas)
+- [Referências Técnicas](Referencias-Tecnicas/index)
 - [Navegação](NAVIGATION)
 - [Glossário](GLOSSARY)
 
