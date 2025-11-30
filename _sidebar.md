@@ -24,7 +24,7 @@
 
 ## 📋 Planejamento
 - [Planning - Índice](04-Planning)
-- [Roadmap](04-Planning/roadmap/Roadmap)
+- [Roadmap](Roadmap)
 - [Metodologia](04-Planning/metodologia/personal-kanban-espiral)
 
 ## 📚 Referências
