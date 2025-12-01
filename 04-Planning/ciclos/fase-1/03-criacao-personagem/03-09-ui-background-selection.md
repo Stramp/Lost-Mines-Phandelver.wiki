@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** criacao-personagem, personagem, prioridade-alta
+**Label:** Sys: Character, P0: Critical
 
 ---
 

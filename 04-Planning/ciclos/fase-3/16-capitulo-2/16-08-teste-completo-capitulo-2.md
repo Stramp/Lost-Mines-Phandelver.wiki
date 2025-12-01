@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 3: Fim
-**Label:** conteudo, capitulo-2, prioridade-baixa
+**Label:** Act: 2, P3: Low
 
 ---
 

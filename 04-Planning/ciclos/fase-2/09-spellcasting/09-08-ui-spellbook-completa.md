@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 2: Meio
-**Label:** spellcasting, magias, ui, prioridade-media
+**Label:** Sys: UI/UX, P2: Medium
 
 ---
 

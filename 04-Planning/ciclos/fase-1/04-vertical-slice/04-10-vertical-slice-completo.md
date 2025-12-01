@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, mapa, prioridade-alta
+**Label:** Stage: Blockout, P0: Critical
 
 ---
 

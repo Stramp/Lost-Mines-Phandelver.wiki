@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, combate, prioridade-alta
+**Label:** Sys: Combat, P0: Critical
 
 ---
 

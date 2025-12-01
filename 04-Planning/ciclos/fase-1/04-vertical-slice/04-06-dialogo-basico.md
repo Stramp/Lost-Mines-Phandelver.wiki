@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, dialogos, prioridade-alta
+**Label:** Writ: Dialog, P0: Critical
 
 ---
 

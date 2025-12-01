@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
 **Milestone:** Fase 2: Meio
-**Label:** economia, loot, prioridade-media
+**Label:** P2: Medium
 
 ---
 

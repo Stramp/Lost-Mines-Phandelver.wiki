@@ -5,7 +5,7 @@
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** data-tables, data-driven, prioridade-alta
+**Label:** P0: Critical
 
 ---
 

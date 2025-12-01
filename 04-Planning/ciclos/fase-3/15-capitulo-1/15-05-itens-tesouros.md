@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 3: Fim
-**Label:** conteudo, capitulo-1, inventario, prioridade-baixa
+**Label:** Act: 1, Sys: Inventory, P3: Low
 
 ---
 

@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 2: Meio
-**Label:** equipamento, inventario, prioridade-media
+**Label:** Sys: Inventory, P2: Medium
 
 ---
 

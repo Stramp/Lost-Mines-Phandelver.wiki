@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 2: Meio
-**Label:** ia, comportamento, prioridade-media
+**Label:** Sys: AI, P2: Medium
 
 ---
 

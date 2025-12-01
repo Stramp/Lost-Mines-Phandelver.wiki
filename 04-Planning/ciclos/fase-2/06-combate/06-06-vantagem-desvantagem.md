@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 2: Meio
-**Label:** combate, prioridade-media
+**Label:** Sys: Combat, P2: Medium
 
 ---
 

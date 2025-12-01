@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, save, load, prioridade-alta
+**Label:** Sys: Save/Load, P0: Critical
 
 ---
 

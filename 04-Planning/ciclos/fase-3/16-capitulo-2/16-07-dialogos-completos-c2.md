@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 3: Fim
-**Label:** conteudo, capitulo-2, dialogos, narrativa, prioridade-baixa
+**Label:** Act: 2, Writ: Dialog, P3: Low
 
 ---
 

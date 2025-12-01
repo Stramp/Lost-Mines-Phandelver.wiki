@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 2: Meio
-**Label:** dialogos, quests, narrativa, prioridade-media
+**Label:** Quest: Main, Writ: Dialog, P2: Medium
 
 ---
 

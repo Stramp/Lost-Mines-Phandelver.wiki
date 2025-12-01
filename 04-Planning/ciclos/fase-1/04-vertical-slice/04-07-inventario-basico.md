@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, inventario, prioridade-alta
+**Label:** Sys: Inventory, P0: Critical
 
 ---
 

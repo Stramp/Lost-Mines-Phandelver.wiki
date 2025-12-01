@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟢 Baixa
 **Milestone:** Fase 2: Meio
-**Label:** rest, recuperacao, prioridade-media
+**Label:** P2: Medium
 
 ---
 

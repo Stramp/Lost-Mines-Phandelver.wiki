@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 1: Começo
-**Label:** vertical-slice, gameplay, ui, ux, prioridade-alta
+**Label:** Sys: UI/UX, P0: Critical
 
 ---
 

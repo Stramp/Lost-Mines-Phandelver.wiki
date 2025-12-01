@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🟡 Média
 **Milestone:** Fase 2: Meio
-**Label:** equipamento, inventario, ui, prioridade-media
+**Label:** Sys: Inventory, Sys: UI/UX, P2: Medium
 
 ---
 

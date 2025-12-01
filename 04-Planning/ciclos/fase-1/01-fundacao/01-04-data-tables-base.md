@@ -5,7 +5,7 @@
 **Status:** ✅ Concluído  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
-**Label:** infraestrutura, fundacao, prioridade-alta
+**Label:** P0: Critical
 
 ---
 

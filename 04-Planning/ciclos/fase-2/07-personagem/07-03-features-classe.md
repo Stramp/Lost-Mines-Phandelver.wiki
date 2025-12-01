@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 2: Meio
-**Label:** personagem, sistemas, prioridade-media
+**Label:** Sys: Character, P2: Medium
 
 ---
 

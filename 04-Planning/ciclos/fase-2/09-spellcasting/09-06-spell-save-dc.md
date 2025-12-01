@@ -5,7 +5,7 @@
 **Status:** ⏳ Pendente  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 2: Meio
-**Label:** spellcasting, magias, prioridade-media
+**Label:** P2: Medium
 
 ---
 
