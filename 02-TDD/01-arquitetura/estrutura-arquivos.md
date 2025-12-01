@@ -6,6 +6,7 @@
 
 | Versão | Data | Alteração |
 |--------|------|-----------|
+| v1.1 | 2024-12-30 | Estrutura validada e confirmada funcional (Ciclo 1.1) |
 | v1.0 | 2024-12-27 | Extraído de architecture.md |
 
 ---
