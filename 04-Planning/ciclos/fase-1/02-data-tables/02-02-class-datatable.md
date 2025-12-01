@@ -68,10 +68,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Class Data Table](02-TDD/03-dados/data-tables/personagem/class-datatable) - Estrutura e dados da Data Table
-- [TDD: Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Guia de setup
-- [TDD: Designer Guide - Class](02-TDD/05-guias/data-tables/designer-guide/personagem/class-datatable-guide) - Guia para designers
-- [GDD: Classes](01-GDD/02-mecanicas/sistemas-personagem) - Design de classes (se aplicável)
+- [TDD: Class Data Table](class-datatable) - Estrutura e dados da Data Table
+- [TDD: Data Tables Setup](data-tables-setup) - Guia de setup
+- [TDD: Designer Guide - Class](class-datatable-guide) - Guia para designers
+- [GDD: Classes](sistemas-personagem) - Design de classes (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

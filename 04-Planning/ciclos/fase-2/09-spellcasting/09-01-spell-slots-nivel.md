@@ -67,7 +67,7 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Spellcasting](01-GDD/02-mecanicas/spellcasting) - Sistema de magia
+- [GDD: Spellcasting](spellcasting) - Sistema de magia
 - [TDD: Spell Slots System](02-TDD/04-regras-dnd/spellcasting/spell-slots) - Sistema técnico de spell slots
 - [TDD: Spell Slots Table](02-TDD/03-dados/data-tables/personagem/spell-slots-table) - Tabela de spell slots
 

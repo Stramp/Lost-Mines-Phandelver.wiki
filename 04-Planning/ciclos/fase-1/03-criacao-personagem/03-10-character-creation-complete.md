@@ -80,10 +80,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema completo de criação
-- [GDD: UI/UX - Fluxo de Navegação](01-GDD/07-ui-ux/fluxo-navegacao) - Fluxo de telas de criação
-- [TDD: Character Creation](02-TDD/01-arquitetura/sistemas) - Sistema técnico de criação
-- [TDD: Workflows](02-TDD/05-guias/uso/workflows) - Workflow de criação
+- [GDD: Criação de Personagem](sistemas-personagem) - Sistema completo de criação
+- [GDD: UI/UX - Fluxo de Navegação](fluxo-navegacao) - Fluxo de telas de criação
+- [TDD: Character Creation](sistemas) - Sistema técnico de criação
+- [TDD: Workflows](workflows) - Workflow de criação
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

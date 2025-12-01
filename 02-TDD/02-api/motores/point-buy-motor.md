@@ -206,8 +206,8 @@ FPointBuyMotor::ApplyPointBuy(PointBuyAllocation, ...);
 
 Este motor implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem - Point Buy](02-TDD/02-api/motores/01-GDD/02-mecanicas/sistemas-personagem.md#point-buy-system)** - Regras de Point Buy D&D 5e
-- **[TDD: Point Buy Algorithm](02-TDD/02-api/motores/04-regras-dnd/criacao/point-buy-algorithm)** - Algoritmo técnico completo
+- **[GDD: Sistemas de Personagem - Point Buy](sistemas-personagem#point-buy-system)** - Regras de Point Buy D&D 5e
+- **[TDD: Point Buy Algorithm](point-buy-algorithm)** - Algoritmo técnico completo
 
 **Separação de Responsabilidades:**
 
@@ -221,16 +221,16 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - ValidationHelpers](02-TDD/02-api/helpers/validation-helpers)** - Validação de Point Buy
-> - **[Helpers - CalculationHelpers](02-TDD/02-api/helpers/calculation-helpers)** - Cálculos de ability scores
-> - **[Helpers - CharacterSheetHelpers](02-TDD/02-api/helpers/helpers#charactersheethelpers)** - Helpers de Point Buy
-> - **[Índice de Motores](02-TDD/02-api/motores/motores)** - Lista de todos os motores
+> - **[Helpers - ValidationHelpers](validation-helpers)** - Validação de Point Buy
+> - **[Helpers - CalculationHelpers](calculation-helpers)** - Cálculos de ability scores
+> - **[Helpers - CharacterSheetHelpers](helpers#charactersheethelpers)** - Helpers de Point Buy
+> - **[Índice de Motores](motores)** - Lista de todos os motores
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Motores](02-TDD/02-api/motores/motores) | [→ MulticlassMotor](02-TDD/02-api/motores/multiclass-motor)
+**Navegação:** [← Voltar para Motores](motores) | [→ MulticlassMotor](multiclass-motor)
 
 **Última atualização:** 2024-12-27

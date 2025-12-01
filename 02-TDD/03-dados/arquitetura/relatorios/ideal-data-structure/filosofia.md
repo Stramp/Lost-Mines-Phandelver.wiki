@@ -36,8 +36,8 @@ Ao invés de um JSON profundo e aninhado (que o importador do Unreal odeia e que
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure)
-- [📊 Análise dos JSONs Existentes](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/analise-jsons-existentes)
+- [📚 Relatório - Índice](ideal-data-structure)
+- [📊 Análise dos JSONs Existentes](analise-jsons-existentes)
 
 ---
 

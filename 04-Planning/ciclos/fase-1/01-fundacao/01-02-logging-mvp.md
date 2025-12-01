@@ -72,8 +72,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Arquitetura - Logging](02-TDD/01-arquitetura) - Sistema de logging na arquitetura
-- [TDD: Setup](02-TDD/05-guias/setup/setup) - Guia de setup (se aplicável)
+- [TDD: Arquitetura - Logging](01-arquitetura) - Sistema de logging na arquitetura
+- [TDD: Setup](setup) - Guia de setup (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

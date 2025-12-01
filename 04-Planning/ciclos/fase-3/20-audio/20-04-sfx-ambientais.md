@@ -70,7 +70,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - SFX Ambientais](01-GDD/08-audio/sfx-ambientais) - SFX ambientais
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

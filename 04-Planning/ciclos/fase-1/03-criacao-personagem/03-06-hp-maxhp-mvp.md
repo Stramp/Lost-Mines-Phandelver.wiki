@@ -78,7 +78,7 @@
 
 Este ciclo atualiza:
 - [TDD: Cálculo de HP](02-TDD/04-regras-dnd/personagem/hp-calculation) - Regras de cálculo de HP
-- [API: CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+- [API: CalculationHelpers](calculation-helpers) - Funções de cálculo
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

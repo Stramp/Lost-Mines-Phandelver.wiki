@@ -76,7 +76,7 @@
 Este ciclo atualiza:
 - [GDD: Boss Fights](01-GDD/02-mecanicas/boss-fights) - Mecânicas de boss fights
 - [GDD: Narrativa - Capítulo 4](01-GDD/04-narrativa/capitulo-4) - Contexto narrativo
-- [TDD: IA de Combate](02-TDD/05-guias/ia/combate) - IA de combate
+- [TDD: IA de Combate](combate) - IA de combate
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

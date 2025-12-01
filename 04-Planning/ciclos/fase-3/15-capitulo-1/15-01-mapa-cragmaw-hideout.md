@@ -80,7 +80,7 @@
 Este ciclo atualiza:
 - [GDD: Level Design - Cragmaw Hideout](01-GDD/06-level-design/cragmaw-hideout) - Design do nível
 - [GDD: Level Design - Layouts](01-GDD/06-level-design/layouts) - Layouts e mapas
-- [TDD: Level Design](02-TDD/06-level-design) - Detalhes técnicos do level design
+- [TDD: Level Design](06-level-design) - Detalhes técnicos do level design
 - [GDD: Narrativa - Capítulo 1](01-GDD/04-narrativa/capitulo-1) - Contexto narrativo
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

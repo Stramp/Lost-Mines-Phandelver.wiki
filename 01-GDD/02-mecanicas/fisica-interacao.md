@@ -204,7 +204,7 @@
 > - **Vulnerabilidade:** Ataques à distância são mais eficazes (sem cobertura)
 > - **Queda:** Se derrubadas, sofrem dano de queda adicional
 >
-> **📖 Ver detalhes completos:** [Sistema de Combate - Alcance e Posicionamento](01-GDD/02-mecanicas/01-GDD/02-mecanicas/sistema-combate.md#alcance-e-posicionamento)
+> **📖 Ver detalhes completos:** [Sistema de Combate - Alcance e Posicionamento](sistema-combate#alcance-e-posicionamento)
 
 >___
 </details>
@@ -212,7 +212,7 @@
 <details>
 <summary style="background-color: #d8d8d8; padding: 3px 6px; border-radius: 3px;">💻 Pseudocódigo - Sistema de Voo</summary>
 
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/02-TDD/08-pseudocodigo/combate/combat-system)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Combate](combat-system)
 
 >___
 </details>
@@ -579,4 +579,4 @@
 | v1.0 | 2024-12-27 | Versão inicial - Regras físicas e interações baseadas em D&D 5e e Unreal Engine |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas) | [→ Próxima Seção: IA e Comportamento](01-GDD/02-mecanicas/01-GDD/03-ia-comportamento)
+**Navegação:** [← Voltar ao Índice](02-mecanicas) | [→ Próxima Seção: IA e Comportamento](03-ia-comportamento)

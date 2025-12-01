@@ -8,7 +8,7 @@ difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
 
-**Navegação:** [Home](Referencias-Tecnicas/README) > [Documentação](Referencias-Tecnicas/Referencias-Tecnicas/Referencias-Tecnicas) > [Técnico](Referencias-Tecnicas/technical) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides) > TDD Complete Guide
+**Navegação:** [Home](README) > [Documentação](Referencias-Tecnicas) > [Técnico](Referencias-Tecnicas/technical) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides) > TDD Complete Guide
 
 # 📚 TDD - Conhecimento Completo Consolidado
 
@@ -1067,8 +1067,8 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 ## 🔗 Referências do Projeto
 
 **Documentação Relacionada:**
-- **[Guia de Testes](Referencias-Tecnicas/Referencias-Tecnicas/testing)** - Como implementar e executar testes
-- **[Plano de Implementação de Testes](Referencias-Tecnicas/Referencias-Tecnicas/testing-implementation-plan)** - Status e próximos passos
+- **[Guia de Testes](testing)** - Como implementar e executar testes
+- **[Plano de Implementação de Testes](testing-implementation-plan)** - Status e próximos passos
 - **[Regras de TDD](Referencias-Tecnicas/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias do projeto
 - **[Regras de Teste](Referencias-Tecnicas/.cursor/rules/testing.mdc)** - Padrões e estrutura de testes
 - **[Clean Code](Referencias-Tecnicas/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code

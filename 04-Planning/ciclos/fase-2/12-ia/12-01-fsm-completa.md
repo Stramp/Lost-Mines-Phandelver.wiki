@@ -86,9 +86,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: FSM - Máquinas de Estado](01-GDD/03-ia-comportamento/fsm) - Design de FSM
-- [GDD: Bestiário](01-GDD/03-ia-comportamento/bestiario) - Comportamento de inimigos
-- [TDD: FSM Implementation](02-TDD/08-pseudocodigo/ia/fsm-implementation) - Implementação técnica
+- [GDD: FSM - Máquinas de Estado](fsm) - Design de FSM
+- [GDD: Bestiário](bestiario) - Comportamento de inimigos
+- [TDD: FSM Implementation](fsm-implementation) - Implementação técnica
 - [TDD: IA System](02-TDD/01-arquitetura/sistemas/ia) - Sistema de IA
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

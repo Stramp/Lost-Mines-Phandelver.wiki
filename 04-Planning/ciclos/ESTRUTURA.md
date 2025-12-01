@@ -159,7 +159,7 @@ Onde:
 
 ### Por Índice
 
-Use o [Índice de Ciclos](04-Planning/ciclos/00-indice-ciclos) que contém links para todos os ciclos organizados por fase e categoria.
+Use o [Índice de Ciclos](00-indice-ciclos) que contém links para todos os ciclos organizados por fase e categoria.
 
 ### Por Estrutura de Pastas
 
@@ -198,7 +198,7 @@ Use a busca do editor para encontrar ciclos por:
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Estrutura de Ciclos](02-TDD/05-guias/uso/workflows) - Estrutura e organização
+- [TDD: Estrutura de Ciclos](workflows) - Estrutura e organização
 - [GDD: N/A](01-GDD/...) - Não aplicável diretamente ao GDD
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

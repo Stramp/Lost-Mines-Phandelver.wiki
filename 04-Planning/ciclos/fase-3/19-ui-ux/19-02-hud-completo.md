@@ -77,7 +77,7 @@
 
 Este ciclo atualiza:
 - [GDD: UI/UX - HUD](01-GDD/07-ui-ux/hud) - Design do HUD
-- [TDD: UI/UX](02-TDD/07-ui-ux) - Detalhes técnicos de UI/UX
+- [TDD: UI/UX](07-ui-ux) - Detalhes técnicos de UI/UX
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

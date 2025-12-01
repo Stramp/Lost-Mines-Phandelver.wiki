@@ -75,10 +75,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: UI/UX](01-GDD/07-ui-ux) - Interface de usuário
-- [GDD: UI/UX - Wireframes](01-GDD/07-ui-ux/wireframes) - Wireframes do HUD
-- [GDD: UI/UX - Fluxo de Navegação](01-GDD/07-ui-ux/fluxo-navegacao) - Fluxo de telas
-- [TDD: UI System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de UI
+- [GDD: UI/UX](07-ui-ux) - Interface de usuário
+- [GDD: UI/UX - Wireframes](wireframes) - Wireframes do HUD
+- [GDD: UI/UX - Fluxo de Navegação](fluxo-navegacao) - Fluxo de telas
+- [TDD: UI System](sistemas) - Sistema técnico de UI
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

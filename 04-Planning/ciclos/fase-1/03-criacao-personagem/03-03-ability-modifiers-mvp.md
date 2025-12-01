@@ -77,8 +77,8 @@
 
 Este ciclo atualiza:
 - [TDD: Ability Modifiers](02-TDD/04-regras-dnd/personagem/ability-scores) - Cálculo de modificadores
-- [TDD: API - CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
-- [GDD: Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema de atributos
+- [TDD: API - CalculationHelpers](calculation-helpers) - Funções de cálculo
+- [GDD: Sistemas de Personagem](sistemas-personagem) - Sistema de atributos
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

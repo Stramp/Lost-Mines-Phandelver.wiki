@@ -73,4 +73,4 @@ O twig blight tem vantagem em testes de Furtividade feitos para se esconder em a
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/plantas/twig-blight/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

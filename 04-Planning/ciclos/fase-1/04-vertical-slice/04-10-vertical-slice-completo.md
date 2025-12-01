@@ -88,10 +88,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Core Loop](01-GDD/02-mecanicas/core-loop) - Loop central de gameplay
-- [GDD: Vertical Slice](01-GDD/01-visao-identidade) - Prova de conceito
-- [TDD: Integração](02-TDD/01-arquitetura) - Integração de sistemas
-- [Roadmap](04-Planning/roadmap/Roadmap) - Status da Fase 1
+- [GDD: Core Loop](core-loop) - Loop central de gameplay
+- [GDD: Vertical Slice](01-visao-identidade) - Prova de conceito
+- [TDD: Integração](01-arquitetura) - Integração de sistemas
+- [Roadmap](Roadmap) - Status da Fase 1
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

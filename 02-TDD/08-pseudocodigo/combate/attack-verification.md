@@ -169,7 +169,7 @@ int32 UCombatComponent::GetAbilityModifierForWeapon(FName WeaponName) const
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: Sistema de Combate - Ataques](01-GDD/02-mecanicas/sistema-combate.md#ataques-e-acertos)** - Regras de ataque D&D 5e
+- **[GDD: Sistema de Combate - Ataques](sistema-combate#ataques-e-acertos)** - Regras de ataque D&D 5e
 
 - **GDD:** Define O QUÊ (natural 20/1, advantage/disadvantage, spell attacks) e PORQUÊ (combate D&D 5e)
 - **TDD Seção 04:** Define algoritmos técnicos (como verificar acerto)
@@ -182,15 +182,15 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo técnico
-> - [Combat System](02-TDD/08-pseudocodigo/combate/combat-system) - Sistema completo
+> - [Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo técnico
+> - [Combat System](combat-system) - Sistema completo
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Damage Calculation](02-TDD/08-pseudocodigo/combate/damage-calculation) | [→ Voltar para Index](02-TDD/08-pseudocodigo/combate)
+**Navegação:** [← Damage Calculation](damage-calculation) | [→ Voltar para Index](combate)
 
 ---
 

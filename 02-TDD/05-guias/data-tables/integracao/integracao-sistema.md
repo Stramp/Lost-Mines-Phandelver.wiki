@@ -117,6 +117,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](02-TDD/05-guias/data-tables/integracao/02-TDD/05-guias/data-tables) | [→ Exemplos](02-TDD/05-guias/data-tables/integracao/02-TDD/05-guias/data-tables/exemplos/exemplos-json)
+**Navegação:** [← Índice](data-tables) | [→ Exemplos](exemplos-json)
 
 **Última atualização:** 2024-12-27

@@ -74,7 +74,7 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Progressão de Personagem](01-GDD/02-mecanicas/sistemas-personagem/progressao) - Sistema de level up
+- [GDD: Progressão de Personagem](progressao) - Sistema de level up
 - [GDD: Economia - XP](01-GDD/05-economia/xp) - Sistema de experiência
 - [TDD: Level Up System](02-TDD/04-regras-dnd/personagem/level-up) - Sistema técnico de level up
 - [TDD: XP Table](02-TDD/03-dados/data-tables/personagem/xp-table) - Tabela de XP

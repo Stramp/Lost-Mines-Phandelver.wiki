@@ -336,10 +336,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/04-narrativa/01-GDD/04-narrativa)
-> - [→ Próxima: Capítulos e Encontros](01-GDD/04-narrativa/01-GDD/04-narrativa/capitulos-encontros)
-> - [📖 Sinopse e Plot](01-GDD/04-narrativa/01-GDD/04-narrativa/sinopse-plot) - Contexto das decisões
-> - [👤 Personagens](01-GDD/04-narrativa/01-GDD/04-narrativa/personagens) - NPCs afetados pelas decisões
+> - [← Voltar ao Índice](04-narrativa)
+> - [→ Próxima: Capítulos e Encontros](capitulos-encontros)
+> - [📖 Sinopse e Plot](sinopse-plot) - Contexto das decisões
+> - [👤 Personagens](personagens) - NPCs afetados pelas decisões
 
 >___
 </details>

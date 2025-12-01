@@ -14,10 +14,10 @@
 
 ## Navegação
 
-- [5.1. Fontes e Drenos (Sources and Sinks)](01-GDD/05-economia/01-GDD/05-economia/fontes-drenos)
-- [5.2. Tabelas de Loot](01-GDD/05-economia/01-GDD/05-economia/tabelas-loot)
-- [5.3. Monetização](01-GDD/05-economia/01-GDD/05-economia/monetizacao)
+- [5.1. Fontes e Drenos (Sources and Sinks)](fontes-drenos)
+- [5.2. Tabelas de Loot](tabelas-loot)
+- [5.3. Monetização](monetizacao)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Narrativa](01-GDD/05-economia/01-GDD/04-narrativa) | [→ Próxima Seção: Level Design](01-GDD/05-economia/01-GDD/06-level-design)
+**Navegação Principal:** [← Seção Anterior: Narrativa](04-narrativa) | [→ Próxima Seção: Level Design](06-level-design)

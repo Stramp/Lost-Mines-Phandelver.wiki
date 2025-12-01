@@ -80,9 +80,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Sistema de Combate](01-GDD/02-mecanicas/sistema-combate) - Mecânicas de combate básico
-- [TDD: Combate - Attack Roll](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de ataque
-- [TDD: Pseudocódigo - Combate](02-TDD/08-pseudocodigo/combate/combate) - Lógica de combate
+- [GDD: Sistema de Combate](sistema-combate) - Mecânicas de combate básico
+- [TDD: Combate - Attack Roll](attack-roll-algorithm) - Algoritmo de ataque
+- [TDD: Pseudocódigo - Combate](combate) - Lógica de combate
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

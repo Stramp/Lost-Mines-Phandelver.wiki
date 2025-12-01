@@ -62,7 +62,7 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables)
+- [📚 Data Tables - Índice](data-tables)
 - [📋 TDD - Equipamentos](02-TDD/05-guias/04-regras-dnd/sistemas/equipment-system)
 - [📋 TDD - Inventário](02-TDD/05-guias/04-regras-dnd/sistemas/inventory-system)
 

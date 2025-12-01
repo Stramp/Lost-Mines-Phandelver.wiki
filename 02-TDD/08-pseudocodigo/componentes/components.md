@@ -32,9 +32,9 @@
 
 ## Referências
 
-- **GDD:** [Dashboard](01-GDD/dashboard-template) - Visão geral do projeto
+- **GDD:** [Dashboard](dashboard-template) - Visão geral do projeto
 - **API:** [API Reference](02-api/componentes/api) - Documentação completa da API
-- **Arquitetura:** [Architecture](01-arquitetura/principios/architecture) - Arquitetura em camadas
+- **Arquitetura:** [Architecture](architecture) - Arquitetura em camadas
 
 ---
 

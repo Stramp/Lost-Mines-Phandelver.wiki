@@ -698,16 +698,16 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes - CharacterSheetDataAsset](02-TDD/02-api/helpers/02-TDD/02-api/componentes/character-sheet-component)** - Componente que usa estes helpers
-> - **[Helpers - CharacterSheetHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/character-sheet-helpers)** - Helpers relacionados
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
+> - **[Componentes - CharacterSheetDataAsset](character-sheet-component)** - Componente que usa estes helpers
+> - **[Helpers - CharacterSheetHelpers](character-sheet-helpers)** - Helpers relacionados
+> - **[Índice de Helpers](02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api)
+**Navegação:** [← Voltar para Helpers](02-api)
 
 ---
 

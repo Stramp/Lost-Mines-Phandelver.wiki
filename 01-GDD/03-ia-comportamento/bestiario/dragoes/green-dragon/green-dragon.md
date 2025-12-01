@@ -95,4 +95,4 @@ O dragão pode realizar 3 ações lendárias, escolhendo entre as opções abaix
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/dragoes/green-dragon/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

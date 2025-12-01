@@ -67,8 +67,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Diálogos - Capítulo 4](01-GDD/04-narrativa/capitulo-4/dialogos) - Diálogos do capítulo
-- [GDD: Narrativa](01-GDD/04-narrativa) - Narrativa geral
+- [GDD: Diálogos - Capítulo 4](dialogos) - Diálogos do capítulo
+- [GDD: Narrativa](04-narrativa) - Narrativa geral
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

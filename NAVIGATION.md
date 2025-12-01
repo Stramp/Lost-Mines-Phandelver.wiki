@@ -49,19 +49,19 @@ last_updated: 2024-12-27
 >
 > **Documentos Principais:**
 >
-> - [Dashboard GDD](01-GDD/dashboard-template) - Dashboard com visão geral e navegação completa do GDD
-> - [Regras D&D 5e](02-TDD/04-regras-dnd) - Documentação algorítmica das regras
+> - [Dashboard GDD](dashboard-template) - Dashboard com visão geral e navegação completa do GDD
+> - [Regras D&D 5e](04-regras-dnd) - Documentação algorítmica das regras
 >
 > **Subcategorias - Regras D&D 5e** (`02-TDD/04-regras-dnd/`):
 >
-> - [Índice](02-TDD/04-regras-dnd)
+> - [Índice](04-regras-dnd)
 > - [Ability Scores](02-TDD/04-regras-dnd/sistemas/ability-scores)
 > - [Point Buy System](02-TDD/04-regras-dnd/criacao/point-buy)
 > - [Raças](02-TDD/04-regras-dnd/criacao/races)
-> - [Criação de Personagem](02-TDD/04-regras-dnd/criacao/character-creation-algorithm)
+> - [Criação de Personagem](character-creation-algorithm)
 > - [Multiclassing](02-TDD/04-regras-dnd/criacao/multiclassing)
 > - [Level Up](02-TDD/04-regras-dnd/progressao/level-up)
-> - [Spellcasting](02-TDD/04-regras-dnd/sistemas/spellcasting)
+> - [Spellcasting](spellcasting)
 >
 
 >___
@@ -74,8 +74,8 @@ last_updated: 2024-12-27
 >
 > **Documentos Principais:**
 >
-> - [Arquitetura Técnica](02-TDD/01-arquitetura) - Arquitetura completa do projeto
-> - [API Reference](02-TDD/02-api) - Referência completa da API
+> - [Arquitetura Técnica](01-arquitetura) - Arquitetura completa do projeto
+> - [API Reference](02-api) - Referência completa da API
 > - [Arquitetura de Dados](02-TDD/03-dados/arquitetura) - Organização de dados e estruturas
 >
 > **Subcategorias:**
@@ -83,22 +83,22 @@ last_updated: 2024-12-27
 > **Arquitetura de Dados** (`02-TDD/03-dados/arquitetura/`):
 >
 > - [Índice](02-TDD/03-dados/arquitetura)
-> - [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/implementacao/database-architecture)
-> - [Estrutura de Dados Ideal](02-TDD/03-dados/arquitetura/ideal-data-structure-report)
-> - [JSON Schema](02-TDD/03-dados/arquitetura/json-schema)
+> - [Arquitetura de Banco de Dados](database-architecture)
+> - [Estrutura de Dados Ideal](ideal-data-structure-report)
+> - [JSON Schema](json-schema)
 >
 > **Guias Práticos** (`02-TDD/05-guias/`):
 >
-> - [Índice](02-TDD/05-guias)
-> - [Getting Started](02-TDD/05-guias/setup/getting-started)
-> - [Setup Completo](02-TDD/05-guias/setup)
-> - [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup)
-> - [Data Tables](02-TDD/05-guias/data-tables)
-> - [Workflows](02-TDD/05-guias/uso/workflows)
-> - [Testing](02-TDD/05-guias/testes)
-> - [TDD Complete Guide](Referencias-Tecnicas/tdd-complete-guide)
-> - [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
-> - [Algorítmico](02-TDD/05-guias/algoritmicos/character-creation)
+> - [Índice](05-guias)
+> - [Getting Started](getting-started)
+> - [Setup Completo](setup)
+> - [Data Tables Setup](data-tables-setup)
+> - [Data Tables](data-tables)
+> - [Workflows](workflows)
+> - [Testing](testes)
+> - [TDD Complete Guide](tdd-complete-guide)
+> - [Troubleshooting](troubleshooting)
+> - [Algorítmico](character-creation)
 >
 
 >___
@@ -111,9 +111,9 @@ last_updated: 2024-12-27
 >
 > **Documentos Principais:**
 >
-> - [Roadmap Completo](04-Planning/roadmap/Roadmap) - Roadmap detalhado com todas as fases
-> - [Plano de Execução Solo](04-Planning/plano-execucao-solo) - Plano detalhado de execução
-> - [Metodologia](04-Planning/metodologia/personal-kanban-espiral) - Personal Kanban + Espiral
+> - [Roadmap Completo](Roadmap) - Roadmap detalhado com todas as fases
+> - [Plano de Execução Solo](plano-execucao-solo) - Plano detalhado de execução
+> - [Metodologia](personal-kanban-espiral) - Personal Kanban + Espiral
 > - [Ciclos de Execução](04-Planning/ciclos) - 154 ciclos detalhados
 >
 
@@ -133,19 +133,19 @@ last_updated: 2024-12-27
 
 >___
 </details>>     1. [README](README) - Entender o projeto
->     2. [Setup](02-TDD/05-guias/setup) - Configurar ambiente
->     3. [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Criar Data Tables
->     4. [Getting Started](02-TDD/05-guias/setup/getting-started) - Criar primeiro personagem
+>     2. [Setup](setup) - Configurar ambiente
+>     3. [Data Tables Setup](data-tables-setup) - Criar Data Tables
+>     4. [Getting Started](getting-started) - Criar primeiro personagem
 >
 
 >___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>👤 Quero criar um personagem</b></summary>
 
->     1. [Criação de Personagem](02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Regras D&D 5e
->     2. [Getting Started](02-TDD/05-guias/setup/getting-started) - Guia prático
->     3. [Workflows](02-TDD/05-guias/uso/workflows) - Fluxos principais
->     4. [Algoritmo de Criação](02-TDD/05-guias/algoritmicos/character-creation) - Algoritmo completo
+>     1. [Criação de Personagem](character-creation-algorithm) - Regras D&D 5e
+>     2. [Getting Started](getting-started) - Guia prático
+>     3. [Workflows](workflows) - Fluxos principais
+>     4. [Algoritmo de Criação](character-creation) - Algoritmo completo
 >
 
 >___
@@ -153,38 +153,38 @@ last_updated: 2024-12-27
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Quero entender a arquitetura</b></summary>
 
 >     1. [ARCHITECTURE](ARCHITECTURE) - Resumo executivo
->     2. [Arquitetura Completa](02-TDD/01-arquitetura) - Arquitetura completa
+>     2. [Arquitetura Completa](01-arquitetura) - Arquitetura completa
 >     3. [Arquitetura de Dados](02-TDD/03-dados/arquitetura) - Arquitetura de dados
->     4. [API Reference](02-TDD/02-api) - Referência de API
+>     4. [API Reference](02-api) - Referência de API
 >
 
 >___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚙️ Quero implementar uma feature</b></summary>
 
->     1. [Regras D&D 5e](02-TDD/04-regras-dnd) - Entender regras D&D 5e
->     2. [Arquitetura](02-TDD/01-arquitetura) - Ver padrões arquiteturais
->     3. [API Reference](02-TDD/02-api) - Ver classes disponíveis
->     4. [Guias](02-TDD/05-guias) - Seguir guias práticos
->     5. [Roadmap](04-Planning/roadmap/Roadmap) - Ver planejamento
+>     1. [Regras D&D 5e](04-regras-dnd) - Entender regras D&D 5e
+>     2. [Arquitetura](01-arquitetura) - Ver padrões arquiteturais
+>     3. [API Reference](02-api) - Ver classes disponíveis
+>     4. [Guias](05-guias) - Seguir guias práticos
+>     5. [Roadmap](Roadmap) - Ver planejamento
 >
 
 >___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🐛 Tenho um problema</b></summary>
 
->     1. [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting) - Problemas comuns
->     2. [Arquitetura](02-TDD/01-arquitetura) - Verificar padrões
->     3. [Guias](02-TDD/05-guias) - Consultar guias
+>     1. [Troubleshooting](troubleshooting) - Problemas comuns
+>     2. [Arquitetura](01-arquitetura) - Verificar padrões
+>     3. [Guias](05-guias) - Consultar guias
 >
 
 >___
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🧪 Quero escrever testes</b></summary>
 
->     1. [Guia de Testes](02-TDD/05-guias/testes) - Guia de testes
->     2. [TDD Complete Guide](Referencias-Tecnicas/tdd-complete-guide) - TDD completo
->     3. [Plano de Implementação](02-TDD/05-guias/testes/testing-implementation-plan) - Plano de implementação
+>     1. [Guia de Testes](testes) - Guia de testes
+>     2. [TDD Complete Guide](tdd-complete-guide) - TDD completo
+>     3. [Plano de Implementação](testing-implementation-plan) - Plano de implementação
 >
 
 >___
@@ -201,8 +201,8 @@ last_updated: 2024-12-27
 >
 
 >___
-</details>>     - [Arquitetura Técnica](02-TDD/01-arquitetura/principios/data-driven)
->     - [Arquitetura de Dados](02-TDD/03-dados/arquitetura/implementacao/database-architecture)
+</details>>     - [Arquitetura Técnica](data-driven)
+>     - [Arquitetura de Dados](database-architecture)
 >     - [Glossário](GLOSSARY.md#data-driven-design)
 >
 
@@ -211,7 +211,7 @@ last_updated: 2024-12-27
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Component-Based Architecture</b></summary>
 
 >     - [ARCHITECTURE](ARCHITECTURE#arquitetura-em-4-camadas)
->     - [Arquitetura Técnica](02-TDD/01-arquitetura/principios/separation-of-concerns)
+>     - [Arquitetura Técnica](separation-of-concerns)
 >     - [Glossário](GLOSSARY.md#component-based-architecture)
 >
 
@@ -220,7 +220,7 @@ last_updated: 2024-12-27
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💰 Point Buy System</b></summary>
 
 >     - [Regras D&D 5e](02-TDD/04-regras-dnd/criacao/point-buy)
->     - [Workflows](02-TDD/05-guias/uso/workflows#point-buy-system)
+>     - [Workflows](workflows#point-buy-system)
 >     - [Glossário](GLOSSARY.md#point-buy-system)
 >
 
@@ -229,7 +229,7 @@ last_updated: 2024-12-27
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🎭 Multiclassing</b></summary>
 
 >     - [Regras D&D 5e](02-TDD/04-regras-dnd/criacao/multiclassing)
->     - [Workflows](02-TDD/05-guias/uso/workflows#multiclassing)
+>     - [Workflows](workflows#multiclassing)
 >     - [Glossário](GLOSSARY.md#multiclassing)
 >
 
@@ -237,8 +237,8 @@ last_updated: 2024-12-27
 </details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚡ Gameplay Ability System (GAS)</b></summary>
 
->     - [Adaptação D&D 5e + GAS](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
->     - [Arquitetura Técnica](02-TDD/01-arquitetura/gas-preparation)
+>     - [Adaptação D&D 5e + GAS](gas-dnd-adaptation)
+>     - [Arquitetura Técnica](gas-preparation)
 >     - [Glossário](GLOSSARY.md#gameplay-ability-system)
 >
 
@@ -250,10 +250,10 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentos de Referência</b></summary>
 
-> - [API Reference](02-TDD/02-api) - Classes e funções
+> - [API Reference](02-api) - Classes e funções
 > - [Glossário](GLOSSARY) - Conceitos e termos
-> - [Regras D&D 5e](02-TDD/04-regras-dnd) - Regras do jogo
-> - [JSON Schema](02-TDD/03-dados/arquitetura/json-schema) - Estrutura de dados
+> - [Regras D&D 5e](04-regras-dnd) - Regras do jogo
+> - [JSON Schema](json-schema) - Estrutura de dados
 >
 
 >___
@@ -262,11 +262,11 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>✅ Guias Práticos</b></summary>
 
-> - [Getting Started](02-TDD/05-guias/setup/getting-started) - Primeiro personagem
-> - [Setup](02-TDD/05-guias/setup) - Configurar ambiente
-> - [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Criar Data Tables
-> - [Workflows](02-TDD/05-guias/uso/workflows) - Fluxos principais
-> - [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting) - Problemas comuns
+> - [Getting Started](getting-started) - Primeiro personagem
+> - [Setup](setup) - Configurar ambiente
+> - [Data Tables Setup](data-tables-setup) - Criar Data Tables
+> - [Workflows](workflows) - Fluxos principais
+> - [Troubleshooting](troubleshooting) - Problemas comuns
 >
 
 >___
@@ -275,8 +275,8 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚠️ Relatórios e Análises</b></summary>
 
-> - [High Performance Architectures](02-TDD/03-dados/arquitetura/high-performance-architectures-report) - Pesquisa
-> - [Ideal Data Structure](02-TDD/03-dados/arquitetura/ideal-data-structure-report) - Estrutura ideal
+> - [High Performance Architectures](high-performance-architectures-report) - Pesquisa
+> - [Ideal Data Structure](ideal-data-structure-report) - Estrutura ideal
 >
 
 >___
@@ -285,8 +285,8 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Planejamento</b></summary>
 
-> - [Roadmap](04-Planning/roadmap/Roadmap) - Planejamento completo
-> - [Plano de Execução Solo](04-Planning/plano-execucao-solo) - Plano detalhado
+> - [Roadmap](Roadmap) - Planejamento completo
+> - [Plano de Execução Solo](plano-execucao-solo) - Plano detalhado
 > - [Ciclos de Execução](04-Planning/ciclos) - 154 ciclos detalhados
 >
 
@@ -298,22 +298,22 @@ last_updated: 2024-12-27
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔍 Por Palavra-Chave</b></summary>
 
-> **"Data-Driven"** → [Arquitetura](02-TDD/01-arquitetura/principios/data-driven), [Glossário](GLOSSARY#data-driven-design)
+> **"Data-Driven"** → [Arquitetura](data-driven), [Glossário](GLOSSARY#data-driven-design)
 >
 
-> **"Point Buy"** → [Regras](02-TDD/04-regras-dnd/criacao/point-buy), [Workflows](02-TDD/05-guias/uso/workflows#point-buy-system)
+> **"Point Buy"** → [Regras](02-TDD/04-regras-dnd/criacao/point-buy), [Workflows](workflows#point-buy-system)
 >
-> **"Multiclassing"** → [Regras](02-TDD/04-regras-dnd/criacao/multiclassing), [Workflows](02-TDD/05-guias/uso/workflows#multiclassing)
+> **"Multiclassing"** → [Regras](02-TDD/04-regras-dnd/criacao/multiclassing), [Workflows](workflows#multiclassing)
 >
-> **"GAS"** → [Adaptação](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation), [Arquitetura](02-TDD/01-arquitetura/gas-preparation)
+> **"GAS"** → [Adaptação](gas-dnd-adaptation), [Arquitetura](gas-preparation)
 >
-> **"Data Tables"** → [Setup](02-TDD/05-guias/data-tables/data-tables-setup), [Estrutura](02-TDD/03-dados/data-tables)
+> **"Data Tables"** → [Setup](data-tables-setup), [Estrutura](data-tables)
 >
-> **"Testes"** → [Testing](02-TDD/05-guias/testes), [TDD](Referencias-Tecnicas/tdd-complete-guide)
+> **"Testes"** → [Testing](testes), [TDD](tdd-complete-guide)
 >
-> **"Arquitetura"** → [Resumo](ARCHITECTURE), [Completo](02-TDD/01-arquitetura)
+> **"Arquitetura"** → [Resumo](ARCHITECTURE), [Completo](01-arquitetura)
 >
-> **"API"** → [API Reference](02-TDD/02-api)
+> **"API"** → [API Reference](02-api)
 >
 >___</details>
 ---

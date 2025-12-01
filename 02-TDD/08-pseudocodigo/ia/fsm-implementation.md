@@ -51,9 +51,9 @@
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: FSM - Máquinas de Estados Finitos](01-GDD/03-ia-comportamento/fsm)** - Diagramas de estado e gatilhos de transição
-- **[GDD: Bestiário](01-GDD/03-ia-comportamento/bestiario)** - Comportamentos específicos por criatura
-- **[GDD: IA e Comportamento](01-GDD/03-ia-comportamento)** - Visão geral do sistema de IA
+- **[GDD: FSM - Máquinas de Estados Finitos](fsm)** - Diagramas de estado e gatilhos de transição
+- **[GDD: Bestiário](bestiario)** - Comportamentos específicos por criatura
+- **[GDD: IA e Comportamento](03-ia-comportamento)** - Visão geral do sistema de IA
 
 **Separação de Responsabilidades:**
 
@@ -64,7 +64,7 @@ Este documento implementa as seguintes regras de design:
 
 ## 🔗 Referências Técnicas
 
-- **[Arquitetura](01-arquitetura/principios)** - Arquitetura completa do projeto
+- **[Arquitetura](principios)** - Arquitetura completa do projeto
 
 ---
 

@@ -6,7 +6,7 @@
 **Owner:** Desenvolvedor Solo  
 **Próxima Revisão:** 2025-01-15
 
-**Baseado em:** [Roadmap](04-Planning/roadmap/Roadmap) e [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Roadmap](Roadmap) e [Metodologia Ágil](MetodologiaAgil)
 
 **Metodologia:** Personal Kanban + Micro-Milestones (2-4 horas por tarefa)
 

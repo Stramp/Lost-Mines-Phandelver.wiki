@@ -78,9 +78,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Controles e Inputs](01-GDD/02-mecanicas/controles-inputs) - Mapeamento de controles
-- [TDD: Input System](02-TDD/05-guias/setup) - Sistema de input
-- [GDD: UI/UX](01-GDD/07-ui-ux) - Feedback visual (se aplicável)
+- [GDD: Controles e Inputs](controles-inputs) - Mapeamento de controles
+- [TDD: Input System](setup) - Sistema de input
+- [GDD: UI/UX](07-ui-ux) - Feedback visual (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

@@ -96,6 +96,6 @@
 
 ---
 
-**Navegação:** [← Action RPG Combate](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/action-rpg-combate) | [→ Magias e Habilidades](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/magias-habilidades)
+**Navegação:** [← Action RPG Combate](action-rpg-combate) | [→ Magias e Habilidades](magias-habilidades)
 
 **Última atualização:** 2024-12-27

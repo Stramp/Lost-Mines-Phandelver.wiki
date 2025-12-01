@@ -396,7 +396,7 @@
 
 > **Documentos Relacionados:**
 >
-> - [Dashboard GDD](01-GDD/01-visao-identidade/01-GDD/dashboard-template) - Visão geral do projeto
+> - [Dashboard GDD](dashboard-template) - Visão geral do projeto
 > - [📝 Versão Questionário (para preencher)](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/parte1-questionario-fundacao)
 > - [✅ Versão Completa (questionário preenchido)](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/parte1-questionario-fundacao-completo)
 

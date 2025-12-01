@@ -66,7 +66,7 @@
 Este ciclo atualiza:
 - [TDD: Proficiency Data Table](02-TDD/03-dados/data-tables/personagem) - Estrutura e dados
 - [TDD: Proficiency System](02-TDD/04-regras-dnd/personagem/proficiency) - Sistema de proficiências
-- [GDD: Proficiências](01-GDD/02-mecanicas/sistemas-personagem) - Design de proficiências (se aplicável)
+- [GDD: Proficiências](sistemas-personagem) - Design de proficiências (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

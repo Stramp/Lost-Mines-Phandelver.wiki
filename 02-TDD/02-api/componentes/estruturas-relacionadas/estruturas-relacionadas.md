@@ -113,8 +113,8 @@ struct MYPROJECT2_API FAbilityScoreEntry
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/estruturas-relacionadas/02-TDD/02-api/componentes/character-sheet-data-asset)** - Data Asset que usa estas estruturas
-> - **[Índice de Componentes](02-TDD/02-api/componentes/estruturas-relacionadas/02-TDD/02-api/componentes)** - Lista de todos os componentes
+> - **[CharacterSheetDataAsset](character-sheet-data-asset)** - Data Asset que usa estas estruturas
+> - **[Índice de Componentes](componentes)** - Lista de todos os componentes
 
 >___
 </details>

@@ -66,8 +66,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Sistema de Save/Load](01-GDD/02-mecanicas/save-load) - Sistema de save/load
-- [TDD: Save/Load](02-TDD/05-guias/save-load) - Detalhes técnicos de save/load
+- [GDD: Sistema de Save/Load](save-load) - Sistema de save/load
+- [TDD: Save/Load](save-load) - Detalhes técnicos de save/load
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

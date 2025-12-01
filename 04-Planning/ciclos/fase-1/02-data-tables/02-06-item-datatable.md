@@ -65,9 +65,9 @@
 
 Este ciclo atualiza:
 - [TDD: Item Data Table](02-TDD/03-dados/data-tables/personagem) - Estrutura e dados
-- [TDD: Items System](02-TDD/01-arquitetura/sistemas) - Sistema de itens
-- [GDD: Equipamentos](01-GDD/02-mecanicas/equipamentos) - Design de itens e equipamentos
-- [GDD: Economia](01-GDD/05-economia) - Preços e economia (se aplicável)
+- [TDD: Items System](sistemas) - Sistema de itens
+- [GDD: Equipamentos](equipamentos) - Design de itens e equipamentos
+- [GDD: Economia](05-economia) - Preços e economia (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

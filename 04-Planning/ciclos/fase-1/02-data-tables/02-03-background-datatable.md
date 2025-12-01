@@ -68,8 +68,8 @@
 
 Este ciclo atualiza:
 - [TDD: Background Data Table](02-TDD/03-dados/data-tables/personagem) - Estrutura e dados
-- [TDD: Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Guia de setup
-- [GDD: Backgrounds](01-GDD/02-mecanicas/sistemas-personagem) - Design de backgrounds (se aplicável)
+- [TDD: Data Tables Setup](data-tables-setup) - Guia de setup
+- [GDD: Backgrounds](sistemas-personagem) - Design de backgrounds (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

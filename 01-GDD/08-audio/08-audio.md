@@ -14,10 +14,10 @@
 
 ## Navegação
 
-- [8.1. Lista de Assets](01-GDD/08-audio/01-GDD/08-audio/lista-assets)
-- [8.2. Música Dinâmica](01-GDD/08-audio/01-GDD/08-audio/musica-dinamica)
-- [8.3. Prioridades de Áudio](01-GDD/08-audio/01-GDD/08-audio/prioridades)
+- [8.1. Lista de Assets](lista-assets)
+- [8.2. Música Dinâmica](musica-dinamica)
+- [8.3. Prioridades de Áudio](prioridades)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: UI/UX](01-GDD/08-audio/01-GDD/07-ui-ux) | [→ Próxima Seção: Referências](01-GDD/08-audio/01-GDD/09-referencias)
+**Navegação Principal:** [← Seção Anterior: UI/UX](07-ui-ux) | [→ Próxima Seção: Referências](09-referencias)

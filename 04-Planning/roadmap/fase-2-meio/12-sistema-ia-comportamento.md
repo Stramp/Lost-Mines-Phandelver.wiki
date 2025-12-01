@@ -24,8 +24,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [FSM](01-GDD/03-ia-comportamento/fsm)
-- [Bestiário](01-GDD/03-ia-comportamento/bestiario)
+- [FSM](fsm)
+- [Bestiário](bestiario)
 - [IA Pseudocódigo](02-TDD/08-pseudocodigo/ia)
 
 ---

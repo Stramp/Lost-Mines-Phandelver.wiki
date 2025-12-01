@@ -64,8 +64,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Feedback Visual](01-GDD/07-ui-ux/feedback-visual) - Feedback visual
-- [TDD: UI/UX](02-TDD/07-ui-ux) - Detalhes técnicos de UI/UX
+- [GDD: Feedback Visual](feedback-visual) - Feedback visual
+- [TDD: UI/UX](07-ui-ux) - Detalhes técnicos de UI/UX
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

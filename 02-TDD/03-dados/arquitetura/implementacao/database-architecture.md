@@ -17,9 +17,9 @@
 >
 > **📖 Documentação Relacionada:**
 >
-> - **[Regras D&D 5e](02-TDD/04-regras-dnd)** - Regras implementadas no sistema
-> - **[GAS + D&D Adaptation](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
-> - **[Ideal Data Structure Report](02-TDD/03-dados/arquitetura/ideal-data-structure-report)** - Análise completa e recomendações
+> - **[Regras D&D 5e](04-regras-dnd)** - Regras implementadas no sistema
+> - **[GAS + D&D Adaptation](gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
+> - **[Ideal Data Structure Report](ideal-data-structure-report)** - Análise completa e recomendações
 >
 >___</details>
 ---
@@ -367,9 +367,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Arquitetura Completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/architecture)** - Arquitetura geral do projeto
-> - **[Estrutura de Dados Ideal](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/ideal-data-structure-report)** - Relatório completo da estrutura ideal
-> - **[Guia de Data Tables](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/data-tables/data-tables)** - Como usar Data Tables
+> - **[Arquitetura Completa](architecture)** - Arquitetura geral do projeto
+> - **[Estrutura de Dados Ideal](ideal-data-structure-report)** - Relatório completo da estrutura ideal
+> - **[Guia de Data Tables](data-tables)** - Como usar Data Tables
 > - **[Gameplay Tags (Epic Games)](https://docs.unrealengine.com/5.3/en-US/gameplay-tags-in-unreal-engine/)** - Documentação oficial
 > - **[FDataTableRowHandle (Epic Games)](https://docs.unrealengine.com/5.3/en-US/data-table-row-handle-in-unreal-engine/)** - Documentação oficial
 >

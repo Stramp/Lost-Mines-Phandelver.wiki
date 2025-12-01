@@ -78,8 +78,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Cálculo de AC](02-TDD/04-regras-dnd/combate/ac-calculation) - Regras de cálculo de AC
-- [API: CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
+- [TDD: Cálculo de AC](ac-calculation) - Regras de cálculo de AC
+- [API: CalculationHelpers](calculation-helpers) - Funções de cálculo
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

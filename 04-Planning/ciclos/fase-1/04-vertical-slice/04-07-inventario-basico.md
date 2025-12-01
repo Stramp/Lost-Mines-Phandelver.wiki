@@ -82,10 +82,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Inventário](01-GDD/02-mecanicas/inventario) - Sistema de inventário
-- [GDD: Equipamentos](01-GDD/02-mecanicas/equipamentos) - Sistema de equipamentos
-- [GDD: UI/UX - Inventário](01-GDD/07-ui-ux) - Interface de inventário
-- [TDD: Inventário](02-TDD/01-arquitetura/sistemas) - Sistema técnico de inventário
+- [GDD: Inventário](inventario) - Sistema de inventário
+- [GDD: Equipamentos](equipamentos) - Sistema de equipamentos
+- [GDD: UI/UX - Inventário](07-ui-ux) - Interface de inventário
+- [TDD: Inventário](sistemas) - Sistema técnico de inventário
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

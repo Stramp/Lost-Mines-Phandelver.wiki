@@ -22,30 +22,30 @@ Este documento fornece uma **visão geral** da arquitetura técnica do projeto, 
 
 ## 📋 Navegação da Documentação de Arquitetura
 
-### 1. [Princípios de Design](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios)
+### 1. [Princípios de Design](principios)
 
 Os 5 princípios fundamentais que guiam a arquitetura:
 
-- **[Data-Driven](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/data-driven)** - Implementação técnica de Data-Driven
-- **[Modularidade](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/modularidade)** - Implementação técnica de Modularidade
-- **[Editor-Friendly](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/editor-friendly)** - Implementação técnica de Editor-Friendly
-- **[Multiplayer-Ready](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/multiplayer-ready)** - Implementação técnica de Multiplayer
-- **[Separation of Concerns](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/separation-of-concerns)** - Implementação técnica de Separação de Responsabilidades
+- **[Data-Driven](data-driven)** - Implementação técnica de Data-Driven
+- **[Modularidade](modularidade)** - Implementação técnica de Modularidade
+- **[Editor-Friendly](editor-friendly)** - Implementação técnica de Editor-Friendly
+- **[Multiplayer-Ready](multiplayer-ready)** - Implementação técnica de Multiplayer
+- **[Separation of Concerns](separation-of-concerns)** - Implementação técnica de Separação de Responsabilidades
 
-### 2. [Arquitetura em Camadas](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas)
+### 2. [Arquitetura em Camadas](camadas)
 
 Arquitetura em 4 camadas distintas:
 
-- **[Camada 1: Data Assets](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/layer-1-data-assets)** - Editor/Configuração
-- **[Camada 2: Bridge Components](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/layer-2-bridge-components)** - Aplicação de Regras
-- **[Camada 3: Runtime Data Components](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/layer-3-runtime-data)** - Dados Replicáveis
-- **[Camada 4: Feature Components](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/camadas/layer-4-feature-components)** - Lógica Específica
+- **[Camada 1: Data Assets](layer-1-data-assets)** - Editor/Configuração
+- **[Camada 2: Bridge Components](layer-2-bridge-components)** - Aplicação de Regras
+- **[Camada 3: Runtime Data Components](layer-3-runtime-data)** - Dados Replicáveis
+- **[Camada 4: Feature Components](layer-4-feature-components)** - Lógica Específica
 
-### 3. [Fluxo de Dados](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/fluxo-dados)
+### 3. [Fluxo de Dados](fluxo-dados)
 
 Diagrama de fluxo de dados entre Editor, Servidor e Cliente.
 
-### 4. [Arquitetura CreateSheet/](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/createsheet)
+### 4. [Arquitetura CreateSheet/](createsheet)
 
 Motores desacoplados para criação de personagem:
 
@@ -55,7 +55,7 @@ Motores desacoplados para criação de personagem:
 - **FMulticlassMotor** - Motor de Multiclassing
 - **FCharacterSheetData** - Estrutura Genérica
 
-**📖 Para mais detalhes, veja [Arquitetura CreateSheet/](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/createsheet)**
+**📖 Para mais detalhes, veja [Arquitetura CreateSheet/](createsheet)**
 
 ### 5. Data-Oriented Design e ECS
 
@@ -80,45 +80,45 @@ Motores desacoplados para criação de personagem:
 >
 > **📖 Para detalhes completos sobre DOD, ECS e arquiteturas de alta performance, veja:**
 >
-> - [Relatório de Arquiteturas de Alta Performance](02-TDD/01-arquitetura/principios/02-TDD/03-dados/arquitetura/relatorios/high-performance-architectures-report)
-> - [Relatório de Estrutura de Dados Ideal](02-TDD/01-arquitetura/principios/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure-report)
-> - [Arquitetura de Carregamento Centralizado (Data Registry)](02-TDD/01-arquitetura/principios/02-TDD/03-dados/arquitetura/implementacao/data-registry-architecture) - Carregamento único e acesso O(1)
+> - [Relatório de Arquiteturas de Alta Performance](high-performance-architectures-report)
+> - [Relatório de Estrutura de Dados Ideal](ideal-data-structure-report)
+> - [Arquitetura de Carregamento Centralizado (Data Registry)](data-registry-architecture) - Carregamento único e acesso O(1)
 
 >___
 </details>
 
-### 6. [Preparação para GAS](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)
+### 6. [Preparação para GAS](gas-dnd-adaptation)
 
 Arquitetura GAS - Preparação e Padrões:
 
-- **[Visão Geral](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Overview da preparação
+- **[Visão Geral](gas-dnd-adaptation)** - Overview da preparação
 - **[Localização do ASC](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/asc-location)** - Onde criar o ASC
 - **[AttributeSet](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/attribute-set)** - Atributos em C++
 - **[Gameplay Abilities](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/gameplay-abilities)** - Habilidades em Blueprint
 - **[UI Reativa](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/ui-reativa)** - Event-Driven UI
 - **[Gerenciamento de Habilidades](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/gerenciamento-habilidades)** - Handles
 - **[Data Assets Concedendo Habilidades](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/data-assets-habilidades)** - Data-Driven
-- **[Replication Modes](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/multiplayer)** - Multiplayer
+- **[Replication Modes](multiplayer)** - Multiplayer
 - **[Migração do Projeto](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/migracao-projeto)** - Plano de migração
 - **[Checklist de Implementação](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/checklist-implementacao)** - Checklist
 
-### 7. [Regras de Implementação](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/regras-implementacao)
+### 7. [Regras de Implementação](regras-implementacao)
 
 Guia de regras e padrões técnicos para implementação.
 
-### 8. [Checklist de Arquitetura](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/checklist)
+### 8. [Checklist de Arquitetura](checklist)
 
 Checklist antes de criar novo código.
 
-### 9. [Estrutura de Arquivos Recomendada](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/estrutura-arquivos)
+### 9. [Estrutura de Arquivos Recomendada](estrutura-arquivos)
 
 Organização de diretórios e arquivos, incluindo organização modular do CharacterSheetDataAsset.
 
-### 10. [Sistema de Logging](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/logging)
+### 10. [Sistema de Logging](logging)
 
 Sistema centralizado de logging com suporte a popups no editor e throttle.
 
-### 11. [Referências](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/referencias)
+### 11. [Referências](referencias)
 
 Documentação do projeto e links externos.
 
@@ -128,14 +128,14 @@ Documentação do projeto e links externos.
 
 Para entender **O QUÊ** e **PORQUÊ** (design), consulte:
 
-- **[Pilares de Design](02-TDD/01-arquitetura/principios/01 - GDD/01-visao-geral/pilares-design)** - Porquê usar Data-Driven, Modularidade, etc.
-- **[Sistemas de Personagem](02-TDD/01-arquitetura/principios/01 - GDD/02-mecanicas/sistemas-personagem)** - Design de sistemas de personagem
+- **[Pilares de Design](pilares-design)** - Porquê usar Data-Driven, Modularidade, etc.
+- **[Sistemas de Personagem](sistemas-personagem)** - Design de sistemas de personagem
 - **[Estrutura do Projeto](02-TDD/01-arquitetura/principios/01 - GDD/01-visao-geral/estrutura-projeto)** - Visão geral do projeto
 
 **💡 Lembre-se:** Este documento (TDD) explica **COMO** implementar tecnicamente. O GDD explica **O QUÊ** e **PORQUÊ**.
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura)
+**Navegação:** [← Voltar para Arquitetura](01-arquitetura)
 
 **Última atualização:** 2024-12-27

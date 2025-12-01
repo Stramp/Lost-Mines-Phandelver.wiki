@@ -7,7 +7,7 @@
 **Próxima Revisão:** 2025-01-15
 
 **Metodologia:** Personal Kanban + Desenvolvimento em Espiral  
-**Baseado em:** [Roadmap](04-Planning/roadmap/Roadmap) e [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil)
+**Baseado em:** [Roadmap](Roadmap) e [Metodologia Ágil](MetodologiaAgil)
 
 **Histórico de Mudanças:**
 - v1.0 (2024-12-27): Versão inicial da metodologia Personal Kanban + Espiral
@@ -312,9 +312,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - [Roadmap do Projeto](04-Planning/roadmap/Roadmap) - 211 itens em 3 fases
-> - [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil) - Personal Kanban e Desenvolvimento em Espiral
-> - [Arquitetura do Projeto](02-TDD/01-arquitetura) - Estrutura técnica
+> - [Roadmap do Projeto](Roadmap) - 211 itens em 3 fases
+> - [Metodologia Ágil](MetodologiaAgil) - Personal Kanban e Desenvolvimento em Espiral
+> - [Arquitetura do Projeto](01-arquitetura) - Estrutura técnica
 
 >___
 </details>

@@ -81,7 +81,7 @@ void InitializeFromDataAsset(UCharacterSheetDataAsset *DataAsset);
 
 Este componente implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem](02-TDD/02-api/componentes/character-sheet-component/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação de personagem D&D 5e
+- **[GDD: Sistemas de Personagem](sistemas-personagem)** - Regras de criação de personagem D&D 5e
 
 **Separação de Responsabilidades:**
 
@@ -95,9 +95,9 @@ Este componente implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterDataComponent](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes/character-data-component)** - Runtime Component que recebe os dados
-> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes/character-sheet-data-asset)** - Data Asset fonte de dados
-> - **[Índice de Componentes](02-TDD/02-api/componentes/character-sheet-component/02-TDD/02-api/componentes)** - Lista de todos os componentes
+> - **[CharacterDataComponent](character-data-component)** - Runtime Component que recebe os dados
+> - **[CharacterSheetDataAsset](character-sheet-data-asset)** - Data Asset fonte de dados
+> - **[Índice de Componentes](componentes)** - Lista de todos os componentes
 
 >___
 </details>

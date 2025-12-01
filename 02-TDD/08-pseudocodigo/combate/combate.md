@@ -28,10 +28,10 @@
 
 ## 📖 Documentação
 
-- **[Combat System](02-TDD/08-pseudocodigo/combate/combat-system)** - Sistema completo de combate
-- **[AC Calculation](02-TDD/08-pseudocodigo/combate/ac-calculation)** - Cálculo de AC técnico
-- **[Damage Calculation](02-TDD/08-pseudocodigo/combate/damage-calculation)** - Cálculo de dano técnico
-- **[Attack Verification](02-TDD/08-pseudocodigo/combate/attack-verification)** - Verificação de acerto técnico
+- **[Combat System](combat-system)** - Sistema completo de combate
+- **[AC Calculation](ac-calculation)** - Cálculo de AC técnico
+- **[Damage Calculation](damage-calculation)** - Cálculo de dano técnico
+- **[Attack Verification](attack-verification)** - Verificação de acerto técnico
 
 ---
 
@@ -53,7 +53,7 @@ Para melhor organização, os arquivos podem ser divididos em subpastas:
 
 > Esta seção implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate](01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
+> - **[GDD: Sistema de Combate](sistema-combate)** - Regras de combate D&D 5e
 > - **[GDD: Pseudocódigo de Combate](01-GDD/02-mecanicas/pseudocodigo/)** - Pseudocódigo de gameplay
 >
 > **Separação de Responsabilidades:**
@@ -68,14 +68,14 @@ Para melhor organização, os arquivos podem ser divididos em subpastas:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [Algoritmos de Combate](02-TDD/04-regras-dnd/combate) - Algoritmos técnicos
-> - [API - Componentes](02-TDD/02-api/componentes) - Componentes de combate
+> - [Algoritmos de Combate](combate) - Algoritmos técnicos
+> - [API - Componentes](componentes) - Componentes de combate
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Voltar para Pseudocódigo](02-TDD/08-pseudocodigo) | [→ Combat System](02-TDD/08-pseudocodigo/combate/combat-system)
+**Navegação:** [← Voltar para Pseudocódigo](08-pseudocodigo) | [→ Combat System](combat-system)
 
 **Última atualização:** 2024-12-27

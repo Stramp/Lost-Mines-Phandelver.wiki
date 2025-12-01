@@ -241,7 +241,7 @@ pip install jsonschema
 
 ## 📚 Referências
 
-- [JSON Schema Documentation](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-architecture/json-schema) - Estrutura completa dos schemas
+- [JSON Schema Documentation](json-schema) - Estrutura completa dos schemas
 - [Structural Review Report](02-TDD/05-guias/data-tables/02-TDD/05-guias/reviews/structural-review-report) - Análise completa da estrutura
 - [DataTableSchemaValidator.h](02-TDD/05-guias/data-tables/Source/MyProject2/Utils/DataTableSchemaValidator.h) - Código fonte do validador
 - [validate_json_schemas.py](02-TDD/05-guias/data-tables/scripts/validate_json_schemas.py) - Script Python de validação

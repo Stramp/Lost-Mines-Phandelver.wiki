@@ -222,7 +222,7 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 
 **Responsabilidade:** Sistema centralizado de logging com suporte a popups no editor e throttle para evitar poluição visual.
 
-**Documentação:** [Sistema de Logging](02-TDD/02-api/helpers/02-TDD/02-api/helpers/logging-system)
+**Documentação:** [Sistema de Logging](logging-system)
 
 **Status de Testes:** Sistema de logging não requer testes (wrapper de UE_LOG e notificações do editor)
 
@@ -232,25 +232,25 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 
 ### Helpers Principais (Documentação Completa)
 
-- **[ComponentHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/component-helpers)** - Busca e manipulação de componentes
-- **[CalculationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/calculation-helpers)** - Cálculos de dados de personagem D&D 5e
-- **[ValidationHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/validation-helpers)** - Validação de dados de personagem D&D 5e
-- **[DataTableHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/data-table-helpers)** - Busca de rows em Data Tables
+- **[ComponentHelpers](component-helpers)** - Busca e manipulação de componentes
+- **[CalculationHelpers](calculation-helpers)** - Cálculos de dados de personagem D&D 5e
+- **[ValidationHelpers](validation-helpers)** - Validação de dados de personagem D&D 5e
+- **[DataTableHelpers](data-table-helpers)** - Busca de rows em Data Tables
 
 ### Helpers Secundários (Documentação Completa)
 
-- **[FormattingHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/formatting-helpers)** - Formatação de dados de personagem
-- **[ChoiceHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/choice-helpers)** - Parsing e formatação de strings de escolhas
-- **[CharacterSheetHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/character-sheet-helpers)** - Leitura, filtragem e validação de Data Tables
-- **[ProficiencyHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/proficiency-helpers)** - Leitura e processamento de ProficiencyData
+- **[FormattingHelpers](formatting-helpers)** - Formatação de dados de personagem
+- **[ChoiceHelpers](choice-helpers)** - Parsing e formatação de strings de escolhas
+- **[CharacterSheetHelpers](character-sheet-helpers)** - Leitura, filtragem e validação de Data Tables
+- **[ProficiencyHelpers](proficiency-helpers)** - Leitura e processamento de ProficiencyData
 
 ### Helpers Específicos (Documentação Completa)
 
-- **[CharacterSheetDataAssetHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/character-sheet-data-asset-helpers)** - Helpers reutilizáveis para CharacterSheetDataAsset (18 testes)
+- **[CharacterSheetDataAssetHelpers](character-sheet-data-asset-helpers)** - Helpers reutilizáveis para CharacterSheetDataAsset (18 testes)
 
 ### Outros Helpers (Documentação no Index)
 
-- `Sistema de Logging (FLoggingSystem)` - Sistema centralizado de logging ([Documentação](02-TDD/02-api/helpers/02-TDD/02-api/helpers/logging-system))
+- `Sistema de Logging (FLoggingSystem)` - Sistema centralizado de logging ([Documentação](logging-system))
 
 ---
 
@@ -259,9 +259,9 @@ Funções helper para ler e processar `ProficiencyData` de proficiências. Funç
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Componentes](02-TDD/02-api/helpers/02-TDD/02-api/componentes)** - Componentes que usam os helpers
-> - **[Motores](02-TDD/02-api/helpers/02-TDD/02-api/motores)** - Motores que usam os helpers
-> - **[Índice da API](02-TDD/02-api/helpers/02-TDD/02-api)** - Organização da API
+> - **[Componentes](componentes)** - Componentes que usam os helpers
+> - **[Motores](motores)** - Motores que usam os helpers
+> - **[Índice da API](02-api)** - Organização da API
 
 >___
 </details>

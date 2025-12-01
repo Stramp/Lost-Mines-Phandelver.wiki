@@ -35,7 +35,7 @@
 >     style D fill:#ffcdd2
 > ```
 >
-> **📖 [Ver pseudocódigo técnico completo](02-TDD/04-regras-dnd/combate/02-TDD/08-pseudocodigo/combate/combat-system)**
+> **📖 [Ver pseudocódigo técnico completo](combat-system)**
 
 >___
 </details>
@@ -44,12 +44,12 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[AC Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/ac-calculation-algorithm)** - Como calcular AC tecnicamente
-- **[Damage Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/damage-calculation-algorithm)** - Como calcular dano tecnicamente
-- **[Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/attack-roll-algorithm)** - Como verificar acerto tecnicamente
+- **[AC Calculation Algorithm](ac-calculation-algorithm)** - Como calcular AC tecnicamente
+- **[Damage Calculation Algorithm](damage-calculation-algorithm)** - Como calcular dano tecnicamente
+- **[Attack Roll Algorithm](attack-roll-algorithm)** - Como verificar acerto tecnicamente
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd) | [→ Próxima Seção: Progressão](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/progressao)
+**Navegação:** [← Voltar](04-regras-dnd) | [→ Próxima Seção: Progressão](progressao)
 
 **Última atualização:** 2024-12-27

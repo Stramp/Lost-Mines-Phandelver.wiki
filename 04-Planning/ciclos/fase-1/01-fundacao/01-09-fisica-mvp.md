@@ -70,9 +70,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Física e Interação](01-GDD/02-mecanicas/fisica-interacao) - Regras de física
-- [TDD: Physics System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de física
-- [TDD: CharacterMovementComponent](02-TDD/02-api/components) - Componente de movimento
+- [GDD: Física e Interação](fisica-interacao) - Regras de física
+- [TDD: Physics System](sistemas) - Sistema técnico de física
+- [TDD: CharacterMovementComponent](components) - Componente de movimento
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

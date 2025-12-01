@@ -75,7 +75,7 @@
 
 Este ciclo atualiza:
 - [GDD: Sistema de Combate - Ataques](01-GDD/02-mecanicas/sistema-combate/ataques) - Mecânicas de ataques
-- [TDD: Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de to-hit
+- [TDD: Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo de to-hit
 - [TDD: Pseudocódigo - Combate](02-TDD/08-pseudocodigo/combate/ataques) - Lógica de ataques
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

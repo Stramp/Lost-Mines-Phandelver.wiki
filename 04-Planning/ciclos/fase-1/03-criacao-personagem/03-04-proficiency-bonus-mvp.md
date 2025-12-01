@@ -75,8 +75,8 @@
 
 Este ciclo atualiza:
 - [TDD: Proficiency Bonus](02-TDD/04-regras-dnd/personagem/proficiency) - Cálculo de bônus de proficiência
-- [TDD: API - CalculationHelpers](02-TDD/02-api/utils/calculation-helpers) - Funções de cálculo
-- [GDD: Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema de progressão
+- [TDD: API - CalculationHelpers](calculation-helpers) - Funções de cálculo
+- [GDD: Sistemas de Personagem](sistemas-personagem) - Sistema de progressão
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

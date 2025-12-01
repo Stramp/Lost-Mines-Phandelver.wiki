@@ -12,12 +12,12 @@
 
 ## 📚 Documentação do Projeto
 
-- **[README Principal](02-TDD/01-arquitetura/README)** - Visão geral do projeto
+- **[README Principal](README)** - Visão geral do projeto
 - **[ARCHITECTURE.md](02-TDD/01-arquitetura/ARCHITECTURE)** - Resumo da arquitetura
 - **[CHANGELOG.md](02-TDD/01-arquitetura/CHANGELOG)** - Histórico de mudanças
 - **[Índice de Documentação](02-TDD/01-arquitetura/02-TDD/02-TDD)** - Organização completa da documentação
 - **[API Reference](02-TDD/01-arquitetura/02-api/reference)** - Referência completa da API
-- **[Guias Práticos](02-TDD/01-arquitetura/05-guias)** - Guias passo a passo
+- **[Guias Práticos](05-guias)** - Guias passo a passo
 
 ---
 
@@ -30,6 +30,6 @@
 
 ---
 
-**Navegação:** [← Sistema de Logging](02-TDD/01-arquitetura/02-TDD/01-arquitetura/logging) | [→ Voltar para Arquitetura](02-TDD/01-arquitetura/02-TDD/01-arquitetura)
+**Navegação:** [← Sistema de Logging](logging) | [→ Voltar para Arquitetura](01-arquitetura)
 
 **Última atualização:** 2024-12-27

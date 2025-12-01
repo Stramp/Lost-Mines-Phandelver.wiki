@@ -248,8 +248,8 @@ int32 FinalConstitution = DnDConstants::BASE_ABILITY_SCORE + 2 + 0; // 10
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistemas de Personagem - Point Buy](02-TDD/04-regras-dnd/criacao/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de Point Buy D&D 5e
-> - **[GDD: Cálculo de Ability Scores](02-TDD/04-regras-dnd/criacao/01-GDD/02-mecanicas/sistemas-personagem.md#cálculo-de-ability-scores-finais)** - Fórmula de cálculo
+> - **[GDD: Sistemas de Personagem - Point Buy](sistemas-personagem)** - Regras de Point Buy D&D 5e
+> - **[GDD: Cálculo de Ability Scores](sistemas-personagem#cálculo-de-ability-scores-finais)** - Fórmula de cálculo
 >
 
 >___
@@ -258,16 +258,16 @@ int32 FinalConstitution = DnDConstants::BASE_ABILITY_SCORE + 2 + 0; // 10
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo completo
-> - [API - PointBuyMotor](02-TDD/04-regras-dnd/criacao/02-api/motores) - Motor de Point Buy
-> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers) - Helpers de validação
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo completo
+> - [API - PointBuyMotor](motores) - Motor de Point Buy
+> - [API - ValidationHelpers](helpers) - Helpers de validação
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Character Creation](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm) | [→ Multiclass Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/multiclass-algorithm)
+**Navegação:** [← Character Creation](character-creation-algorithm) | [→ Multiclass Algorithm](multiclass-algorithm)
 
 ---
 

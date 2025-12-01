@@ -74,7 +74,7 @@
 
 Este ciclo atualiza:
 - [GDD: Encontros - Capítulo 4](01-GDD/04-narrativa/capitulo-4/encontros) - Encontros do capítulo
-- [TDD: Sistema de Combate](02-TDD/04-regras-dnd/combate) - Sistema de combate
+- [TDD: Sistema de Combate](combate) - Sistema de combate
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

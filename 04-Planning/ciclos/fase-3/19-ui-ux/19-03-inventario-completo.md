@@ -73,8 +73,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: UI/UX - Inventário](01-GDD/07-ui-ux/inventario) - Design do inventário
-- [TDD: UI/UX](02-TDD/07-ui-ux) - Detalhes técnicos de UI/UX
+- [GDD: UI/UX - Inventário](inventario) - Design do inventário
+- [TDD: UI/UX](07-ui-ux) - Detalhes técnicos de UI/UX
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

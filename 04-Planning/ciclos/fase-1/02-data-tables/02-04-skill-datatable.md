@@ -64,7 +64,7 @@
 Este ciclo atualiza:
 - [TDD: Skill Data Table](02-TDD/03-dados/data-tables/personagem) - Estrutura e dados
 - [TDD: Skills System](02-TDD/04-regras-dnd/personagem/skills) - Sistema de skills
-- [GDD: Skills](01-GDD/02-mecanicas/sistemas-personagem) - Design de skills (se aplicável)
+- [GDD: Skills](sistemas-personagem) - Design de skills (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

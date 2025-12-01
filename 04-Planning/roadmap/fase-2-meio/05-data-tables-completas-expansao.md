@@ -22,9 +22,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Guia de Data Tables](02-TDD/05-guias/data-tables/data-tables)
-- [Bestiário](01-GDD/03-ia-comportamento/bestiario)
-- [Sistema de Spellcasting](01-GDD/02-mecanicas/spellcasting)
+- [Guia de Data Tables](data-tables)
+- [Bestiário](bestiario)
+- [Sistema de Spellcasting](spellcasting)
 
 ---
 

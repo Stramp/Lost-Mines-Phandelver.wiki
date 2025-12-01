@@ -23,7 +23,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💡 Lista de Ideias</b></summary>
 
-> **1. [Ready Action + Sistema de Surprise](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/ideias-futuras/ready-action-emboscada)**
+> **1. [Ready Action + Sistema de Surprise](ready-action-emboscada)**
 >
 > - Status: **Em Consideração**
 > - Relacionado: Sistema de Combate, Surprise
@@ -39,9 +39,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice de Mecânicas](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas)
-> - [Sistema de Combate](01-GDD/02-mecanicas/ideias-futuras/01-GDD/02-mecanicas/sistema-combate)
-> - [Dashboard GDD](01-GDD/02-mecanicas/ideias-futuras/01-GDD/dashboard-template)
+> - [← Voltar ao Índice de Mecânicas](02-mecanicas)
+> - [Sistema de Combate](sistema-combate)
+> - [Dashboard GDD](dashboard-template)
 
 >___
 </details>

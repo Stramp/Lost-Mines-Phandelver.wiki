@@ -51,6 +51,6 @@ Source/MyProject2/
 
 ---
 
-**Navegação:** [← Data-Driven](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/data-driven) | [→ Editor-Friendly](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/editor-friendly)
+**Navegação:** [← Data-Driven](data-driven) | [→ Editor-Friendly](editor-friendly)
 
 **Última atualização:** 2024-12-27

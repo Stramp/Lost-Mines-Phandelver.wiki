@@ -261,8 +261,8 @@
 >
 > **📖 Documentação Técnica:**
 >
-> - [Algoritmos D&D 5e (TDD)](01-GDD/banco-dados/02-TDD/04-regras-dnd) - Documentação algorítmica
-> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas) - Mecânicas com referências aos Data Tables
+> - [Algoritmos D&D 5e (TDD)](04-regras-dnd) - Documentação algorítmica
+> - [Banco de Mecânicas](banco-mecanicas) - Mecânicas com referências aos Data Tables
 
 >___
 </details>
@@ -274,11 +274,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados)
-> - [Dashboard GDD](01-GDD/banco-dados/01-GDD/dashboard-template)
-> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas)
-> - [Banco de Lore & Mundo](01-GDD/banco-dados/01-GDD/banco-dados/banco-lore-mundo)
-> - [Lista de Assets de Áudio](01-GDD/banco-dados/01-GDD/08-audio/lista-assets)
+> - [← Voltar ao Índice](banco-dados)
+> - [Dashboard GDD](dashboard-template)
+> - [Banco de Mecânicas](banco-mecanicas)
+> - [Banco de Lore & Mundo](banco-lore-mundo)
+> - [Lista de Assets de Áudio](lista-assets)
 
 >___
 </details>

@@ -110,12 +110,12 @@ Quando o usuário atribui uma Data Table no editor, o sistema valida automaticam
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetComponent](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/character-sheet-component)** - Bridge Component que usa este Data Asset
-> - **[CharacterDataComponent](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/character-data-component)** - Runtime Component que recebe os dados
-> - **[Estruturas Relacionadas](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes/estruturas-relacionadas)** - Structs auxiliares
-> - **[Motores](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/motores)** - Motores de criação de personagem
-> - **[Helpers](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/helpers)** - Funções helper para trabalhar com este Data Asset
-> - **[Índice de Componentes](02-TDD/02-api/componentes/character-sheet-data-asset/02-TDD/02-api/componentes)** - Lista de todos os componentes
+> - **[CharacterSheetComponent](character-sheet-component)** - Bridge Component que usa este Data Asset
+> - **[CharacterDataComponent](character-data-component)** - Runtime Component que recebe os dados
+> - **[Estruturas Relacionadas](estruturas-relacionadas)** - Structs auxiliares
+> - **[Motores](motores)** - Motores de criação de personagem
+> - **[Helpers](helpers)** - Funções helper para trabalhar com este Data Asset
+> - **[Índice de Componentes](componentes)** - Lista de todos os componentes
 
 >___
 </details>

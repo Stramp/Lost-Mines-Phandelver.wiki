@@ -122,11 +122,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
-> - [← Anterior: Sistema de Rest](01-GDD/02-mecanicas/01-GDD/02-mecanicas/rest)
-> - [→ Próxima: Sistema de Quests](01-GDD/02-mecanicas/01-GDD/02-mecanicas/quests) | [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
-> - [📖 Narrativa - Personagens](01-GDD/02-mecanicas/01-GDD/04-narrativa/personagens)
-> - [📊 Dashboard GDD](01-GDD/02-mecanicas/01-GDD/dashboard-template)
+> - [← Voltar ao Índice](02-mecanicas)
+> - [← Anterior: Sistema de Rest](rest)
+> - [→ Próxima: Sistema de Quests](quests) | [→ Próxima: Sistema de Equipamentos](equipamentos)
+> - [📖 Narrativa - Personagens](personagens)
+> - [📊 Dashboard GDD](dashboard-template)
 
 >___
 </details>

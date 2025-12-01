@@ -22,6 +22,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables) | [→ Troubleshooting](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/troubleshooting)
+**Navegação:** [← Índice](data-tables) | [→ Troubleshooting](troubleshooting)
 
 **Última atualização:** 2024-12-27

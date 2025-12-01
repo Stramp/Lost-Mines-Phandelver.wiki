@@ -153,6 +153,6 @@ T --> |Type Definitions| CSDA
 
 ---
 
-**Navegação:** [← Checklist](02-TDD/01-arquitetura/02-TDD/01-arquitetura/checklist) | [→ Sistema de Logging](02-TDD/01-arquitetura/02-TDD/01-arquitetura/logging)
+**Navegação:** [← Checklist](checklist) | [→ Sistema de Logging](logging)
 
 **Última atualização:** 2024-12-27

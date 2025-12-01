@@ -65,7 +65,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - Feedback Sonoro](01-GDD/08-audio/feedback-sonoro) - Feedback sonoro
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

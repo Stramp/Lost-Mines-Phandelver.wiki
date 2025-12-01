@@ -63,7 +63,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - Música de Tensão](01-GDD/08-audio/musica-tensao) - Música de tensão
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

@@ -127,6 +127,6 @@
 
 ---
 
-**Navegação:** [← Condições e Efeitos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/condicoes-efeitos) | [→ Multiplayer](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/multiplayer)
+**Navegação:** [← Condições e Efeitos](condicoes-efeitos) | [→ Multiplayer](multiplayer)
 
 **Última atualização:** 2024-12-27

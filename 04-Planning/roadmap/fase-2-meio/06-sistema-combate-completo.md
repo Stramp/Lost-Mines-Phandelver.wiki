@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Combate](01-GDD/02-mecanicas/sistema-combate)
-- [Algoritmos de Combate](02-TDD/04-regras-dnd/combate)
-- [Condições](02-TDD/04-regras-dnd/sistemas/conditions-algorithm)
+- [Sistema de Combate](sistema-combate)
+- [Algoritmos de Combate](combate)
+- [Condições](conditions-algorithm)
 
 ---
 

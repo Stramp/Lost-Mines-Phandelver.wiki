@@ -37,4 +37,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/07-ui-ux/01-GDD/07-ui-ux) | [→ Próxima Seção: Áudio](01-GDD/07-ui-ux/01-GDD/08-audio)
+**Navegação:** [← Voltar ao Índice](07-ui-ux) | [→ Próxima Seção: Áudio](08-audio)

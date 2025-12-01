@@ -76,12 +76,12 @@
 > ### Novos Documentos
 >
 
-> 1. **[data-architecture-review-improvements.md](02-TDD/03-dados/arquitetura/revisoes/data-architecture-review-improvements)**
+> 1. **[data-architecture-review-improvements.md](data-architecture-review-improvements)**
 > - Problemas identificados e soluções
 > - Checklist de correções
 > - Comparação antes vs depois
 >
-> 2. **[planos5-improvements-summary.md](02-TDD/03-dados/arquitetura/revisoes/planos5-improvements-summary)**
+> 2. **[planos5-improvements-summary.md](planos5-improvements-summary)**
 > - Alinhamento com princípios de planos5.md
 > - Comparação com Baldur's Gate 3
 > - Status de implementação
@@ -89,7 +89,7 @@
 >___</details>
     ### Documentos Atualizados
 
-    1. **[ideal-data-structure-report.md](02-TDD/03-dados/arquitetura/revisoes/ideal-data-structure-report)**
+    1. **[ideal-data-structure-report.md](ideal-data-structure-report)**
     - Exemplo de MulticlassRequirements corrigido
 
     2. **[index.md](02-TDD/03-dados/arquitetura/revisoes)**

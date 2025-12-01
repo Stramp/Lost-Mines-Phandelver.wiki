@@ -42,9 +42,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables)
-- [🏋️ SkillDataTable](02-TDD/05-guias/data-tables/suporte/skill-datatable) - Skills associadas aos Ability Scores
-- [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Bônus raciais de Ability Scores
+- [📚 Data Tables - Índice](data-tables)
+- [🏋️ SkillDataTable](skill-datatable) - Skills associadas aos Ability Scores
+- [👤 RaceDataTable](race-datatable) - Bônus raciais de Ability Scores
 
 ---
 

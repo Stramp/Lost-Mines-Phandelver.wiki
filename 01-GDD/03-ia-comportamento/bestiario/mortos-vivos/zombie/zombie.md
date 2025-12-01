@@ -73,4 +73,4 @@ Se o dano reduzir o zumbi a 0 pontos de vida, ele deve fazer um teste de resist�
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/mortos-vivos/zombie/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

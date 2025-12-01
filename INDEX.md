@@ -32,20 +32,20 @@
 >
 > **Seções Principais:**
 >
-> - [Visão e Identidade](01-GDD/01-visao-identidade) - Conceito, gênero, público-alvo
-> - [Mecânicas](01-GDD/02-mecanicas) - Combate, personagem, inventário, magias
-> - [IA e Comportamento](01-GDD/03-ia-comportamento) - Bestiário, FSM, comportamentos
-> - [Narrativa](01-GDD/04-narrativa) - História, personagens, ramificações
-> - [Economia](01-GDD/05-economia) - Fontes/drenos, loot, monetização
-> - [Level Design](01-GDD/06-level-design) - Layouts, mapas, ritmo
-> - [UI/UX](01-GDD/07-ui-ux) - Wireframes, fluxo de navegação
-> - [Áudio](01-GDD/08-audio) - Música, efeitos sonoros
-> - [Banco de Dados](01-GDD/banco-dados) - Mecânicas, assets, lore
-> - [Referências](01-GDD/09-referencias) - Referências de design
+> - [Visão e Identidade](01-visao-identidade) - Conceito, gênero, público-alvo
+> - [Mecânicas](02-mecanicas) - Combate, personagem, inventário, magias
+> - [IA e Comportamento](03-ia-comportamento) - Bestiário, FSM, comportamentos
+> - [Narrativa](04-narrativa) - História, personagens, ramificações
+> - [Economia](05-economia) - Fontes/drenos, loot, monetização
+> - [Level Design](06-level-design) - Layouts, mapas, ritmo
+> - [UI/UX](07-ui-ux) - Wireframes, fluxo de navegação
+> - [Áudio](08-audio) - Música, efeitos sonoros
+> - [Banco de Dados](banco-dados) - Mecânicas, assets, lore
+> - [Referências](09-referencias) - Referências de design
 >
 > **Documentos Principais:**
 >
-> - [Dashboard GDD](01-GDD/dashboard-template) - Dashboard com visão geral
+> - [Dashboard GDD](dashboard-template) - Dashboard com visão geral
 
 >___
 </details>
@@ -61,19 +61,19 @@
 >
 > **Seções Principais:**
 >
-> - [Arquitetura](02-TDD/01-arquitetura) - Princípios, camadas, sistemas
-> - [API](02-TDD/02-api) - Componentes, helpers, motores
-> - [Dados](02-TDD/03-dados) - Data Tables, estruturas, arquitetura
-> - [Regras D&D](02-TDD/04-regras-dnd) - Algoritmos e implementação
-> - [Guias](02-TDD/05-guias) - Setup, workflows, testes, troubleshooting
-> - [Pseudocódigo](02-TDD/08-pseudocodigo) - Lógica de sistemas críticos
+> - [Arquitetura](01-arquitetura) - Princípios, camadas, sistemas
+> - [API](02-api) - Componentes, helpers, motores
+> - [Dados](03-dados) - Data Tables, estruturas, arquitetura
+> - [Regras D&D](04-regras-dnd) - Algoritmos e implementação
+> - [Guias](05-guias) - Setup, workflows, testes, troubleshooting
+> - [Pseudocódigo](08-pseudocodigo) - Lógica de sistemas críticos
 >
 > **Documentos Principais:**
 >
-> - [Dashboard TDD](02-TDD/dashboard-tdd) - Dashboard com visão geral
-> - [Arquitetura Completa](02-TDD/01-arquitetura) - Arquitetura do projeto
-> - [API Reference](02-TDD/02-api) - Referência completa de classes e funções
-> - [Regras D&D 5e](02-TDD/04-regras-dnd) - Regras algorítmicas implementadas
+> - [Dashboard TDD](dashboard-tdd) - Dashboard com visão geral
+> - [Arquitetura Completa](01-arquitetura) - Arquitetura do projeto
+> - [API Reference](02-api) - Referência completa de classes e funções
+> - [Regras D&D 5e](04-regras-dnd) - Regras algorítmicas implementadas
 
 >___
 </details>
@@ -89,9 +89,9 @@
 >
 > **Documentos Principais:**
 >
-> - [Roadmap](04-Planning/roadmap/Roadmap) - Roadmap completo com todas as fases
-> - [Plano de Execução Solo](04-Planning/plano-execucao-solo) - Plano detalhado de execução
-> - [Metodologia](04-Planning/metodologia/personal-kanban-espiral) - Personal Kanban + Desenvolvimento em Espiral
+> - [Roadmap](Roadmap) - Roadmap completo com todas as fases
+> - [Plano de Execução Solo](plano-execucao-solo) - Plano detalhado de execução
+> - [Metodologia](personal-kanban-espiral) - Personal Kanban + Desenvolvimento em Espiral
 > - [Ciclos de Execução](04-Planning/ciclos) - 154 ciclos detalhados de desenvolvimento
 >
 > **Ciclos por Fase:**
@@ -114,10 +114,10 @@
 >
 > **Documentos Disponíveis:**
 >
-> - [Compêndio de Arquitetura](Referencias-Tecnicas/compendio-arquitetura-design-jogos) - Compêndio completo
-> - [Metodologia Ágil](Referencias-Tecnicas/MetodologiaAgil) - Metodologias ágeis
-> - [High Performance Architectures](Referencias-Tecnicas/high-performance-architectures-report) - Arquiteturas de alta performance
-> - [TDD Complete Guide](Referencias-Tecnicas/tdd-complete-guide) - Guia completo de TDD
+> - [Compêndio de Arquitetura](compendio-arquitetura-design-jogos) - Compêndio completo
+> - [Metodologia Ágil](MetodologiaAgil) - Metodologias ágeis
+> - [High Performance Architectures](high-performance-architectures-report) - Arquiteturas de alta performance
+> - [TDD Complete Guide](tdd-complete-guide) - Guia completo de TDD
 
 >___
 </details>
@@ -163,9 +163,9 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🚀 Quero começar do zero</b></summary>
 
 > 1. [Home](Home) - Entender o projeto
-> 2. [Setup](02-TDD/05-guias/setup) - Configurar ambiente
-> 3. [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Criar Data Tables
-> 4. [Getting Started](02-TDD/05-guias/setup/getting-started) - Criar primeiro personagem
+> 2. [Setup](setup) - Configurar ambiente
+> 3. [Data Tables Setup](data-tables-setup) - Criar Data Tables
+> 4. [Getting Started](getting-started) - Criar primeiro personagem
 
 >___
 </details>
@@ -173,9 +173,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>👤 Quero criar um personagem</b></summary>
 
-> 1. [Criação de Personagem](02-TDD/04-regras-dnd/criacao) - Regras D&D 5e
-> 2. [Getting Started](02-TDD/05-guias/setup/getting-started) - Guia prático
-> 3. [Workflows](02-TDD/05-guias/uso/workflows) - Fluxos principais
+> 1. [Criação de Personagem](criacao) - Regras D&D 5e
+> 2. [Getting Started](getting-started) - Guia prático
+> 3. [Workflows](workflows) - Fluxos principais
 
 >___
 </details>
@@ -184,9 +184,9 @@
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏗️ Quero entender a arquitetura</b></summary>
 
 > 1. [ARCHITECTURE](ARCHITECTURE) - Resumo executivo
-> 2. [Arquitetura Completa](02-TDD/01-arquitetura) - Arquitetura completa
+> 2. [Arquitetura Completa](01-arquitetura) - Arquitetura completa
 > 3. [Arquitetura de Dados](02-TDD/03-dados/arquitetura) - Arquitetura de dados
-> 4. [API Reference](02-TDD/02-api) - Referência de API
+> 4. [API Reference](02-api) - Referência de API
 
 >___
 </details>
@@ -194,11 +194,11 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚙️ Quero implementar uma feature</b></summary>
 
-> 1. [Regras D&D 5e](02-TDD/04-regras-dnd) - Entender regras D&D 5e
-> 2. [Arquitetura](02-TDD/01-arquitetura) - Ver padrões arquiteturais
-> 3. [API Reference](02-TDD/02-api) - Ver classes disponíveis
-> 4. [Guias](02-TDD/05-guias) - Seguir guias práticos
-> 5. [Roadmap](04-Planning/roadmap/Roadmap) - Ver planejamento
+> 1. [Regras D&D 5e](04-regras-dnd) - Entender regras D&D 5e
+> 2. [Arquitetura](01-arquitetura) - Ver padrões arquiteturais
+> 3. [API Reference](02-api) - Ver classes disponíveis
+> 4. [Guias](05-guias) - Seguir guias práticos
+> 5. [Roadmap](Roadmap) - Ver planejamento
 > 6. [Ciclos de Execução](04-Planning/ciclos) - Ver ciclos detalhados
 
 >___
@@ -207,9 +207,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🐛 Tenho um problema</b></summary>
 
-> 1. [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting) - Problemas comuns
-> 2. [Arquitetura](02-TDD/01-arquitetura) - Verificar padrões
-> 3. [Guias](02-TDD/05-guias) - Consultar guias
+> 1. [Troubleshooting](troubleshooting) - Problemas comuns
+> 2. [Arquitetura](01-arquitetura) - Verificar padrões
+> 3. [Guias](05-guias) - Consultar guias
 
 >___
 </details>
@@ -217,9 +217,9 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🧪 Quero escrever testes</b></summary>
 
-> 1. [Guia de Testes](02-TDD/05-guias/testes) - Guia de testes
-> 2. [TDD Complete Guide](Referencias-Tecnicas/tdd-complete-guide) - TDD completo
-> 3. [Testing Implementation Plan](02-TDD/05-guias/testes/testing-implementation-plan) - Plano de implementação
+> 1. [Guia de Testes](testes) - Guia de testes
+> 2. [TDD Complete Guide](tdd-complete-guide) - TDD completo
+> 3. [Testing Implementation Plan](testing-implementation-plan) - Plano de implementação
 
 >___
 </details>

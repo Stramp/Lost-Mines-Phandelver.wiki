@@ -349,7 +349,7 @@ RecalculateDerivedStats(CharacterData);
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Multiclassing](02-TDD/04-regras-dnd/criacao/01-GDD/02-mecanicas/sistemas-personagem.md#multiclassing)** - Regras D&D 5e de multiclassing
+> - **[GDD: Multiclassing](sistemas-personagem#multiclassing)** - Regras D&D 5e de multiclassing
 >
 
 >___
@@ -358,15 +358,15 @@ RecalculateDerivedStats(CharacterData);
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo completo
-> - [API - MulticlassMotor](02-TDD/04-regras-dnd/criacao/02-api/motores) - Motor de Multiclassing
-> - [API - ValidationHelpers](02-TDD/04-regras-dnd/criacao/02-api/helpers) - Helpers de validação
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo completo
+> - [API - MulticlassMotor](motores) - Motor de Multiclassing
+> - [API - ValidationHelpers](helpers) - Helpers de validação
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm) | [→ Combate Algorithms](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/combate)
+**Navegação:** [← Point Buy Algorithm](point-buy-algorithm) | [→ Combate Algorithms](combate)
 
 **Última atualização:** 2024-12-27

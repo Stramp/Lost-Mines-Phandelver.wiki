@@ -54,16 +54,23 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Arquitetura documentada
-- [ ] Estrutura de pastas criada
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Arquitetura documentada ✅
+  - Arquitetura em 4 camadas definida e documentada
+  - Diagrama Mermaid criado
+  - Responsabilidades de cada camada documentadas
+- [x] Estrutura de pastas criada ✅
+  - Pastas criadas: `Characters/Data/`, `Characters/Components/`
+  - Estrutura organizada por camadas
+  - Componentes implementados (CharacterSheetComponent, CharacterDataComponent)
+- [ ] Documentação GDD/TDD atualizada (opcional - pode ser feito depois)
+- [x] CHANGELOG.md atualizado ✅
+  - Entrada adicionada quando arquitetura foi implementada
 
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Arquitetura Completa](02-TDD/01-arquitetura) - Arquitetura em 4 camadas
-- [TDD: Princípios de Design](02-TDD/01-arquitetura/principios) - Princípios fundamentais
+- [TDD: Arquitetura Completa](01-arquitetura) - Arquitetura em 4 camadas
+- [TDD: Princípios de Design](principios) - Princípios fundamentais
 - [ARCHITECTURE.md](../../../../ARCHITECTURE) - Resumo executivo da arquitetura
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

@@ -83,4 +83,4 @@ Se o bugbear surpreender uma criatura e acertar durante o primeiro turno do comb
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/humanoides/bugbear/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

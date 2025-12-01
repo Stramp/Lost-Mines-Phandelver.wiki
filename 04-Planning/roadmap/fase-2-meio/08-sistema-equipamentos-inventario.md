@@ -24,9 +24,9 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Equipamentos](01-GDD/02-mecanicas/equipamentos)
-- [Sistema de Inventário](01-GDD/02-mecanicas/inventario)
-- [Economia](01-GDD/05-economia)
+- [Sistema de Equipamentos](equipamentos)
+- [Sistema de Inventário](inventario)
+- [Economia](05-economia)
 
 ---
 

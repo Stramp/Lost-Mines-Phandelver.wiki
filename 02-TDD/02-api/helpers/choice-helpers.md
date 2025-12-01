@@ -192,14 +192,14 @@ Estas funções helper implementam as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Guia - Data Tables](02-TDD/02-api/helpers/05-guias/data-tables)** - Guia de Data Tables
-> - **[Índice de Helpers](02-TDD/02-api/helpers/02-TDD/02-api)** - Lista de todos os helpers
+> - **[Guia - Data Tables](data-tables)** - Guia de Data Tables
+> - **[Índice de Helpers](02-api)** - Lista de todos os helpers
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← FormattingHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/formatting-helpers) | [→ ProficiencyHelpers](02-TDD/02-api/helpers/02-TDD/02-api/helpers/proficiency-helpers) | [← Voltar para Helpers](02-TDD/02-api/helpers/02-TDD/02-api)
+**Navegação:** [← FormattingHelpers](formatting-helpers) | [→ ProficiencyHelpers](proficiency-helpers) | [← Voltar para Helpers](02-api)
 
 **Última atualização:** 2024-12-27

@@ -224,8 +224,8 @@ FSpellCastResult CastSpell(
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Spellcasting](02-TDD/04-regras-dnd/progressao/01-GDD/02-mecanicas/spellcasting)** - Regras de spellcasting D&D 5e
-> - **[GDD: Sistemas de Personagem - Spellcasting](02-TDD/04-regras-dnd/progressao/01-GDD/02-mecanicas/sistemas-personagem.md#spellcasting-básico)** - Spellcasting básico
+> - **[GDD: Spellcasting](spellcasting)** - Regras de spellcasting D&D 5e
+> - **[GDD: Sistemas de Personagem - Spellcasting](sistemas-personagem#spellcasting-básico)** - Spellcasting básico
 >
 
 >___
@@ -234,14 +234,14 @@ FSpellCastResult CastSpell(
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Level Up Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/level-up-algorithm) - Algoritmo de level up
-> - [API - Componentes](02-TDD/04-regras-dnd/progressao/02-api/componentes) - Componentes de personagem
+> - [Level Up Algorithm](level-up-algorithm) - Algoritmo de level up
+> - [API - Componentes](componentes) - Componentes de personagem
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Level Up Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/level-up-algorithm) | [→ Sistemas Algorithms](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/sistemas)
+**Navegação:** [← Level Up Algorithm](level-up-algorithm) | [→ Sistemas Algorithms](sistemas)
 
 **Última atualização:** 2024-12-27

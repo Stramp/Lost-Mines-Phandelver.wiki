@@ -80,4 +80,4 @@ Esqueletos não possuem traços especiais além de suas imunidades.
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/mortos-vivos/skeleton/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

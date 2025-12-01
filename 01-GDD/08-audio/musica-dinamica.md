@@ -31,4 +31,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio) | [→ Próxima: Prioridades](01-GDD/08-audio/01-GDD/08-audio/prioridades)
+**Navegação:** [← Voltar ao Índice](08-audio) | [→ Próxima: Prioridades](prioridades)

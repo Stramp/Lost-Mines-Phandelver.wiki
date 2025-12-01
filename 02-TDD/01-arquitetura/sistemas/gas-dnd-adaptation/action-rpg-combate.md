@@ -92,6 +92,6 @@
 
 ---
 
-**Navegação:** [← Adaptação de Regras](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/adaptacao-regras) | [→ Condições e Efeitos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/condicoes-efeitos)
+**Navegação:** [← Adaptação de Regras](adaptacao-regras) | [→ Condições e Efeitos](condicoes-efeitos)
 
 **Última atualização:** 2024-12-27

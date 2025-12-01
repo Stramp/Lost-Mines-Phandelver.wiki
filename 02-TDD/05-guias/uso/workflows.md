@@ -82,7 +82,7 @@
     ✅ Todos os dados estão válidos
     ```
 
-    **📖 Para guia passo a passo, veja [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)**
+    **📖 Para guia passo a passo, veja [getting-started.md](getting-started)**
 
 ---
 
@@ -277,7 +277,7 @@
     - Background não selecionado → Erro crítico
     - Dados inconsistentes → Erro crítico
 
-    **📖 Para detalhes técnicos, veja [architecture.md](02-TDD/05-guias/uso/02-TDD/architecture.md#sistema-de-validação)**
+    **📖 Para detalhes técnicos, veja [architecture.md](architecture#sistema-de-validação)**
 
 ---
 
@@ -347,7 +347,7 @@
     - Wizard Level 1
     5. Resultado: Total Level 2, features de ambas as classes
 
-    **📖 Para mais exemplos, veja [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started)**
+    **📖 Para mais exemplos, veja [getting-started.md](getting-started)**
 
 ---
 
@@ -356,10 +356,10 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔗 Documentação Relacionada</b></summary>
 
-> - **[Guia de Início Rápido](02-TDD/05-guias/setup/getting-started)** - Criar primeiro personagem
-> - **[Arquitetura](02-TDD/01-arquitetura)** - Como os fluxos se integram
-> - **[API Reference](02-TDD/02-api)** - Classes e métodos usados nos fluxos
-> - **[Regras D&D 5e](02-TDD/04-regras-dnd)** - Regras oficiais
+> - **[Guia de Início Rápido](getting-started)** - Criar primeiro personagem
+> - **[Arquitetura](01-arquitetura)** - Como os fluxos se integram
+> - **[API Reference](02-api)** - Classes e métodos usados nos fluxos
+> - **[Regras D&D 5e](04-regras-dnd)** - Regras oficiais
 >
 
 >___

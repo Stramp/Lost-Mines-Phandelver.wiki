@@ -34,9 +34,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes)
-- [🎯 O Que Testar](02-TDD/05-guias/testes/fundamentos/o-que-testar)
-- [💻 Padrões de Teste](02-TDD/05-guias/testes/fundamentos/padroes-teste)
+- [📚 Guia de Testes - Índice](testes)
+- [🎯 O Que Testar](o-que-testar)
+- [💻 Padrões de Teste](padroes-teste)
 
 ---
 

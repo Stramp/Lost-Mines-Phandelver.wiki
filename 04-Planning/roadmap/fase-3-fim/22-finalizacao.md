@@ -22,7 +22,7 @@
 
 ## 📚 Documentação Relacionada
 
-- [Sistema de Save/Load](01-GDD/02-mecanicas/save-load)
+- [Sistema de Save/Load](save-load)
 - [Documentação](Documentacao)
 
 ---

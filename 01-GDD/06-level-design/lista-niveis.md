@@ -29,4 +29,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/06-level-design/01-GDD/06-level-design) | [→ Próxima: Layouts e Mapas](01-GDD/06-level-design/01-GDD/06-level-design/layouts-mapas)
+**Navegação:** [← Voltar ao Índice](06-level-design) | [→ Próxima: Layouts e Mapas](layouts-mapas)

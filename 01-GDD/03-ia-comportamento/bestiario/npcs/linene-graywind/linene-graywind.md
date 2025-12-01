@@ -78,4 +78,4 @@ Linene é uma comerciante experiente que gerencia o Empório Leão, a principal 
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/npcs/linene-graywind/01-GDD/03-ia-comportamento/bestiario/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

@@ -71,8 +71,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Setup](02-TDD/05-guias/setup/setup) - Guia de setup do projeto
-- [TDD: Arquitetura Base](02-TDD/01-arquitetura) - Estrutura de pastas e módulos
+- [TDD: Setup](setup) - Guia de setup do projeto
+- [TDD: Arquitetura Base](01-arquitetura) - Estrutura de pastas e módulos
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

@@ -69,9 +69,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Validation Helpers](02-TDD/02-api/utils/validation-helpers) - Funções de validação
-- [TDD: Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/point-buy-algorithm) - Validação de Point Buy
-- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Regras de validação
+- [TDD: Validation Helpers](validation-helpers) - Funções de validação
+- [TDD: Point Buy Algorithm](point-buy-algorithm) - Validação de Point Buy
+- [GDD: Criação de Personagem](sistemas-personagem) - Regras de validação
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

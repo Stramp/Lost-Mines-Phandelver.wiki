@@ -12,10 +12,10 @@
 
 ## 📖 Sistemas
 
-- **[Adaptação D&D 5e para GAS](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation)** - Adaptação completa de regras D&D 5e para Gameplay Ability System
+- **[Adaptação D&D 5e para GAS](gas-dnd-adaptation)** - Adaptação completa de regras D&D 5e para Gameplay Ability System
 
 ---
 
-**Navegação:** [← Voltar para Arquitetura](02-TDD/01-arquitetura/sistemas/02-TDD/01-arquitetura)
+**Navegação:** [← Voltar para Arquitetura](01-arquitetura)
 
 **Última atualização:** 2024-12-27

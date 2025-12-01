@@ -28,4 +28,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio) | [→ Próxima Seção: Referências](01-GDD/08-audio/01-GDD/09-referencias)
+**Navegação:** [← Voltar ao Índice](08-audio) | [→ Próxima Seção: Referências](09-referencias)

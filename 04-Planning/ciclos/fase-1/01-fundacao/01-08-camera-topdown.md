@@ -78,8 +78,8 @@
 
 Este ciclo atualiza:
 - [GDD: Câmera](01-GDD/02-mecanicas/camera) - Design de câmera
-- [GDD: Level Design](01-GDD/06-level-design) - Perspectiva top-down
-- [TDD: Camera System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de câmera
+- [GDD: Level Design](06-level-design) - Perspectiva top-down
+- [TDD: Camera System](sistemas) - Sistema técnico de câmera
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

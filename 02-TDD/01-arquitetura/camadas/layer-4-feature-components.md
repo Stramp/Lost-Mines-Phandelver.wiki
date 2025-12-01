@@ -48,6 +48,6 @@ public:
 
 ---
 
-**Navegação:** [← Camada 3](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas/layer-3-runtime-data) | [→ Voltar para Camadas](02-TDD/01-arquitetura/camadas/02-TDD/01-arquitetura/camadas)
+**Navegação:** [← Camada 3](layer-3-runtime-data) | [→ Voltar para Camadas](camadas)
 
 **Última atualização:** 2024-12-27

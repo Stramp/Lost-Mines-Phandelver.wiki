@@ -27,6 +27,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Extraído de data-tables.md |
 
-**Navegação:** [← Índice](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables) | [→ Visão Geral](02-TDD/05-guias/data-tables/02-TDD/05-guias/data-tables/visao-geral)
+**Navegação:** [← Índice](data-tables) | [→ Visão Geral](visao-geral)
 
 **Última atualização:** 2024-12-27

@@ -125,15 +125,15 @@ FCharacterBuilder& FCharacterBuilder::SetSubrace(FName SubraceName)
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
-> - [Race Bonus Motor](02-TDD/05-guias/algoritmicos/character-creation/02-api/motores) - Motor de bônus raciais
-> - [Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns) - Padrões utilizados
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo técnico
+> - [Race Bonus Motor](motores) - Motor de bônus raciais
+> - [Design Patterns](design-patterns) - Padrões utilizados
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Index](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation) | [→ Passo 2: Class](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-2-class)
+**Navegação:** [← Index](character-creation) | [→ Passo 2: Class](passo-2-class)
 
 **Última atualização:** 2024-12-27

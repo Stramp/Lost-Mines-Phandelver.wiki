@@ -29,7 +29,7 @@
 >
 > **Nota:** Probabilidades baseadas em D&D 5e Dungeon Master's Guide (Tabela de Tesouro).
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](loot-tables)
 
 >___
 </details>
@@ -165,7 +165,7 @@
 >
 > O sistema utiliza tabelas de dados para configurar probabilidades de loot, valores de itens e tesouros de masmorras. Valores devem ser configuráveis para facilitar balanceamento.
 >
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Loot Tables](loot-tables)
 
 >___
 </details>
@@ -176,7 +176,7 @@
 
 Para detalhes de implementação técnica, consulte:
 
-- **[TDD: Loot Tables Implementation](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)** - Data Tables e sistema técnico
+- **[TDD: Loot Tables Implementation](loot-tables)** - Data Tables e sistema técnico
 
 
 ---
@@ -188,4 +188,4 @@ Para detalhes de implementação técnica, consulte:
 | v1.0 | 2024-12-27 | Versão inicial - Tabelas de loot baseadas em D&D 5e |
 | v1.1 | 2024-12-27 | Adicionadas referências para documentação técnica (TDD) |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia) | [→ Próxima: Monetização](01-GDD/05-economia/01-GDD/05-economia/monetizacao)
+**Navegação:** [← Voltar ao Índice](05-economia) | [→ Próxima: Monetização](monetizacao)

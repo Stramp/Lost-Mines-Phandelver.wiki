@@ -30,9 +30,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia para Designers - Índice](02-TDD/05-guias/data-tables/designer-guide)
-- [📖 Guia Rápido](02-TDD/05-guias/data-tables/designer-guide/guia-rapido)
-- [📊 Documentação Técnica Completa](02-TDD/05-guias/data-tables/suporte/proficiency-datatable)
+- [📚 Guia para Designers - Índice](designer-guide)
+- [📖 Guia Rápido](guia-rapido)
+- [📊 Documentação Técnica Completa](proficiency-datatable)
 
 ---
 

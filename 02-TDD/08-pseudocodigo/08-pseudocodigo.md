@@ -16,9 +16,9 @@
 
 ## Navegação
 
-- [8.1. IA e Comportamento](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/ia/fsm-implementation)
-- [8.2. Economia](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/economia/loot-tables)
-- [8.3. Componentes](02-TDD/08-pseudocodigo/02-TDD/08-pseudocodigo/componentes/components)
+- [8.1. IA e Comportamento](fsm-implementation)
+- [8.2. Economia](loot-tables)
+- [8.3. Componentes](components)
 
 ---
 
@@ -87,13 +87,13 @@
 
 Para entender **O QUÊ** e **PORQUÊ** (regras de design), consulte:
 
-- **[Sistemas de Personagem (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/sistemas-personagem)** - Regras de criação D&D 5e
-- **[Sistema de Combate (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/sistema-combate)** - Regras de combate D&D 5e
-- **[Spellcasting (GDD)](02-TDD/08-pseudocodigo/01-GDD/02-mecanicas/spellcasting)** - Regras de magias D&D 5e
+- **[Sistemas de Personagem (GDD)](sistemas-personagem)** - Regras de criação D&D 5e
+- **[Sistema de Combate (GDD)](sistema-combate)** - Regras de combate D&D 5e
+- **[Spellcasting (GDD)](spellcasting)** - Regras de magias D&D 5e
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Guias](02-TDD/08-pseudocodigo/02-TDD/05-guias) | [→ Voltar ao Dashboard](02-TDD/08-pseudocodigo/01-GDD/dashboard-template)
+**Navegação Principal:** [← Seção Anterior: Guias](05-guias) | [→ Voltar ao Dashboard](dashboard-template)
 
 ---
 

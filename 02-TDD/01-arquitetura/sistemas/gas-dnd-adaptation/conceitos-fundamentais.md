@@ -68,6 +68,6 @@
 
 ---
 
-**Navegação:** [← Visão Geral](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/visao-geral) | [→ Fluxos Práticos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/fluxos-praticos)
+**Navegação:** [← Visão Geral](visao-geral) | [→ Fluxos Práticos](fluxos-praticos)
 
 **Última atualização:** 2024-12-27

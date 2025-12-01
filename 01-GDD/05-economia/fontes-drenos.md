@@ -299,7 +299,7 @@
 <details open>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚖️ Modelagem Matemática</b></summary>
 
-> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Economia](01-GDD/05-economia/02-TDD/08-pseudocodigo/economia/loot-tables)
+> **📖 Documentação Técnica:** Para implementação técnica, veja [TDD: Pseudocódigo de Economia](loot-tables)
 >
 
 > **Cálculo por Sessão de Jogo (4 horas):**
@@ -385,4 +385,4 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Modelagem matemática de fontes e drenos baseada em D&D 5e |
 
-**Navegação:** [← Voltar ao Índice](01-GDD/05-economia/01-GDD/05-economia) | [→ Próxima: Tabelas de Loot](01-GDD/05-economia/01-GDD/05-economia/tabelas-loot)
+**Navegação:** [← Voltar ao Índice](05-economia) | [→ Próxima: Tabelas de Loot](tabelas-loot)

@@ -65,7 +65,7 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Balanceamento - Progressão](01-GDD/09-balanceamento/progressao) - Balanceamento de progressão
+- [GDD: Balanceamento - Progressão](progressao) - Balanceamento de progressão
 - [TDD: Balanceamento](02-TDD/09-balanceamento) - Detalhes técnicos de balanceamento
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

@@ -251,10 +251,10 @@ void UCharacterDataComponent::GetLifetimeReplicatedProps(TArray<FLifetimePropert
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[CharacterSheetComponent](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes/character-sheet-component)** - Bridge Component que inicializa este componente
-> - **[CharacterSheetDataAsset](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes/character-sheet-data-asset)** - Data Asset fonte de dados
-> - **[Helpers](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/helpers)** - Funções helper para trabalhar com este componente
-> - **[Índice de Componentes](02-TDD/02-api/componentes/character-data-component/02-TDD/02-api/componentes)** - Lista de todos os componentes
+> - **[CharacterSheetComponent](character-sheet-component)** - Bridge Component que inicializa este componente
+> - **[CharacterSheetDataAsset](character-sheet-data-asset)** - Data Asset fonte de dados
+> - **[Helpers](helpers)** - Funções helper para trabalhar com este componente
+> - **[Índice de Componentes](componentes)** - Lista de todos os componentes
 
 >___
 </details>

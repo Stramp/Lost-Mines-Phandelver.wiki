@@ -14,10 +14,10 @@
 
 ## Navegação
 
-- [7.1. Wireframes](01-GDD/07-ui-ux/01-GDD/07-ui-ux/wireframes)
-- [7.2. Fluxo de Navegação (Screen Flow)](01-GDD/07-ui-ux/01-GDD/07-ui-ux/fluxo-navegacao)
-- [7.3. Feedback Visual e Sonoro](01-GDD/07-ui-ux/01-GDD/07-ui-ux/feedback-visual)
+- [7.1. Wireframes](wireframes)
+- [7.2. Fluxo de Navegação (Screen Flow)](fluxo-navegacao)
+- [7.3. Feedback Visual e Sonoro](feedback-visual)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Level Design](01-GDD/07-ui-ux/01-GDD/06-level-design) | [→ Próxima Seção: Áudio](01-GDD/07-ui-ux/01-GDD/08-audio)
+**Navegação Principal:** [← Seção Anterior: Level Design](06-level-design) | [→ Próxima Seção: Áudio](08-audio)

@@ -80,7 +80,7 @@
 Este ciclo atualiza:
 - [GDD: Level Design - Wave Echo Cave](01-GDD/06-level-design/wave-echo-cave) - Design do nível
 - [GDD: Level Design - Layouts](01-GDD/06-level-design/layouts) - Layouts e mapas
-- [TDD: Level Design](02-TDD/06-level-design) - Detalhes técnicos do level design
+- [TDD: Level Design](06-level-design) - Detalhes técnicos do level design
 - [GDD: Narrativa - Capítulo 4](01-GDD/04-narrativa/capitulo-4) - Contexto narrativo
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

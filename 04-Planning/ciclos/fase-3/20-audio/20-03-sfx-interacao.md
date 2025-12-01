@@ -70,7 +70,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - SFX de Interação](01-GDD/08-audio/sfx-interacao) - SFX de interação
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

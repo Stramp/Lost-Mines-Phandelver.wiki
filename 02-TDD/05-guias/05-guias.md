@@ -23,24 +23,24 @@
 
 ## Navegação
 
-- [5.1. Setup](02-TDD/05-guias/02-TDD/05-guias/setup/setup)
-  - [Getting Started](02-TDD/05-guias/02-TDD/05-guias/setup/getting-started)
-- [5.2. Uso](02-TDD/05-guias/02-TDD/05-guias/uso/workflows)
-  - [Troubleshooting](02-TDD/05-guias/02-TDD/05-guias/uso/troubleshooting)
-- [5.3. Data Tables](02-TDD/05-guias/02-TDD/05-guias/data-tables)
-  - [Visão Geral](02-TDD/05-guias/02-TDD/05-guias/data-tables/visao-geral)
-  - [Estrutura Comum](02-TDD/05-guias/02-TDD/05-guias/data-tables/estrutura-comum)
-  - [RaceDataTable](02-TDD/05-guias/02-TDD/05-guias/data-tables/personagem/race-datatable)
-  - [ClassDataTable](02-TDD/05-guias/02-TDD/05-guias/data-tables/personagem/class-datatable)
-  - [ProficiencyDataTable](02-TDD/05-guias/02-TDD/05-guias/data-tables/suporte/proficiency-datatable)
-  - [SpellDataTable](02-TDD/05-guias/02-TDD/05-guias/data-tables/combate/spell-datatable)
-- [5.4. Testes](02-TDD/05-guias/02-TDD/05-guias/testes/testing)
-  - [Implementation Plan](02-TDD/05-guias/02-TDD/05-guias/testes/testing-implementation-plan)
-- [5.5. Referência Rápida](02-TDD/05-guias/02-TDD/05-guias/referencia-rapida)
+- [5.1. Setup](setup)
+  - [Getting Started](getting-started)
+- [5.2. Uso](workflows)
+  - [Troubleshooting](troubleshooting)
+- [5.3. Data Tables](data-tables)
+  - [Visão Geral](visao-geral)
+  - [Estrutura Comum](estrutura-comum)
+  - [RaceDataTable](race-datatable)
+  - [ClassDataTable](class-datatable)
+  - [ProficiencyDataTable](proficiency-datatable)
+  - [SpellDataTable](spell-datatable)
+- [5.4. Testes](testing)
+  - [Implementation Plan](testing-implementation-plan)
+- [5.5. Referência Rápida](referencia-rapida)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Dados](02-TDD/05-guias/02-TDD/03-dados) | [→ Próxima Seção: Pseudocódigo Técnico](02-TDD/05-guias/02-TDD/08-pseudocodigo)
+**Navegação Principal:** [← Seção Anterior: Dados](03-dados) | [→ Próxima Seção: Pseudocódigo Técnico](08-pseudocodigo)
 
 ---
 

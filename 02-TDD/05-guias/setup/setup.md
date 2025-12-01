@@ -235,7 +235,7 @@
 > **Importante:** Antes de criar personagens, você precisa configurar os Data Tables.
 >
 
-> **📖 Para instruções completas, veja [Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup)**
+> **📖 Para instruções completas, veja [Data Tables Setup](data-tables-setup)**
 >
 > **Resumo rápido:**
 >
@@ -294,7 +294,7 @@
     2. Substitua pelos seus caminhos reais
     3. Use variáveis de ambiente se preferir
 
-    **📖 Para mais troubleshooting, veja [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)**
+    **📖 Para mais troubleshooting, veja [Troubleshooting](troubleshooting)**
 
 ---
 
@@ -328,10 +328,10 @@
 > Após completar o setup:
 >
 
-> 1. **Leia o [Guia de Início Rápido](02-TDD/05-guias/setup/02-TDD/05-guias/setup/getting-started)** - Criar primeiro personagem
-> 2. **Configure Data Tables** - [Guia de Data Tables](02-TDD/05-guias/setup/02-TDD/05-guias/setup/data-tables-setup)
+> 1. **Leia o [Guia de Início Rápido](getting-started)** - Criar primeiro personagem
+> 2. **Configure Data Tables** - [Guia de Data Tables](data-tables-setup)
 > 3. **Explore a Arquitetura** - [ARCHITECTURE.md](02-TDD/05-guias/setup/ARCHITECTURE)
-> 4. **Execute Testes** - [Guia de Testes](02-TDD/05-guias/setup/02-TDD/05-guias/testing/testing)
+> 4. **Execute Testes** - [Guia de Testes](testing)
 >
 > **📖 Para documentação completa, veja [Home](Home)**
 >

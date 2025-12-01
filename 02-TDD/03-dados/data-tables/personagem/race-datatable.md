@@ -294,8 +294,8 @@ O `FDataTableSchemaValidator` valida:
 
 - **[Regras D&D 5e - Raças](02-TDD/04-regras-dnd/criacao/races)** - Regras de raças no D&D 5e
 - **[Data Architecture](02-TDD/03-dados/arquitetura)** - Arquitetura de dados do projeto
-- **[JSON Schema Validation Guide](02-TDD/05-guias/data-tables/json-schema-validation-guide)** - Como validar schemas
-- **[Schema Versioning Guide](02-TDD/05-guias/data-tables/schema-versioning-guide)** - Versionamento de schemas
+- **[JSON Schema Validation Guide](json-schema-validation-guide)** - Como validar schemas
+- **[Schema Versioning Guide](schema-versioning-guide)** - Versionamento de schemas
 
 ---
 

@@ -80,10 +80,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Bestiário - Goblin](01-GDD/03-ia-comportamento/bestiario/humanoides/goblin) - Design do Goblin
-- [GDD: FSM](01-GDD/03-ia-comportamento/fsm) - Máquinas de Estado Finitas
-- [TDD: FSM Implementation](02-TDD/08-pseudocodigo/ia/fsm-implementation) - Implementação de FSM
-- [TDD: IA - Comportamento](02-TDD/01-arquitetura/sistemas) - Sistema de IA
+- [GDD: Bestiário - Goblin](goblin) - Design do Goblin
+- [GDD: FSM](fsm) - Máquinas de Estado Finitas
+- [TDD: FSM Implementation](fsm-implementation) - Implementação de FSM
+- [TDD: IA - Comportamento](sistemas) - Sistema de IA
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

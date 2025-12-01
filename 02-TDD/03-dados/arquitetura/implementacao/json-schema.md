@@ -440,14 +440,14 @@ Validação automática quando Data Tables são alteradas. Ver logs no Output Lo
 
 Validação automática em cada commit/PR. Ver workflow `.github/workflows/validate-json-schemas.yml`.
 
-**Para mais detalhes:** Veja [Guia de Validação JSON Schema](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/json-schema-validation-guide)
+**Para mais detalhes:** Veja [Guia de Validação JSON Schema](json-schema-validation-guide)
 
 ---
 
 ## 📚 Referências
 
-- [Guia de Validação JSON Schema](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/json-schema-validation-guide) - Como usar o sistema de validação
-- [Arquitetura de Banco de Dados](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/implementacao/database-architecture) - Arquitetura completa
+- [Guia de Validação JSON Schema](json-schema-validation-guide) - Como usar o sistema de validação
+- [Arquitetura de Banco de Dados](database-architecture) - Arquitetura completa
 - [Data Table Helpers](02-TDD/03-dados/arquitetura/implementacao/02-TDD/Source/MyProject2/Utils/DataTableRowHandleHelpers.h) - Funções helper
 - [Gameplay Tags](02-TDD/03-dados/arquitetura/implementacao/02-TDD/Content/Data/GameplayTags/MyProject2Tags.ini) - Configuração de tags
 

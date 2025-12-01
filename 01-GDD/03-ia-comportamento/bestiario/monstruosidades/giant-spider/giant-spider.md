@@ -78,4 +78,4 @@ A aranha lança teia (atacada como uma arma de alcance) em uma criatura a até 9
 
 ---
 
-**Navegação:** [← Voltar ao Bestiário](01-GDD/03-ia-comportamento/bestiario/monstruosidades/giant-spider/01-GDD/03-ia-comportamento/bestiario)
+**Navegação:** [← Voltar ao Bestiário](bestiario)

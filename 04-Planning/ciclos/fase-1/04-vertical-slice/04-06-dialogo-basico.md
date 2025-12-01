@@ -76,9 +76,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Diálogos](01-GDD/02-mecanicas/dialogos) - Sistema de diálogos
-- [GDD: Narrativa](01-GDD/04-narrativa) - Integração com narrativa
-- [TDD: Diálogos](02-TDD/01-arquitetura/sistemas) - Sistema técnico de diálogos
+- [GDD: Diálogos](dialogos) - Sistema de diálogos
+- [GDD: Narrativa](04-narrativa) - Integração com narrativa
+- [TDD: Diálogos](sistemas) - Sistema técnico de diálogos
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

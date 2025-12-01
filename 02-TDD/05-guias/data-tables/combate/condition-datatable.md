@@ -40,9 +40,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables)
-- [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/combate/spell-datatable) - Magias que causam condições
-- [📋 TDD - Condições](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/04-regras-dnd/sistemas/conditions-algorithm)
+- [📚 Data Tables - Índice](data-tables)
+- [🔮 SpellDataTable](spell-datatable) - Magias que causam condições
+- [📋 TDD - Condições](conditions-algorithm)
 
 ---
 

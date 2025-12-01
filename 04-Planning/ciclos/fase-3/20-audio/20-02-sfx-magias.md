@@ -68,7 +68,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - SFX de Magias](01-GDD/08-audio/sfx-magias) - SFX de magias
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

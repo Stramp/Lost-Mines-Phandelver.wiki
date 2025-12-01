@@ -60,10 +60,10 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables)
-- [👤 RaceDataTable](02-TDD/05-guias/data-tables/personagem/race-datatable) - Proficiências raciais
-- [🎓 ClassDataTable](02-TDD/05-guias/data-tables/personagem/class-datatable) - Proficiências de classe
-- [📜 BackgroundDataTable](02-TDD/05-guias/data-tables/personagem/background-datatable) - Proficiências de background
+- [📚 Data Tables - Índice](data-tables)
+- [👤 RaceDataTable](race-datatable) - Proficiências raciais
+- [🎓 ClassDataTable](class-datatable) - Proficiências de classe
+- [📜 BackgroundDataTable](background-datatable) - Proficiências de background
 
 ---
 

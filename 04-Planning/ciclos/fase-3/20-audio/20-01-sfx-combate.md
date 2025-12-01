@@ -76,7 +76,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - SFX de Combate](01-GDD/08-audio/sfx-combate) - SFX de combate
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

@@ -496,7 +496,7 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > Para mais ajuda, consulte:
 >
 
-> - [getting-started.md](02-TDD/05-guias/uso/02-TDD/05-guias/uso/getting-started) - Guia de início
+> - [getting-started.md](getting-started) - Guia de início
 > - [API.md](02-TDD/05-guias/uso/02-TDD/05-guias/API) - Referência da API
 > - [ARCHITECTURE.md](02-TDD/05-guias/uso/02-TDD/ARCHITECTURE) - Arquitetura do projeto
 >

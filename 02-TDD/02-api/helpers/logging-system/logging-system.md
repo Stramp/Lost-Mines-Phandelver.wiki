@@ -157,8 +157,8 @@ O sistema usa categorias automáticas baseadas no módulo:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers](02-TDD/02-api/helpers/logging-system/02-TDD/02-api/helpers)** - Índice de helpers
-> - **[Índice da API](02-TDD/02-api/helpers/logging-system/02-TDD/02-api)** - Organização da API
+> - **[Helpers](helpers)** - Índice de helpers
+> - **[Índice da API](02-api)** - Organização da API
 
 >___
 </details>

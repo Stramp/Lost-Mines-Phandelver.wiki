@@ -75,10 +75,10 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: UI/UX - Criação de Personagem](01-GDD/07-ui-ux) - Interface de criação
-- [GDD: UI/UX - Wireframes](01-GDD/07-ui-ux/wireframes) - Wireframes da tela de seleção
-- [GDD: Classes](01-GDD/02-mecanicas/sistemas-personagem) - Design de classes
-- [TDD: UI System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de UI
+- [GDD: UI/UX - Criação de Personagem](07-ui-ux) - Interface de criação
+- [GDD: UI/UX - Wireframes](wireframes) - Wireframes da tela de seleção
+- [GDD: Classes](sistemas-personagem) - Design de classes
+- [TDD: UI System](sistemas) - Sistema técnico de UI
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

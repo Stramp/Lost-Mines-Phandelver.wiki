@@ -93,6 +93,6 @@
 
 ---
 
-**Navegação:** [← Fluxos Práticos](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/fluxos-praticos) | [→ Action RPG Combate](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/action-rpg-combate)
+**Navegação:** [← Fluxos Práticos](fluxos-praticos) | [→ Action RPG Combate](action-rpg-combate)
 
 **Última atualização:** 2024-12-27

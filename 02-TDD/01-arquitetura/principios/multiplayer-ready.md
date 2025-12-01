@@ -60,6 +60,6 @@ void ServerTakeDamage_Implementation(float DamageAmount)
 
 ---
 
-**Navegação:** [← Editor-Friendly](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/editor-friendly) | [→ Separation of Concerns](02-TDD/01-arquitetura/principios/02-TDD/01-arquitetura/principios/separation-of-concerns)
+**Navegação:** [← Editor-Friendly](editor-friendly) | [→ Separation of Concerns](separation-of-concerns)
 
 **Última atualização:** 2024-12-27

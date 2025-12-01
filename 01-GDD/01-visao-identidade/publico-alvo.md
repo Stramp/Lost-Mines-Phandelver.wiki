@@ -34,4 +34,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade) | [→ Próxima: Pilares de Design](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade/pilares-design)
+**Navegação:** [← Voltar ao Índice](01-visao-identidade) | [→ Próxima: Pilares de Design](pilares-design)

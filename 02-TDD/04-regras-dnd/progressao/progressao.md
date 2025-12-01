@@ -12,11 +12,11 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Level Up Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/level-up-algorithm)** - Algoritmo de level up técnico
-- **[Spellcasting Algorithm](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/progressao/spellcasting-algorithm)** - Algoritmo de spellcasting técnico
+- **[Level Up Algorithm](level-up-algorithm)** - Algoritmo de level up técnico
+- **[Spellcasting Algorithm](spellcasting-algorithm)** - Algoritmo de spellcasting técnico
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd) | [→ Próxima Seção: Sistemas](02-TDD/04-regras-dnd/progressao/02-TDD/04-regras-dnd/sistemas)
+**Navegação:** [← Voltar](04-regras-dnd) | [→ Próxima Seção: Sistemas](sistemas)
 
 **Última atualização:** 2024-12-27

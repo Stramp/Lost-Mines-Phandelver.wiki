@@ -24,8 +24,8 @@
 
 ## 📚 Documentação Relacionada
 
-- [Progressão](02-TDD/04-regras-dnd/progressao)
-- [Sistemas de Personagem](01-GDD/02-mecanicas/sistemas-personagem)
+- [Progressão](progressao)
+- [Sistemas de Personagem](sistemas-personagem)
 
 ---
 

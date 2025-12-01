@@ -150,9 +150,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
-- [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
-- [💡 Dicas](02-TDD/05-guias/testes/02-TDD/05-guias/testes/dicas)
+- [📚 Guia de Testes - Índice](testes)
+- [✅ Casos de Teste Obrigatórios](casos-obrigatorios)
+- [💡 Dicas](dicas)
 
 ---
 

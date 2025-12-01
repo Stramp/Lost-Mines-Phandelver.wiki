@@ -65,7 +65,7 @@
 
 Este ciclo atualiza:
 - [GDD: Áudio - Áudio Espacial](01-GDD/08-audio/audio-espacial) - Sistema de áudio espacial
-- [TDD: Áudio](02-TDD/08-audio) - Detalhes técnicos de áudio
+- [TDD: Áudio](08-audio) - Detalhes técnicos de áudio
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

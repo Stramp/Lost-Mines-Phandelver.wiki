@@ -33,4 +33,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/01-visao-identidade/01-GDD/01-visao-identidade) | [→ Próxima Seção: Mecânicas](01-GDD/01-visao-identidade/01-GDD/02-mecanicas)
+**Navegação:** [← Voltar ao Índice](01-visao-identidade) | [→ Próxima Seção: Mecânicas](02-mecanicas)

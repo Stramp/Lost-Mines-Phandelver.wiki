@@ -22,15 +22,15 @@
 
 ## 📖 Cheatsheets Disponíveis
 
-- **[C++ Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-cpp)** - Referência rápida de C++
-- **[Unreal Engine Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-unreal)** - Referência rápida de Unreal Engine
-- **[UPROPERTY Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-uproperty)** - Referência rápida de UPROPERTY
-- **[UFUNCTION Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-ufunction)** - Referência rápida de UFUNCTION
-- **[Tabelas de Referência](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/tabelas-referencia)** - Tabelas D&D 5e
-- **[Exemplos Comuns](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/exemplos-comuns)** - Exemplos de código comuns
+- **[C++ Cheatsheet](cheatsheet-cpp)** - Referência rápida de C++
+- **[Unreal Engine Cheatsheet](cheatsheet-unreal)** - Referência rápida de Unreal Engine
+- **[UPROPERTY Cheatsheet](cheatsheet-uproperty)** - Referência rápida de UPROPERTY
+- **[UFUNCTION Cheatsheet](cheatsheet-ufunction)** - Referência rápida de UFUNCTION
+- **[Tabelas de Referência](tabelas-referencia)** - Tabelas D&D 5e
+- **[Exemplos Comuns](exemplos-comuns)** - Exemplos de código comuns
 
 ---
 
-**Navegação:** [← Voltar para Guias](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias) | [→ C++ Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-cpp)
+**Navegação:** [← Voltar para Guias](05-guias) | [→ C++ Cheatsheet](cheatsheet-cpp)
 
 **Última atualização:** 2024-12-27

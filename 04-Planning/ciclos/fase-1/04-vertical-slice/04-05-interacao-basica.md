@@ -76,9 +76,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Física e Interação](01-GDD/02-mecanicas/fisica-interacao) - Sistema de interação
-- [TDD: Interação](02-TDD/01-arquitetura/sistemas) - Sistema de interação técnico
-- [GDD: UI/UX - Feedback](01-GDD/07-ui-ux/feedback-visual) - Feedback visual
+- [GDD: Física e Interação](fisica-interacao) - Sistema de interação
+- [TDD: Interação](sistemas) - Sistema de interação técnico
+- [GDD: UI/UX - Feedback](feedback-visual) - Feedback visual
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

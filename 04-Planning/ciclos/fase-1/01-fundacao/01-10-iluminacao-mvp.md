@@ -70,9 +70,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Iluminação](01-GDD/06-level-design) - Design de iluminação
-- [GDD: Áudio - Ambiente](01-GDD/08-audio) - Ambiente sonoro (se aplicável)
-- [TDD: Lighting System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de iluminação
+- [GDD: Iluminação](06-level-design) - Design de iluminação
+- [GDD: Áudio - Ambiente](08-audio) - Ambiente sonoro (se aplicável)
+- [TDD: Lighting System](sistemas) - Sistema técnico de iluminação
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

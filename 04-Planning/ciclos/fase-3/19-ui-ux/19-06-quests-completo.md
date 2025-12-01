@@ -76,8 +76,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: UI/UX - Quests](01-GDD/07-ui-ux/quests) - Design da tela de quests
-- [TDD: UI/UX](02-TDD/07-ui-ux) - Detalhes técnicos de UI/UX
+- [GDD: UI/UX - Quests](quests) - Design da tela de quests
+- [TDD: UI/UX](07-ui-ux) - Detalhes técnicos de UI/UX
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

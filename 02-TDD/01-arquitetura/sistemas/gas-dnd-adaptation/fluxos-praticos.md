@@ -97,6 +97,6 @@
 
 ---
 
-**Navegação:** [← Conceitos Fundamentais](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/conceitos-fundamentais) | [→ Adaptação de Regras](02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/02-TDD/01-arquitetura/sistemas/gas-dnd-adaptation/adaptacao-regras)
+**Navegação:** [← Conceitos Fundamentais](conceitos-fundamentais) | [→ Adaptação de Regras](adaptacao-regras)
 
 **Última atualização:** 2024-12-27

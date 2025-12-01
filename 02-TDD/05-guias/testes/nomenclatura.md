@@ -21,8 +21,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
-- [✅ Casos de Teste Obrigatórios](02-TDD/05-guias/testes/02-TDD/05-guias/testes/casos-obrigatorios)
+- [📚 Guia de Testes - Índice](testes)
+- [✅ Casos de Teste Obrigatórios](casos-obrigatorios)
 
 ---
 

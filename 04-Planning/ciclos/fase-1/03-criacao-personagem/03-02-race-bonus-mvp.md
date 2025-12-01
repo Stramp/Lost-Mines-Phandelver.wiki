@@ -77,9 +77,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Race Bonus Algorithm](02-TDD/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo de bônus raciais
-- [TDD: API - RaceBonusMotor](02-TDD/02-api/motores/race-bonus-motor) - Motor de bônus raciais
-- [TDD: Data Table de Raças](02-TDD/03-dados/data-tables/personagem/race-datatable) - Estrutura de dados
+- [TDD: Race Bonus Algorithm](character-creation-algorithm) - Algoritmo de bônus raciais
+- [TDD: API - RaceBonusMotor](race-bonus-motor) - Motor de bônus raciais
+- [TDD: Data Table de Raças](race-datatable) - Estrutura de dados
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

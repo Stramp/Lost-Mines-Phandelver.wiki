@@ -68,7 +68,7 @@
 
 Este ciclo atualiza:
 - [GDD: NPCs - Capítulo 4](01-GDD/04-narrativa/capitulo-4/npcs) - NPCs do capítulo
-- [GDD: Diálogos](01-GDD/04-narrativa/dialogos) - Sistema de diálogos
+- [GDD: Diálogos](dialogos) - Sistema de diálogos
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

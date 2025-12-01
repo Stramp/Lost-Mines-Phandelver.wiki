@@ -42,9 +42,9 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure)
-- [📊 Análise dos JSONs Existentes](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/analise-jsons-existentes)
-- [✅ Estrutura Ideal](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/estrutura-ideal)
+- [📚 Relatório - Índice](ideal-data-structure)
+- [📊 Análise dos JSONs Existentes](analise-jsons-existentes)
+- [✅ Estrutura Ideal](estrutura-ideal)
 
 ---
 

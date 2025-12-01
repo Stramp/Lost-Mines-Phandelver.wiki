@@ -78,8 +78,8 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Level Design](01-GDD/06-level-design/layouts-mapas) - Layouts e mapas
-- [TDD: Level Setup](02-TDD/05-guias/setup) - Setup de níveis
+- [GDD: Level Design](layouts-mapas) - Layouts e mapas
+- [TDD: Level Setup](setup) - Setup de níveis
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

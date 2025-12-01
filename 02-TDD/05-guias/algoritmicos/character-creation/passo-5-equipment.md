@@ -76,14 +76,14 @@ FCharacterBuilder& FCharacterBuilder::ApplyStartingEquipment()
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
-> - [Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns) - Padrões utilizados
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo técnico
+> - [Design Patterns](design-patterns) - Padrões utilizados
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Passo 4: Describe](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-4-describe) | [→ Design Patterns](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/design-patterns)
+**Navegação:** [← Passo 4: Describe](passo-4-describe) | [→ Design Patterns](design-patterns)
 
 **Última atualização:** 2024-12-27

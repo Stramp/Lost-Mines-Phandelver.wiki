@@ -83,9 +83,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Save/Load](01-GDD/02-mecanicas/save-load) - Sistema de salvamento
-- [TDD: Save System](02-TDD/01-arquitetura/sistemas) - Sistema técnico de salvamento
-- [TDD: SaveGame](02-TDD/02-api/components) - Classe SaveGame
+- [GDD: Save/Load](save-load) - Sistema de salvamento
+- [TDD: Save System](sistemas) - Sistema técnico de salvamento
+- [TDD: SaveGame](components) - Classe SaveGame
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

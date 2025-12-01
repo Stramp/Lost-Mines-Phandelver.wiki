@@ -12,11 +12,11 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm)** - Algoritmo de descanso técnico
-- **[Conditions Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/conditions-algorithm)** - Algoritmo de condições técnicas
+- **[Rest Algorithm](rest-algorithm)** - Algoritmo de descanso técnico
+- **[Conditions Algorithm](conditions-algorithm)** - Algoritmo de condições técnicas
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd) | [→ Voltar para TDD Index](02-TDD/04-regras-dnd/sistemas/02-TDD/02-TDD)
+**Navegação:** [← Voltar](04-regras-dnd) | [→ Voltar para TDD Index](02-TDD/04-regras-dnd/sistemas/02-TDD/02-TDD)
 
 **Última atualização:** 2024-12-27

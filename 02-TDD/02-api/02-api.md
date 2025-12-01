@@ -61,7 +61,7 @@
 >     style Helpers fill:#f3e5f5
 > ```
 >
-> **📖 [Ver documentação completa da API](02-TDD/02-api/02-TDD/02-api/componentes)**
+> **📖 [Ver documentação completa da API](componentes)**
 
 >___
 </details>
@@ -70,14 +70,14 @@
 
 ## Navegação
 
-- [2.1. Componentes](02-TDD/02-api/02-TDD/02-api/componentes) - Componentes principais e UI
-- [2.2. Motores](02-TDD/02-api/02-TDD/02-api/motores) - Motores de criação de personagem
-- [2.3. Helpers](02-TDD/02-api/02-TDD/02-api/helpers) - Funções utilitárias reutilizáveis
+- [2.1. Componentes](componentes) - Componentes principais e UI
+- [2.2. Motores](motores) - Motores de criação de personagem
+- [2.3. Helpers](helpers) - Funções utilitárias reutilizáveis
 - [2.4. Interfaces](02-TDD/02-api/02-TDD/02-api/interfaces/) (a ser documentado)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: Arquitetura](02-TDD/02-api/02-TDD/01-arquitetura) | [→ Próxima Seção: Dados](02-TDD/02-api/02-TDD/03-dados)
+**Navegação Principal:** [← Seção Anterior: Arquitetura](01-arquitetura) | [→ Próxima Seção: Dados](03-dados)
 
 ---
 

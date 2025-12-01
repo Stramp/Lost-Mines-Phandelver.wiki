@@ -35,9 +35,9 @@ title: "Home"
 > Links rápidos para desenvolvedores:
 >
 > 1. **[TDD - Índice](02-TDD)** - Documentação técnica completa
-> 2. **[Arquitetura Técnica](02-TDD/01-arquitetura)** - Entenda a estrutura do projeto
-> 3. **[Guia de Setup](02-TDD/05-guias/setup)** - Configure o ambiente de desenvolvimento
-> 4. **[API Reference](02-TDD/02-api)** - Referência completa de classes e funções
+> 2. **[Arquitetura Técnica](01-arquitetura)** - Entenda a estrutura do projeto
+> 3. **[Guia de Setup](setup)** - Configure o ambiente de desenvolvimento
+> 4. **[API Reference](02-api)** - Referência completa de classes e funções
 
 >___
 </details>
@@ -50,9 +50,9 @@ title: "Home"
 > Links rápidos para designers:
 >
 > 1. **[GDD - Índice](01-GDD)** - Documentação de design completa
-> 2. **[Game Design Document](01-GDD/01-visao-identidade)** - Visão completa do jogo
-> 3. **[Mecânicas](01-GDD/02-mecanicas)** - Sistemas de gameplay
-> 4. **[Narrativa](01-GDD/04-narrativa)** - História e mundo do jogo
+> 2. **[Game Design Document](01-visao-identidade)** - Visão completa do jogo
+> 3. **[Mecânicas](02-mecanicas)** - Sistemas de gameplay
+> 4. **[Narrativa](04-narrativa)** - História e mundo do jogo
 
 >___
 </details>
@@ -79,8 +79,8 @@ title: "Home"
 >
 > **Documentos Principais:**
 >
-> - [**Dashboard GDD**](01-GDD/dashboard-template) - Dashboard com visão geral e navegação completa do GDD
-> - [**Regras D&D 5e**](02-TDD/04-regras-dnd) - Documentação algorítmica das regras
+> - [**Dashboard GDD**](dashboard-template) - Dashboard com visão geral e navegação completa do GDD
+> - [**Regras D&D 5e**](04-regras-dnd) - Documentação algorítmica das regras
 >
 > **Regras D&D 5e Implementadas:**
 >
@@ -90,7 +90,7 @@ title: "Home"
 > | Point Buy | ✅ | [point-buy](02-TDD/04-regras-dnd/criacao/point-buy) |
 > | Raças | ✅ | [races](02-TDD/04-regras-dnd/criacao/races) |
 > | Multiclassing | ✅ | [multiclassing](02-TDD/04-regras-dnd/criacao/multiclassing) |
-> | Spellcasting | 🔮 | [spellcasting](02-TDD/04-regras-dnd/sistemas/spellcasting) |
+> | Spellcasting | 🔮 | [spellcasting](spellcasting) |
 
 >___
 </details>
@@ -114,17 +114,17 @@ title: "Home"
 >
 > | Categoria | Documentos |
 > |-----------|------------|
-> | **Arquitetura** | [Arquitetura](02-TDD/01-arquitetura) - Arquitetura completa |
-> | **API** | [API Reference](02-TDD/02-api) - Referência de API |
+> | **Arquitetura** | [Arquitetura](01-arquitetura) - Arquitetura completa |
+> | **API** | [API Reference](02-api) - Referência de API |
 > | **Data Architecture** | [Arquitetura de Dados](02-TDD/03-dados/arquitetura) - Organização de dados |
-> | **Guides** | [Guias](02-TDD/05-guias) - Guias práticos |
+> | **Guides** | [Guias](05-guias) - Guias práticos |
 >
 > **Guias Disponíveis:**
 >
-> - [Setup](02-TDD/05-guias/setup) - Configurar ambiente
-> - [Getting Started](02-TDD/05-guias/setup/getting-started) - Criar primeiro personagem
-> - [Workflows](02-TDD/05-guias/uso/workflows) - Fluxos principais
-> - [Testes](02-TDD/05-guias/testes) - Testes automatizados
+> - [Setup](setup) - Configurar ambiente
+> - [Getting Started](getting-started) - Criar primeiro personagem
+> - [Workflows](workflows) - Fluxos principais
+> - [Testes](testes) - Testes automatizados
 
 >___
 </details>
@@ -137,8 +137,8 @@ title: "Home"
 > Documentação de planejamento e roadmap:
 >
 > - **[Planning - Índice Completo](04-Planning)** - Acesse roadmap e metodologia
-> - **[Roadmap](04-Planning/roadmap/Roadmap)** - Fases e itens de desenvolvimento
-> - **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Personal Kanban + Desenvolvimento em Espiral
+> - **[Roadmap](Roadmap)** - Fases e itens de desenvolvimento
+> - **[Metodologia](personal-kanban-espiral)** - Personal Kanban + Desenvolvimento em Espiral
 > - **[Ciclos de Execução](04-Planning/ciclos)** - 154 ciclos detalhados de desenvolvimento
 >
 > **Fases do Roadmap:**
@@ -178,12 +178,12 @@ title: "Home"
 
 > Navegação rápida por tipo de tarefa:
 >
-> - **Quero começar do zero** → [Setup](02-TDD/05-guias/setup)
-> - **Quero criar um personagem** → [Criação de Personagem](02-TDD/04-regras-dnd/criacao)
-> - **Quero entender a arquitetura** → [Arquitetura](02-TDD/01-arquitetura)
-> - **Quero implementar uma feature** → [Planning](04-Planning) → [Roadmap](04-Planning/roadmap/Roadmap)
-> - **Tenho um problema** → [Troubleshooting](02-TDD/05-guias/data-tables/troubleshooting)
-> - **Quero escrever testes** → [Guia de Testes](02-TDD/05-guias/testes)
+> - **Quero começar do zero** → [Setup](setup)
+> - **Quero criar um personagem** → [Criação de Personagem](criacao)
+> - **Quero entender a arquitetura** → [Arquitetura](01-arquitetura)
+> - **Quero implementar uma feature** → [Planning](04-Planning) → [Roadmap](Roadmap)
+> - **Tenho um problema** → [Troubleshooting](troubleshooting)
+> - **Quero escrever testes** → [Guia de Testes](testes)
 
 >___
 </details>
@@ -195,11 +195,11 @@ title: "Home"
 
 > Navegação rápida por conceito técnico:
 >
-> - **Data-Driven Design** → [Arquitetura](02-TDD/01-arquitetura/principios/data-driven)
-> - **Component-Based Architecture** → [Arquitetura](02-TDD/01-arquitetura/principios/separation-of-concerns)
+> - **Data-Driven Design** → [Arquitetura](data-driven)
+> - **Component-Based Architecture** → [Arquitetura](separation-of-concerns)
 > - **Point Buy System** → [Regras D&D](02-TDD/04-regras-dnd/criacao/point-buy)
 > - **Multiclassing** → [Regras D&D](02-TDD/04-regras-dnd/criacao/multiclassing)
-> - **Gameplay Ability System (GAS)** → [Preparação GAS](02-TDD/01-arquitetura/gas-preparation)
+> - **Gameplay Ability System (GAS)** → [Preparação GAS](gas-preparation)
 
 >___
 </details>
@@ -216,8 +216,8 @@ title: "Home"
 > - **[Navegação Completa](NAVIGATION)** - Mapa detalhado de toda documentação
 > - **[Glossário](GLOSSARY)** - Termos e conceitos explicados
 > - **[Planning](04-Planning)** - Planejamento completo
-> - **[Roadmap](04-Planning/roadmap/Roadmap)** - Planejamento de desenvolvimento
-> - **[Metodologia](04-Planning/metodologia/personal-kanban-espiral)** - Como trabalhamos
+> - **[Roadmap](Roadmap)** - Planejamento de desenvolvimento
+> - **[Metodologia](personal-kanban-espiral)** - Como trabalhamos
 > - **[Ciclos de Execução](04-Planning/ciclos)** - 154 ciclos detalhados
 
 >___
@@ -259,15 +259,15 @@ title: "Home"
 > **Novo no projeto?** Siga estes passos:
 >
 > 1. [Leia o README](README) - Entenda o projeto
-> 2. [Configure o ambiente](02-TDD/05-guias/setup) - Instale e configure
-> 3. [Crie Data Tables](02-TDD/05-guias/data-tables/data-tables-setup) - Configure dados
-> 4. [Crie seu primeiro personagem](02-TDD/05-guias/setup/getting-started) - Primeiro uso
+> 2. [Configure o ambiente](setup) - Instale e configure
+> 3. [Crie Data Tables](data-tables-setup) - Configure dados
+> 4. [Crie seu primeiro personagem](getting-started) - Primeiro uso
 >
 > **Quer entender a arquitetura?**
 >
 > 1. [Veja o resumo](ARCHITECTURE) - Visão geral
-> 2. [Leia a arquitetura completa](02-TDD/01-arquitetura) - Detalhes
-> 3. [Consulte a API](02-TDD/02-api) - Classes e funções
+> 2. [Leia a arquitetura completa](01-arquitetura) - Detalhes
+> 3. [Consulte a API](02-api) - Classes e funções
 
 >___
 </details>

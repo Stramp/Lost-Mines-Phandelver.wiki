@@ -40,8 +40,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables)
-- [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/combate/spell-datatable) - Magias que usam esta escola
+- [📚 Data Tables - Índice](data-tables)
+- [🔮 SpellDataTable](spell-datatable) - Magias que usam esta escola
 
 ---
 

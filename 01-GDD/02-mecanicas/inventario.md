@@ -228,15 +228,15 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/02-mecanicas/01-GDD/02-mecanicas)
-> - [← Anterior: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos)
-> - [→ Próxima: Sistema de Equipamentos](01-GDD/02-mecanicas/01-GDD/02-mecanicas/equipamentos) | [→ Próxima: Controles e Inputs](01-GDD/02-mecanicas/01-GDD/02-mecanicas/controles-inputs)
+> - [← Voltar ao Índice](02-mecanicas)
+> - [← Anterior: Sistema de Equipamentos](equipamentos)
+> - [→ Próxima: Sistema de Equipamentos](equipamentos) | [→ Próxima: Controles e Inputs](controles-inputs)
 > **🔗 Implementação Técnica (TDD):**
 >
 > Para detalhes de implementação técnica, consulte:
 >
-> - **[TDD: UI Components - Inventory Widget](01-GDD/02-mecanicas/02-TDD/02-api/componentes/ui/inventory-widget)** - Widget de inventário
-> - **[TDD: Data Tables](01-GDD/02-mecanicas/02-TDD/05-guias/data-tables)** - Data Tables de itens
+> - **[TDD: UI Components - Inventory Widget](inventory-widget)** - Widget de inventário
+> - **[TDD: Data Tables](data-tables)** - Data Tables de itens
 >
 
 >___

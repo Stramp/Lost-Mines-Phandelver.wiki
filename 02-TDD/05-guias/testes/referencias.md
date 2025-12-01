@@ -24,7 +24,7 @@
 
 > **Guias e Documentação:**
 >
-> - **[TDD Complete Guide](02-TDD/05-guias/testes/02-TDD/05-guias/testes/tdd-complete-guide)** - Guia completo de Test-Driven Development
+> - **[TDD Complete Guide](tdd-complete-guide)** - Guia completo de Test-Driven Development
 >   - Ciclo Red-Green-Refactor
 >   - Princípios fundamentais
 >   - Quando aplicar TDD
@@ -36,7 +36,7 @@
 > - **[Regras de TDD](02-TDD/05-guias/testes/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
 > - **[Regras de Teste](02-TDD/05-guias/testes/.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
 > - **[Clean Code](02-TDD/05-guias/testes/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
-> - **[Arquitetura](02-TDD/05-guias/testes/02-TDD/05-guias/architecture)** - Arquitetura técnica do projeto
+> - **[Arquitetura](architecture)** - Arquitetura técnica do projeto
 >
 > **Exemplos:**
 >
@@ -49,8 +49,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
-- [🎯 O Que Testar](02-TDD/05-guias/testes/02-TDD/05-guias/testes/fundamentos/o-que-testar)
+- [📚 Guia de Testes - Índice](testes)
+- [🎯 O Que Testar](o-que-testar)
 
 ---
 

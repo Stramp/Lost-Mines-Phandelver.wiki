@@ -40,8 +40,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Data Tables - Índice](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables)
-- [🔮 SpellDataTable](02-TDD/05-guias/data-tables/combate/02-TDD/05-guias/data-tables/combate/spell-datatable) - Magias que causam este tipo de dano
+- [📚 Data Tables - Índice](data-tables)
+- [🔮 SpellDataTable](spell-datatable) - Magias que causam este tipo de dano
 
 ---
 

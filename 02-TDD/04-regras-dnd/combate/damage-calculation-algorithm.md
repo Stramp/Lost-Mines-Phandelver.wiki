@@ -303,7 +303,7 @@ FDamageResult Result = CalculateCompleteDamage(
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate - Dano](02-TDD/04-regras-dnd/combate/01-GDD/02-mecanicas/sistema-combate.md#cálculo-de-dano)** - Regras de dano D&D 5e
+> - **[GDD: Sistema de Combate - Dano](sistema-combate#cálculo-de-dano)** - Regras de dano D&D 5e
 
 >___
 </details>
@@ -311,15 +311,15 @@ FDamageResult Result = CalculateCompleteDamage(
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo de AC
-> - [Attack Roll Algorithm](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/attack-roll-algorithm) - Algoritmo de ataque
-> - [Pseudocódigo de Combate](02-TDD/04-regras-dnd/combate/08-pseudocodigo/combate/) - Implementação técnica
+> - [AC Calculation Algorithm](ac-calculation-algorithm) - Algoritmo de AC
+> - [Attack Roll Algorithm](attack-roll-algorithm) - Algoritmo de ataque
+> - [Pseudocódigo de Combate](combate) - Implementação técnica
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← AC Calculation](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/ac-calculation-algorithm) | [→ Attack Roll](02-TDD/04-regras-dnd/combate/02-TDD/04-regras-dnd/combate/attack-roll-algorithm)
+**Navegação:** [← AC Calculation](ac-calculation-algorithm) | [→ Attack Roll](attack-roll-algorithm)
 
 **Última atualização:** 2024-12-27

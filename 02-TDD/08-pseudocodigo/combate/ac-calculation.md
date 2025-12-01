@@ -150,7 +150,7 @@ int32 UCombatComponent::CalculateShieldBonus() const
 
 > Este documento implementa as seguintes regras de design:
 >
-> - **[GDD: Sistema de Combate - AC](01-GDD/02-mecanicas/sistema-combate.md#armor-class-ac---classe-de-armadura)** - Regras de AC D&D 5e
+> - **[GDD: Sistema de Combate - AC](sistema-combate#armor-class-ac---classe-de-armadura)** - Regras de AC D&D 5e
 >
 > - **GDD:** Define O QUÊ (AC baseado em armadura, DEX, shield) e PORQUÊ (defesa D&D 5e)
 > - **TDD Seção 04:** Define algoritmos técnicos (como calcular AC)
@@ -162,15 +162,15 @@ int32 UCombatComponent::CalculateShieldBonus() const
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Algoritmos (TDD)</b></summary>
 
-> - [AC Calculation Algorithm](02-TDD/04-regras-dnd/combate/ac-calculation-algorithm) - Algoritmo técnico
-> - [Combat System](02-TDD/08-pseudocodigo/combate/combat-system) - Sistema completo
+> - [AC Calculation Algorithm](ac-calculation-algorithm) - Algoritmo técnico
+> - [Combat System](combat-system) - Sistema completo
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Combat System](02-TDD/08-pseudocodigo/combate/combat-system) | [→ Damage Calculation](02-TDD/08-pseudocodigo/combate/damage-calculation)
+**Navegação:** [← Combat System](combat-system) | [→ Damage Calculation](damage-calculation)
 
 ---
 

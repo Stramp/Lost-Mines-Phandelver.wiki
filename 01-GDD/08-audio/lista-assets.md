@@ -34,4 +34,4 @@
 
 ---
 
-**Navegação:** [← Voltar ao Índice](01-GDD/08-audio/01-GDD/08-audio) | [→ Próxima: Música Dinâmica](01-GDD/08-audio/01-GDD/08-audio/musica-dinamica)
+**Navegação:** [← Voltar ao Índice](08-audio) | [→ Próxima: Música Dinâmica](musica-dinamica)

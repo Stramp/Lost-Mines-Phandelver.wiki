@@ -201,7 +201,7 @@ bool HasCondition(const FCharacterData& CharacterData, FName ConditionName)
 
 Este documento implementa as seguintes regras de design:
 
-- **[GDD: Sistema de Combate - Condições](02-TDD/04-regras-dnd/sistemas/01-GDD/02-mecanicas/sistema-combate.md#condições-conditions)** - Regras de condições D&D 5e
+- **[GDD: Sistema de Combate - Condições](sistema-combate#condições-conditions)** - Regras de condições D&D 5e
 
 ---
 
@@ -210,15 +210,15 @@ Este documento implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) - Algoritmo de descanso
-> - [API - Componentes](02-TDD/04-regras-dnd/sistemas/02-api/componentes) - Componentes de combate
+> - [Rest Algorithm](rest-algorithm) - Algoritmo de descanso
+> - [API - Componentes](componentes) - Componentes de combate
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Rest Algorithm](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd/sistemas/rest-algorithm) | [→ Voltar para Index](02-TDD/04-regras-dnd/sistemas/02-TDD/04-regras-dnd)
+**Navegação:** [← Rest Algorithm](rest-algorithm) | [→ Voltar para Index](04-regras-dnd)
 
 ---
 

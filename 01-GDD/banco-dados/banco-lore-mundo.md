@@ -197,13 +197,13 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Links Relacionados</b></summary>
 
-> - [← Voltar ao Índice](01-GDD/banco-dados/01-GDD/banco-dados)
-> - [Dashboard GDD](01-GDD/banco-dados/01-GDD/dashboard-template)
-> - [Banco de Mecânicas](01-GDD/banco-dados/01-GDD/banco-dados/banco-mecanicas)
-> - [Banco de Assets](01-GDD/banco-dados/01-GDD/banco-dados/banco-assets)
-> - [Narrativa - Sinopse](01-GDD/banco-dados/01-GDD/04-narrativa/sinopse-plot)
-> - [Narrativa - Personagens](01-GDD/banco-dados/01-GDD/04-narrativa/personagens)
-> - [Bestiário](01-GDD/banco-dados/01-GDD/03-ia-comportamento/bestiario)
+> - [← Voltar ao Índice](banco-dados)
+> - [Dashboard GDD](dashboard-template)
+> - [Banco de Mecânicas](banco-mecanicas)
+> - [Banco de Assets](banco-assets)
+> - [Narrativa - Sinopse](sinopse-plot)
+> - [Narrativa - Personagens](personagens)
+> - [Bestiário](bestiario)
 
 >___
 </details>

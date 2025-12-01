@@ -76,7 +76,7 @@
 
 Este ciclo atualiza:
 - [GDD: UI/UX - Pause](01-GDD/07-ui-ux/pause) - Design do pause
-- [TDD: UI/UX](02-TDD/07-ui-ux) - Detalhes técnicos de UI/UX
+- [TDD: UI/UX](07-ui-ux) - Detalhes técnicos de UI/UX
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

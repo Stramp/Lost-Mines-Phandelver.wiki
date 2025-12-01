@@ -40,7 +40,7 @@
 >     style Step6 fill:#f3e5f5
 > ```
 >
-> **📖 [Ver algoritmo completo](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm)**
+> **📖 [Ver algoritmo completo](character-creation-algorithm)**
 
 >___
 </details>
@@ -49,12 +49,12 @@
 
 ## 📖 Algoritmos Disponíveis
 
-- **[Character Creation Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/character-creation-algorithm)** - Algoritmo completo passo a passo
-- **[Point Buy Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/point-buy-algorithm)** - Validação e cálculo de Point Buy
-- **[Multiclass Algorithm](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/criacao/multiclass-algorithm)** - Validação e aplicação de multiclassing
+- **[Character Creation Algorithm](character-creation-algorithm)** - Algoritmo completo passo a passo
+- **[Point Buy Algorithm](point-buy-algorithm)** - Validação e cálculo de Point Buy
+- **[Multiclass Algorithm](multiclass-algorithm)** - Validação e aplicação de multiclassing
 
 ---
 
-**Navegação:** [← Voltar](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd) | [→ Próxima Seção: Combate](02-TDD/04-regras-dnd/criacao/02-TDD/04-regras-dnd/combate)
+**Navegação:** [← Voltar](04-regras-dnd) | [→ Próxima Seção: Combate](combate)
 
 **Última atualização:** 2024-12-27

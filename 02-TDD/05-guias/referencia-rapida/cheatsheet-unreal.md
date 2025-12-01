@@ -72,6 +72,6 @@ UE_LOG(LogTemp, Error, TEXT("Error: %d"), IntValue);
 
 ---
 
-**Navegação:** [← C++ Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-cpp) | [→ UPROPERTY Cheatsheet](02-TDD/05-guias/referencia-rapida/02-TDD/05-guias/referencia-rapida/cheatsheet-uproperty)
+**Navegação:** [← C++ Cheatsheet](cheatsheet-cpp) | [→ UPROPERTY Cheatsheet](cheatsheet-uproperty)
 
 **Última atualização:** 2024-12-27

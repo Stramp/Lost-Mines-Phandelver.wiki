@@ -75,8 +75,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Guia de Testes - Índice](02-TDD/05-guias/testes/02-TDD/05-guias/testes)
-- [📝 Nomenclatura de Testes](02-TDD/05-guias/testes/02-TDD/05-guias/testes/nomenclatura)
+- [📚 Guia de Testes - Índice](testes)
+- [📝 Nomenclatura de Testes](nomenclatura)
 
 ---
 

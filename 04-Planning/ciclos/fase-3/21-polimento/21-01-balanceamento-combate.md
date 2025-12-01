@@ -66,7 +66,7 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [GDD: Balanceamento - Combate](01-GDD/09-balanceamento/combate) - Balanceamento de combate
+- [GDD: Balanceamento - Combate](combate) - Balanceamento de combate
 - [TDD: Balanceamento](02-TDD/09-balanceamento) - Detalhes técnicos de balanceamento
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.

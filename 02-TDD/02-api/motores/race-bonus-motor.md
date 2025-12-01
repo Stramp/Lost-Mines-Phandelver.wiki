@@ -231,8 +231,8 @@ FRaceBonusMotor::ApplyRacialBonuses(RacialBonuses, ...);
 
 Este motor implementa as seguintes regras de design:
 
-- **[GDD: Sistemas de Personagem - Raças](02-TDD/02-api/motores/01-GDD/02-mecanicas/sistemas-personagem.md#raças)** - Regras de raças D&D 5e
-- **[TDD: Character Creation Algorithm](02-TDD/02-api/motores/04-regras-dnd/criacao/character-creation-algorithm)** - Algoritmo técnico completo
+- **[GDD: Sistemas de Personagem - Raças](sistemas-personagem#raças)** - Regras de raças D&D 5e
+- **[TDD: Character Creation Algorithm](character-creation-algorithm)** - Algoritmo técnico completo
 
 **Separação de Responsabilidades:**
 
@@ -246,15 +246,15 @@ Este motor implementa as seguintes regras de design:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📚 Documentação Relacionada</b></summary>
 
-> - **[Helpers - RaceBonusHelpers](02-TDD/02-api/helpers/helpers#racebonushelpers)** - Cálculo de bônus raciais
-> - **[Helpers - DataTableHelpers](02-TDD/02-api/helpers/data-table-helpers)** - Busca de rows de raças
-> - **[Índice de Motores](02-TDD/02-api/motores/motores)** - Lista de todos os motores
+> - **[Helpers - RaceBonusHelpers](helpers#racebonushelpers)** - Cálculo de bônus raciais
+> - **[Helpers - DataTableHelpers](data-table-helpers)** - Busca de rows de raças
+> - **[Índice de Motores](motores)** - Lista de todos os motores
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← MulticlassMotor](02-TDD/02-api/motores/multiclass-motor) | [← Voltar para Motores](02-TDD/02-api/motores/motores)
+**Navegação:** [← MulticlassMotor](multiclass-motor) | [← Voltar para Motores](motores)
 
 **Última atualização:** 2024-12-27

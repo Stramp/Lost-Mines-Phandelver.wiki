@@ -14,19 +14,19 @@
 
 ## Navegação
 
-- [3.1. Arquitetura de Dados](02-TDD/03-dados/02-TDD/03-dados/arquitetura/implementacao)
+- [3.1. Arquitetura de Dados](implementacao)
   - [Relatórios](02-TDD/03-dados/02-TDD/03-dados/arquitetura/relatorios/)
-  - [Implementação](02-TDD/03-dados/02-TDD/03-dados/arquitetura/implementacao/)
+  - [Implementação](implementacao)
   - [Revisões](02-TDD/03-dados/02-TDD/03-dados/arquitetura/revisoes/)
-- [3.2. Data Tables](02-TDD/03-dados/02-TDD/03-dados/data-tables)
+- [3.2. Data Tables](data-tables)
   - [Personagem](02-TDD/03-dados/02-TDD/03-dados/data-tables/personagem/)
-  - [Combate](02-TDD/03-dados/02-TDD/03-dados/data-tables/combate/)
+  - [Combate](combate)
   - [Magia](02-TDD/03-dados/02-TDD/03-dados/data-tables/magia/)
   - [Suporte](02-TDD/03-dados/02-TDD/03-dados/data-tables/suporte/)
 
 ---
 
-**Navegação Principal:** [← Seção Anterior: API](02-TDD/03-dados/02-TDD/02-api) | [→ Próxima Seção: Guias](02-TDD/03-dados/02-TDD/05-guias)
+**Navegação Principal:** [← Seção Anterior: API](02-api) | [→ Próxima Seção: Guias](05-guias)
 
 ---
 

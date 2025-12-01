@@ -67,9 +67,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Testes de Integração](02-TDD/05-guias/testes/integracao/testes-integracao) - Guia de testes E2E
-- [TDD: Workflows](02-TDD/05-guias/uso/workflows) - Workflow de criação validado
-- [GDD: Criação de Personagem](01-GDD/02-mecanicas/sistemas-personagem) - Sistema validado
+- [TDD: Testes de Integração](testes-integracao) - Guia de testes E2E
+- [TDD: Workflows](workflows) - Workflow de criação validado
+- [GDD: Criação de Personagem](sistemas-personagem) - Sistema validado
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

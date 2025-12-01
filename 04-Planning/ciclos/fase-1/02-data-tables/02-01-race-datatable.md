@@ -68,9 +68,9 @@
 **Documentação Correspondente:**
 
 Este ciclo atualiza:
-- [TDD: Race Data Table](02-TDD/03-dados/data-tables/personagem/race-datatable) - Estrutura e dados da Data Table
-- [TDD: Data Tables Setup](02-TDD/05-guias/data-tables/data-tables-setup) - Guia de setup
-- [GDD: Raças](01-GDD/02-mecanicas/sistemas-personagem) - Design de raças (se aplicável)
+- [TDD: Race Data Table](race-datatable) - Estrutura e dados da Data Table
+- [TDD: Data Tables Setup](data-tables-setup) - Guia de setup
+- [GDD: Raças](sistemas-personagem) - Design de raças (se aplicável)
 
 **Ação:** Atualizar documentos acima ao completar este ciclo.
 

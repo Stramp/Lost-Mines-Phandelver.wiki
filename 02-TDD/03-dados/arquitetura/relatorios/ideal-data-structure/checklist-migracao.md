@@ -50,8 +50,8 @@
 
 ## 🔗 Navegação
 
-- [📚 Relatório - Índice](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure)
-- [📊 Comparação: Antes vs Depois](02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/02-TDD/03-dados/arquitetura/relatorios/ideal-data-structure/comparacao-antes-depois)
+- [📚 Relatório - Índice](ideal-data-structure)
+- [📊 Comparação: Antes vs Depois](comparacao-antes-depois)
 
 ---
 

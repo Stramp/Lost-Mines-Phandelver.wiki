@@ -23,10 +23,10 @@ Este roadmap divide o projeto em **3 fases principais** com **22 categorias de e
 
 **Itens:** 48 | **Status Geral:** 🔄 Em Progresso
 
-- [1. Fundação Técnica e Infraestrutura](04-Planning/roadmap/fase-1-comeco/01-fundacao-tecnica-infraestrutura) - 10 itens
-- [2. Data Tables Essenciais](04-Planning/roadmap/fase-1-comeco/02-data-tables-essenciais) - 10 itens ✅
-- [3. Criação de Personagem (MVP) - TDD](04-Planning/roadmap/fase-1-comeco/03-criacao-personagem-mvp-tdd) - 18 itens
-- [4. Vertical Slice - Cragmaw Hideout](04-Planning/roadmap/fase-1-comeco/04-vertical-slice-cragmaw-hideout) - 10 itens
+- [1. Fundação Técnica e Infraestrutura](01-fundacao-tecnica-infraestrutura) - 10 itens
+- [2. Data Tables Essenciais](02-data-tables-essenciais) - 10 itens ✅
+- [3. Criação de Personagem (MVP) - TDD](03-criacao-personagem-mvp-tdd) - 18 itens
+- [4. Vertical Slice - Cragmaw Hideout](04-vertical-slice-cragmaw-hideout) - 10 itens
 
 ---
 
@@ -34,16 +34,16 @@ Este roadmap divide o projeto em **3 fases principais** com **22 categorias de e
 
 **Itens:** 96 | **Status Geral:** ⏳ Pendente
 
-- [5. Data Tables Completas (Expansão)](04-Planning/roadmap/fase-2-meio/05-data-tables-completas-expansao) - 8 itens
-- [6. Sistema de Combate Completo](04-Planning/roadmap/fase-2-meio/06-sistema-combate-completo) - 10 itens
-- [7. Sistema de Personagem Completo](04-Planning/roadmap/fase-2-meio/07-sistema-personagem-completo) - 10 itens
-- [8. Sistema de Equipamentos e Inventário](04-Planning/roadmap/fase-2-meio/08-sistema-equipamentos-inventario) - 10 itens
-- [9. Sistema de Spellcasting Completo](04-Planning/roadmap/fase-2-meio/09-sistema-spellcasting-completo) - 10 itens
-- [10. Sistema de Rest e Recuperação](04-Planning/roadmap/fase-2-meio/10-sistema-rest-recuperacao) - 8 itens
-- [11. Sistema de Diálogos e Quests](04-Planning/roadmap/fase-2-meio/11-sistema-dialogos-quests) - 10 itens
-- [12. Sistema de IA e Comportamento](04-Planning/roadmap/fase-2-meio/12-sistema-ia-comportamento) - 10 itens
-- [13. Sistema de Economia e Loot](04-Planning/roadmap/fase-2-meio/13-sistema-economia-loot) - 10 itens
-- [14. Sistema de Progressão e XP](04-Planning/roadmap/fase-2-meio/14-sistema-progressao-xp) - 10 itens
+- [5. Data Tables Completas (Expansão)](05-data-tables-completas-expansao) - 8 itens
+- [6. Sistema de Combate Completo](06-sistema-combate-completo) - 10 itens
+- [7. Sistema de Personagem Completo](07-sistema-personagem-completo) - 10 itens
+- [8. Sistema de Equipamentos e Inventário](08-sistema-equipamentos-inventario) - 10 itens
+- [9. Sistema de Spellcasting Completo](09-sistema-spellcasting-completo) - 10 itens
+- [10. Sistema de Rest e Recuperação](10-sistema-rest-recuperacao) - 8 itens
+- [11. Sistema de Diálogos e Quests](11-sistema-dialogos-quests) - 10 itens
+- [12. Sistema de IA e Comportamento](12-sistema-ia-comportamento) - 10 itens
+- [13. Sistema de Economia e Loot](13-sistema-economia-loot) - 10 itens
+- [14. Sistema de Progressão e XP](14-sistema-progressao-xp) - 10 itens
 
 ---
 
@@ -51,14 +51,14 @@ Este roadmap divide o projeto em **3 fases principais** com **22 categorias de e
 
 **Itens:** 67 | **Status Geral:** ⏳ Pendente
 
-- [15. Conteúdo da Campanha - Capítulo 1](04-Planning/roadmap/fase-3-fim/15-conteudo-campanha-capitulo-1) - 7 itens
-- [16. Conteúdo da Campanha - Capítulo 2](04-Planning/roadmap/fase-3-fim/16-conteudo-campanha-capitulo-2) - 8 itens
-- [17. Conteúdo da Campanha - Capítulo 3](04-Planning/roadmap/fase-3-fim/17-conteudo-campanha-capitulo-3) - 6 itens
-- [18. Conteúdo da Campanha - Capítulo 4](04-Planning/roadmap/fase-3-fim/18-conteudo-campanha-capitulo-4) - 8 itens
-- [19. UI/UX Completo](04-Planning/roadmap/fase-3-fim/19-ui-ux-completo) - 10 itens
-- [20. Áudio Completo](04-Planning/roadmap/fase-3-fim/20-audio-completo) - 10 itens
-- [21. Polimento e Balanceamento](04-Planning/roadmap/fase-3-fim/21-polimento-balanceamento) - 10 itens
-- [22. Finalização](04-Planning/roadmap/fase-3-fim/22-finalizacao) - 8 itens
+- [15. Conteúdo da Campanha - Capítulo 1](15-conteudo-campanha-capitulo-1) - 7 itens
+- [16. Conteúdo da Campanha - Capítulo 2](16-conteudo-campanha-capitulo-2) - 8 itens
+- [17. Conteúdo da Campanha - Capítulo 3](17-conteudo-campanha-capitulo-3) - 6 itens
+- [18. Conteúdo da Campanha - Capítulo 4](18-conteudo-campanha-capitulo-4) - 8 itens
+- [19. UI/UX Completo](19-ui-ux-completo) - 10 itens
+- [20. Áudio Completo](20-audio-completo) - 10 itens
+- [21. Polimento e Balanceamento](21-polimento-balanceamento) - 10 itens
+- [22. Finalização](22-finalizacao) - 8 itens
 
 ---
 

@@ -202,15 +202,15 @@ public:
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>💻 Implementação (TDD)</b></summary>
 
-> - [Character Creation Algorithm](02-TDD/05-guias/algoritmicos/character-creation/04-regras-dnd/criacao/character-creation-algorithm) - Algoritmo técnico
-> - [Passo 1: Race](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-1-race) - Builder Pattern
-> - [Passo 3: Ability Scores](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-3-ability-scores) - Strategy Pattern
+> - [Character Creation Algorithm](character-creation-algorithm) - Algoritmo técnico
+> - [Passo 1: Race](passo-1-race) - Builder Pattern
+> - [Passo 3: Ability Scores](passo-3-ability-scores) - Strategy Pattern
 
 >___
 </details>
 
 ---
 
-**Navegação:** [← Passo 5: Equipment](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation/passo-5-equipment) | [→ Voltar para Index](02-TDD/05-guias/algoritmicos/character-creation/02-TDD/05-guias/algoritmicos/character-creation)
+**Navegação:** [← Passo 5: Equipment](passo-5-equipment) | [→ Voltar para Index](character-creation)
 
 **Última atualização:** 2024-12-27
