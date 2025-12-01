@@ -45,8 +45,9 @@
   - Verificar organização
 
 - [x] **1.2.4** Testar logs no editor e runtime (1h) ✅
-  - Testar logs no editor
-  - Testar logs em runtime
+  - Testar logs no editor (C++)
+  - Testar logs em runtime (C++)
+  - Testar logs no Blueprint (Blueprint Function Library)
   - Verificar que aparecem corretamente
 
 ---
@@ -55,10 +56,18 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Sistema de logging funcional
+- [x] Código implementado e testado ✅
+  - LoggingSystem.h/cpp implementado
+  - LoggingSystemBlueprintLibrary.h/cpp criado (exposição ao Blueprint)
+  - Testado em C++ e Blueprint
+- [x] Sistema de logging funcional ✅
+  - Logs funcionam no editor (C++ e Blueprint)
+  - Logs funcionam em runtime
+  - Blueprint Function Library disponível
 - [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] CHANGELOG.md atualizado ✅
+  - Entrada adicionada para Ciclo 1.2: Sistema de Logging MVP
+  - Documentado FLoggingSystem, FLogContext e ULoggingSystemBlueprintLibrary
 
 **Documentação Correspondente:**
 
@@ -77,10 +86,11 @@ Este ciclo atualiza:
 - [x] LoggingSystem.h criado com categorias
 - [x] LoggingSystem.cpp implementado
 - [x] Categorias de log definidas
-- [x] Logs funcionam no editor
+- [x] Logs funcionam no editor (C++ e Blueprint)
 - [x] Logs funcionam em runtime
+- [x] Blueprint Function Library criada e testada
 
-**Validação:** Logs devem aparecer corretamente no Output Log do editor e em runtime.
+**Validação:** Logs devem aparecer corretamente no Output Log do editor e em runtime. Blueprint Function Library disponível com funções simplificadas e completas.
 
 ---
 
@@ -93,5 +103,5 @@ Após completar este ciclo:
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2024-12-30
 
