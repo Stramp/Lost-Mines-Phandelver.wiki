@@ -28,7 +28,9 @@ last_updated: 2024-12-27
 > - Cada entrada inclui definição, características, onde encontrar e conceitos relacionados
 > - Links diretos para documentação relevante
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Conceitos Fundamentais
@@ -53,7 +55,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data Tables, UDataAsset, Normalização, FDataTableRowHandle
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -76,7 +80,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UActorComponent, Separation of Concerns, Modularity, GAS
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -100,7 +106,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Ability Scores, FPointBuyMotor, FPointBuyValidator, PointBuyHelpers
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -124,7 +132,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** FMulticlassMotor, FMulticlassClassFeature, Class Features, Character Level
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -153,7 +163,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterDataComponent, Feature Components, Attributes, Abilities
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -175,7 +187,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** ECS (Entity Component System), Performance, Memory Layout
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -196,7 +210,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data-Oriented Design, Component-Based Architecture, Performance
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -220,7 +236,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** FDataTableRowHandle, Gameplay Tags, Master Data, Referências Type-Safe
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Padrões de Design
@@ -244,7 +262,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Factory Pattern, Command Pattern, Template Method Pattern
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -266,7 +286,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -287,7 +309,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Strategy Pattern, Command Pattern
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -308,7 +332,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Strategy Pattern, Builder Pattern
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -329,7 +355,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Strategy Pattern, Factory Pattern
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -349,7 +377,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Guard Pattern, Clean Code
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Componentes e Estruturas
@@ -374,7 +404,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetComponent, UCharacterDataComponent, Data-Driven Design
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -397,7 +429,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetDataAsset, UCharacterDataComponent, FCharacterSheetCore
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -420,7 +454,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** UCharacterSheetComponent, GAS Attributes, Replication
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -442,7 +478,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** FPointBuyMotor, FMulticlassMotor, FRaceBonusMotor
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Sistemas de Jogo
@@ -466,7 +504,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Point Buy System, Modifiers, Saving Throws
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -490,7 +530,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Skills, Saving Throws, Weapon Proficiencies
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -512,7 +554,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Class Features, Race Features, Feats
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Estruturas de Dados
@@ -536,7 +580,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Data Tables, Normalização, Referências Type-Safe
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -558,7 +604,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** TypeTags, Categorização, FGameplayTagContainer
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -579,7 +627,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Soft References, Lazy Loading, Performance
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Testes
@@ -603,7 +653,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Unit Tests, Integration Tests, Clean Code
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -624,7 +676,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Integration Tests, TDD, Test Coverage
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -645,7 +699,9 @@ last_updated: 2024-12-27
 >
 > **Relacionado:** Unit Tests, E2E Tests, Test Coverage
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Referências Cruzadas
@@ -691,7 +747,9 @@ last_updated: 2024-12-27
 > - Unit Tests
 > - Integration Tests
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Como Usar Este Glossário

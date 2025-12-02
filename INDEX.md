@@ -1,6 +1,6 @@
 # Índice Central da Documentação
 
-**Data:** 2024-12-27  
+**Data:** 2025-01-25  
 **Projeto:** MyProject2 - Lost Mine of Phandelver
 
 ---
@@ -118,6 +118,8 @@
 > - [Metodologia Ágil](MetodologiaAgil) - Metodologias ágeis
 > - [High Performance Architectures](high-performance-architectures-report) - Arquiteturas de alta performance
 > - [TDD Complete Guide](tdd-complete-guide) - Guia completo de TDD
+> - [Enhanced Input Best Practices](enhanced-input-best-practices) - Melhores práticas Enhanced Input System
+> - [Arquitetura de Movimento UE 5.7](arquitetura-movimento-ue5-7-relatorio) - Sistemas de movimento e locomoção
 
 >___
 </details>
@@ -134,7 +136,6 @@
 > - [Home](Home) - Página inicial da documentação
 > - [Navegação Completa](NAVIGATION) - Mapa detalhado de toda documentação
 > - [Glossário](GLOSSARY) - Termos e conceitos explicados
-> - [Home](Home) - Página inicial da documentação
 
 >___
 </details>
@@ -146,11 +147,12 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📖 Relatórios de Análise</b></summary>
 
-> **Localização:** [00 - Executando/relatorios/](00 - Executando/relatorios)
+> **Localização:** [Relatórios](00 - Executando/relatorios)
 >
 > **Documentos Disponíveis:**
 >
-> _(Nenhum relatório disponível no momento)_
+> - [Revisão Task Input MVP](revisao-task-input-mvp-2025-01-25) - Revisão completa da implementação de Input MVP (2025-01-25)
+> - [Revisão Documentação Completa](revisao-documentacao-completa-2025-01-25) - Revisão completa da documentação (2025-01-25)
 
 >___
 </details>
@@ -235,7 +237,7 @@
 > - **Ciclos documentados:** 154 arquivos
 > - **Estrutura de pastas:** 3 níveis principais (GDD, TDD, Planning)
 > - **Conformidade Markdown:** ~95%
-> - **Última atualização:** 2024-12-27
+> - **Última atualização:** 2025-01-25
 
 >___
 </details>

@@ -31,7 +31,9 @@
 > - **Cursor/VS Code** - IDE recomendada para desenvolvimento
 > - **LLVM/clangd** - Para autocomplete e linting (opcional)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📥 Passo 1: Clonar o Repositório
@@ -48,7 +50,9 @@
 
 > **Nota:** Substitua `<repository-url>` pela URL real do repositório Git.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎮 Passo 2: Instalar Unreal Engine 5.7
@@ -65,7 +69,9 @@
 > 4. Selecione **5.7** e instale
 > 5. Aguarde a instalação completa
 >
->___</details>
+>___
+>
+> </details>
     ### 2.2 Verificar Instalação
 
     O Unreal Engine 5.7 deve estar instalado em:
@@ -105,7 +111,9 @@
 > - O caminho completo onde você clonou o repositório
 > - Exemplo: `F:\UNREAL GAME\MyProject2`
 >
->___</details>
+>___
+>
+> </details>
     ### 3.2 Gerar Arquivos (Método 1: Unreal Editor)
 
     **Recomendado para primeira vez:**
@@ -161,7 +169,9 @@
 >
 > **Nota:** A primeira compilação pode levar 5-15 minutos dependendo do hardware.
 >
->___</details>
+>___
+>
+> </details>
     ### 4.2 Compilar no Cursor/VS Code
 
     1. Abra o workspace: `File → Open Workspace from File → MyProject2.code-workspace`
@@ -207,7 +217,9 @@
 > └── MyProject2Editor.target.cs  ← Deve existir
 > ```
 >
->___</details>
+>___
+>
+> </details>
     ### 5.2 Verificar no Editor
 
     1. Abra o projeto no Unreal Editor
@@ -249,7 +261,9 @@
 >
 > 3. Preencha com dados válidos (exemplos na documentação)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🐛 Troubleshooting
@@ -266,7 +280,9 @@
 > 2. Verifique o caminho de instalação
 > 3. Tente abrir o projeto pelo Epic Games Launcher
 >
->___</details>
+>___
+>
+> </details>
     ### Problema: Erro de Compilação
 
     **Solução:**
@@ -317,7 +333,9 @@
 >
 > **Se todos os itens estão marcados, o setup está completo! ✅**
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🚀 Próximos Passos
@@ -330,9 +348,11 @@
 
 > 1. **Leia o [Guia de Início Rápido](getting-started)** - Criar primeiro personagem
 > 2. **Configure Data Tables** - [Guia de Data Tables](data-tables-setup)
-> 3. **Explore a Arquitetura** - [ARCHITECTURE.md](02-TDD/05-guias/setup/ARCHITECTURE)
+> 3. **Explore a Arquitetura** - [Arquitetura](01-arquitetura)
 > 4. **Execute Testes** - [Guia de Testes](testing)
 >
 > **📖 Para documentação completa, veja [Home](Home)**
 >
->___</details>
+>___
+>
+> </details>

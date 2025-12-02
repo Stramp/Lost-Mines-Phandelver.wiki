@@ -65,7 +65,9 @@
 >
 > **Prioridade:** 🔴 Crítico (inconsistência entre código e dados)
 >
->___</details>
+>___
+>
+> </details>
 > **Impacto:**
 > - ❌ Validação falha para LanguageDataTable (falsos positivos)
 > - ❌ Inconsistência entre documentação e código
@@ -78,7 +80,9 @@
 >
 > **Prioridade:** ✅ Resolvido
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🟡 Médio - Melhorias Recomendadas
@@ -110,7 +114,9 @@
 >
 > **Prioridade:** 🟡 Médio (organização de dados)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -131,7 +137,9 @@
 >
 > **Prioridade:** 🟡 Médio (type safety)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -180,7 +188,9 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -200,7 +210,9 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📋 Checklist de Correções
@@ -215,7 +227,9 @@
 > - [ ] Corrigir prefixo no validador (`LANG_` → `PL_`)
 > - [ ] Validar todos os JSONs após correções
 >
->___</details>
+>___
+>
+> </details>
     ### 🟡 Médio
 
     - [ ] Auditoria de `ProficiencyDataTable` (remover Language/Skill proficiencies)

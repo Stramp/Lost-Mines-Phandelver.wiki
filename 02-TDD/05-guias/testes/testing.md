@@ -24,7 +24,9 @@
 >
 > **Base de navegação:** `dev.epicgames.com/documentation/en-us/unreal-engine/`
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 O Que Testar
@@ -54,7 +56,9 @@
 > - `ParseOptionsString()` em `ChoiceHelpers.cpp` - ✅ 7 testes
 > - `FindCharacterDataComponent()` em `ComponentHelpers.cpp` - ✅ 3 testes
 >
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>❌ Não Precisa Testar</b></summary>
 
@@ -65,7 +69,9 @@
 > - ❌ Simple wrappers de Unreal API
 > - ❌ Código gerado automaticamente
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏗️ Estrutura de Testes
@@ -98,7 +104,9 @@
 > - **Testes Unitários:** Cada módulo tem uma pasta `Tests/` com seus arquivos de teste (próximos ao código testado)
 > - **Testes de Integração:** Centralizados em `Tests/Integration/` (testam fluxos completos entre múltiplos sistemas)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 💻 Padrões de Teste
@@ -110,7 +118,9 @@
 >
 
 > ```cpp
->___</details>
+>___
+>
+> </details>
     #include "Misc/AutomationTest.h"
     #include "Utils/ComponentHelpers.h"
 
@@ -145,7 +155,9 @@
 >
 
 > ```cpp
->___</details>
+>___
+>
+> </details>
     #include "Misc/AutomationTest.h"
     #include "Utils/ComponentHelpers.h"
 
@@ -232,7 +244,9 @@
 > });
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏃 Executando Testes
@@ -268,7 +282,9 @@
 > **Scripts do projeto:**
 >
 > ```bash
->___</details>
+>___
+>
+> </details>
     # Todos os testes
     run_tests.bat
 
@@ -305,7 +321,9 @@
 > -stdout
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📝 Nomenclatura de Testes
@@ -325,7 +343,9 @@
 >
 > **Padrão:** `<Módulo>.<Classe>.<Função>_<Condição>_<ResultadoEsperado>`
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ✅ Casos de Teste Obrigatórios
@@ -352,7 +372,9 @@
 > - ✅ Com FeatName inexistente → retorna nullptr
 > - ✅ Com FeatDataTable nullptr → retorna nullptr
 >
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Para Funções de Cálculo</b></summary>
 
@@ -375,7 +397,9 @@
 > - ✅ Com string vazia → retorna array vazio
 > - ✅ Sem chave "Prerequisites" → retorna array vazio
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 Regras de Teste
@@ -408,7 +432,9 @@
 > - Nome do teste deve deixar claro o que está sendo testado
 > - Se precisa testar múltiplas coisas, criar múltiplos testes
 >
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🚨 REGRA CRÍTICA: Testes NUNCA Podem Ter Lógica Interna</b></summary>
 
@@ -513,7 +539,9 @@
 >
 > **Regra de Ouro:**
 >
->___</details>
+>___
+>
+> </details>
     > **"Se você pode remover a função sendo testada e o teste ainda passa, o teste está errado."**
 
     **Checklist:**
@@ -544,9 +572,9 @@
 
     > **Regras e Padrões:**
 
-    > - **[Regras de TDD](02-TDD/05-guias/testes/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
-    > - **[Regras de Teste](02-TDD/05-guias/testes/.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
-    > - **[Clean Code](02-TDD/05-guias/testes/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
+    > - **[Regras de TDD](test-driven-development)** - Regras obrigatórias de TDD do projeto
+    > - **[Regras de Teste](testing)** - Regras completas de teste do projeto
+    > - **[Clean Code](clean-code-mandatory)** - Princípios de Clean Code
     > - **[Arquitetura](architecture)** - Arquitetura técnica do projeto
 
     > **Exemplos:**
@@ -579,7 +607,9 @@
 >
 > **Total:** 275+ testes implementados e funcionando
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 💡 Dicas
@@ -601,7 +631,9 @@
 > - ❌ Wrapper direto de Unreal API
 > - ❌ Código temporário (mas lembre-se: não deveria ter código temporário!)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🧪 Testes de Integração End-to-End
@@ -624,7 +656,9 @@
 > - Testam interação entre múltiplos componentes
 > - Mais lentos (testam sistemas completos)
 >
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Testes de Integração Implementados</b></summary>
 
@@ -639,7 +673,9 @@
 > **Executar Testes de Integração:**
 >
 > ```bash
->___</details>
+>___
+>
+> </details>
     # Todos os testes de integração
     run_tests.bat MyProject2.Integration
 
@@ -666,7 +702,9 @@
 > - ✅ Melhora qualidade do código
 > - ✅ Reduz regressões
 >
->___</details>
+>___
+>
+> </details>
 
 ---
 

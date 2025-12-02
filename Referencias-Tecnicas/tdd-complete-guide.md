@@ -8,7 +8,7 @@ difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
 
-**Navegação:** [Home](README) > [Documentação](Referencias-Tecnicas) > [Técnico](Referencias-Tecnicas/technical) > [Guias](Referencias-Tecnicas/Referencias-Tecnicas/guides) > TDD Complete Guide
+**Navegação:** [Home](Home) > [Documentação](Referencias-Tecnicas) > TDD Complete Guide
 
 # 📚 TDD - Conhecimento Completo Consolidado
 
@@ -34,8 +34,7 @@ Este documento consolida todo o conhecimento sobre **Test-Driven Development (TD
 - [Agile Data - TDD Essay](https://agiledata.org/essays/tdd.html)
 - [Microsoft Learn - TDD with Test Explorer](https://learn.microsoft.com/en-us/visualstudio/test/quick-start-test-driven-development-with-test-explorer)
 - [EnactJS - TDD Guide](https://enactjs.com/docs/developer-guide/testing-components/test-driven-development/)
-- Regras do projeto: `.cursor/rules/test-driven-development.mdc`
-- Relatório técnico: `memorias/TDD.md`
+- Regras do projeto: [test-driven-development](test-driven-development)
 
 ---
 
@@ -387,7 +386,9 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > - Point Buy System
 > - Validações de Variant Human
 >
->___</details>
+>___
+>
+> </details>
 ### ⚠️ Test-After Aceitável (Exceções)
 
 <details>
@@ -427,7 +428,9 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > It("deve corrigir bug X", [this]() { /* reproduz bug */ });
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏗️ TDD na Unreal Engine 5.7
@@ -608,7 +611,9 @@ It("deve calcular modificador correto para score 15", [this]()
 >
 > **Regra de Ouro:**
 >
->___</details>
+>___
+>
+> </details>
     > **"Se você pode remover a função sendo testada e o teste ainda passa, o teste está errado."**
 
     **Checklist:**
@@ -983,7 +988,9 @@ It("deve processar após cooldown", [this]()
 > - Padrões e práticas
 > - Exemplos práticos
 >
->___</details>
+>___
+>
+> </details>
 ### Livros Recomendados
 
 - **"Test Driven Development: By Example"** - Kent Beck
@@ -1069,12 +1076,12 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 **Documentação Relacionada:**
 - **[Guia de Testes](testing)** - Como implementar e executar testes
 - **[Plano de Implementação de Testes](testing-implementation-plan)** - Status e próximos passos
-- **[Regras de TDD](Referencias-Tecnicas/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias do projeto
-- **[Regras de Teste](Referencias-Tecnicas/.cursor/rules/testing.mdc)** - Padrões e estrutura de testes
-- **[Clean Code](Referencias-Tecnicas/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
+- **[Regras de TDD](test-driven-development)** - Regras obrigatórias do projeto
+- **[Regras de Teste](testing)** - Padrões e estrutura de testes
+- **[Clean Code](clean-code-mandatory)** - Princípios de Clean Code
 
 ---
 
-**Última atualização:** 2024-12-26
+**Última atualização:** 2024-12-27
 **Versão:** 1.0
 **Autor:** Consolidação de múltiplas fontes e experiência prática

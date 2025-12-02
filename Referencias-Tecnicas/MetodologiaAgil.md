@@ -594,7 +594,7 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 
 > **Documentação Relacionada:**
 >
-> - [Markdown Organization Rules](Referencias-Tecnicas/.cursor/rules/markdown-organization.mdc) - Padrões completos de organização visual
+> - [Markdown Organization Rules](markdown-organization) - Padrões completos de organização visual
 > - [GitHub Flavored Markdown - Details](https://github.github.com/gfm/)
 > - [HTML Details Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
 >

@@ -22,7 +22,9 @@
 > Uma versão fiel e adaptada da campanha **Minas de Phandelver** para jogar uma experiência de RPG de mesa com jogabilidade **ACTION** e não em turnos.
 >
 > "É como uma experiencia de RPG de mesa num mundo de games actions"
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🏛️ A.2. Os 3 Pilares de Design</b></summary>
 

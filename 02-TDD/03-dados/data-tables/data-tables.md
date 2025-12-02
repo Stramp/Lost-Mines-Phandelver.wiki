@@ -19,7 +19,9 @@
 
 > **Público-alvo:** Desenvolvedores e designers que precisam trabalhar com dados do jogo.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Data Tables Disponíveis
@@ -38,7 +40,9 @@
 >
 > - **[FeatureDataTable](feature-datatable)** ⏳ - Features de classes/raças
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -55,7 +59,9 @@
 >
 > - **[LanguageDataTable](language-datatable)** ⏳ - Idiomas D&D 5e
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -72,7 +78,9 @@
 >
 > - **[ItemDataTable](item-datatable)** ⏳ - Itens (armas, armaduras, consumíveis)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Status de Documentação
@@ -101,7 +109,9 @@
 
 > **Progresso:** 2/15 (13%) ✅
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Referências Rápidas
@@ -120,7 +130,9 @@
 >
 > - ✅ Referências type-safe (`FDataTableRowHandle`)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -133,7 +145,9 @@
 >
 > - **[Data Architecture](02-TDD/03-dados/data-tables/02-TDD/03-dados/data-architecture)** - Arquitetura de dados do projeto
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 **Última atualização:** 2024-12-27

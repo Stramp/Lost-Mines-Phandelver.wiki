@@ -27,7 +27,9 @@
 >
 > - **[Arquitetura Técnica](01-arquitetura)** - Arquitetura completa do projeto
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Documentos Principais
@@ -148,7 +150,7 @@
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔍 Revisão Estrutural</b></summary>
 
-> **[structural-review-report.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report)** - Relatório completo de revisão estrutural:
+> **Revisão Estrutural** - Relatório completo de revisão estrutural:
 >
 > - Análise da estrutura atual (JSON, Data Tables, Documentação)
 >
@@ -162,7 +164,7 @@
 >
 > - Comparação com padrões da indústria
 >
-> [Ver revisão estrutural](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report)
+> **Nota:** Relatório estrutural foi consolidado em outros documentos de revisão.
 >
 
 >___
@@ -181,7 +183,7 @@
 >
 > - [Estrutura de Dados Ideal](ideal-data-structure-report) - Análise e recomendações para o projeto
 >
-> - [Revisão Estrutural Completa](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/reviews/structural-review-report) - Análise e melhorias sugeridas
+> - [Revisão de Arquitetura de Dados](revisoes/REVIEW_SUMMARY) - Análise e melhorias sugeridas
 >
 > - [Arquitetura de Banco de Dados](database-architecture) - Padrão "ID + Tags + Payload"
 >
@@ -193,11 +195,13 @@
 >
 > - [Arquitetura Técnica](architecture) - Arquitetura completa do projeto
 >
-> - [API Reference](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/api) - Referência de classes
+> - [API Reference](02-api) - Referência de classes
 >
-> - [Guias Práticos](02-TDD/03-dados/arquitetura/implementacao/02-TDD/03-dados/arquitetura/guides/) - Guias passo a passo
+> - [Guias Práticos](05-guias) - Guias passo a passo
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 **Última atualização:** 2024-12-27

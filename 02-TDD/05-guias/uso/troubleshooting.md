@@ -462,7 +462,9 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > - Use template de bug report
 > - Inclua todas as informações coletadas
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -487,7 +489,9 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 > - Sempre compile antes de fazer commit
 > - Resolva warnings antes de commitar
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -498,6 +502,8 @@ Guia de problemas comuns e suas soluções no sistema de fichas D&D 5e.
 
 > - [getting-started.md](getting-started) - Guia de início
 > - [API.md](02-TDD/05-guias/uso/02-TDD/05-guias/API) - Referência da API
-> - [ARCHITECTURE.md](02-TDD/05-guias/uso/02-TDD/ARCHITECTURE) - Arquitetura do projeto
+> - [Arquitetura](01-arquitetura) - Arquitetura do projeto
 >
->___</details>
+>___
+>
+> </details>

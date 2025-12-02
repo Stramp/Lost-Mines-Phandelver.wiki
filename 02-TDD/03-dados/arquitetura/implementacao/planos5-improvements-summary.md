@@ -64,7 +64,9 @@
 > - ✅ Estado dinâmico separado facilita serialização de saves
 > - ✅ Preparado para serialização diferencial (apenas deltas)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -166,7 +168,9 @@
 > - ✅ Manutenção (alterar uma vez reflete em todas as referências)
 > - ✅ Integridade (validação automática)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ⏳ Melhorias Parciais
@@ -207,7 +211,9 @@
 >
 > **Prioridade:** 🔴 Crítico (inconsistência entre código e dados)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🔴 Melhorias Pendentes
@@ -230,7 +236,9 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -251,7 +259,9 @@
 >
 > **Prioridade:** 🟢 Baixo (otimização futura)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📊 Comparação: planos5.md vs Implementação Atual
@@ -312,7 +322,9 @@
 > - [x] Estrutura JSON "Flat"
 > - [x] Normalização Completa
 >
->___</details>
+>___
+>
+> </details>
     ### ⏳ Parcial (1/7)
 
     - [ ] MulticlassRequirements (50% migrado - precisa completar)
@@ -337,7 +349,9 @@
 > - Validar JSON após migração
 > - Testar no Unreal Engine
 >
->___</details>
+>___
+>
+> </details>
     ### 🟡 Médio (Próximas 2 Semanas)
 
     2. **Auditoria de consistência:**
@@ -360,4 +374,4 @@
 
 **Última atualização:** 2024-12-27
 **Versão:** 1.0
-**Referência:** [planos5.md](02-TDD/03-dados/arquitetura/implementacao/02-TDD/memorias/planos5)
+**Referência:** Documento original consolidado neste relatório

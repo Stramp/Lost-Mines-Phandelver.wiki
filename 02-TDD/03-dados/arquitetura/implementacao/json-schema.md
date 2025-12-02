@@ -448,8 +448,8 @@ Validação automática em cada commit/PR. Ver workflow `.github/workflows/valid
 
 - [Guia de Validação JSON Schema](json-schema-validation-guide) - Como usar o sistema de validação
 - [Arquitetura de Banco de Dados](database-architecture) - Arquitetura completa
-- [Data Table Helpers](02-TDD/03-dados/arquitetura/implementacao/02-TDD/Source/MyProject2/Utils/DataTableRowHandleHelpers.h) - Funções helper
-- [Gameplay Tags](02-TDD/03-dados/arquitetura/implementacao/02-TDD/Content/Data/GameplayTags/MyProject2Tags.ini) - Configuração de tags
+- **Data Table Helpers** - Funções helper em `Source/MyProject2/Utils/DataTableRowHandleHelpers.h`
+- **Gameplay Tags** - Configuração em `Content/Data/GameplayTags/MyProject2Tags.ini`
 
 ---
 

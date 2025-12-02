@@ -19,7 +19,9 @@
 
 > Este fluxo documenta o processo completo desde a criação no editor até a inicialização em runtime.
 >
->___</details>
+>___
+>
+> </details>
     ### Passo 1: Configurar no Editor
 
     1. **Criar CharacterSheetDataAsset**
@@ -96,7 +98,9 @@
 
 > O sistema Point Buy permite alocar 27 pontos entre os 6 ability scores, com cada score entre 8 e 15.
 >
->___</details>
+>___
+>
+> </details>
     ### Fórmula de Custo
 
     ```
@@ -152,7 +156,9 @@
 
 > O sistema permite que um personagem tenha múltiplas classes, cada uma com seu próprio nível.
 >
->___</details>
+>___
+>
+> </details>
     ### Regras de Multiclassing
 
     1. **Nível Total:** Soma de todos os níveis de classe (máximo 20)
@@ -201,7 +207,9 @@
 
 > Variant Human permite escolher 2 atributos para +1 cada, 1 feat e 1 skill proficiente.
 >
->___</details>
+>___
+>
+> </details>
     ### Fluxo de Configuração
 
     1. **Selecionar Variant Human:**
@@ -246,7 +254,9 @@
 
 > O sistema valida dados automaticamente e corrige problemas quando possível.
 >
->___</details>
+>___
+>
+> </details>
     ### Fluxo de Validação
 
     1. **Trigger:** Mudança em qualquer propriedade do Data Asset
@@ -306,9 +316,11 @@
 > ```
 >
 
-> **📖 Para diagramas completos, veja [ARCHITECTURE.md](02-TDD/05-guias/uso/ARCHITECTURE)**
+> **📖 Para diagramas completos, veja [Arquitetura](01-arquitetura)**
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 Casos de Uso Comuns
@@ -325,7 +337,9 @@
 > 4. Class: Fighter Level 1
 > 5. Resultado: Personagem válido com todas as features de Fighter nível 1
 >
->___</details>
+>___
+>
+> </details>
     ### Caso 2: Criar Variant Human Wizard
 
     1. Race: Human (Variant Human)

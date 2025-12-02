@@ -33,9 +33,9 @@
 >
 > **Regras e Padrões:**
 >
-> - **[Regras de TDD](02-TDD/05-guias/testes/.cursor/rules/test-driven-development.mdc)** - Regras obrigatórias de TDD do projeto
-> - **[Regras de Teste](02-TDD/05-guias/testes/.cursor/rules/testing.mdc)** - Regras completas de teste do projeto
-> - **[Clean Code](02-TDD/05-guias/testes/.cursor/rules/clean-code-mandatory.mdc)** - Princípios de Clean Code
+> - **[Regras de TDD](test-driven-development)** - Regras obrigatórias de TDD do projeto
+> - **[Regras de Teste](testing)** - Regras completas de teste do projeto
+> - **[Clean Code](clean-code-mandatory)** - Princípios de Clean Code
 > - **[Arquitetura](architecture)** - Arquitetura técnica do projeto
 >
 > **Exemplos:**

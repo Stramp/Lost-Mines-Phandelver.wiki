@@ -14,7 +14,9 @@
 > - ✅ **Alinhamento com planos5.md verificado**
 > - ✅ **Comparação com Baldur's Gate 3 realizada**
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ✅ Melhorias Críticas Aplicadas
@@ -31,7 +33,9 @@
 >
 > **Status:** ✅ Corrigido
 >
->___</details>
+>___
+>
+> </details>
     ### 2. ⚠️ MulticlassRequirements - Migração Parcial
 
     **Problema:** 12 classes ainda usam formato antigo (string).
@@ -56,7 +60,9 @@
 > - ✅ Estrutura JSON "Flat"
 > - ✅ Normalização Completa
 >
->___</details>
+>___
+>
+> </details>
     ### ⏳ Parcial (1/7)
 
     - ⏳ MulticlassRequirements (50% migrado)
@@ -86,7 +92,9 @@
 > - Comparação com Baldur's Gate 3
 > - Status de implementação
 >
->___</details>
+>___
+>
+> </details>
     ### Documentos Atualizados
 
     1. **[ideal-data-structure-report.md](ideal-data-structure-report)**
@@ -121,7 +129,9 @@
 > python scripts/validate_json_schemas.py
 > ```
 >
->___</details>
+>___
+>
+> </details>
     ### 🟡 Médio (Próximas 2 Semanas)
 
     3. **Auditoria de consistência:**
@@ -156,7 +166,9 @@
 
 > **Conclusão:** Arquitetura sólida com pequenas melhorias pendentes.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 **Última atualização:** 2024-12-27

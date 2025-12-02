@@ -12,7 +12,9 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > - Projeto MyProject2 compilado e aberto no editor
 > - Data Tables configurados (Race, Class, Background, Feat)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 <details>
@@ -435,6 +437,8 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 > 3. **HP Calculation:** Implementar cálculo de HP baseado em Constitution
 > 4. **Features:** Implementar features de classes (spells, abilities, etc.)
 >
-> Veja [ARCHITECTURE.md](02-TDD/05-guias/setup/02-TDD/ARCHITECTURE) para mais detalhes sobre a arquitetura do sistema.
+> Veja [Arquitetura](01-arquitetura) para mais detalhes sobre a arquitetura do sistema.
 >
->___</details>
+>___
+>
+> </details>

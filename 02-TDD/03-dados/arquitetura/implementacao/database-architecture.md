@@ -21,7 +21,9 @@
 > - **[GAS + D&D Adaptation](gas-dnd-adaptation)** - Como D&D 5e é adaptado para GAS
 > - **[Ideal Data Structure Report](ideal-data-structure-report)** - Análise completa e recomendações
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 Padrão "Name + ID + Tags + Payload"
@@ -72,7 +74,9 @@
 > - ✅ **Separação de Responsabilidades:** Name pode ser traduzido, ID permanece estável
 > - ✅ **Type Safety:** Editor valida referências automaticamente via `FDataTableRowHandle`
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🔗 FDataTableRowHandle: Referências Type-Safe
@@ -124,7 +128,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏷️ Gameplay Tags: Categorização Flexível
@@ -138,7 +144,9 @@
 > **Configuração:**
 >
 > ```ini
->___</details>
+>___
+>
+> </details>
     # Content/Data/GameplayTags/MyProject2Tags.ini
     [GameplayTags]
     +GameplayTagList=(Tag="Race.Elf",DevComment="Elf race")
@@ -209,7 +217,9 @@
 > - ✅ **Memória:** Reduz uso de memória em runtime
 > - ✅ **Streaming:** Suporta streaming de assets
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📊 Estrutura de Data Tables
@@ -230,7 +240,9 @@
 > 8. **`ConditionDataTable`** - Condições (Poisoned, Charmed, etc.)
 > 9. **`ProficiencyDataTable`** - Proficiências (Armor, Weapons, etc.)
 >
->___</details>
+>___
+>
+> </details>
 <details>
 <summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📊 Tabelas Principais</b></summary>
 
@@ -259,7 +271,9 @@
 > - Referencia: `SpellDataTable` (via `SpellHandle`)
 > - Usa: `IconTexture`, `MeshReference` (Soft References)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🔄 Migração de Dados
@@ -286,7 +300,9 @@
 > - ✅ Normalização de dados duplicados
 > - ✅ Estrutura "flat" (sem aninhamento profundo)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🛠️ Helpers e Utilitários
@@ -337,7 +353,9 @@
 > bool IsSoftReferenceValid(const TSoftObjectPtr<AssetType>& SoftRef);
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📋 Checklist de Implementação
@@ -359,7 +377,9 @@
 > - [ ] Documentar referências e dependências
 > - [ ] Criar JSON correspondente com `Name` e `ID` como primeiros campos
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📚 Referências

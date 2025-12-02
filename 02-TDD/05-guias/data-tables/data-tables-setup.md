@@ -24,7 +24,9 @@
 >
 > **Importante:** Todos os Data Tables devem ser configurados antes de criar personagens.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏗️ Estrutura dos Data Tables
@@ -54,7 +56,9 @@
 > - [Estrutura de Dados Ideal](ideal-data-structure-report)
 > - [Arquiteturas de Alta Performance](high-performance-architectures-report)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎨 Passo 1: Criar Race Data Table
@@ -70,7 +74,9 @@
 > 3. Selecione **Race Data Row** como Row Structure
 > 4. Nomeie como `DT_Races`
 >
->___</details>
+>___
+>
+> </details>
     ### 1.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -118,7 +124,9 @@
 > 2. Selecione **Class Data Row** como Row Structure
 > 3. Nomeie como `DT_Classes`
 >
->___</details>
+>___
+>
+> </details>
     ### 2.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -162,7 +170,9 @@
 > 2. Selecione **Background Data Row** como Row Structure
 > 3. Nomeie como `DT_Backgrounds`
 >
->___</details>
+>___
+>
+> </details>
     ### 3.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -202,7 +212,9 @@
 > 2. Selecione **Feat Data Row** como Row Structure
 > 3. Nomeie como `DT_Feats`
 >
->___</details>
+>___
+>
+> </details>
     ### 4.2 Estrutura Esperada
 
     Cada linha deve ter:
@@ -251,7 +263,9 @@
 > 2. Selecione **Character Sheet Data Asset**
 > 3. Nomeie como `DA_CharacterSheet_Test`
 >
->___</details>
+>___
+>
+> </details>
     ### 5.2 Atribuir Data Tables
 
     No `CharacterSheetDataAsset` criado, na categoria **Data Tables**:
@@ -289,7 +303,9 @@
 > - [ ] Dropdowns aparecem no editor
 > - [ ] Sistema valida dados corretamente
 >
->___</details>
+>___
+>
+> </details>
     ### Testar Configuração
 
     1. Crie um `CharacterSheetDataAsset`
@@ -327,7 +343,9 @@
 > 2. Verifique se os Data Tables têm dados (não estão vazios)
 > 3. Verifique se a estrutura (Row Structure) está correta
 >
->___</details>
+>___
+>
+> </details>
     ### Problema: Estrutura não encontrada
 
     **Solução:**

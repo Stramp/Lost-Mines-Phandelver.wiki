@@ -36,7 +36,9 @@ last_updated: 2024-12-27
 > - [ARCHITECTURE.md](ARCHITECTURE) - Resumo executivo da arquitetura
 > - [Home](Home) - Página inicial da documentação
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Navegação por Categoria
@@ -315,7 +317,9 @@ last_updated: 2024-12-27
 >
 > **"API"** → [API Reference](02-api)
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## Dicas de Navegação

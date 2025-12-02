@@ -8,7 +8,9 @@
 
 > **Objetivo:** Permitir que designers modifiquem regras, adicionem novas raças, classes, itens, etc. sem precisar alterar código C.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 O Que São Data Tables?
@@ -32,7 +34,9 @@
 > - Schemas de validação: `Content/Data/JSON/Schemas/`
 > - Importados no Unreal Editor como Data Tables
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📝 Formato JSON Básico
@@ -85,7 +89,9 @@
 > ]
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🛠️ Ferramentas Recomendadas
@@ -100,7 +106,9 @@
 > - **Notepad** - Com plugin JSON
 > - **Qualquer editor de texto** - Mas cuidado com formatação
 >
->___</details>
+>___
+>
+> </details>
     ### Validadores Online
 
     - **JSONLint** (https://jsonlint.com/) - Valida sintaxe JSON
@@ -129,7 +137,9 @@
 > 3. **[BackgroundDataTable](#backgrounddatatable)** - Backgrounds
 > 4. **[FeatDataTable](#featdatatable)** - Feats
 >
->___</details>
+>___
+>
+> </details>
     ### Data Tables de Referência (Master Data)
 
     5. **[AbilityScoreDataTable](#abilityscoredatatable)** - Atributos (STR, DEX, etc.)
@@ -198,7 +208,9 @@
 >
 > **💡 Dica:** Use `AbilityID` ao invés de `AbilityName`. Os IDs estão em `AbilityScoreDataTable`.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ⚔️ ClassDataTable
@@ -243,7 +255,9 @@
 >
 > **💡 Dica:** A progressão é complexa. Consulte a documentação completa em [data-tables.md](data-tables#classdatatable).
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 📚 BackgroundDataTable
@@ -276,7 +290,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ⭐ FeatDataTable
@@ -310,7 +326,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 💪 AbilityScoreDataTable
@@ -341,7 +359,9 @@
 >
 > **⚠️ Importante:** Não modifique os IDs dos atributos padrão (STR, DEX, CON, INT, WIS, CHA) - eles são usados como referência em outras tabelas.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏋️ SkillDataTable
@@ -372,7 +392,9 @@
 >
 > **💡 Dica:** O `AbilityID` deve referenciar um ID válido de `AbilityScoreDataTable`.
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🗣️ LanguageDataTable
@@ -403,7 +425,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎯 ProficiencyDataTable
@@ -432,7 +456,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🏷️ TraitDataTable
@@ -463,7 +489,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🔮 SpellDataTable
@@ -498,7 +526,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎓 SpellSchoolDataTable
@@ -525,7 +555,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🔥 DamageTypeDataTable
@@ -552,7 +584,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ⚠️ ConditionDataTable
@@ -579,7 +613,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🎒 ItemDataTable
@@ -618,7 +654,9 @@
 > - `ITM_TOL_*` = Tool
 > - `ITM_GOLD_*` = Gold
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ⚙️ FeatureDataTable
@@ -652,7 +690,9 @@
 > }
 > ```
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## ✅ Checklist de Validação
@@ -676,7 +716,9 @@
 > - Erros aparecem no Output Log do Unreal Editor
 > - Corrija erros antes de continuar
 >
->___</details>
+>___
+>
+> </details>
 ---
 
 ## 🐛 Problemas Comuns
@@ -692,7 +734,9 @@
 > - Verifique aspas fechadas corretamente
 > - Use um validador JSON online
 >
->___</details>
+>___
+>
+> </details>
     ### Erro: "Missing required field"
 
     **Solução:**

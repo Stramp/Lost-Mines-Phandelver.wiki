@@ -2,7 +2,7 @@
 
 **Fase:** 1 - Começo  
 **Categoria:** 1. Fundação Técnica e Infraestrutura  
-**Status:** ⏳ Pendente  
+**Status:** ✅ Completo  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
 **Label:** P0: Critical
@@ -31,36 +31,37 @@
 
 ### Micro-Tarefas
 
-- [ ] **1.7.1** Criar InputAction mappings (WASD, Mouse) (2h)
-  - Criar Input Actions no editor
-  - Configurar MoveForward (W/S)
-  - Configurar MoveRight (A/D)
-  - Configurar MouseLook (Mouse X/Y)
-  - Verificar configuração
+- [x] **1.7.1** Criar InputAction mappings (WASD, Mouse) (2h) ✅
+  - ✅ Sistema modular de Input Actions criado (`UInputActionManagerComponent`)
+  - ✅ Enum `EInputActionType` para type-safety
+  - ✅ Input Actions configuráveis no editor via TMap
+  - ✅ Move, Look e ToggleRotationMode implementados
 
-- [ ] **1.7.2** Configurar InputComponent no Character (1h)
-  - Criar Character Blueprint base
-  - Adicionar InputComponent
-  - Bind Input Actions
-  - Verificar bindings
+- [x] **1.7.2** Configurar InputComponent no Character (1h) ✅
+  - ✅ `AMyCharacter` criado com Enhanced Input System
+  - ✅ `InputActionManagerComponent` integrado
+  - ✅ Bindings configurados em `SetupPlayerInputComponent()`
+  - ✅ IMC configurado em `BeginPlay()`
 
-- [ ] **1.7.3** Implementar movimento básico (WASD) (2h)
-  - Implementar função MoveForward()
-  - Implementar função MoveRight()
-  - Integrar com CharacterMovementComponent
-  - Testar movimento
+- [x] **1.7.3** Implementar movimento básico (WASD) (2h) ✅
+  - ✅ Função `Move()` implementada com Vector2D
+  - ✅ Movimento baseado na rotação da câmera
+  - ✅ Integrado com `CharacterMovementComponent`
+  - ✅ Helpers `MovementHelpers` para cálculos de direção
+  - ✅ Testado e funcionando
 
-- [ ] **1.7.4** Implementar rotação (Mouse) (1h)
-  - Implementar função Look()
-  - Integrar com CameraComponent
-  - Testar rotação
-  - Ajustar sensibilidade
+- [x] **1.7.4** Implementar rotação (Mouse) (1h) ✅
+  - ✅ Função `Look()` implementada
+  - ✅ Yaw e Pitch com inversão de Pitch
+  - ✅ Rotação seguindo padrão Lyra
+  - ✅ Sistema de toggle de rotação (modo movimento vs câmera)
+  - ✅ Testado e funcionando
 
-- [ ] **1.7.5** Testar input no editor (1h)
-  - Testar movimento WASD
-  - Testar rotação com mouse
-  - Verificar que funciona corretamente
-  - Ajustar se necessário
+- [x] **1.7.5** Testar input no editor (1h) ✅
+  - ✅ Movimento WASD testado e funcionando
+  - ✅ Rotação com mouse testada e funcionando
+  - ✅ Toggle de rotação testado e funcionando
+  - ✅ Tudo validado no editor
 
 ---
 
@@ -70,10 +71,25 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Sistema de input funcional
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Código implementado e testado ✅
+- [x] Sistema de input funcional ✅
+- [x] Documentação GDD/TDD atualizada (se aplicável) ✅
+- [x] CHANGELOG.md atualizado (se mudança significativa) ✅
+
+**Status do DOD: ✅ COMPLETO**
+
+### Implementações Realizadas:
+
+- ✅ **AMyCharacter** com movimento third-person completo
+- ✅ **UInputActionManagerComponent** para gerenciamento modular de Input Actions
+- ✅ **Enum EInputActionType** para type-safety e escalabilidade
+- ✅ **MovementHelpers** namespace com funções puras para cálculos
+- ✅ **25 testes automatizados** (9 + 8 + 8 testes)
+- ✅ **Guia de testes de integração** criado
+- ✅ **Sistema de toggle de rotação** (modo movimento vs modo câmera)
+- ✅ **Rotação seguindo padrão Lyra** (bOrientRotationToMovement, bUseControllerDesiredRotation)
+- ✅ **Compilação validada** (22.07s, 0 erros, 0 warnings)
+- ✅ **Testado e funcionando no editor**
 
 **Documentação Correspondente:**
 
@@ -104,13 +120,23 @@ Este ciclo atualiza:
 
 **Ciclo completo quando:**
 
-- [ ] Input Actions criadas e configuradas
-- [ ] InputComponent configurado no Character
-- [ ] Movimento WASD funciona
-- [ ] Rotação com mouse funciona
-- [ ] Testes passam
+- [x] Input Actions criadas e configuradas ✅
+- [x] InputComponent configurado no Character ✅
+- [x] Movimento WASD funciona ✅
+- [x] Rotação com mouse funciona ✅
+- [x] Testes passam ✅
 
-**Validação:** Personagem deve se mover suavemente com WASD e rotacionar com mouse no editor.
+**Validação:** ✅ Personagem se move suavemente com WASD e rotaciona com mouse no editor.
+
+**Arquivos Criados/Modificados:**
+- `Source/MyProject2/Characters/MyCharacter.h/cpp`
+- `Source/MyProject2/Characters/Components/Input/InputActionManagerComponent.h/cpp`
+- `Source/MyProject2/Characters/Components/Input/InputActionType.h`
+- `Source/MyProject2/Characters/Helpers/MovementHelpers.h/cpp`
+- `Source/MyProject2/Characters/Tests/InputActionManagerComponentTests.cpp` (9 testes)
+- `Source/MyProject2/Characters/Tests/MovementHelpersTests.cpp` (8 testes)
+- `Source/MyProject2/Characters/Tests/MyCharacterIntegrationTests.cpp` (8 testes)
+- `docs/technical/guides/integration-testing-guide.md`
 
 ---
 
@@ -133,5 +159,5 @@ Após completar este ciclo:
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25 (Completo)
 
