@@ -55,11 +55,20 @@
 > - **Raça Média (Humano, Elfo, Anão):** 9 m/s (30 pés/round = 5 m/s, adaptado)
 > - **Raça Grande:** 12 m/s (40 pés/round = 6.7 m/s, adaptado)
 >
-> **Aceleração e Desaceleração:**
+> **Valores MVP Implementados (Ciclo 1.9):**
 >
-> - **Aceleração:** 0 a velocidade máxima em 0.5 segundos
-> - **Desaceleração:** Velocidade máxima a 0 em 0.3 segundos
+> - **MaxWalkSpeed:** 600.0 cm/s (6.0 m/s) - Base para todas as raças
+> - **RotationRate:** (0, 540, 0) graus/s - Rotação suave no eixo Yaw
+> - **GravityScale:** 1.0 - Gravidade padrão do Unreal Engine
+> - **JumpZVelocity:** 420.0 cm/s (4.2 m/s) - Preparação para sistema de pulo futuro
+> - **AirControl:** 0.35 - Controle no ar (35% do controle no chão)
+>
+> **Aceleração e Desaceleração (MVP Implementado):**
+>
+> - **Aceleração:** MaxAcceleration = 2048.0 cm/s² (0 a velocidade máxima em ~0.3 segundos)
+> - **Desaceleração:** BrakingDecelerationWalking = 512.0 cm/s² (velocidade máxima a 0 em ~1.2 segundos)
 > - **Curva de Movimento:** Suave (não instantâneo)
+> - **Atrito:** GroundFriction = 8.0 (padrão Unreal Engine)
 >
 > **Modificadores:**
 >
@@ -578,5 +587,6 @@
 |--------|------|-----------|
 | v1.0 | 2024-12-27 | Versão inicial - Regras físicas e interações baseadas em D&D 5e e Unreal Engine |
 | v1.1 | 2024-12-27 | Atualizado - Referências corrigidas após expansão de mecânicas |
+| v1.2 | 2025-01-25 | Atualizado - Valores MVP implementados (Ciclo 1.9) - MaxWalkSpeed 600.0 cm/s, MaxAcceleration 2048.0 cm/s², etc. |
 
 **Navegação:** [← Voltar ao Índice](02-mecanicas) | [→ Próxima Seção: IA e Comportamento](03-ia-comportamento)
