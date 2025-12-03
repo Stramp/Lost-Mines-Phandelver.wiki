@@ -1082,6 +1082,18 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 
 ---
 
+## ✅ Funcionalidades Implementadas Seguindo TDD
+
+As seguintes funcionalidades foram implementadas seguindo rigorosamente a metodologia TDD descrita neste guia:
+
+- ✅ **Ciclo 3.1: Point Buy MVP (TDD)** - Sistema completo de Point Buy D&D 5e com 19 testes automatizados (2025-01-25)
+- ✅ **Ciclo 3.2: Race Bonus MVP (TDD)** - Sistema completo de Race Bonus com suporte para Variant Human (8 testes automatizados) (2025-01-25)
+- ✅ **Ciclo 3.5: AC Base MVP (TDD)** - Sistema completo de cálculo de Armor Class com suporte para armaduras e escudos (8 testes automatizados) (2025-01-25)
+
+Todas as implementações seguem o ciclo Red-Green-Refactor e utilizam valores hardcoded nos testes (sem lógica interna), conforme os princípios fundamentais deste guia.
+
+---
+
 **Última atualização:** 2025-01-25
-**Versão:** 1.0
+**Versão:** 1.1
 **Autor:** Consolidação de múltiplas fontes e experiência prática
