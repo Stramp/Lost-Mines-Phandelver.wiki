@@ -378,13 +378,14 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > - Modificadores de ability scores
 > - Cálculo de proficiência
 > - Cálculo de HP
-> - Cálculo de AC
+> - Cálculo de AC ✅ (Implementado - Ciclo 3.5: AC Base MVP)
 >
 > 5. **Regras de Negócio**
 > - Regras D&D 5e
 > - Multiclassing
-> - Point Buy System
-> - Validações de Variant Human
+> - Point Buy System ✅ (Implementado - Ciclo 3.1: Point Buy MVP)
+> - Race Bonus System ✅ (Implementado - Ciclo 3.2: Race Bonus MVP)
+> - Validações de Variant Human ✅ (Implementado - Ciclo 3.2)
 >
 >___
 >
