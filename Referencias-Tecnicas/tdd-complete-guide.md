@@ -3,7 +3,7 @@ title: "TDD Complete Guide"
 category: technical
 subcategory: guides
 tags: [tdd, testing, test-driven-development, best-practices]
-last_updated: 2024-12-27
+last_updated: 2025-01-25
 difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
@@ -1082,6 +1082,6 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25
 **Versão:** 1.0
 **Autor:** Consolidação de múltiplas fontes e experiência prática

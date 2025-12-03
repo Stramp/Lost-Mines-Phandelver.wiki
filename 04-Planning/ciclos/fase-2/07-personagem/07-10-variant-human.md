@@ -14,7 +14,7 @@
 
 > **Objetivo:** Implementar sistema completo de Variant Human D&D 5e.
 >
-> **Critério de Sucesso:** Variant Human permite escolher feat, skill e abilities (+1 em 2) no nível 1.
+> **Critério de Sucesso:** Variant Human permite escolher feat, skill e distribuir 2 pontos em abilities (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos) no nível 1.
 >
 > **Tempo Estimado:** 6-8 horas
 >
@@ -44,8 +44,8 @@
   - Testar escolha
   - Verificar escolha
 
-- [ ] **7.10.3** Implementar escolha de ability (+1 em 2) (2h)
-  - Permitir escolher 2 abilities para +1
+- [ ] **7.10.3** Implementar escolha de ability (2 pontos para distribuir) (2h)
+  - Permitir distribuir 2 pontos em abilities (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
   - Aplicar bônus
   - Validar escolha
   - Testar escolha
@@ -85,7 +85,7 @@ Este ciclo atualiza:
 - [ ] Escolha de abilities funciona
 - [ ] Testes passam
 
-**Validação:** Variant Human deve permitir escolher feat nível 1, 1 skill adicional e +1 em 2 abilities.
+**Validação:** Variant Human deve permitir escolher feat nível 1, 1 skill adicional e distribuir 2 pontos em abilities (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos).
 
 ---
 

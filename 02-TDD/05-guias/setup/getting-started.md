@@ -113,7 +113,7 @@ Guia prático passo a passo para criar e configurar um personagem completo no si
 
     > Se selecionou "Variant Human" como sub-raça, a categoria **Variant Human** aparecerá:
     >
-    > 1. **Custom Ability Score Choices:** Selecione 2 atributos para receber +1 cada
+    > 1. **Custom Ability Score Choices:** Distribua 2 pontos em qualquer atributo (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
     > 2. **Selected Feat:** Escolha um feat disponível
     > 3. **Selected Skill:** Escolha uma skill
     >

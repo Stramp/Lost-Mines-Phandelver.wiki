@@ -2,7 +2,7 @@
 
 **Fase:** 1 - Começo  
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
-**Status:** ⏳ Pendente  
+**Status:** ✅ Completo  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
 **Label:** Sys: Character, P0: Critical
@@ -33,36 +33,36 @@
 
 ### Fase 1: Red (Teste que Falha)
 
-- [ ] **3.5.1** Escrever testes de AC base (Red) (2h)
-  - Criar CalculationHelpersTests.cpp
-  - Escrever teste para AC base (10 + DEX modifier)
-  - Escrever teste para AC com armadura leve
-  - Escrever teste para AC com escudo
-  - Verificar que testes falham
+- [x] **3.5.1** Escrever testes de AC base (Red) (2h) ✅
+  - ✅ Criar CalculationHelpersTests.cpp
+  - ✅ Escrever teste para AC base (10 + DEX modifier)
+  - ✅ Escrever teste para AC com armadura leve
+  - ✅ Escrever teste para AC com escudo
+  - ✅ Verificar que testes falham (Red)
 
 ### Fase 2: Green (Implementação Mínima)
 
-- [ ] **3.5.2** Implementar cálculo de AC (Green) (2h)
-  - Criar CalculationHelpers::CalculateAC()
-  - Implementar AC base (10 + DEX)
-  - Fazer testes passarem
-  - Verificar que testes passam
+- [x] **3.5.2** Implementar cálculo de AC (Green) (2h) ✅
+  - ✅ Criar CalculationHelpers::CalculateAC()
+  - ✅ Implementar AC base (10 + DEX)
+  - ✅ Fazer testes passarem
+  - ✅ Verificar que testes passam (Green)
 
 ### Fase 3: Refactor (Melhorar com Segurança)
 
-- [ ] **3.5.3** Refatorar com testes garantindo (2h)
-  - Melhorar implementação
-  - Adicionar suporte para armaduras
-  - Adicionar suporte para escudo
-  - Verificar que testes ainda passam
+- [x] **3.5.3** Refatorar com testes garantindo (2h) ✅
+  - ✅ Melhorar implementação
+  - ✅ Adicionar suporte para armaduras (Light, Medium, Heavy)
+  - ✅ Adicionar suporte para escudo
+  - ✅ Verificar que testes ainda passam (Refactor)
 
 ### Fase 4: Expansão (Diferentes Armaduras)
 
-- [ ] **3.5.4** Testar com diferentes armaduras (2h)
-  - Testar armaduras leves
-  - Testar armaduras médias
-  - Testar armaduras pesadas
-  - Validar implementação
+- [x] **3.5.4** Testar com diferentes armaduras (2h) ✅
+  - ✅ Testar armaduras leves
+  - ✅ Testar armaduras médias
+  - ✅ Testar armaduras pesadas
+  - ✅ Validar implementação
 
 ---
 
@@ -70,10 +70,10 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Testes passando (Red → Green → Refactor)
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Código implementado e testado ✅
+- [x] Testes passando (Red → Green → Refactor) ✅
+- [x] Documentação GDD/TDD atualizada (se aplicável) ✅
+- [x] CHANGELOG.md atualizado (se mudança significativa) ✅
 
 **Documentação Correspondente:**
 
@@ -89,11 +89,11 @@ Este ciclo atualiza:
 
 **Ciclo completo quando:**
 
-- [ ] Testes de AC base escritos (Red)
-- [ ] Cálculo de AC implementado (Green)
-- [ ] Função refatorada (Refactor)
-- [ ] Diferentes armaduras testadas
-- [ ] Documentação atualizada (Definition of Done)
+- [x] Testes de AC base escritos (Red) ✅
+- [x] Cálculo de AC implementado (Green) ✅
+- [x] Função refatorada (Refactor) ✅
+- [x] Diferentes armaduras testadas ✅
+- [x] Documentação atualizada (Definition of Done) ✅
 
 **Validação:** 
 - AC base deve ser 10 + DEX modifier
@@ -122,5 +122,5 @@ Após completar este ciclo:
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25 (Completo)
 

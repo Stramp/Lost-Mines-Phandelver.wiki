@@ -205,7 +205,7 @@
 > ### Visão Geral
 >
 
-> Variant Human permite escolher 2 atributos para +1 cada, 1 feat e 1 skill proficiente.
+> Variant Human tem 2 pontos para distribuir em qualquer atributo (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos), 1 feat e 1 skill proficiente.
 >
 >___
 >
@@ -216,9 +216,9 @@
     - Selected Race: "Human"
     - Selected Subrace: "Variant Human"
 
-    2. **Escolher Ability Scores (2x +1):**
-    - Custom Ability Score Choices: ["Strength", "Dexterity"]
-    - Sistema aplica +1 em cada
+    2. **Escolher Ability Scores (2 pontos para distribuir):**
+    - Custom Ability Score Choices: ["Strength", "Dexterity"] (exemplo: +1 em cada)
+    - Sistema distribui 2 pontos: pode ser +2 em 1 atributo ou +1 em cada de 2 atributos
 
     3. **Escolher Feat:**
     - Selected Feat: "Alert"

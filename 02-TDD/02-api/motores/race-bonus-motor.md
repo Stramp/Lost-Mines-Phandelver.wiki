@@ -173,8 +173,8 @@ int32 FinalIntelligence = 8;
 int32 FinalWisdom = 8;
 int32 FinalCharisma = 8;
 
-// Bônus raciais de Variant Human (+1 em dois atributos escolhidos)
-// Escolhas: STR +1, CON +1
+// Bônus raciais de Variant Human (2 pontos para distribuir: pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
+// Escolhas: STR +1, CON +1 (exemplo: 2 pontos distribuídos em 2 atributos)
 TMap<FName, int32> RacialBonuses;
 RacialBonuses.Add(TEXT("Strength"), 1);
 RacialBonuses.Add(TEXT("Constitution"), 1);

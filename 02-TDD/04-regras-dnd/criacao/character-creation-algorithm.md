@@ -140,7 +140,7 @@ ApplyBackgroundFeature(CharacterData, BackgroundRow->FeatureName);
 // 1. Verificar se é Variant Human
 if (SelectedRace == TEXT("Variant Human"))
 {
-    // 2. Aplicar Custom ASI (+1 em 2 atributos escolhidos)
+    // 2. Aplicar Custom ASI (2 pontos para distribuir: pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
     TArray<FName> CustomAttributes = {TEXT("Strength"), TEXT("Dexterity")};
     FRaceBonusMotor::ApplyCustomASI(CharacterData, CustomAttributes);
 

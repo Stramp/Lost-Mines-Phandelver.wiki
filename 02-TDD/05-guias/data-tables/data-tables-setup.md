@@ -104,7 +104,7 @@
     ```
     Name: "Variant Human"
     FC_ID: "Race_VariantHuman"
-    AbilityScoreBonuses: {} (sem bônus fixos - escolhe 2x +1)
+    AbilityScoreBonuses: {} (sem bônus fixos - tem 2 pontos para distribuir: pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
     Traits: [] (sem traits base)
     ```
 

@@ -530,4 +530,4 @@
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25

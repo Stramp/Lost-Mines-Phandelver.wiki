@@ -45,7 +45,7 @@ struct FAbilityScoreImprovement
 };
 ```
 
-**Nota Especial:** Para Variant Human, use `AbilityName = "Custom"` com `Bonus = 1`. O sistema aplicará +1 para cada atributo escolhido em `CustomAbilityScoreChoices`.
+**Nota Especial:** Para Variant Human, use `AbilityName = "Custom"` com `Bonus = 1`. O sistema distribui 2 pontos: pode ser +2 em 1 atributo ou +1 em cada de 2 atributos escolhidos em `CustomAbilityScoreChoices`.
 
 ### FRaceTrait
 
@@ -135,7 +135,7 @@ struct FRaceTrait
 ```
 
 **Importante:**
-- `AbilityName = "Custom"` indica que o jogador escolhe 2 atributos para receber +1 cada
+- `AbilityName = "Custom"` indica que o jogador tem 2 pontos para distribuir (pode ser +2 em 1 atributo ou +1 em cada de 2 atributos)
 - Traits `FeatChoice` e `SkillChoice` indicam escolhas do jogador
 
 ### Dwarf (Exemplo Completo)

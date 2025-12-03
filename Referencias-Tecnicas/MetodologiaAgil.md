@@ -610,4 +610,4 @@ Este documento define os padrões de formatação e estrutura para relatórios t
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25
