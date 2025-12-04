@@ -3,7 +3,7 @@ title: "High Performance Architectures Report"
 category: technical
 subcategory: RelatoriosEstudosReferencia
 tags: [high-performance, data-oriented-design, ecs, scalability, research]
-last_updated: 2025-01-25
+last_updated: 2024-12-27
 difficulty: advanced
 related: [ideal-data-structure-report.md, database-architecture.md]
 ---

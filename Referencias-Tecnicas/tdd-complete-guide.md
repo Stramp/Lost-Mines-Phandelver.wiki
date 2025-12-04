@@ -3,7 +3,7 @@ title: "TDD Complete Guide"
 category: technical
 subcategory: guides
 tags: [tdd, testing, test-driven-development, best-practices]
-last_updated: 2025-01-25
+last_updated: 2024-12-27
 difficulty: intermediate
 related: [testing.md, testing-implementation-plan.md]
 ---
@@ -378,14 +378,13 @@ It("deve retornar true quando feature tem AvailableChoices preenchido", [this]()
 > - Modificadores de ability scores
 > - Cálculo de proficiência
 > - Cálculo de HP
-> - Cálculo de AC ✅ (Implementado - Ciclo 3.5: AC Base MVP)
+> - Cálculo de AC
 >
 > 5. **Regras de Negócio**
 > - Regras D&D 5e
 > - Multiclassing
-> - Point Buy System ✅ (Implementado - Ciclo 3.1: Point Buy MVP)
-> - Race Bonus System ✅ (Implementado - Ciclo 3.2: Race Bonus MVP)
-> - Validações de Variant Human ✅ (Implementado - Ciclo 3.2)
+> - Point Buy System
+> - Validações de Variant Human
 >
 >___
 >
@@ -1083,18 +1082,6 @@ TDD é uma **disciplina de desenvolvimento** que transforma a forma como escreve
 
 ---
 
-## ✅ Funcionalidades Implementadas Seguindo TDD
-
-As seguintes funcionalidades foram implementadas seguindo rigorosamente a metodologia TDD descrita neste guia:
-
-- ✅ **Ciclo 3.1: Point Buy MVP (TDD)** - Sistema completo de Point Buy D&D 5e com 19 testes automatizados (2025-01-25)
-- ✅ **Ciclo 3.2: Race Bonus MVP (TDD)** - Sistema completo de Race Bonus com suporte para Variant Human (8 testes automatizados) (2025-01-25)
-- ✅ **Ciclo 3.5: AC Base MVP (TDD)** - Sistema completo de cálculo de Armor Class com suporte para armaduras e escudos (8 testes automatizados) (2025-01-25)
-
-Todas as implementações seguem o ciclo Red-Green-Refactor e utilizam valores hardcoded nos testes (sem lógica interna), conforme os princípios fundamentais deste guia.
-
----
-
-**Última atualização:** 2025-01-25
-**Versão:** 1.1
+**Última atualização:** 2024-12-27
+**Versão:** 1.0
 **Autor:** Consolidação de múltiplas fontes e experiência prática

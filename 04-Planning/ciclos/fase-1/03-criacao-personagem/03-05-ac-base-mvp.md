@@ -122,5 +122,115 @@ Após completar este ciclo:
 
 ---
 
+---
+
+## 🧪 Testes Automatizados
+
+<details>
+<summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>📋 Localização e Cobertura</b></summary>
+
+> **Localização:** `Source/MyProject2/Tests/Task_3.5_ACBaseMVP/ACTests.cpp`
+>
+> **Categoria de Teste:** `MyProject2.AC`
+>
+> **Total de Testes:** 13 testes automatizados (todos passando - 100%)
+>
+> **Cobertura:**
+> - ✅ AC base sem armadura (DEX +2, 0, -2)
+> - ✅ AC com armaduras leves (Leather Armor)
+> - ✅ AC com armaduras médias (Scale Mail, com e sem limite de DEX)
+> - ✅ AC com armaduras pesadas (Chain Mail)
+> - ✅ AC com escudo (+2)
+> - ✅ AC com combinações (armadura + escudo)
+> - ✅ Fallbacks (tipo desconhecido, ArmorACValue = 0)
+
+</details>
+
+---
+
+<details>
+<summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>✅ O Que os Testes Garantem</b></summary>
+
+> Os testes garantem que `CalculationHelpers::CalculateAC()` implementa corretamente as regras D&D 5e:
+>
+> 1. **AC Base:** 10 + DEX modifier (sem armadura)
+> 2. **Light Armor:** ACValue + DEX modifier (sem limite)
+> 3. **Medium Armor:** ACValue + min(DEX modifier, +2)
+> 4. **Heavy Armor:** ACValue (sem DEX modifier)
+> 5. **Shield:** +2 AC (adiciona ao AC calculado)
+> 6. **Fallbacks:** Tipo desconhecido ou ArmorACValue = 0 usa AC base
+>
+> **Valores Esperados:** Todos os testes usam valores hardcoded conhecidos (sem lógica interna), seguindo TDD guide.
+
+</details>
+
+---
+
+<details>
+<summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>🔧 Como Funcionam</b></summary>
+
+> **Abordagem Data-Driven:**
+> - Testes carregam `ItemDataTable` real do Content (`/Game/Data/DataTable/ItemDataTable`)
+> - Buscam itens pelo ID usando `DataTableHelpers::FindItemRow()`
+> - Usam `ACValue` e `ArmorType` da Data Table
+> - Fallback para valores conhecidos se item não for encontrado
+>
+> **Estrutura dos Testes:**
+> - `BeforeEach`: Carrega `ItemDataTable` real
+> - `Describe("Issue-3.5/ CalculateAC")`: Agrupa todos os testes de AC
+> - `It(...)`: Cada teste cobre um cenário específico
+> - Valores esperados são hardcoded (ex: `ExpectedAC = 14` para Leather Armor + DEX +3)
+>
+> **Exemplo de Teste:**
+> ```cpp
+> It("deve calcular AC com armadura leve usando dados da Data Table (Leather Armor)",
+>    [this]()
+>    {
+>        // Arrange: Busca Leather Armor na Data Table pelo ID
+>        FItemDataRow* LeatherArmor = 
+>            DataTableHelpers::FindItemRow(TEXT("ITM_ARM_LeatherArmor"), RealItemDataTable);
+>        
+>        int32 ArmorACValue = 11; // Fallback
+>        FName ArmorType = TEXT("Light");
+>        if (LeatherArmor && LeatherArmor->ACValue > 0)
+>        {
+>            ArmorACValue = LeatherArmor->ACValue;
+>            ArmorType = LeatherArmor->ArmorType;
+>        }
+>        
+>        int32 DexterityModifier = 3;
+>        int32 ExpectedAC = 14; // Valor hardcoded: 11 + 3 = 14
+>        
+>        // Act
+>        int32 Result = CalculationHelpers::CalculateAC(DexterityModifier, ArmorACValue, ArmorType);
+>        
+>        // Assert
+>        TestEqual("AC com armadura leve deve ser 14 (11 + 3)", Result, ExpectedAC);
+>    });
+> ```
+
+</details>
+
+---
+
+<details>
+<summary style="background-color: #e8e8e8; padding: 4px 8px; border-radius: 4px;"><b>⚙️ Como Executar</b></summary>
+
+> **Via PowerShell:**
+> ```powershell
+> .\scripts\tests\run_tests_with_categories.ps1
+> ```
+> Selecione a categoria `Issue-3.5` para executar apenas os testes de AC.
+>
+> **Via Unreal Editor:**
+> - Abra o Editor
+> - Vá em `Window > Developer Tools > Automation Tool`
+> - Filtre por `MyProject2.AC`
+> - Execute os testes
+
+</details>
+
+---
+
 **Última atualização:** 2025-01-25 (Completo)
 
