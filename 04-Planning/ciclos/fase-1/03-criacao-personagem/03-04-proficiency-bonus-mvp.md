@@ -66,10 +66,32 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Testes passando (Red → Green → Refactor)
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Código implementado e testado
+- [x] Testes passando (Red → Green → Refactor)
+- [x] Documentação GDD/TDD atualizada (se aplicável)
+- [x] CHANGELOG.md atualizado (se mudança significativa)
+
+## 🧪 Testes Automatizados
+
+**Localização:** `Source/MyProject2/Tests/Task_3.4_ProficiencyBonusMVP/ProficiencyBonusTests.cpp`
+
+**Cobertura:** 10 testes, 100% passando
+
+**O que os testes garantem:**
+- ✅ Cálculo correto de Proficiency Bonus seguindo fórmula D&D 5e: `2 + floor((Level - 1) / 4)`
+- ✅ Valores corretos para níveis 1, 4, 5, 8, 9, 12, 13, 16, 17, 20
+- ✅ Progressão correta por faixas de nível (1-4: +2, 5-8: +3, 9-12: +4, 13-16: +5, 17-20: +6)
+- ✅ Validação de níveis fora do range (retorna 0)
+
+**Como funcionam:**
+- Testes seguem TDD (valores esperados hardcoded, sem lógica interna)
+- Testes chamam função real `CalculationHelpers::CalculateProficiencyBonus`
+- Valores esperados são fixos e conhecidos (ex: nível 5 → bônus +3)
+- Testes são independentes e rápidos (< 1 segundo cada)
+
+**Como executar:**
+- **PowerShell:** `.\scripts\tests\run_tests_with_categories.ps1` → Selecionar "Issue-3.4"
+- **Unreal Editor:** Window → Developer Tools → Automation → MyProject2.ProficiencyBonus → Run Tests
 
 **Documentação Correspondente:**
 
@@ -141,10 +163,11 @@ Após MVP funcionar:
 
 Após completar este ciclo:
 
-- **Ciclo 3.5:** AC Base MVP (TDD)
-- **Ciclo 3.6:** HP/MaxHP MVP (TDD)
+- **Ciclo 3.5:** AC Base MVP (TDD) ✅
+- **Ciclo 3.6:** HP/MaxHP MVP (TDD) ✅
+- **Ciclo 3.7:** UI de Seleção de Raça MVP
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25
 

@@ -68,10 +68,33 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Testes passando (Red → Green → Refactor)
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Código implementado e testado
+- [x] Testes passando (Red → Green → Refactor)
+- [x] Documentação GDD/TDD atualizada (se aplicável)
+- [x] CHANGELOG.md atualizado (se mudança significativa)
+
+## 🧪 Testes Automatizados
+
+**Localização:** `Source/MyProject2/Tests/Task_3.3_AbilityModifiersMVP/AbilityModifiersTests.cpp`
+
+**Cobertura:** 10 testes, 100% passando
+
+**O que os testes garantem:**
+- ✅ Cálculo correto de Ability Modifiers seguindo fórmula D&D 5e: `floor((Score - 10) / 2)`
+- ✅ Valores corretos para scores 1, 8, 10, 11, 12, 13, 14, 15, 20, 30
+- ✅ Suporte para modificadores negativos (scores < 10)
+- ✅ Suporte para modificadores positivos (scores > 10)
+- ✅ Modificador zero para score 10 (base)
+
+**Como funcionam:**
+- Testes seguem TDD (valores esperados hardcoded, sem lógica interna)
+- Testes chamam função real `CalculationHelpers::CalculateAbilityModifier`
+- Valores esperados são fixos e conhecidos (ex: score 15 → modifier +2)
+- Testes são independentes e rápidos (< 1 segundo cada)
+
+**Como executar:**
+- **PowerShell:** `.\scripts\tests\run_tests_with_categories.ps1` → Selecionar "Issue-3.3"
+- **Unreal Editor:** Window → Developer Tools → Automation → MyProject2.AbilityModifiers → Run Tests
 
 **Documentação Correspondente:**
 
@@ -140,9 +163,11 @@ Após MVP funcionar:
 Após completar este ciclo:
 
 - **Ciclo 3.4:** Proficiency Bonus MVP (TDD) ✅
-- **Ciclo 3.5:** AC Base MVP (TDD)
+- **Ciclo 3.5:** AC Base MVP (TDD) ✅
+- **Ciclo 3.6:** HP/MaxHP MVP (TDD) ✅
+- **Ciclo 3.7:** UI de Seleção de Raça MVP
 
 ---
 
-**Última atualização:** 2024-12-27
+**Última atualização:** 2025-01-25
 

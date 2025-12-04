@@ -2,7 +2,7 @@
 
 **Fase:** 1 - Começo  
 **Categoria:** 3. Criação de Personagem (MVP) - TDD  
-**Status:** ⏳ Pendente  
+**Status:** ✅ Completo  
 **Prioridade:** 🔴 Crítica
 **Milestone:** Fase 1: Começo
 **Label:** Sys: Character, P0: Critical
@@ -33,35 +33,33 @@
 
 ### Fase 1: Red (Teste que Falha)
 
-- [ ] **3.6.1** Escrever testes de HP/MaxHP (Red) (2h)
-  - Criar CalculationHelpersTests.cpp
-  - Escrever teste para HP nível 1 (HitDie + CON modifier)
-  - Escrever teste para HP nível 2+ (HitDie/2 + 1 + CON modifier)
-  - Escrever teste para diferentes classes
-  - Verificar que testes falham
+- [x] **3.6.1** Escrever testes de HP/MaxHP (Red) (2h)
+  - Criado `HPTests.cpp` em `Source/MyProject2/Tests/Task_3.6_HPMaxHPMVP/`
+  - 7 testes para `CalculateHPGainForLevel` (nível 1, 2+, diferentes HitDie, CON modifiers)
+  - 8 testes para `CalculateMaxHP` (single class, multiclass, error cases)
+  - Testes usam dados reais da `ClassDataTable`
 
 ### Fase 2: Green (Implementação Mínima)
 
-- [ ] **3.6.2** Implementar cálculo de HP (Green) (2h)
-  - Criar CalculationHelpers::CalculateHP()
-  - Implementar HP nível 1
-  - Implementar HP níveis 2+
-  - Fazer testes passarem
+- [x] **3.6.2** Implementar cálculo de HP (Green) (2h)
+  - Implementado `CalculationHelpers::CalculateHPGainForLevel()`
+  - Implementado `CalculationHelpers::CalculateMaxHP()`
+  - Todos os testes passando
 
 ### Fase 3: Refactor (Melhorar com Segurança)
 
-- [ ] **3.6.3** Refatorar com testes garantindo (2h)
-  - Melhorar implementação
-  - Carregar HitDie da Data Table
-  - Verificar que testes ainda passam
-  - Otimizar código
+- [x] **3.6.3** Refatorar com testes garantindo (2h)
+  - Implementação usa dados da `ClassDataTable` (data-driven)
+  - Busca por `ClassID` (não `Name`) para consistência
+  - Função `FindClassIDByName` criada para conversão Name → ID
+  - Testes garantem comportamento correto
 
 ### Fase 4: Expansão (Diferentes Classes e Níveis)
 
-- [ ] **3.6.4** Testar com diferentes classes e níveis (2h)
-  - Testar todas as classes
-  - Testar níveis 1-5
-  - Validar implementação
+- [x] **3.6.4** Testar com diferentes classes e níveis (2h)
+  - Testes cobrem Fighter, Wizard, multiclass
+  - Testes cobrem níveis 1-5
+  - Validação completa implementada
 
 ---
 
@@ -69,10 +67,10 @@
 
 **Ciclo não está "pronto" até que:**
 
-- [ ] Código implementado e testado
-- [ ] Testes passando (Red → Green → Refactor)
-- [ ] Documentação GDD/TDD atualizada (se aplicável)
-- [ ] CHANGELOG.md atualizado (se mudança significativa)
+- [x] Código implementado e testado
+- [x] Testes passando (Red → Green → Refactor)
+- [x] Documentação GDD/TDD atualizada (se aplicável)
+- [x] CHANGELOG.md atualizado (se mudança significativa)
 
 **Documentação Correspondente:**
 
@@ -88,11 +86,11 @@ Este ciclo atualiza:
 
 **Ciclo completo quando:**
 
-- [ ] Testes de HP/MaxHP escritos (Red)
-- [ ] Cálculo de HP implementado (Green)
-- [ ] Função refatorada (Refactor)
-- [ ] Diferentes classes e níveis testados
-- [ ] Documentação atualizada (Definition of Done)
+- [x] Testes de HP/MaxHP escritos (Red)
+- [x] Cálculo de HP implementado (Green)
+- [x] Função refatorada (Refactor)
+- [x] Diferentes classes e níveis testados
+- [x] Documentação atualizada (Definition of Done)
 
 **Validação:** 
 - HP nível 1 deve ser HitDie + CON modifier
